@@ -531,7 +531,7 @@ function lerp(a,b,u){
   return a;
 }
 function joints(p){
-  const P=p.P, S=add(P,dir(p.t),p.tl||T), H=add(S,dir(p.nk==null?p.t:p.nk),NK), fr=!!(p.front||p.top);
+  const P=p.P, S=add(P,dir(p.t),p.tl||T), H=add(S,dir(p.nk==null?p.t:p.nk),p.nl||NK), fr=!!(p.front||p.top);
   const n=p.top?dir(p.t+90):[1,0], sw=p.sw==null?9:p.sw, hw=p.hw==null?5:p.hw;
   const S1=fr?[S[0]+n[0]*sw,S[1]+n[1]*sw]:S, S2=fr?[S[0]-n[0]*sw,S[1]-n[1]*sw]:S;
   const P1=fr?[P[0]+n[0]*hw,P[1]+n[1]*hw]:P, P2=fr?[P[0]-n[0]*hw,P[1]-n[1]*hw]:P;
@@ -542,12 +542,23 @@ function joints(p){
 }
 const BOX=(x,y,w,h)=>({t:"box",x,y,w,h});
 const ANIM={
+ /* figuras corregidas (25/12/2026): cyc = ciclo de varios fotogramas K, m = segundos para llegar */
+ d3a:{vb:"-9 -26 258 172",props:[{t:"barF"},{t:"lbl",x:8,y:-10,s:"VISTO DE FRENTE"}],A:{P:[122,71],t:-90,front:1,A:{w:[152,0],b:1},A2:{w:[92,0],b:-1},L:{rel:[[1,25],[1,48]]},L2:{rel:[[-1,25],[-1,48]]}},B:{P:[137,48],t:-90,front:1,A:{w:[152,0],b:1},A2:{w:[92,0],b:-1},L:{rel:[[1,25],[-1,48]]},L2:{rel:[[-1,25],[-3,48]]}}},
+ arq:{vb:"45 56 144 96",props:[{t:"lbl",x:51,y:68,s:"VISTO DE FRENTE"}],A:{P:[120,117],t:-90,tl:11,front:1,A:{w:[150,140],b:-1},A2:{w:[90,140],b:1},L:{rel:[[3,8],[5,17]]},L2:{rel:[[-3,8],[-5,17]]}},B:{P:[133,130],t:-90,tl:7,front:1,A:{w:[150,140],b:-1},A2:{w:[90,140],b:1},L:{rel:[[0,3],[-5,6]]},L2:{rel:[[-4,3],[-12,6]]}}},
+ dia:{vb:"45 56 144 96",props:[{t:"lbl",x:51,y:68,s:"MANOS JUNTAS · DE FRENTE"}],A:{P:[120,115],t:-90,tl:11,front:1,A:{w:[122,140],b:-1},A2:{w:[118,140],b:1},L:{rel:[[3,8],[5,18]]},L2:{rel:[[-3,8],[-5,18]]}},B:{P:[120,128],t:-90,tl:8,front:1,A:{w:[122,140],b:-1},A2:{w:[118,140],b:1},L:{rel:[[3,4],[5,9]]},L2:{rel:[[-3,4],[-5,9]]}}},
+ lpc:{props:[{t:"barF"},{t:"lbl",x:8,y:132,s:"VISTO DE FRENTE"}],A:{P:[124,78],t:-93,front:1,A:{w:[136,0],b:1},A2:{w:[104,0],b:-1},L:{rel:[[-22,-5],[-28,18]]},L2:{rel:[[-21,1],[-24,24]]}},B:{P:[116,78],t:-87,front:1,A:{w:[136,0],b:1},A2:{w:[104,0],b:-1},L:{rel:[[21,1],[24,24]]},L2:{rel:[[22,-5],[28,18]]}}},
+ lpe:{props:[{t:"barF"},{t:"lbl",x:8,y:132,s:"VISTO DE FRENTE"}],A:{P:[124,78],t:-93,front:1,A:{w:[136,0],b:1},A2:{w:[104,0],b:-1},L:{a:[-160,-160]},L2:{a:[-165,-165]}},B:{P:[116,78],t:-87,front:1,A:{w:[136,0],b:1},A2:{w:[104,0],b:-1},L:{a:[-15,-15]},L2:{a:[-20,-20]}}},
+ lsc:{props:[{t:"mattop",y:8,h:124},{t:"lbl",x:20,y:-1,s:"VISTO DESDE ARRIBA"}],A:{P:[122,70],t:180,top:1,A:{a:[-90,-90]},A2:{a:[90,90]},L:{rel:[[4,-24],[28,-27]]},L2:{rel:[[3,-22],[27,-19]]}},B:{P:[122,70],t:180,top:1,A:{a:[-90,-90]},A2:{a:[90,90]},L:{rel:[[3,22],[27,19]]},L2:{rel:[[4,24],[28,27]]}}},
+ lse:{props:[{t:"mattop",y:8,h:124},{t:"lbl",x:20,y:-1,s:"VISTO DESDE ARRIBA"}],A:{P:[122,70],t:180,top:1,A:{a:[-90,-90]},A2:{a:[90,90]},L:{rel:[[4,-24],[6,-48]]},L2:{rel:[[8,-19],[13,-43]]}},B:{P:[122,70],t:180,top:1,A:{a:[-90,-90]},A2:{a:[90,90]},L:{rel:[[8,19],[13,43]]},L2:{rel:[[4,24],[6,48]]}}},
+ sjp:{A:{P:[100,113],t:-58,A:{w:[96,96],b:1},L:{f:[121,140],b:-1}},B:{P:[121,72],t:-90,A:{w:[128,-4],b:1},L:{f:[118,122],b:-1}},cyc:[{K:{P:[120,90],t:-90,A:{w:[126,89],b:1},L:{f:[121,140],b:-1}},m:.5},{K:{P:[100,113],t:-58,A:{w:[96,96],b:1},L:{f:[121,140],b:-1}},m:.6},{K:{P:[121,72],t:-90,A:{w:[128,-4],b:1},L:{f:[118,122],b:-1}},m:.3},{K:{P:[120,90],t:-90,A:{w:[126,89],b:1},L:{f:[121,140],b:-1}},m:.3},{K:{P:[120,90],t:-90,A:{w:[126,89],b:1},L:{f:[121,140],b:-1}},m:.4}]},
+ bu:{A:{P:[120,90],t:-90,A:{w:[126,89],b:1},L:{f:[121,140],b:-1}},B:{P:[106,118],t:-26,A:{w:[140,140],b:1},L:{f:[61,140],b:-1}},cyc:[{K:{P:[120,90],t:-90,A:{w:[126,89],b:1},L:{f:[121,140],b:-1}},m:.4},{K:{P:[102,121],t:-30,A:{w:[140,140],b:1},L:{f:[122,140],b:-1}},m:.8},{K:{P:[106,118],t:-26,A:{w:[140,140],b:1},L:{f:[61,140],b:-1}},m:.6},{K:{P:[106,118],t:-26,A:{w:[140,140],b:1},L:{f:[61,140],b:-1}},m:.3},{K:{P:[102,121],t:-30,A:{w:[140,140],b:1},L:{f:[122,140],b:-1}},m:.6},{K:{P:[120,90],t:-90,A:{w:[126,89],b:1},L:{f:[121,140],b:-1}},m:.8}]},
+ bj:{A:{P:[106,118],t:-26,A:{w:[140,140],b:1},L:{f:[61,140],b:-1}},B:{P:[121,72],t:-90,A:{w:[128,-4],b:1},L:{f:[118,122],b:-1}},cyc:[{K:{P:[120,90],t:-90,A:{w:[126,89],b:1},L:{f:[121,140],b:-1}},m:.3},{K:{P:[102,121],t:-30,A:{w:[140,140],b:1},L:{f:[122,140],b:-1}},m:.7},{K:{P:[106,118],t:-26,A:{w:[140,140],b:1},L:{f:[61,140],b:-1}},m:.5},{K:{P:[110.5,133.2],t:-8,A:{w:[140,140],b:1},L:{f:[61,140],b:-1}},m:.6},{K:{P:[106,118],t:-26,A:{w:[140,140],b:1},L:{f:[61,140],b:-1}},m:.6},{K:{P:[102,121],t:-30,A:{w:[140,140],b:1},L:{f:[122,140],b:-1}},m:.5},{K:{P:[121,72],t:-90,A:{w:[128,-4],b:1},L:{f:[118,122],b:-1}},m:.5},{K:{P:[120,90],t:-90,A:{w:[126,89],b:1},L:{f:[121,140],b:-1}},m:.3}]},
  p1:{props:[BOX(140,105,70,35)],A:{P:[95.4,104.6],t:-45,A:{w:[150,105],b:1},L:{f:[60,140],b:-1}},B:{P:[103.7,115.8],t:-29,A:{w:[150,105],b:1},L:{f:[60,140],b:-1}}},
  p2:{A:{P:[116,118],t:-26,A:{w:[150,140],b:1},L:{f:[71,140],b:-1}},B:{P:[120.5,133.2],t:-8,A:{w:[150,140],b:1},L:{f:[71,140],b:-1}}},
  p4:{props:[BOX(36,95,45,45)],A:{P:[115.9,98.4],t:4,A:{w:[148,140],b:1},L:{f:[66,95],b:-1}},B:{P:[112.4,113.8],t:22,A:{w:[148,140],b:1},L:{f:[66,95],b:-1}}},
  p5:{A:{P:[105.5,119],t:-25,A:{w:[125,140],b:1},L:{f:[60,140],b:-1}},B:{P:[109.4,132],t:-9,A:{w:[125,140],b:1},L:{f:[60,140],b:-1}}},
- d3:{props:[{t:"bar"}],A:{P:[143.7,77],t:-88,A:{w:[150,0],b:1},L:{a:[95,115]}},B:{P:[133.4,41.4],t:-80,A:{w:[150,0],b:1},L:{a:[100,120]}}},
- d1:{props:[{t:"bar"}],A:{P:[143.7,77],t:-88,A:{w:[150,0],b:1},L:{a:[95,115]}},B:{P:[144,71],t:-88,A:{w:[150,0],b:1},L:{a:[95,115]}}},
+ d3:{vb:"-9 -26 258 172",props:[{t:"bar"}],A:{P:[143.7,77],t:-88,A:{w:[150,0],b:1},L:{a:[95,115]}},B:{P:[133.4,41.4],t:-80,A:{w:[150,0],b:1},L:{a:[100,120]}}},
+ d1:{props:[{t:"bar"}],A:{P:[144,82],t:-88,nl:7,A:{rel:[[2.3,-22],[4.7,-44]]},L:{a:[95,115]}},B:{P:[143.5,74.5],t:-90,nl:15,A:{rel:[[3.2,-18],[6.5,-36.5]]},L:{a:[95,115]}}},
  jal:{props:[{t:"machine"},BOX(84,104,40,36)],dyn:["cable"],A:{P:[110,100],t:-95,A:{w:[115,24],b:1},L:{f:[137,140],b:-1}},B:{P:[110,100],t:-100,A:{w:[124,62],b:1},L:{f:[137,140],b:-1}}},
  r1:{props:[{t:"bench",x:70,y:116,w:92}],dyn:["db:A"],A:{P:[110,91],t:-22,A:{w:[145,115],b:1},A2:{w:[150,116],b:1},L:{f:[95,139],b:-1},L2:{f:[86,116],b:-1}},B:{P:[110,91],t:-22,A:{w:[128,92],b:1},A2:{w:[150,116],b:1},L:{f:[95,139],b:-1},L2:{f:[86,116],b:-1}}},
  r2:{dyn:["pack:A"],A:{P:[100,94],t:-30,A:{w:[133,113],b:1},L:{f:[112,140],b:-1}},B:{P:[100,94],t:-30,A:{w:[118,92],b:1},L:{f:[112,140],b:-1}}},
@@ -603,7 +614,6 @@ const ANIM={
  sk:{A:{P:[92,91],t:-84,front:1,A:{rel:[[16,10],[34,16]]},A2:{rel:[[10,14],[22,28]]},L:{rel:[[-2,24.9],[0,49.5]]},L2:{rel:[[-9,23],[-28,38]]}},B:{P:[148,91],t:-96,front:1,A:{rel:[[-10,14],[-22,28]]},A2:{rel:[[-16,10],[-34,16]]},L:{rel:[[9,23],[28,38]]},L2:{rel:[[2,24.9],[0,49.5]]}}},
  sj:{A:{P:[112,106],t:-90,A:{a:[40,-20]},A2:{a:[120,60]},L:{f:[142,140],b:-1},L2:{f:[82,140],b:-1}},B:{P:[112,106],t:-90,A:{a:[120,60]},A2:{a:[40,-20]},L:{f:[82,140],b:-1},L2:{f:[142,140],b:-1}}},
  mc:{A:{P:[116,118],t:-26,A:{w:[150,140],b:1},L:{f:[71,140],b:-1},L2:{f:[128,140],b:-1}},B:{P:[116,118],t:-26,A:{w:[150,140],b:1},L:{f:[128,140],b:-1},L2:{f:[71,140],b:-1}}},
- bu:{A:{P:[102,121],t:-30,A:{w:[138,140],b:1},L:{f:[122,140],b:-1}},B:{P:[106,118],t:-26,A:{w:[140,140],b:1},L:{f:[61,140],b:-1}}},
  wk:{dyn:["db:A"],A:{P:[120,92],t:-90,A:{a:[90,90]},A2:{a:[88,88]},L:{a:[72,78]},L2:{a:[110,128]}},B:{P:[120,92],t:-90,A:{a:[90,90]},A2:{a:[88,88]},L:{a:[110,128]},L2:{a:[72,78]}}},
  br:{A:{P:[82,106],t:-8,A:{w:[122,140],b:1},A2:{w:[104,140],b:1},L:{f:[56,138],b:-1},L2:{f:[78,138],b:-1}},B:{P:[82,106],t:-8,A:{w:[104,140],b:1},A2:{w:[122,140],b:1},L:{f:[78,138],b:-1},L2:{f:[56,138],b:-1}}},
  inch:{A:{P:[62,90],t:60,A:{w:[112,140],b:1},L:{f:[61,140],b:-1}},B:{P:[106,118],t:-26,A:{w:[140,140],b:1},L:{f:[61,140],b:-1}}},
@@ -789,7 +799,7 @@ Object.assign(ANIM,{
 });
 ANIM.dTW.A=ANIM.dTW.seq[3].K;ANIM.dTW.B=ANIM.dTW.seq[3].K;
 function staticProps(list){
-  let s=(list||[]).some(p=>p.t==="mattop")?"":`<line x1="0" y1="${G}" x2="240" y2="${G}" stroke="var(--prop)" stroke-width="2"/>`;
+  let s=(list||[]).some(p=>p.t==="mattop")?"":`<line x1="-10" y1="${G}" x2="250" y2="${G}" stroke="var(--prop)" stroke-width="2"/>`;
   for(const p of (list||[])){
     if(p.t==="mattop") s+=`<rect x="14" y="${p.y||22}" width="212" height="${p.h||104}" rx="6" fill="var(--acc)" opacity=".13" stroke="var(--acc)" stroke-opacity=".35"/>`;
     else if(p.t==="post") s+=`<rect class="pr" x="${p.x}" y="${p.y==null?-12:p.y}" width="${p.w||7}" height="${G-(p.y==null?-12:p.y)}"/>`;
@@ -798,7 +808,8 @@ function staticProps(list){
     else if(p.t==="bench") s+=`<rect class="pr" x="${p.x}" y="${p.y}" width="${p.w}" height="6" rx="2"/><line class="pl" x1="${p.x+6}" y1="${p.y+6}" x2="${p.x+6}" y2="${G}"/><line class="pl" x1="${p.x+p.w-6}" y1="${p.y+6}" x2="${p.x+p.w-6}" y2="${G}"/>`;
     else if(p.t==="table") s+=`<rect class="pr" x="${p.x}" y="${p.y}" width="${p.w}" height="6" rx="1"/><line class="pl" x1="${p.x+8}" y1="${p.y+6}" x2="${p.x+8}" y2="${G}"/><line class="pl" x1="${p.x+p.w-8}" y1="${p.y+6}" x2="${p.x+p.w-8}" y2="${G}"/>`;
     else if(p.t==="chair") s+=`<rect class="pr" x="${p.x}" y="${p.y}" width="${p.w}" height="6" rx="2"/><line class="pl" x1="${p.x+4}" y1="${p.y}" x2="${p.x+4}" y2="${p.y-42}"/><line class="pl" x1="${p.x+5}" y1="${p.y+6}" x2="${p.x+5}" y2="${G}"/><line class="pl" x1="${p.x+p.w-5}" y1="${p.y+6}" x2="${p.x+p.w-5}" y2="${G}"/>`;
-    else if(p.t==="bar") s+=`<rect x="214" y="-12" width="26" height="152" fill="var(--prop-f)"/><line x1="100" y1="0" x2="214" y2="0" stroke="var(--prop)" stroke-width="4" stroke-linecap="round"/><line x1="196" y1="0" x2="214" y2="-8" stroke="var(--prop)" stroke-width="3"/>`;
+    else if(p.t==="bar") s+=`<rect x="214" y="-28" width="40" height="168" fill="var(--prop-f)"/><line x1="100" y1="0" x2="214" y2="0" stroke="var(--prop)" stroke-width="4" stroke-linecap="round"/><line x1="196" y1="0" x2="214" y2="-8" stroke="var(--prop)" stroke-width="3"/>`;
+    else if(p.t==="barF") s+=`<line x1="40" y1="0" x2="200" y2="0" stroke="var(--prop)" stroke-width="4" stroke-linecap="round"/>`;
     else if(p.t==="wallL") s+=`<rect x="0" y="-12" width="${p.x}" height="152" fill="var(--prop-f)" stroke="var(--prop)"/>`;
     else if(p.t==="wall") s+=`<rect x="${p.x}" y="-12" width="${240-p.x}" height="152" fill="var(--prop-f)" stroke="var(--prop)"/>`;
     else if(p.t==="machine") s+=`<rect x="165" y="-10" width="6" height="150" fill="var(--prop)"/><line x1="115" y1="-9" x2="171" y2="-9" stroke="var(--prop)" stroke-width="4"/><circle cx="115" cy="-6" r="3.5" fill="var(--prop)"/><rect class="pr" x="126" y="86" width="18" height="6" rx="3"/><line class="pl" x1="140" y1="92" x2="166" y2="100"/>`;
@@ -859,6 +870,8 @@ function seqPose(f,ms){const pl=f.seq;let t=ms/1000;
   const g=pl.seg[i];if(g.st!==f.si){f.si=g.st;if(f.onStep)f.onStep(g.st,false);}
   const u=g.d?Math.min(1,Math.max(0,t/g.d)):1;
   return g.br?lerp(g.a,f.B,(1-Math.cos(2*Math.PI*u))/2):lerp(g.a,g.b,ease(u));}
+function cycPose(f,ms){const c=f.an.cyc,tot=c.reduce((a,k)=>a+k.m,0);let t=((ms/1000)%tot+tot)%tot,i=0;while(i<c.length-1&&t>=c[i].m){t-=c[i].m;i++;}
+  return lerp(c[(i+c.length-1)%c.length].K,c[i].K,ease(t/c[i].m));}
 function makeFig(spec){ // spec: {anim, tempo, rev, extra, seq:"once"|"loop", onStep}
   const an=ANIM[spec.anim]; const el=document.createElement("div"); el.className="fig";
   el.innerHTML=`<svg viewBox="${an.vb||"0 -14 240 160"}" role="img" aria-label="Demostración del ejercicio"><g>${staticProps(an.props)}</g><polyline class="far"/><polyline class="far"/><polyline class="lim"/><polyline class="lim"/><polyline class="lim"/><polyline class="lim"/><polyline class="lim"/><circle class="hd" r="8"/><polyline class="lim"/><g></g></svg><span class="paused"></span>`;
@@ -887,7 +900,7 @@ function loop(now){
     if(!f.el.isConnected){FIGS.splice(i,1);continue;}
     if(!f.vis||f.paused) continue;
     if(pOn&&!f.el.closest("#play")) continue;
-    drawFig(f,f.seq?seqPose(f,now-f.t0):lerp(f.A,f.B,phase(now-f.t0,f.tempo)));}
+    drawFig(f,f.an.cyc?cycPose(f,now-f.t0):f.seq?seqPose(f,now-f.t0):lerp(f.A,f.B,phase(now-f.t0,f.tempo)));}
   requestAnimationFrame(loop);
 }
 if("IntersectionObserver" in window) io=new IntersectionObserver(es=>{for(const e of es){const f=FIGS.find(x=>x.el===e.target);if(f)f.vis=e.isIntersecting;}},{rootMargin:"80px"});
@@ -904,7 +917,7 @@ const PAT={
   {n:"Planchas lentas 3‑1‑1",anim:"p2",tempo:SLOW3,r:[5,8],cues:["3 segundos bajando, 1 segundo quieto abajo, sube fuerte.","Cuenta en voz baja: así no te haces trampa.","Las mismas planchas de siempre se vuelven el doble de duras."]},
   {n:"Planchas con pies en la silla",anim:"p4",r:[5,8],cues:["Pies en el asiento de una silla firme, contra la pared.","Más alto los pies = más peso en brazos y pecho alto.","Mantén la cadera en línea, sin hundirla."]},
   {n:"Pseudo‑planche",anim:"p5",r:[5,8],cues:["Manos a la altura de la cintura, dedos hacia los costados.","Inclínate adelante: los hombros pasan delante de las manos.","Si no llegas a 5, combina con series del nivel anterior."]},
-  {n:"Planchas arquero",anim:"p2",r:[4,8],side:1,cues:["Manos muy abiertas: bajas hacia un lado y el otro brazo queda estirado.","Anota las repeticiones de un lado (haz las mismas del otro).","Es el paso previo a la plancha a un brazo."]}]},
+  {n:"Planchas arquero",anim:"arq",r:[4,8],side:1,cues:["Manos muy abiertas: bajas hacia un lado y el otro brazo queda estirado.","Anota las repeticiones de un lado (haz las mismas del otro).","Es el paso previo a la plancha a un brazo."]}]},
  V:{n:"Hombro (empuje vertical)",short:"Hombro",musc:"Hombros · tríceps · trapecio",rest:150,levels:[
   {n:"Pike (planchas en V)",anim:"v1",r:[5,8],cues:["Cadera arriba, forma de V invertida.","Baja la cabeza adelante de las manos, formando un triángulo.","Codos hacia atrás, no hacia los lados."]},
   {n:"Pike con pies en la silla",anim:"v2",r:[5,8],cues:["Pies en el asiento de una silla firme; el tronco queda más vertical.","Cuanto más vertical, más se parece a una parada de manos."]},
@@ -951,8 +964,8 @@ const PAT={
   {n:"Giro ruso (pies arriba)",anim:"rtn",tempo:[.8,.2,.8,.2],r:[16,30],cues:["Sentado, tronco inclinado atrás y pies despegados del suelo.","Manos juntas: llévalas de un lado a otro girando el tronco, no solo los brazos.","Cuenta cada toque (izquierda + derecha = 2)."]},
   {n:"Copenhague corta (rodilla en la silla)",anim:"copk",tempo:HOLD,r:[15,30],u:"s",side:1,cues:["Plancha lateral con la RODILLA de arriba apoyada en una silla.","La pierna de abajo cuelga suelta.","Palanca corta: es el paso previo a la Copenhague completa."]},
   {n:"Copenhague completa (pie en la silla)",anim:"cop",tempo:HOLD,r:[15,30],u:"s",side:1,cues:["Ahora el pie (pierna estirada) sobre la silla.","Más difícil: sube la pierna de abajo hasta tocar la silla."]},
-  {n:"Limpiaparabrisas en el suelo (rodillas dobladas)",anim:"lr",r:[6,12],side:1,cues:["Boca arriba, brazos en cruz, rodillas dobladas a 90° en el aire.","Baja las rodillas juntas a un lado sin tocar el suelo y vuelve.","Anota las de un lado."]},
-  {n:"Limpiaparabrisas en el suelo (piernas estiradas)",anim:"lr",r:[6,12],side:1,cues:["Boca arriba, brazos en cruz, piernas estiradas hacia arriba.","Baja las piernas juntas a un lado sin tocar el suelo y vuelve."]}]}
+  {n:"Limpiaparabrisas en el suelo (rodillas dobladas)",anim:"lsc",r:[6,12],side:1,cues:["Boca arriba, brazos en cruz, rodillas dobladas a 90° en el aire.","Baja las rodillas juntas a un lado sin tocar el suelo y vuelve.","Anota las de un lado."]},
+  {n:"Limpiaparabrisas en el suelo (piernas estiradas)",anim:"lse",r:[6,12],side:1,cues:["Boca arriba, brazos en cruz, piernas estiradas hacia arriba.","Baja las piernas juntas a un lado sin tocar el suelo y vuelve."]}]}
 ,
  K:{n:"Cardio de pie",short:"Cardio de pie",musc:"Corazón · pulmones · piernas",rest:45,levels:[
   {n:"Marcha de rodillas altas (en el sitio)",anim:"kn",tempo:[.55,0,.55,0],r:[30,60],u:"s",cues:["Sube cada rodilla hasta la altura de la cadera y bracea como si caminaras rápido.","Sin saltar: siempre hay un pie en el suelo.","Debe ser un esfuerzo moderado: puedes hablar con frases cortas."]},
@@ -964,7 +977,7 @@ const PAT={
   {n:"Escaladores lentos",anim:"mc",tempo:[.8,0,.8,0],r:[20,40],u:"s",cues:["Manos bajo los hombros, cuerpo recto como en una plancha.","Lleva una rodilla hacia el pecho y cambia sin rebotar.","La cadera no sube ni se hunde."]},
   {n:"Escaladores rápidos",anim:"mc",tempo:[.3,0,.3,0],r:[20,40],u:"s",cues:["Igual que el anterior pero a ritmo de carrera.","Mantén los hombros sobre las manos y el abdomen firme.","Si la cadera sube, baja el ritmo."]},
   {n:"Sentadilla‑plancha (burpee sin salto)",anim:"bu",tempo:[.7,.1,.7,.2],r:[6,12],cues:["De pie: baja, apoya las manos, lleva los pies atrás hasta quedar en plancha.","Vuelve los pies hacia las manos y ponte de pie.","Sin saltos ni flexión: la parte difícil es el ritmo."]},
-  {n:"Burpee completo (con flexión y salto)",anim:"bu",tempo:[.6,.1,.6,.1],r:[6,12],cues:["Igual que el anterior, pero en la plancha haces una flexión.","Al subir, salta con las manos arriba.","Si pierdes la forma de la flexión, hazlo sin flexión."]}]},
+  {n:"Burpee completo (con flexión y salto)",anim:"bj",tempo:[.6,.1,.6,.1],r:[6,12],cues:["Igual que el anterior, pero en la plancha haces una flexión.","Al subir, salta con las manos arriba.","Si pierdes la forma de la flexión, hazlo sin flexión."]}]},
  F:{n:"Estabilidad (cuadrupedia)",short:"Estabilidad",musc:"Core · hombros · cadera · espalda baja",rest:60,levels:[
   {n:"Perro de caza (bird dog)",anim:"bd",tempo:[1.2,1.5,1.2,.4],r:[8,12],side:1,cues:["En cuatro patas: manos bajo los hombros y rodillas bajo la cadera.","Estira a la vez un brazo adelante y la pierna contraria atrás; aguanta 2 s.","La espalda no se mueve: como una mesa con un vaso encima."]},
   {n:"Oso quieto (rodillas despegadas)",anim:"brh",tempo:HOLD,r:[20,45],u:"s",cues:["En cuatro patas, despega las rodillas 3–5 cm del suelo.","Espalda plana, mirada al suelo, respira normal.","Aguanta sin que la cadera suba."]},
@@ -978,10 +991,10 @@ const PAT={
 };
 const FIX={
  fondos:{n:"Fondos en silla",anim:"fon",r:[8,15],rest:120,musc:"Tríceps · pecho",cues:["Manos en el borde de una silla firme, contra la pared para que no se mueva.","Baja hasta que los codos formen 90° y sube.","Más difícil: piernas estiradas."],prog:"Con 15 fácil: estira las piernas o baja en 3 s."},
- diamante:{n:"Planchas diamante (manos juntas)",anim:"p2",r:[6,15],rest:90,musc:"Tríceps · pecho",cues:["Índices y pulgares juntos formando un rombo bajo el pecho.","Codos pegados al cuerpo al bajar.","Más fácil: con las rodillas apoyadas."],prog:"Con 15: hazlas con los pies en la silla."},
+ diamante:{n:"Planchas diamante (manos juntas)",anim:"dia",r:[6,15],rest:90,musc:"Tríceps · pecho",cues:["Índices y pulgares juntos formando un rombo bajo el pecho.","Codos pegados al cuerpo al bajar.","Más fácil: con las rodillas apoyadas."],prog:"Con 15: hazlas con los pies en la silla."},
  gemelo:{n:"Pantorrillas a una pierna",anim:"calfF",r:[10,20],rest:60,side:1,musc:"Gemelos",cues:["De pie en una pierna, con una mano en la pared para el equilibrio.","Sube todo lo que puedas sobre la punta del pie, 1 s arriba.","Baja lento hasta apoyar el talón."],prog:"Con 20: 2 s de pausa arriba y 3 s bajando."},
  pared:{n:"Sentadilla en la pared (isométrica)",anim:"ws",tempo:[1.6,0,1.6,0],r:[30,60],u:"s",rest:60,musc:"Cuádriceps",cues:["Espalda pegada a la pared, muslos paralelos al suelo.","Rodillas sobre los tobillos. Aguanta respirando normal."],prog:"Con 60 s: adelanta una pierna y carga más la otra."},
- salto:{n:"Sentadilla con salto",anim:"s1",tempo:[.45,0,.35,.7],r:[8,12],rest:90,musc:"Piernas · potencia",cues:["Baja a media sentadilla y salta lo más alto que puedas.","Aterriza suave, con las rodillas dobladas, y sigue.","Si te duele la rodilla, cámbialo por sentadilla con pausa."],prog:"Con 12: salta más alto o haz zancadas con salto."}
+ salto:{n:"Sentadilla con salto",anim:"sjp",tempo:[.45,0,.35,.7],r:[8,12],rest:90,musc:"Piernas · potencia",cues:["Baja a media sentadilla y salta lo más alto que puedas.","Aterriza suave, con las rodillas dobladas, y sigue.","Si te duele la rodilla, cámbialo por sentadilla con pausa."],prog:"Con 12: salta más alto o haz zancadas con salto."}
 };
 /* ☀️ día activo (en los días de descanso): lo que la rutina no trabaja. Suave: 2 series, sin llegar al fallo (deja 3–4 en reserva) */
 Object.assign(FIX,{
@@ -1757,7 +1770,7 @@ migrate();
 const pad=n=>String(n).padStart(2,"0");
 const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const pd=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d);};
-const TODAY=ymd(new Date());
+let TODAY=ymd(new Date());
 let CUR=TODAY, CALM=TODAY.slice(0,7);
 const day=k=>S.days[k]||(S.days[k]={});
 const curPlace=()=>(S.days[CUR]||{}).place||S.place;
@@ -3073,6 +3086,18 @@ if(location.hash==="#galeria"){
   const w=$(".wrap");w.innerHTML=`<div class="gal" id="gal"></div>`;
   for(const k of Object.keys(ANIM)){for(const ps of ["A","B"]){const f=makeFig({anim:k});const an=ANIM[k];FIGS[FIGS.length-1].paused=true;drawFig(FIGS[FIGS.length-1],an[ps]);const d=document.createElement("div");d.appendChild(f);d.insertAdjacentHTML("beforeend",k+" "+ps);$("#gal").appendChild(d);}}
 }else{{const R=remS();if(remDue()&&R.fired!==TODAY){R.fired=TODAY;save();}}renderRing();renderHoy();restoreTimer();}
+/* ===== cambio de día con la app abierta: pasa a la fecha nueva sin cortar un entrenamiento ni borrar lo que se está escribiendo ===== */
+let lastAct=Date.now();
+["pointerdown","keydown"].forEach(e=>document.addEventListener(e,()=>{lastAct=Date.now();},true));
+function dayBusy(){if(Date.now()-lastAct>=3*36e5)return false;
+  const D=S.days[TODAY]||{},a=document.activeElement;
+  return !!PL||!!tH||!!(D.t0&&!D.dur&&!D.st&&Date.now()-D.t0<3*36e5)||!!(a&&/^(INPUT|TEXTAREA)$/.test(a.tagName))||$("#sheet").classList.contains("on");}
+function newDay(){const t=ymd(new Date());if(t===TODAY||dayBusy())return;
+  if(PL)closePlay();if($("#sheet").classList.contains("on"))closeSheet();
+  if(CUR===TODAY)CUR=t;if(CALM===TODAY.slice(0,7))CALM=t.slice(0,7);
+  TODAY=t;refresh();toast("Nuevo día: "+fmtD(t));}
+if(location.hash!=="#galeria"){setInterval(newDay,30000);window.addEventListener("focus",newDay);window.addEventListener("pageshow",newDay);
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")newDay();});}
 requestAnimationFrame(loop);
 </script>
 <script>/* app: funciona sin internet (solo si se abre desde la web) */

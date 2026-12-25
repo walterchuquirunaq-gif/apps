@@ -102,3 +102,6 @@ Figuras **nuevas** (hechas por Claude, aproximadas): pw, pk, sit, h1c, h2c, bd, 
 
 ## 9. Registro de cambios
 - 26/11/2026 — Creación a partir de la app personal (semana 7).
+- 25/12/2026 — Editado directo en `index.html` de las dos apps (aún **no** pasado a `construir.py`: si se reconstruye, se pierde):
+  - `TODAY` cambia solo al pasar la medianoche (`newDay()`, al final del código). Espera si hay un entrenamiento en curso.
+  - Figuras corregidas: `d1`, `d3`, `bu`, y nuevas `d3a`, `arq`, `dia`, `lpc`, `lpe`, `lsc`, `lse`, `sjp`, `bj`. `cyc` en una figura = ciclo de varios fotogramas.
