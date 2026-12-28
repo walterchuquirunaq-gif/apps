@@ -1,0 +1,524 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mensaje de visión · Halloween · Luz y tinieblas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{
+  --bg:#faf7f2;--card:#ffffff;--ink:#2b2622;--muted:#776c62;--line:#e8e0d5;
+  --accent:#9a4f2a;--accent-soft:#f6e8de;--verse:#2f5d50;--verse-soft:#e5f0ec;
+  --me:#5a4a9c;--me-soft:#ece8f8;--warn:#8a6a12;--warn-soft:#f8f0d8;
+  --study:#2a5a8a;--study-soft:#e4eef8;--hl:#fff1a8;--hl-ink:#2b2622;
+  --fs:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1b1916;--card:#25221e;--ink:#eee7dd;--muted:#a99d90;--line:#3a352f;
+    --accent:#e0956b;--accent-soft:#3a2a20;--verse:#8cc9b4;--verse-soft:#1f302a;
+    --me:#b8a9f0;--me-soft:#2c2840;--warn:#e3c56e;--warn-soft:#352d17;
+    --study:#8ab8e6;--study-soft:#1d2a38;--hl:#5a4d12;--hl-ink:#fff8dc;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1b1916;--card:#25221e;--ink:#eee7dd;--muted:#a99d90;--line:#3a352f;
+  --accent:#e0956b;--accent-soft:#3a2a20;--verse:#8cc9b4;--verse-soft:#1f302a;
+  --me:#b8a9f0;--me-soft:#2c2840;--warn:#e3c56e;--warn-soft:#352d17;
+  --study:#8ab8e6;--study-soft:#1d2a38;--hl:#5a4d12;--hl-ink:#fff8dc;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:64px 16px 120px}
+header{padding:8px 0 20px;border-bottom:2px solid var(--line);margin-bottom:18px}
+.kicker{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:Fraunces,Georgia,serif;font-size:2.1rem;line-height:1.15;margin:.3rem 0 .4rem}
+.sub{color:var(--muted)}
+h2{font-family:Fraunces,Georgia,serif;font-size:1.3rem;margin:0 0 .6rem;display:flex;gap:.6rem;align-items:baseline}
+h2 .n{color:var(--accent);font-size:1rem}
+h2 .say{margin-left:auto}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 14px;margin:0 0 18px;scroll-margin-top:60px}
+ul,ol{padding-left:1.2rem;margin:.4rem 0 .8rem}
+li{margin:.3rem 0}
+a{color:var(--study)}
+.q{font-weight:600;margin:14px 0 6px}
+.q::before{content:"¿? ";color:var(--accent)}
+.key{background:var(--accent-soft);border-left:4px solid var(--accent);padding:10px 14px;border-radius:8px;margin:12px 0;font-weight:500}
+.me{background:var(--me-soft);border-left:4px solid var(--me);padding:10px 14px;border-radius:8px;margin:12px 0}
+.me b.tag{color:var(--me)}
+.warn{background:var(--warn-soft);border-left:4px solid var(--warn);padding:10px 14px;border-radius:8px;margin:12px 0}
+.warn b.tag{color:var(--warn)}
+.study{background:var(--study-soft);border-left:4px solid var(--study);padding:10px 14px;border-radius:8px;margin:12px 0;font-size:.95rem}
+.study b.tag{color:var(--study)}
+.verse{background:var(--verse-soft);border-radius:10px;padding:12px 14px;margin:12px 0}
+.verse .r{font-weight:700;color:var(--verse);font-size:.9rem;margin-bottom:4px}
+.verse p{margin:.2rem 0;font-family:Fraunces,Georgia,serif;font-size:1.02rem}
+.verse sup{color:var(--verse);font-family:Inter,sans-serif;font-weight:600;font-size:.7rem;margin-right:2px}
+details{margin-top:6px;font-size:.92rem}
+summary{cursor:pointer;color:var(--verse);font-weight:600}
+details p{font-family:Inter,sans-serif!important;font-size:.92rem!important;color:var(--muted)}
+.chains{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chain{border:1px solid var(--study);color:var(--study);background:transparent;border-radius:999px;padding:1px 10px;font:600 .8rem Inter,sans-serif;cursor:pointer}
+.chain:hover{background:var(--study);color:var(--card)}
+.vref{color:var(--verse);font-weight:600;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+.g{border-bottom:2px dotted var(--study);cursor:help}
+.small{font-size:.85rem;color:var(--muted)}
+.draw{color:var(--muted);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.chip{background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-weight:500}
+.chip small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.85rem;color:var(--muted);margin-top:10px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.l1::before{background:var(--accent)}.l2::before{background:var(--me)}.l3::before{background:var(--warn)}.l4::before{background:var(--verse)}.l5::before{background:var(--study)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+nav.toc a{font-size:.8rem;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+button{font:inherit;color:inherit}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.85rem}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+.say{background:none;border:1px solid var(--line);border-radius:999px;font-size:.75rem;padding:2px 9px;cursor:pointer;color:var(--muted);font-family:Inter,sans-serif}
+.say:hover{color:var(--accent);border-color:var(--accent)}
+/* barra superior */
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px;justify-content:flex-end;padding:10px 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .t{margin-right:auto;font-weight:600;font-size:.85rem;color:var(--muted);align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* reproductor */
+.player{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;width:min(760px,calc(100% - 24px));background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.18);padding:10px 12px;display:none}
+.player.on{display:block}
+.player .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.player .now{font-size:.8rem;color:var(--muted);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player select{font:inherit;font-size:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 6px;max-width:220px}
+.reading{outline:3px solid var(--hl);outline-offset:3px;border-radius:8px;background-color:var(--hl)!important;color:var(--hl-ink)!important}
+/* popover */
+.pop{position:absolute;z-index:40;max-width:min(420px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:12px 14px;font-size:.92rem;display:none}
+.pop.on{display:block}
+.pop h4{margin:0 0 4px;font-family:Fraunces,Georgia,serif;font-size:1.05rem}
+.pop .src{font-size:.75rem;color:var(--muted);margin-top:6px}
+.pop .list{max-height:50vh;overflow:auto;margin-top:6px}
+.pop .list div{padding:6px 0;border-bottom:1px solid var(--line)}
+.pop .list b{color:var(--verse)}
+.pop .x{float:right;background:none;border:0;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+/* glosario */
+dl.glos{margin:0}
+dl.glos dt{font-weight:700;margin-top:10px}
+dl.glos dd{margin:2px 0 0 0}
+dl.glos .src{font-size:.75rem;color:var(--muted)}
+/* repaso */
+.mem{font-family:Fraunces,Georgia,serif;font-size:1.1rem;line-height:1.9;background:var(--verse-soft);border-radius:10px;padding:12px 14px}
+.mem .w{transition:.15s}
+.mem .w.h{color:transparent;background:var(--line);border-radius:4px;cursor:pointer}
+.quiz .qq{margin:14px 0 6px;font-weight:600}
+.quiz .opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer}
+.quiz .opt.ok{border-color:var(--verse);background:var(--verse-soft)}
+.quiz .opt.bad{border-color:#b54a3a;background:color-mix(in srgb,#b54a3a 14%,var(--bg))}
+.quiz .exp{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+.plan .d{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.plan .d b{min-width:84px}
+textarea{width:100%;min-height:120px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.toast{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font-size:.85rem;z-index:50;display:none}
+@media (max-width:560px){.bar .t{display:none}h1{font-size:1.75rem}}
+@media print{.bar,.player,.pop,nav.toc,.say,.noprint,.toast{display:none!important}body{background:#fff;color:#000}.wrap{padding-top:0}section{break-inside:avoid}.mem .w.h{color:inherit;background:none}}
+
+.pp{--c:#888;border-left:4px solid var(--c);background:color-mix(in srgb,var(--c) 12%,var(--card));padding:8px 12px;border-radius:8px;margin:8px 0}
+.pp b{color:var(--c)}
+.pp ul{margin:.3rem 0 .2rem}
+.legend.pl span::before{background:var(--c)}
+code{font-size:.85em}
+</style><meta name="robots" content="noindex">
+</head><body>
+<div class="bar">
+  <span class="t">Mensaje de visión · Halloween · Luz y tinieblas</span>
+  <button class="btn pri" id="playAll" title="Escuchar todo el mensaje">🔊 Escuchar</button>
+  <button class="btn" onclick="fontStep(-1)" title="Letra más pequeña">A−</button>
+  <button class="btn" onclick="fontStep(1)" title="Letra más grande">A+</button>
+  <button class="btn" onclick="toggleTheme()" title="Modo claro / oscuro">☀︎/☾</button>
+</div>
+<div class="wrap">
+<header>
+  <div class="kicker">Mensaje de visión · Halloween · 31 de octubre</div>
+  <h1>Luz y tinieblas: ¿qué piensa Dios?</h1>
+  <div class="sub">Hechos 26:18 · 1 Juan 1:5 · 1 Juan 3:8 · Ezequiel 18:23</div>
+  <div class="legend">
+    <span class="l1">Idea del mensaje</span><span class="l2">Mis notas</span><span class="l4">Versículo</span><span class="l5">Estudio (lo agregué yo)</span><span class="l3">Para revisar</span>
+  </div>
+  <p class="small noprint">Toca las <span class="g" data-g="subrayado">palabras subrayadas</span> para ver qué significan, y las citas bíblicas con subrayado punteado para leerlas al instante. Los botones azules abren las cadenas de Thompson.</p>
+</header>
+
+<nav class="toc">
+  <a href="#s0">En una frase</a><a href="#s1">1 · Luz y oscuridad</a><a href="#s2">2 · Elegir</a><a href="#s3">3 · Halloween</a><a href="#s4">4 · Lo que te aleja</a><a href="#s5">5 · Dios quiere salvar</a><a href="#s6">6 · Gracia y obediencia</a><a href="#ap">Para aplicar</a><a href="#rep">Repaso</a><a href="#plan">Plan 5 días</a><a href="#glo">Glosario</a><a href="#ver">Verificación</a>
+</nav>
+
+<section id="s0"><h2>En una frase <button class="say">🔊</button></h2>
+  <div class="key">Dios es luz y en él no hay tinieblas; por eso no se puede servir a Dios y al diablo a la vez. Como hijos de luz, no nos mezclamos con las tinieblas, sino que alumbramos a quienes viven en ellas, porque Dios quiere salvarlos. <span class="small">(Resumen mío, armado con tus apuntes.)</span></div>
+</section>
+
+<section id="s1"><h2><span class="n">1</span> Visión: ausencia de luz y oscuridad <button class="say">🔊</button></h2>
+  <p class="key">Ausencia de luz / oscuridad.</p>
+  <p class="q">¿Qué piensa Dios de esto?</p>
+  <p class="q">¿Es un momento para <span class="g" data-g="evangelizar">evangelizar</span> gente? Sí, nos invitan.</p>
+  <p>Hechos 26:18.</p>
+  <div class="verse"><div class="r">Hechos 26:18</div><p><sup>18</sup>para que abras sus ojos, para que se conviertan de las <span class="g" data-g="tinieblas">tinieblas</span> a la luz, y de la <span class="g" data-g="potestad">potestad</span> de Satanás a Dios; para que reciban, por la fe que es en mí, perdón de pecados y <span class="g" data-g="herencia">herencia</span> entre los <span class="g" data-g="santificados">santificados</span>.</p></div>
+  <details><summary>Ver en NTV</summary><p><sup>18</sup>para que les abras los ojos, a fin de que pasen de la oscuridad a la luz, y del poder de Satanás a Dios. Entonces recibirán el perdón de sus pecados y se les dará un lugar entre el pueblo de Dios, el cual es apartado por la fe en mí».</p></details>
+  <p>La Biblia hace diferencia: o eres de oscuridad o eres de la luz.</p>
+  <p>1 Juan 3:8. Los pecadores están bajo la potestad de Satanás.</p>
+  <div class="verse"><div class="r">1 Juan 3:8</div><p><sup>8</sup>El que practica el pecado es del <span class="g" data-g="diablo">diablo</span>; porque el diablo peca desde el principio. Para esto apareció el Hijo de Dios, para deshacer las obras del diablo.</p></div>
+  <details><summary>Ver en NTV</summary><p><sup>8</sup>Sin embargo, cuando alguien sigue pecando, demuestra que pertenece al diablo, el cual peca desde el principio; pero el Hijo de Dios vino para destruir las obras del diablo.</p></details>
+  <div class="warn"><b class="tag">Para revisar:</b> la frase «potestad de Satanás» es de <b>Hechos 26:18</b> (RVR). Lo que dice <b>1 Juan 3:8</b> es: «El que practica el pecado es del diablo». Ambos textos enseñan la misma idea, pero conviene anotar cada frase junto a su versículo.</div>
+  <p>1 Juan 1:5. No hay oscuridad en Dios.</p>
+  <div class="verse"><div class="r">1 Juan 1:5</div><p><sup>5</sup>Éste es el mensaje que hemos oído de él, y os anunciamos: Dios es luz, y no hay ningunas <span class="g" data-g="tinieblas">tinieblas</span> en él.</p></div>
+  <details><summary>Ver en NTV</summary><p><sup>5</sup>Este es el mensaje que oímos de Jesús y que ahora les declaramos a ustedes: Dios es luz y en él no hay nada de oscuridad.</p></details>
+  <div class="study"><b class="tag">Estudio · lo agregué yo:</b>
+    <ul>
+      <li><b>«De las tinieblas a la luz» (Hch 26:18).</b> MacArthur: como los no creyentes están en las tinieblas de su ceguera espiritual, la Biblia usa la luz con frecuencia como símbolo de la salvación. Y «los no creyentes han sido cegados a la verdad espiritual por Satanás» (nota sobre «abras sus ojos», con 2 Co 4:4).</li>
+      <li><b>El resultado.</b> Esa conversión trae «perdón de pecados», «el resultado más significativo de la salvación», y una herencia: las bendiciones que los creyentes disfrutarán por toda la eternidad (MacArthur).</li>
+      <li><b>«El que practica el pecado» (1 Jn 3:8).</b> MacArthur: significa «que practica el pecado como un hábito». Quien se caracteriza por el pecado se deriva del diablo; pero el diablo «ya ha sido derrotado, y en Cristo nosotros podemos escapar de su tiranía».</li>
+      <li><b>«Dios es luz» (1 Jn 1:5).</b> En sentido moral, «luz» se refiere a santidad o pureza y «tinieblas» a pecado o desviación; «ningunas tinieblas» afirma la perfección absoluta de Dios (MacArthur).</li>
+      <li><b>Más textos sobre luz y oscuridad:</b> <button class="vref" data-ref="Juan 1:5">Jn 1:5</button>, <button class="vref" data-ref="Colosenses 1:13">Col 1:13</button>, <button class="vref" data-ref="Efesios 5:8">Ef 5:8</button> y <button class="vref" data-ref="1 Tesalonicenses 5:5">1 Ts 5:5</button>.</li>
+    </ul>
+    <div class="chains"><button class="chain" data-chain="2337">2337 · Luz espiritual</button><button class="chain" data-chain="2339">2339 · Dios una luz</button><button class="chain" data-chain="968">968 · La misión de Cristo</button></div>
+  </div>
+</section>
+
+<section id="s2"><h2><span class="n">2</span> Elegir: no se puede servir a dos señores <button class="say">🔊</button></h2>
+  <p class="key">No se puede servir a Dios y al diablo.</p>
+  <p>El evangelio no es cómodo, porque te reta.</p>
+  <p>Alégrate si te incomoda, porque estás cambiando.</p>
+  <p>Dios nos perdona a todos, pero nunca en la vida te van a llamar a pecar.</p>
+  <div class="study"><b class="tag">Estudio · lo agregué yo:</b>
+    <ul>
+      <li><b>Servir a un solo señor.</b> Jesús lo dijo así: «Ninguno puede servir a dos señores» (<button class="vref" data-ref="Mateo 6:24">Mt 6:24</button>; ahí el contraste es con las riquezas). Pablo lo aplica a luz y tinieblas: «¿Qué concordia Cristo con Belial?» (<button class="vref" data-ref="2 Corintios 6:15">2 Co 6:15</button>).</li>
+      <li><b>Por qué la luz incomoda.</b> <button class="vref" data-ref="Juan 3:19-21">Jn 3:19-21</button>: los hombres amaron más las tinieblas que la luz, porque sus obras eran malas; pero «el que practica la verdad viene a la luz».</li>
+      <li><b>«Nunca te van a llamar a pecar».</b> Es la idea de <button class="vref" data-ref="Santiago 1:13">Stg 1:13</button>: Dios «ni él tienta a nadie»; la tentación viene de la propia concupiscencia (1:14). Esta relación es interpretación mía.</li>
+    </ul>
+  </div>
+  <div class="warn"><b class="tag">Para revisar con respeto:</b> «Dios nos perdona a todos» se entiende mejor como «Dios ofrece perdón a todos» (<button class="vref" data-ref="1 Timoteo 2:4">1 Ti 2:4</button>). El perdón se recibe cuando confesamos y nos apartamos (<button class="vref" data-ref="1 Juan 1:9">1 Jn 1:9</button>). Es un matiz mío, por si quieres anotarlo así.</div>
+</section>
+
+<section id="s3"><h2><span class="n">3</span> Halloween: ¿participar o ser luz? <button class="say">🔊</button></h2>
+  <p>Halloween, si te invitan, sigue siendo una fiesta que celebra la muerte.</p>
+  <p>A veces mezclamos la luz con las tinieblas.</p>
+  <div class="warn"><b class="tag">Para revisar:</b> en tus apuntes sigue «al vivir, la costumbre de leer la Biblia». No logré entender la frase y la dejo tal cual; si me cuentas qué quiso decir, la redacto mejor.</div>
+  <p class="key">O pecas o haces la voluntad de Dios.</p>
+  <p>Si mezclas series, películas y música, nos afecta: o hacemos lo que agrada a Dios o lo que no le agrada.</p>
+  <p>Cristo se juntó con pecadores para ser luz; si no, aléjate.</p>
+  <p>Si no influencias, te influenciarán a ti.</p>
+  <div class="study"><b class="tag">Estudio · lo agregué yo:</b>
+    <ul>
+      <li><b>El origen de la fiesta.</b> Halloween nació del festival celta de <span class="g" data-g="samhain">Samhain</span>, muy ligado a los muertos: se creía que las almas de los difuntos volvían a visitar sus casas. La palabra «Halloween» viene de la víspera («eve») del Día de Todos los Santos, un día cristiano que se fijó después, probablemente para reemplazar la fiesta pagana (<a href="https://www.britannica.com/topic/Halloween">Britannica</a>).</li>
+      <li><b>Lo que agrada a Dios.</b> «Andad como hijos de luz… comprobando lo que es agradable al Señor. Y no participéis en las obras infructuosas de las tinieblas, sino más bien reprendedlas» (<button class="vref" data-ref="Efesios 5:8-11">Ef 5:8-11</button>). MacArthur: la responsabilidad del cristiano no termina con rechazar el mal; también es exponerlo a la luz.</li>
+      <li><b>La influencia.</b> <button class="vref" data-ref="1 Corintios 15:33">1 Co 15:33</button>: «las malas conversaciones corrompen las buenas costumbres». Y, en sentido contrario, <button class="vref" data-ref="Mateo 5:14-16">Mt 5:14-16</button>: «Vosotros sois la luz del mundo».</li>
+      <li><b>Cristo con los pecadores.</b> <button class="vref" data-ref="Mateo 9:10-13">Mt 9:10-13</button>: se sentó a la mesa con publicanos y pecadores, y dijo que no vino a llamar a justos sino a pecadores.</li>
+    </ul>
+  </div>
+  <div class="warn"><b class="tag">Para revisar (cuidado teológico, comentario mío):</b> «O pecas o haces la voluntad de Dios» es una frase fuerte. El creyente anda en luz, pero la Biblia también dice que «si decimos que no tenemos pecado, nos engañamos» y que la sangre de Jesús nos limpia (<button class="vref" data-ref="1 Juan 1:7-9">1 Jn 1:7-9</button>). La meta es obedecer desde el amor y la gracia, no desde el miedo.</div>
+  <p class="q">Pregunta para el pastor: ¿cómo ser luz cuando nos invitan a una fiesta de Halloween, sin participar de lo que celebra?</p>
+</section>
+
+<section id="s4"><h2><span class="n">4</span> Lo que no te acerca a Dios te aleja <button class="say">🔊</button></h2>
+  <div class="me"><b class="tag">Mis notas:</b> en el margen superior anoté «de tu interior» y «alrededor».</div>
+  <p class="key">Lo que no te acerca a Dios te aleja.</p>
+  <p>No te unas en yugo desigual.</p>
+  <div class="verse"><div class="r">2 Corintios 6:14</div><p><sup>14</sup>No os unáis en <span class="g" data-g="yugo">yugo</span> desigual con los <span class="g" data-g="incredulos">incrédulos</span>; porque ¿qué compañerismo tiene la justicia con la injusticia? ¿Y qué comunión la luz con las <span class="g" data-g="tinieblas">tinieblas</span>?</p></div>
+  <p>Porque lo que no le agrada a Dios es pecado.</p>
+  <p>No puede haber tinieblas en luz, ni viceversa.</p>
+  <div class="study"><b class="tag">Estudio · lo agregué yo:</b>
+    <ul>
+      <li><b>«Yugo desigual».</b> MacArthur: es una ilustración tomada de las prohibiciones del AT sobre unir dos clases de ganado para arar. Pablo enseña que no es correcto unirse en iniciativas espirituales comunes con quienes no son de la misma naturaleza (<button class="vref" data-ref="Deuteronomio 22:10">Dt 22:10</button>).</li>
+      <li><b>Un matiz importante.</b> MacArthur aclara que este mandato «no significa que los creyentes deban terminar todas sus asociaciones con no creyentes», porque eso frustraría el propósito por el que Dios los dejó en la tierra (<button class="vref" data-ref="Mateo 28:19-20">Mt 28:19-20</button>; <button class="vref" data-ref="1 Corintios 9:19-23">1 Co 9:19-23</button>).</li>
+      <li><b>«De tu interior» y «alrededor» (interpretación mía).</b> La influencia viene de dentro, porque cada uno es tentado por su propia concupiscencia (<button class="vref" data-ref="Santiago 1:14">Stg 1:14</button>), y de alrededor, porque las malas compañías corrompen (<button class="vref" data-ref="1 Corintios 15:33">1 Co 15:33</button>).</li>
+      <li><b>Lo agradable al Señor:</b> <button class="vref" data-ref="Efesios 5:10">Ef 5:10</button>.</li>
+    </ul>
+    <div class="chains"><button class="chain" data-chain="428">428 · Malas asociaciones</button><button class="chain" data-chain="442">442 · Separación</button></div>
+  </div>
+</section>
+
+<section id="s5"><h2><span class="n">5</span> Dios quiere salvar a todos <button class="say">🔊</button></h2>
+  <p>Ezequiel 18:23. «¿Acaso piensan…?»</p>
+  <div class="verse"><div class="r">Ezequiel 18:23</div><p><sup>23</sup>¿Quiero yo la muerte del <span class="g" data-g="impio">impío</span>? dice Jehová el Señor. ¿No vivirá, si se apartare de sus caminos?</p></div>
+  <details><summary>Ver en NTV</summary><p><sup>23</sup>¿Acaso piensan que me agrada ver morir a los perversos?, pregunta el SEÑOR Soberano. ¡Claro que no! Mi deseo es que se aparten de su conducta perversa y vivan.</p></details>
+  <p>Dios nos quiere salvar a todos, y Dios desea sacarlos, porque están en la oscuridad.</p>
+  <p class="key">Nos ha dado una misión: predicar la Palabra.</p>
+  <div class="study"><b class="tag">Estudio · lo agregué yo:</b>
+    <ul>
+      <li><b>Tu «¿Acaso piensan…?»</b> es la forma de la NTV (arriba, en el desplegable); la RVR dice «¿Quiero yo la muerte del impío?». Parece que el pastor leyó la NTV.</li>
+      <li><b>«¿Quiero yo…?»</b> MacArthur: Dios no se complace en la muerte de los injustos (cp. <button class="vref" data-ref="1 Timoteo 2:4">1 Ti 2:4</button>; <button class="vref" data-ref="2 Pedro 3:9">2 P 3:9</button>).</li>
+      <li><b>Sacarlos de la oscuridad.</b> <button class="vref" data-ref="Colosenses 1:13">Col 1:13</button>: «nos ha librado de la potestad de las tinieblas, y trasladado al reino de su amado Hijo».</li>
+      <li><b>La misión:</b> <button class="vref" data-ref="Mateo 28:19-20">Mt 28:19-20</button>.</li>
+    </ul>
+    <div class="chains"><button class="chain" data-chain="1964">1964 · Súplicas divinas</button></div>
+  </div>
+</section>
+
+<section id="s6"><h2><span class="n">6</span> Gracia y obediencia <button class="say">🔊</button></h2>
+  <p>Dios nos ama, pero no le agrada el pecado.</p>
+  <p class="key">No nos justifiquemos detrás de la <span class="g" data-g="gracia">gracia</span>.</p>
+  <p>El cristiano vive para hacer la voluntad de Dios.</p>
+  <p>A Dios no le vas a agradar; cuidemos nuestras relaciones; y hay personas que, teniendo que hacer el <span class="g" data-g="devocional">devocional</span>, tienen cuidado.</p>
+  <div class="warn"><b class="tag">Para revisar:</b> la frase «A Dios no le vas a agradar… hay personas que teniendo que hacer el devocional tienen cuidado» quedó cortada en tus apuntes. La dejo tal cual.</div>
+  <p>Aléjate de las personas que no te acercan a Dios.</p>
+  <div class="study"><b class="tag">Estudio · lo agregué yo:</b>
+    <ul>
+      <li><b>La gracia no es excusa.</b> <button class="vref" data-ref="Romanos 6:1-2">Ro 6:1-2</button>: «¿Perseveraremos en el pecado para que la gracia abunde? En ninguna manera».</li>
+      <li><b>Sobre «aléjate».</b> Hay que unir dos cosas: MacArthur dice que separarse de toda asociación con no creyentes frustraría la misión; y que sí hay que romper con las alianzas y hábitos que nos arrastran (nota sobre <button class="vref" data-ref="2 Corintios 6:17">2 Co 6:17</button>). Cristo estuvo con pecadores, pero para ser luz, no para ser influenciado.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="ap"><h2>Para aplicar <button class="say">🔊</button></h2>
+  <p class="small">Esta sección la armé yo a partir del mensaje.</p>
+  <p class="q">¿Qué series, películas o música estoy mezclando con mi vida de luz?</p>
+  <p class="q">¿Qué persona o ambiente me acerca a Dios, y cuál me aleja?</p>
+  <p class="q">¿A quién puedo alumbrar esta semana, y cómo?</p>
+  <div class="chk"><input type="checkbox" data-save="c1" id="c1"><label for="c1">Revisar qué estoy viendo y escuchando, y dejar lo que no agrada a Dios.</label></div>
+  <div class="chk"><input type="checkbox" data-save="c2" id="c2"><label for="c2">Orar por una persona que está en oscuridad y buscar la oportunidad de invitarla a la iglesia.</label></div>
+  <div class="chk"><input type="checkbox" data-save="c3" id="c3"><label for="c3">Hacer mi devocional cada día con atención.</label></div>
+  <div class="chk"><input type="checkbox" data-save="c4" id="c4"><label for="c4">Confesar a Dios lo que me aleja de él (1 Juan 1:9).</label></div>
+  <p class="q">Preguntas para el pastor</p>
+  <ul>
+    <li>¿Cómo ser luz ante una invitación a Halloween sin participar de lo que celebra?</li>
+    <li>¿Cómo cuidar una amistad con alguien que no cree, sin caer en el «yugo desigual»?</li>
+  </ul>
+  <p><b>Mis reflexiones</b></p>
+  <textarea data-save="notas" placeholder="Escribe aquí lo que Dios te habló esta semana…"></textarea>
+  <p class="noprint"><button class="btn" onclick="saveCopy()">💾 Descargar copia con mis notas</button> <button class="btn" onclick="copySummary()">📋 Copiar resumen para WhatsApp</button></p>
+</section>
+
+<section id="rep" class="noprint"><h2>Repaso</h2>
+  <p class="small">Memoriza 1 Juan 1:5. Cada clic en «Ocultar más» tapa más palabras; toca una palabra tapada para verla.</p>
+  <div class="mem" id="mem"></div>
+  <p><button class="btn" onclick="memStep(1)">Ocultar más</button> <button class="btn" onclick="memStep(-1)">Mostrar más</button> <button class="btn" onclick="memStep(0)">Reiniciar</button></p>
+  <h3>Autoevaluación</h3>
+  <div class="quiz" id="quiz"></div><p class="small" id="score"></p>
+</section>
+
+<section id="plan"><h2>Plan de lectura de 5 días</h2>
+  <div class="plan">
+    <div class="d"><b>Día 1</b><span>Dios es luz: <button class="vref" data-ref="1 Juan 1:5-10">1 Jn 1:5-10</button></span></div>
+    <div class="d"><b>Día 2</b><span>Andar como hijos de luz: <button class="vref" data-ref="Efesios 5:8-14">Ef 5:8-14</button></span></div>
+    <div class="d"><b>Día 3</b><span>Separación y comunión: <button class="vref" data-ref="2 Corintios 6:14-18">2 Co 6:14-18</button></span></div>
+    <div class="d"><b>Día 4</b><span>La luz vino al mundo: <button class="vref" data-ref="Juan 3:16-21">Jn 3:16-21</button></span></div>
+    <div class="d"><b>Día 5</b><span>Ser luz: <button class="vref" data-ref="Mateo 5:13-16">Mt 5:13-16</button> y <button class="vref" data-ref="Ezequiel 18:21-23">Ez 18:21-23</button></span></div>
+  </div>
+</section>
+
+<section id="glo"><h2>Glosario <button class="say">🔊</button></h2><dl class="glos" id="glos"></dl></section>
+
+<section id="ver"><h2>Notas de verificación</h2>
+  <ul>
+    <li><b>Texto bíblico:</b> todo versículo mostrado sale de tu archivo <code>rvr1960.json</code> (Reina-Valera 1960). La NTV sale de <code>ntv_nueva_traduccion_viviente.json</code>.</li>
+    <li><b>Citas del pastor:</b> Hechos 26:18, 1 Juan 3:8, 1 Juan 1:5 y Ezequiel 18:23 existen y se muestran completos. Dos diferencias de redacción: «potestad de Satanás» es de Hechos 26:18 (no de 1 Jn 3:8) y «¿Acaso piensan…?» es de la NTV (la RVR dice «¿Quiero yo…?»).</li>
+    <li><b>Cortes de versículo:</b> revisé el inicio y el final de cada pasaje mostrado y no encontré texto corrido de un versículo a otro.</li>
+    <li><b>Estudio:</b> las notas de MacArthur salen de <code>macarthur_completo.json</code> y las cadenas de <code>thompson_completo.json</code>. Ignoré la cadena «1 · Aarón» (Efesios 5:11) y «2 · S 12:16» (2 Corintios 6:14), porque no tienen relación con esos versículos.</li>
+    <li><b>Origen de Halloween:</b> viene del festival celta de Samhain, ligado a los muertos; «Halloween» es la víspera del Día de Todos los Santos (<a href="https://www.britannica.com/topic/Halloween">Britannica</a>).</li>
+    <li><b>Lo que agregué yo</b> (no lo dijo el pastor): todo lo marcado «Estudio», los avisos «Para revisar», el resumen, «Para aplicar», el repaso, el plan de lectura y el glosario.</li>
+    <li><b>Audio:</b> la lectura en voz alta usa las voces de tu navegador; si no suena bien, prueba otra voz o abre el archivo en Edge o Chrome.</li>
+  </ul>
+</section>
+</div>
+
+<div class="player" id="player" role="region" aria-label="Lectura en voz alta">
+  <div class="row">
+    <button class="btn" id="pPrev" title="Anterior">⏮</button>
+    <button class="btn pri" id="pPlay" title="Reproducir / pausar">⏸</button>
+    <button class="btn" id="pNext" title="Siguiente">⏭</button>
+    <button class="btn" id="pStop" title="Detener">⏹</button>
+    <select id="pRate" title="Velocidad"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select>
+    <select id="pVoice" title="Voz"></select>
+  </div>
+  <div class="now" id="pNow"></div>
+</div>
+<div class="pop" id="pop" role="dialog"></div>
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="data">{"verses": {"1 Corintios 10:20": [[20, "Antes digo que lo que los gentiles sacrifican, a los demonios lo sacrifican, y no a Dios; y no quiero que vosotros os hagáis partícipes con los demonios."]], "1 Corintios 10:21": [[21, "No podéis beber la copa del Señor, y la copa de los demonios; no podéis participar de la mesa del Señor, y de la mesa de los demonios."]], "1 Corintios 15:33": [[33, "No erréis; las malas conversaciones corrompen las buenas costumbres."]], "1 Corintios 5:2": [[2, "Y vosotros estáis envanecidos. ¿No debierais más bien haberos lamentado, para que fuese quitado de en medio de vosotros el que cometió tal acción?"]], "1 Corintios 5:9": [[9, "Os he escrito por carta, que no os juntéis con los fornicarios;"]], "1 Corintios 9:19-23": [[19, "Por lo cual, siendo libre de todos, me he hecho siervo de todos para ganar a mayor número."], [20, "Me he hecho a los judíos como judío, para ganar a los judíos; a los que están sujetos a la ley (aunque yo no esté sujeto a la ley) como sujeto a la ley, para ganar a los que están sujetos a la ley;"], [21, "a los que están sin ley, como si yo estuviera sin ley (no estando yo sin ley de Dios, sino bajo la ley de Cristo), para ganar a los que están sin ley."], [22, "Me he hecho débil a los débiles, para ganar a los débiles; a todos me he hecho de todo, para que de todos modos salve a algunos."], [23, "Y esto hago por causa del evangelio, para hacerme copartícipe de él."]], "1 Juan 1:5": [[5, "Éste es el mensaje que hemos oído de él, y os anunciamos: Dios es luz, y no hay ningunas tinieblas en él."]], "1 Juan 1:5-10": [[5, "Éste es el mensaje que hemos oído de él, y os anunciamos: Dios es luz, y no hay ningunas tinieblas en él."], [6, "Si decimos que tenemos comunión con él, y andamos en tinieblas, mentimos, y no practicamos la verdad;"], [7, "pero si andamos en luz, como él está en luz, tenemos comunión unos con otros, y la sangre de Jesucristo su Hijo nos limpia de todo pecado."], [8, "Si decimos que no tenemos pecado, nos engañamos a nosotros mismos, y la verdad no está en nosotros."], [9, "Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad."], [10, "Si decimos que no hemos pecado, le hacemos a él mentiroso, y su palabra no está en nosotros."]], "1 Juan 1:7-9": [[7, "pero si andamos en luz, como él está en luz, tenemos comunión unos con otros, y la sangre de Jesucristo su Hijo nos limpia de todo pecado."], [8, "Si decimos que no tenemos pecado, nos engañamos a nosotros mismos, y la verdad no está en nosotros."], [9, "Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad."]], "1 Juan 1:9": [[9, "Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad."]], "1 Juan 2:15": [[15, "No améis al mundo, ni las cosas que están en el mundo. Si alguno ama al mundo, el amor del Padre no está en él."]], "1 Juan 3:5": [[5, "Y sabéis que él apareció para quitar nuestros pecados, y no hay pecado en él."]], "1 Juan 3:8": [[8, "El que practica el pecado es del diablo; porque el diablo peca desde el principio. Para esto apareció el Hijo de Dios, para deshacer las obras del diablo."]], "1 Juan 4:14": [[14, "Y nosotros hemos visto y testificamos que el Padre ha enviado al Hijo, el Salvador del mundo."]], "1 Pedro 2:9": [[9, "Mas vosotros sois linaje escogido, real sacerdocio, nación santa, pueblo adquirido por Dios, para que anunciéis las virtudes de aquel que os llamó de las tinieblas a su luz admirable;"]], "1 Pedro 4:4": [[4, "A éstos les parece cosa extraña que vosotros no corráis con ellos en el mismo desenfreno de disolución, y os ultrajan;"]], "1 Reyes 13:9": [[9, "Porque así me está ordenado por palabra de Jehová, diciendo: No comas pan, ni bebas agua, ni regreses por el camino que fueres."]], "1 Samuel 15:6": [[6, "Y dijo Saúl a los ceneos: Idos, apartaos y salid de entre los de Amalec, para que no os destruya juntamente con ellos; porque vosotros mostrasteis misericordia a todos los hijos de Israel, cuando subían de Egipto. Y se apartaron los ceneos de entre los hijos de Amalec."]], "1 Tesalonicenses 5:5": [[5, "Porque todos vosotros sois hijos de luz e hijos del día; no somos de la noche ni de las tinieblas."]], "1 Timoteo 2:4": [[4, "el cual quiere que todos los hombres sean salvos y vengan al conocimiento de la verdad."]], "1 Timoteo 5:22": [[22, "No impongas con ligereza las manos a ninguno, ni participes en pecados ajenos. Consérvate puro."]], "2 Corintios 5:20": [[20, "Así que, somos embajadores en nombre de Cristo, como si Dios rogase por medio de nosotros; os rogamos en nombre de Cristo: Reconciliaos con Dios."]], "2 Corintios 6:14": [[14, "No os unáis en yugo desigual con los incrédulos; porque ¿qué compañerismo tiene la justicia con la injusticia? ¿Y qué comunión la luz con las tinieblas?"]], "2 Corintios 6:14-18": [[14, "No os unáis en yugo desigual con los incrédulos; porque ¿qué compañerismo tiene la justicia con la injusticia? ¿Y qué comunión la luz con las tinieblas?"], [15, "¿Y qué concordia Cristo con Belial? ¿O qué parte el creyente con el incrédulo?"], [16, "¿Y qué acuerdo hay entre el templo de Dios y los ídolos? Porque vosotros sois el templo del Dios viviente, como Dios dijo: Habitaré y andaré entre ellos, Y seré su Dios, Y ellos serán mi pueblo."], [17, "Por lo cual, Salid de en medio de ellos, y apartaos, dice el Señor, Y no toquéis lo inmundo; Y yo os recibiré,"], [18, "Y seré para vosotros por Padre, Y vosotros me seréis hijos e hijas, dice el Señor Todopoderoso."]], "2 Corintios 6:15": [[15, "¿Y qué concordia Cristo con Belial? ¿O qué parte el creyente con el incrédulo?"]], "2 Corintios 6:17": [[17, "Por lo cual, Salid de en medio de ellos, y apartaos, dice el Señor, Y no toquéis lo inmundo; Y yo os recibiré,"]], "2 Crónicas 18:2": [[2, "Y después de algunos años descendió a Samaria para visitar a Acab; por lo que Acab mató muchas ovejas y bueyes para él y para la gente que con él venía, y le persuadió que fuese con él contra Ramot de Galaad."]], "2 Crónicas 20:35": [[35, "Pasadas estas cosas, Josafat rey de Judá trabó amistad con Ocozías rey de Israel, el cual era dado a la impiedad,"]], "2 Crónicas 25:10": [[10, "Entonces Amasías apartó el ejército de la gente que había venido a él de Efraín, para que se fuesen a sus casas; y ellos se enojaron grandemente contra Judá, y volvieron a sus casas encolerizados."]], "2 Crónicas 25:7": [[7, "Mas un varón de Dios vino a él y le dijo: Rey, no vaya contigo el ejército de Israel; porque Jehová no está con Israel, ni con todos los hijos de Efraín."]], "2 Juan 1:10": [[10, "Si alguno viene a vosotros, y no trae esta doctrina, no lo recibáis en casa, ni le digáis: ¡Bienvenido!"]], "2 Pedro 2:8": [[8, "(porque este justo, que moraba entre ellos, afligía cada día su alma justa, viendo y oyendo los hechos inicuos de ellos),"]], "2 Pedro 3:9": [[9, "El Señor no retarda su promesa, según algunos la tienen por tardanza, sino que es paciente para con nosotros, no queriendo que ninguno perezca, sino que todos procedan al arrepentimiento."]], "2 Reyes 10:23": [[23, "Y entró Jehú con Jonadab hijo de Recab en el templo de Baal, y dijo a los siervos de Baal: Mirad y ved que no haya aquí entre vosotros alguno de los siervos de Jehová, sino sólo los siervos de Baal."]], "2 Reyes 3:13": [[13, "Entonces Eliseo dijo al rey de Israel: ¿Qué tengo yo contigo? Ve a los profetas de tu padre, y a los profetas de tu madre. Y el rey de Israel le respondió: No; porque Jehová ha reunido a estos tres reyes para entregarlos en manos de los moabitas."]], "2 Tesalonicenses 3:14": [[14, "Si alguno no obedece a lo que decimos por medio de esta carta, a ése señaladlo, y no os juntéis con él, para que se avergüence."]], "2 Tesalonicenses 3:6": [[6, "Pero os ordenamos, hermanos, en el nombre de nuestro Señor Jesucristo, que os apartéis de todo hermano que ande desordenadamente, y no según la enseñanza que recibisteis de nosotros."]], "2 Timoteo 2:21": [[21, "Así que, si alguno se limpia de estas cosas, será instrumento para honra, santificado, útil al Señor, y dispuesto para toda buena obra."]], "2 Timoteo 2:4": [[4, "Ninguno que milita se enreda en los negocios de la vida, a fin de agradar a aquel que lo tomó por soldado."]], "Apocalipsis 18:4": [[4, "Y oí otra voz del cielo, que decía: Salid de ella, pueblo mío, para que no seáis partícipes de sus pecados, ni recibáis parte de sus plagas;"]], "Apocalipsis 21:23": [[23, "La ciudad no tiene necesidad de sol ni de luna que brillen en ella; porque la gloria de Dios la ilumina, y el Cordero es su lumbrera."]], "Apocalipsis 22:5": [[5, "No habrá allí más noche; y no tienen necesidad de luz de lámpara, ni de luz del sol, porque Dios el Señor los iluminará; y reinarán por los siglos de los siglos."]], "Apocalipsis 2:20": [[20, "Pero tengo unas pocas cosas contra ti: que toleras que esa mujer Jezabel, que se dice profetisa, enseñe y seduzca a mis siervos a fornicar y a comer cosas sacrificadas a los ídolos."]], "Apocalipsis 2:24": [[24, "Pero a vosotros y a los demás que están en Tiatira, a cuantos no tienen esa doctrina, y no han conocido lo que ellos llaman las profundidades de Satanás, yo os digo: No os impondré otra carga;"]], "Colosenses 1:13": [[13, "el cual nos ha librado de la potestad de las tinieblas, y trasladado al reino de su amado Hijo,"]], "Daniel 2:22": [[22, "El revela lo profundo y lo escondido; conoce lo que está en tinieblas, y con él mora la luz."]], "Deuteronomio 22:10": [[10, "No ararás con buey y con asno juntamente."]], "Deuteronomio 33:2": [[2, "Dijo: Jehová vino de Sinaí, Y de Seir les esclareció; Resplandeció desde el monte de Parán, Y vino de entre diez millares de santos, Con la ley de fuego a su mano derecha."]], "Deuteronomio 7:3": [[3, "Y no emparentarás con ellas; no darás tu hija a su hijo, ni tomarás a su hija para tu hijo."]], "Efesios 5:10": [[10, "comprobando lo que es agradable al Señor."]], "Efesios 5:8": [[8, "Porque en otro tiempo erais tinieblas, mas ahora sois luz en el Señor; andad como hijos de luz"]], "Efesios 5:8-11": [[8, "Porque en otro tiempo erais tinieblas, mas ahora sois luz en el Señor; andad como hijos de luz"], [9, "(porque el fruto del Espíritu es en toda bondad, justicia y verdad),"], [10, "comprobando lo que es agradable al Señor."], [11, "Y no participéis en las obras infructuosas de las tinieblas, sino más bien reprendedlas;"]], "Efesios 5:8-14": [[8, "Porque en otro tiempo erais tinieblas, mas ahora sois luz en el Señor; andad como hijos de luz"], [9, "(porque el fruto del Espíritu es en toda bondad, justicia y verdad),"], [10, "comprobando lo que es agradable al Señor."], [11, "Y no participéis en las obras infructuosas de las tinieblas, sino más bien reprendedlas;"], [12, "porque vergonzoso es aun hablar de lo que ellos hacen en secreto."], [13, "Mas todas las cosas, cuando son puestas en evidencia por la luz, son hechas manifiestas; porque la luz es lo que manifiesta todo."], [14, "Por lo cual dice: Despiértate, tú que duermes, Y levántate de los muertos, Y te alumbrará Cristo."]], "Ezequiel 17:20": [[20, "Extenderé sobre él mi red, y será preso en mi lazo, y lo haré venir a Babilonia, y allí entraré en juicio con él por su prevaricación con que contra mí se ha rebelado."]], "Ezequiel 18:21-23": [[21, "Mas el impío, si se apartare de todos sus pecados que hizo, y guardare todos mis estatutos e hiciere según el derecho y la justicia, de cierto vivirá; no morirá."], [22, "Todas las transgresiones que cometió, no le serán recordadas; en su justicia que hizo vivirá."], [23, "¿Quiero yo la muerte del impío? dice Jehová el Señor. ¿No vivirá, si se apartare de sus caminos?"]], "Ezequiel 18:23": [[23, "¿Quiero yo la muerte del impío? dice Jehová el Señor. ¿No vivirá, si se apartare de sus caminos?"]], "Ezequiel 18:31": [[31, "Echad de vosotros todas vuestras transgresiones con que habéis pecado, y haceos un corazón nuevo y un espíritu nuevo. ¿Por qué moriréis, casa de Israel?"]], "Ezequiel 33:11": [[11, "Diles: Vivo yo, dice Jehová el Señor, que no quiero la muerte del impío, sino que se vuelva el impío de su camino, y que viva. Volveos, volveos de vuestros malos caminos; ¿por qué moriréis, oh casa de Israel?"]], "Habacuc 3:4": [[4, "Y el resplandor fue como la luz; Rayos brillantes salían de su mano, Y allí estaba escondido su poder."]], "Hebreos 2:14": [[14, "Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por medio de la muerte al que tenía el imperio de la muerte, esto es, al diablo,"]], "Hechos 15:14": [[14, "Simón ha contado cómo Dios visitó por primera vez a los gentiles, para tomar de ellos pueblo para su nombre."]], "Hechos 26:18": [[18, "para que abras sus ojos, para que se conviertan de las tinieblas a la luz, y de la potestad de Satanás a Dios; para que reciban, por la fe que es en mí, perdón de pecados y herencia entre los santificados."]], "Hechos 2:40": [[40, "Y con otras muchas palabras testificaba y les exhortaba, diciendo: Sed salvos de esta perversa generación."]], "Hechos 5:13": [[13, "De los demás, ninguno se atrevía a juntarse con ellos; mas el pueblo los alababa grandemente."]], "Hechos 7:3": [[3, "y le dijo: Sal de tu tierra y de tu parentela, y ven a la tierra que yo te mostraré."]], "Isaías 10:17": [[17, "Y la luz de Israel será por fuego, y su Santo por llama, que abrase y consuma en un día sus cardos y sus espinos."]], "Isaías 1:18": [[18, "Venid luego, dice Jehová, y estemos a cuenta: si vuestros pecados fueren como la grana, como la nieve serán emblanquecidos; si fueren rojos como el carmesí, vendrán a ser como blanca lana."]], "Isaías 1:22": [[22, "Tu plata se ha convertido en escorias, tu vino está mezclado con agua."]], "Isaías 2:6": [[6, "Ciertamente tú has dejado tu pueblo, la casa de Jacob, porque están llenos de costumbres traídas del oriente, y de agoreros, como los filisteos; y pactan con hijos de extranjeros."]], "Isaías 3:13": [[13, "Jehová está en pie para litigar, y está para juzgar a los pueblos."]], "Isaías 51:4": [[4, "Estad atentos a mí, pueblo mío, y oídme, nación mía; porque de mí saldrá la ley, y mi justicia para luz de los pueblos."]], "Isaías 52:11": [[11, "Apartaos, apartaos, salid de ahí, no toquéis cosa inmunda; salid de en medio de ella; purificaos los que lleváis los utensilios de Jehová."]], "Isaías 55:1": [[1, "A todos los sedientos: Venid a las aguas; y los que no tienen dinero, venid, comprad y comed. Venid, comprad sin dinero y sin precio, vino y leche."]], "Isaías 58:10": [[10, "y si dieres tu pan al hambriento, y saciares al alma afligida, en las tinieblas nacerá tu luz, y tu oscuridad será como el mediodía."]], "Isaías 60:2": [[2, "Porque he aquí que tinieblas cubrirán la tierra, y oscuridad las naciones; mas sobre ti amanecerá Jehová, y sobre ti será vista su gloria."]], "Isaías 60:20": [[20, "No se pondrá jamás tu sol, ni menguará tu luna; porque Jehová te será por luz perpetua, y los días de tu luto serán acabados."]], "Isaías 65:2": [[2, "Extendí mis manos todo el día a pueblo rebelde, el cual anda por camino no bueno, en pos de sus pensamientos;"]], "Jeremías 15:17": [[17, "No me senté en compañía de burladores, ni me engreí a causa de tu profecía; me senté solo, porque me llenaste de indignación."]], "Jeremías 16:8": [[8, "Asimismo no entres en casa de banquete, para sentarte con ellos a comer o a beber."]], "Jeremías 27:13": [[13, "¿Por qué moriréis tú y tu pueblo a espada, de hambre y de pestilencia, según ha dicho Jehová de la nación que no sirviere al rey de Babilonia?"]], "Jeremías 2:5": [[5, "Así dijo Jehová: ¿Qué maldad hallaron en mí vuestros padres, que se alejaron de mí, y se fueron tras la vanidad y se hicieron vanos?"]], "Jeremías 2:9": [[9, "Por tanto, contenderé aún con vosotros, dijo Jehová, y con los hijos de vuestros hijos pleitearé."]], "Jeremías 31:22": [[22, "¿Hasta cuándo andarás errante, oh hija contumaz? Porque Jehová creará una cosa nueva sobre la tierra: la mujer rodeará al varón."]], "Jeremías 3:14": [[14, "Convertíos, hijos rebeldes, dice Jehová, porque yo soy vuestro esposo; y os tomaré uno de cada ciudad, y dos de cada familia, y os introduciré en Sion;"]], "Jeremías 44:4": [[4, "Y envié a vosotros todos mis siervos los profetas, desde temprano y sin cesar, para deciros: No hagáis esta cosa abominable que yo aborrezco."]], "Jeremías 51:6": [[6, "Huid de en medio de Babilonia, y librad cada uno su vida, para que no perezcáis a causa de su maldad; porque el tiempo es de venganza de Jehová; le dará su pago."]], "Jeremías 6:29": [[29, "Se quemó el fuelle, por el fuego se ha consumido el plomo; en vano fundió el fundidor, pues la escoria no se ha arrancado."]], "Jeremías 7:25": [[25, "desde el día que vuestros padres salieron de la tierra de Egipto hasta hoy. Y os envié todos los profetas mis siervos, enviándolos desde temprano y sin cesar;"]], "Jeremías 9:2": [[2, "¡Oh, quién me diese en el desierto un albergue de caminantes, para que dejase a mi pueblo, y de ellos me apartase! Porque todos ellos son adúlteros, congregación de prevaricadores."]], "Job 29:3": [[3, "Cuando hacía resplandecer sobre mi cabeza su lámpara, A cuya luz yo caminaba en la oscuridad;"]], "Job 32:8": [[8, "Ciertamente espíritu hay en el hombre, Y el soplo del Omnipotente le hace que entienda."]], "Joel 3:2": [[2, "reuniré a todas las naciones, y las haré descender al valle de Josafat, y allí entraré en juicio con ellas a causa de mi pueblo, y de Israel mi heredad, a quien ellas esparcieron entre las naciones, y repartieron mi tierra;"]], "Josué 23:12": [[12, "Porque si os apartareis, y os uniereis a lo que resta de estas naciones que han quedado con vosotros, y si concertareis con ellas matrimonios, mezclándoos con ellas, y ellas con vosotros,"]], "Josué 23:7": [[7, "para que no os mezcléis con estas naciones que han quedado con vosotros, ni hagáis mención ni juréis por el nombre de sus dioses, ni los sirváis, ni os inclinéis a ellos."]], "Juan 10:10": [[10, "El ladrón no viene sino para hurtar y matar y destruir; yo he venido para que tengan vida, y para que la tengan en abundancia."]], "Juan 12:27": [[27, "Ahora está turbada mi alma; ¿y qué diré? ¿Padre, sálvame de esta hora? Mas para esto he llegado a esta hora."]], "Juan 12:47": [[47, "Al que oye mis palabras, y no las guarda, yo no le juzgo; porque no he venido a juzgar al mundo, sino a salvar al mundo."]], "Juan 15:19": [[19, "Si fuerais del mundo, el mundo amaría lo suyo; pero porque no sois del mundo, antes yo os elegí del mundo, por eso el mundo os aborrece."]], "Juan 17:16": [[16, "No son del mundo, como tampoco yo soy del mundo."]], "Juan 17:6": [[6, "He manifestado tu nombre a los hombres que del mundo me diste; tuyos eran, y me los diste, y han guardado tu palabra."]], "Juan 18:37": [[37, "Le dijo entonces Pilato: ¿Luego, eres tú rey? Respondió Jesús: Tú dices que yo soy rey. Yo para esto he nacido, y para esto he venido al mundo, para dar testimonio a la verdad. Todo aquel que es de la verdad, oye mi voz."]], "Juan 18:5": [[5, "Le respondieron: A Jesús nazareno. Jesús les dijo: Yo soy. Y estaba también con ellos Judas, el que le entregaba."]], "Juan 1:5": [[5, "La luz en las tinieblas resplandece, y las tinieblas no prevalecieron contra ella."]], "Juan 3:16-21": [[16, "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna."], [17, "Porque no envió Dios a su Hijo al mundo para condenar al mundo, sino para que el mundo sea salvo por él."], [18, "El que en él cree, no es condenado; pero el que no cree, ya ha sido condenado, porque no ha creído en el nombre del unigénito Hijo de Dios."], [19, "Y ésta es la condenación: que la luz vino al mundo, y los hombres amaron más las tinieblas que la luz, porque sus obras eran malas."], [20, "Porque todo aquel que hace lo malo, aborrece la luz y no viene a la luz, para que sus obras no sean reprendidas."], [21, "Mas el que practica la verdad viene a la luz, para que sea manifiesto que sus obras son hechas en Dios."]], "Juan 3:17": [[17, "Porque no envió Dios a su Hijo al mundo para condenar al mundo, sino para que el mundo sea salvo por él."]], "Juan 3:19-21": [[19, "Y ésta es la condenación: que la luz vino al mundo, y los hombres amaron más las tinieblas que la luz, porque sus obras eran malas."], [20, "Porque todo aquel que hace lo malo, aborrece la luz y no viene a la luz, para que sus obras no sean reprendidas."], [21, "Mas el que practica la verdad viene a la luz, para que sea manifiesto que sus obras son hechas en Dios."]], "Juan 6:39": [[39, "Y ésta es la voluntad del Padre, el que me envió: Que de todo lo que me diere, no pierda yo nada, sino que lo resucite en el día postrero."]], "Juan 8:15": [[15, "Vosotros juzgáis según la carne; yo no juzgo a nadie."]], "Juan 9:39": [[39, "Dijo Jesús: Para juicio he venido yo a este mundo; para que los que no ven, vean, y los que ven, sean cegados."]], "Jueces 14:11": [[11, "Y aconteció que cuando ellos le vieron, tomaron treinta compañeros para que estuviesen con él."]], "Lucas 12:13": [[13, "Le dijo uno de la multitud: Maestro, di a mi hermano que parta conmigo la herencia."]], "Lucas 12:49": [[49, "Fuego vine a echar en la tierra; ¿y qué quiero, si ya se ha encendido?"]], "Lucas 15:4": [[4, "¿Qué hombre de vosotros, teniendo cien ovejas, si pierde una de ellas, no deja las noventa y nueve en el desierto, y va tras la que se perdió, hasta encontrarla?"]], "Lucas 19:10": [[10, "Porque el Hijo del Hombre vino a buscar y a salvar lo que se había perdido."]], "Lucas 20:26": [[26, "Y no pudieron sorprenderle en palabra alguna delante del pueblo, sino que maravillados de su respuesta, callaron."]], "Lucas 22:55": [[55, "Y habiendo ellos encendido fuego en medio del patio, se sentaron alrededor; y Pedro se sentó también entre ellos."]], "Lucas 4:43": [[43, "Pero él les dijo: Es necesario que también a otras ciudades anuncie el evangelio del reino de Dios; porque para esto he sido enviado."]], "Lucas 8:55": [[55, "Entonces su espíritu volvió, e inmediatamente se levantó; y él mandó que se le diese de comer."]], "Marcos 14:54": [[54, "Y Pedro le siguió de lejos hasta dentro del patio del sumo sacerdote; y estaba sentado con los alguaciles, calentándose al fuego."]], "Marcos 1:38": [[38, "Él les dijo: Vamos a los lugares vecinos, para que predique también allí; porque para esto he venido."]], "Marcos 2:17": [[17, "Al oír esto Jesús, les dijo: Los sanos no tienen necesidad de médico, sino los enfermos. No he venido a llamar a justos, sino a pecadores."]], "Mateo 10:34": [[34, "No penséis que he venido para traer paz a la tierra; no he venido para traer paz, sino espada."]], "Mateo 12:18": [[18, "He aquí mi siervo, a quien he escogido; Mi Amado, en quien se agrada mi alma; Pondré mi Espíritu sobre él, Y a los gentiles anunciará juicio."]], "Mateo 20:28": [[28, "como el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos."]], "Mateo 22:4": [[4, "Volvió a enviar otros siervos, diciendo: Decid a los convidados: He aquí, he preparado mi comida; mis toros y animales engordados han sido muertos, y todo está dispuesto; venid a las bodas."]], "Mateo 23:37": [[37, "¡Jerusalén, Jerusalén, que matas a los profetas, y apedreas a los que te son enviados! ¡Cuántas veces quise juntar a tus hijos, como la gallina junta sus polluelos debajo de las alas, y no quisiste!"]], "Mateo 26:58": [[58, "Mas Pedro le seguía de lejos hasta el patio del sumo sacerdote; y entrando, se sentó con los alguaciles, para ver el fin."]], "Mateo 28:19-20": [[19, "Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo;"], [20, "enseñándoles que guarden todas las cosas que os he mandado; y he aquí yo estoy con vosotros todos los días, hasta el fin del mundo. Amén."]], "Mateo 5:13-16": [[13, "Vosotros sois la sal de la tierra; pero si la sal se desvaneciere, ¿con qué será salada? No sirve más para nada, sino para ser echada fuera y hollada por los hombres."], [14, "Vosotros sois la luz del mundo; una ciudad asentada sobre un monte no se puede esconder."], [15, "Ni se enciende una luz y se pone debajo de un almud, sino sobre el candelero, y alumbra a todos los que están en casa."], [16, "Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos."]], "Mateo 5:14-16": [[14, "Vosotros sois la luz del mundo; una ciudad asentada sobre un monte no se puede esconder."], [15, "Ni se enciende una luz y se pone debajo de un almud, sino sobre el candelero, y alumbra a todos los que están en casa."], [16, "Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos."]], "Mateo 5:17": [[17, "No penséis que he venido para abrogar la ley o los profetas; no he venido para abrogar, sino para cumplir."]], "Mateo 6:24": [[24, "Ninguno puede servir a dos señores; porque o aborrecerá al uno y amará al otro, o estimará al uno y menospreciará al otro. No podéis servir a Dios y a las riquezas."]], "Mateo 9:10-13": [[10, "Y aconteció que estando él sentado a la mesa en la casa, he aquí que muchos publicanos y pecadores, que habían venido, se sentaron juntamente a la mesa con Jesús y sus discípulos."], [11, "Cuando vieron esto los fariseos, dijeron a los discípulos: ¿Por qué come vuestro Maestro con los publicanos y pecadores?"], [12, "Al oír esto Jesús, les dijo: Los sanos no tienen necesidad de médico, sino los enfermos."], [13, "Id, pues, y aprended lo que significa: Misericordia quiero, y no sacrificio. Porque no he venido a llamar a justos, sino a pecadores, al arrepentimiento."]], "Mateo 9:13": [[13, "Id, pues, y aprended lo que significa: Misericordia quiero, y no sacrificio. Porque no he venido a llamar a justos, sino a pecadores, al arrepentimiento."]], "Miqueas 6:3": [[3, "Pueblo mío, ¿qué te he hecho, o en qué te he molestado? Responde contra mí."]], "Miqueas 7:8": [[8, "Tú, enemiga mía, no te alegres de mí, porque aunque caí, me levantaré; aunque more en tinieblas, Jehová será mi luz."]], "Números 16:21": [[21, "Apartaos de entre esta congregación, y los consumiré en un momento."]], "Números 16:26": [[26, "Y él habló a la congregación, diciendo: Apartaos ahora de las tiendas de estos hombres impíos, y no toquéis ninguna cosa suya, para que no perezcáis en todos sus pecados."]], "Oseas 14:1": [[1, "Vuelve, oh Israel, a Jehová tu Dios; porque por tu pecado has caído."]], "Oseas 2:14": [[14, "Pero he aquí que yo la atraeré y la llevaré al desierto, y hablaré a su corazón."]], "Oseas 7:8": [[8, "Efraín se ha mezclado con los demás pueblos; Efraín fue torta no volteada."]], "Proverbios 14:7": [[7, "Vete de delante del hombre necio, Porque en él no hallarás labios de ciencia."]], "Proverbios 22:24": [[24, "No te entremetas con el iracundo, Ni te acompañes con el hombre de enojos,"]], "Proverbios 23:6": [[6, "No comas pan con el avaro, Ni codicies sus manjares;"]], "Proverbios 24:1": [[1, "No tengas envidia de los hombres malos, Ni desees estar con ellos;"]], "Proverbios 4:14": [[14, "No entres por la vereda de los impíos, Ni vayas por el camino de los malos."]], "Romanos 10:21": [[21, "Pero acerca de Israel dice: Todo el día extendí mis manos a un pueblo rebelde y contradictor."]], "Romanos 6:1-2": [[1, "¿Qué, pues, diremos? ¿Perseveraremos en el pecado para que la gracia abunde?"], [2, "En ninguna manera. Porque los que hemos muerto al pecado, ¿cómo viviremos aún en él?"]], "Salmos 101:4": [[4, "Corazón perverso se apartará de mí; No conoceré al malvado."]], "Salmos 104:2": [[2, "El que se cubre de luz como de vestidura, Que extiende los cielos como una cortina,"]], "Salmos 118:27": [[27, "Jehová es Dios, y nos ha dado luz; Atad víctimas con cuerdas a los cuernos del altar."]], "Salmos 17:4": [[4, "En cuanto a las obras humanas, por la palabra de tus labios Yo me he guardado de las sendas de los violentos."]], "Salmos 1:1": [[1, "Bienaventurado el varón que no anduvo en consejo de malos, Ni estuvo en camino de pecadores, Ni en silla de escarnecedores se ha sentado;"]], "Salmos 26:4": [[4, "No me he sentado con hombres hipócritas, Ni entré con los que andan simuladamente."]], "Salmos 26:5": [[5, "Aborrecí la reunión de los malignos, Y con los impíos nunca me senté."]], "Salmos 27:1": [[1, "Salmo de David. Jehová es mi luz y mi salvación; ¿de quién temeré? Jehová es la fortaleza de mi vida; ¿de quién he de atemorizarme?"]], "Salmos 6:8": [[8, "Apartaos de mí, todos los hacedores de iniquidad; Porque Jehová ha oído la voz de mi lloro."]], "Salmos 84:10": [[10, "Porque mejor es un día en tus atrios que mil fuera de ellos. Escogería antes estar a la puerta de la casa de mi Dios, Que habitar en las moradas de maldad."]], "Salmos 84:11": [[11, "Porque sol y escudo es Jehová Dios; Gracia y gloria dará Jehová. No quitará el bien a los que andan en integridad."]], "Santiago 1:13": [[13, "Cuando alguno es tentado, no diga que es tentado de parte de Dios; porque Dios no puede ser tentado por el mal, ni él tienta a nadie;"]], "Santiago 1:14": [[14, "sino que cada uno es tentado, cuando de su propia concupiscencia es atraído y seducido."]], "Éxodo 13:21": [[21, "Y Jehová iba delante de ellos de día en una columna de nube para guiarlos por el camino, y de noche en una columna de fuego para alumbrarles, a fin de que anduviesen de día y de noche."]], "Éxodo 14:20": [[20, "e iba entre el campamento de los egipcios y el campamento de Israel; y era nube y tinieblas para aquéllos, y alumbraba a Israel de noche, y en toda aquella noche nunca se acercaron los unos a los otros."]], "Éxodo 23:2": [[2, "No seguirás a los muchos para hacer mal, ni responderás en litigio inclinándote a los más para hacer agravios;"]], "Éxodo 23:33": [[33, "En tu tierra no habitarán, no sea que te hagan pecar contra mí sirviendo a sus dioses, porque te será tropiezo."]], "Éxodo 32:26": [[26, "se puso Moisés a la puerta del campamento, y dijo: ¿Quién está por Jehová? Júntese conmigo. Y se juntaron con él todos los hijos de Leví."]], "Éxodo 34:12": [[12, "Guárdate de hacer alianza con los moradores de la tierra donde has de entrar, para que no sean tropezadero en medio de ti."]]}, "chains": {"1964": {"t": "Súplicas divinas", "r": ["Isaías 1:18", "Isaías 3:13", "Isaías 55:1", "Isaías 65:2", "Jeremías 2:5", "Jeremías 2:9", "Jeremías 3:14", "Jeremías 7:25", "Jeremías 27:13", "Jeremías 31:22", "Jeremías 44:4", "Ezequiel 17:20", "Ezequiel 18:23", "Ezequiel 18:31", "Ezequiel 33:11", "Oseas 2:14", "Oseas 14:1", "Joel 3:2", "Miqueas 6:3", "Mateo 22:4", "Mateo 23:37", "Romanos 10:21", "2 Corintios 5:20"]}, "2337": {"t": "Luz espiritual", "r": ["Isaías 58:10", "Hechos 26:18", "1 Pedro 2:9"]}, "2339": {"t": "Dios una luz", "r": ["Éxodo 13:21", "Éxodo 14:20", "Deuteronomio 33:2", "Job 29:3", "Job 32:8", "Salmos 27:1", "Salmos 84:11", "Salmos 104:2", "Salmos 118:27", "Isaías 2:6", "Isaías 10:17", "Isaías 51:4", "Isaías 60:2", "Isaías 60:20", "Daniel 2:22", "Miqueas 7:8", "Habacuc 3:4", "1 Juan 1:5", "Apocalipsis 21:23", "Apocalipsis 22:5"]}, "428": {"t": "Malas asociaciones", "r": ["Éxodo 23:2", "Éxodo 23:33", "Éxodo 34:12", "Deuteronomio 7:3", "Josué 23:7", "Josué 23:12", "Jueces 14:11", "2 Crónicas 18:2", "2 Crónicas 20:35", "2 Crónicas 25:7", "Salmos 1:1", "Salmos 26:5", "Proverbios 4:14", "Proverbios 22:24", "Proverbios 23:6", "Proverbios 24:1", "Isaías 1:22", "Oseas 7:8", "Mateo 26:58", "Marcos 14:54", "Lucas 22:55", "Juan 18:5", "1 Corintios 5:9", "1 Corintios 10:21", "2 Corintios 6:14", "2 Tesalonicenses 3:14", "2 Pedro 2:8", "2 Juan 1:10", "Apocalipsis 2:20", "Apocalipsis 2:24"]}, "442": {"t": "Separación", "r": ["Éxodo 32:26", "Números 16:21", "Números 16:26", "1 Samuel 15:6", "1 Reyes 13:9", "2 Reyes 3:13", "2 Reyes 10:23", "2 Crónicas 25:10", "Salmos 1:1", "Salmos 6:8", "Salmos 17:4", "Salmos 26:4", "Salmos 84:10", "Salmos 101:4", "Proverbios 14:7", "Proverbios 24:1", "Isaías 52:11", "Jeremías 6:29", "Jeremías 9:2", "Jeremías 15:17", "Jeremías 16:8", "Jeremías 51:6", "Lucas 8:55", "Juan 15:19", "Juan 17:6", "Juan 17:16", "Hechos 2:40", "Hechos 5:13", "Hechos 7:3", "Hechos 15:14", "1 Corintios 5:2", "1 Corintios 10:20", "2 Corintios 6:14", "2 Corintios 6:17", "2 Tesalonicenses 3:6", "1 Timoteo 5:22", "2 Timoteo 2:4", "2 Timoteo 2:21", "1 Pedro 4:4", "1 Juan 2:15", "Apocalipsis 18:4"]}, "968": {"t": "La misión de Cristo", "r": ["Mateo 5:17", "Mateo 9:13", "Mateo 10:34", "Mateo 12:18", "Mateo 20:28", "Marcos 1:38", "Marcos 2:17", "Lucas 4:43", "Lucas 12:13", "Lucas 12:49", "Lucas 15:4", "Lucas 19:10", "Lucas 20:26", "Juan 3:17", "Juan 6:39", "Juan 8:15", "Juan 9:39", "Juan 10:10", "Juan 12:27", "Juan 12:47", "Juan 18:37", "Hebreos 2:14", "1 Juan 3:5", "1 Juan 3:8", "1 Juan 4:14"]}}, "glos": {"subrayado": {"t": "Palabras subrayadas", "d": "Las palabras con subrayado punteado tienen una definición: tócalas para verla.", "s": "Ayuda"}, "tinieblas": {"t": "Tinieblas", "d": "En sentido moral, «luz» se refiere a santidad o pureza y «tinieblas» a pecado o desviación; en sentido intelectual, «tinieblas» corresponde a error o falsedad.", "s": "MacArthur, nota sobre 1 Jn 1:5"}, "potestad": {"t": "Potestad", "d": "Poder o autoridad sobre alguien. La NTV dice «poder de Satanás».", "s": "comparación RVR/NTV"}, "santificados": {"t": "Santificados", "d": "Apartados para Dios. La NTV dice «el pueblo de Dios, el cual es apartado por la fe en mí».", "s": "comparación RVR/NTV"}, "herencia": {"t": "Herencia", "d": "Las bendiciones que los creyentes disfrutarán por toda la eternidad en el cielo.", "s": "MacArthur, nota sobre Hch 26:18"}, "yugo": {"t": "Yugo desigual", "d": "Ilustración tomada de las prohibiciones del AT sobre unir dos tipos diferentes de ganado para el trabajo agrícola; enseña que no es correcto unirse en iniciativas espirituales comunes con quienes no son de la misma naturaleza.", "s": "MacArthur, nota sobre 2 Co 6:14"}, "belial": {"t": "Belial", "d": "Nombre que se daba a Satanás o a la maldad personificada; aquí se opone a Cristo.", "s": "explicación de Claude"}, "impio": {"t": "Impío", "d": "El que vive sin Dios, que no lo respeta ni lo obedece. La NTV dice «los perversos».", "s": "comparación RVR/NTV"}, "diablo": {"t": "Diablo", "d": "La palabra significa «acusador» o «calumniador». Satanás se opone a Dios y a su plan, y origina e instiga todo pecado y rebelión.", "s": "MacArthur, nota sobre 1 Jn 3:8"}, "incredulos": {"t": "Incrédulos", "d": "Personas que no creen en Cristo; en el contexto, quienes no son de la misma naturaleza espiritual que los creyentes.", "s": "explicación de Claude"}, "evangelizar": {"t": "Evangelizar", "d": "Compartir las buenas noticias de Jesús con quienes no las conocen.", "s": "explicación de Claude"}, "gracia": {"t": "Gracia", "d": "El favor inmerecido de Dios, que perdona y también transforma; Pablo aclara que no es permiso para seguir pecando (Ro 6:1-2).", "s": "explicación de Claude"}, "devocional": {"t": "Devocional", "d": "Tiempo personal con Dios: leer la Biblia, meditar y orar.", "s": "explicación de Claude"}, "samhain": {"t": "Samhain", "d": "Festival de los celtas de la antigua Gran Bretaña e Irlanda que marcaba el inicio del invierno; se creía que las almas de los muertos volvían a visitar sus casas. De ahí viene Halloween.", "s": "Britannica"}}, "quiz": [{"p": "Según Hechos 26:18, ¿de dónde nos saca Dios al convertirnos?", "o": ["De la ley a la libertad", "De las tinieblas a la luz, y de la potestad de Satanás a Dios", "De la pobreza a la riqueza"], "a": 1, "e": "Dios abre los ojos para que se conviertan de las tinieblas a la luz y de la potestad de Satanás a Dios."}, {"p": "¿Qué dice 1 Juan 1:5 de Dios?", "o": ["Dios es luz, y no hay ningunas tinieblas en él", "Dios es amor y juez a la vez", "Dios habita en la oscuridad"], "a": 0, "e": "Es el versículo para memorizar de este mensaje."}, {"p": "Según 1 Juan 3:8 (RVR), ¿quién es del diablo?", "o": ["Todo el que alguna vez pecó", "El que practica el pecado", "El que no va a la iglesia"], "a": 1, "e": "MacArthur: «practica el pecado» significa que lo practica como un hábito."}, {"p": "¿Qué dice Pablo sobre unirse en «yugo desigual»?", "o": ["Que hay que romper toda relación con los no creyentes", "Que no hay que unirse con incrédulos, porque la luz no tiene comunión con las tinieblas", "Que solo se refiere al matrimonio"], "a": 1, "e": "MacArthur aclara que no significa terminar toda asociación con no creyentes, sino no ligarse a alianzas que dañen el testimonio."}, {"p": "Según Ezequiel 18:23, ¿qué desea Dios?", "o": ["La muerte del impío", "Que el impío se aparte de sus caminos y viva", "Que el impío nunca se arrepienta"], "a": 1, "e": "Dios no se complace en la muerte de los injustos; desea que se aparten y vivan."}, {"p": "¿Qué dice Pablo sobre la gracia en Romanos 6:1-2?", "o": ["Que podemos seguir pecando porque la gracia abunda", "Que no debemos perseverar en el pecado para que la gracia abunde", "Que la gracia ya no existe"], "a": 1, "e": "«En ninguna manera»: los que hemos muerto al pecado no vivimos aún en él."}], "mem": "Éste es el mensaje que hemos oído de él, y os anunciamos: Dios es luz, y no hay ningunas tinieblas en él.", "summary": "🕯️ Mensaje de visión · Halloween — Luz y tinieblas\n\n• Dios es luz y en él no hay ningunas tinieblas (1 Jn 1:5).\n• Dios nos saca de las tinieblas a la luz y de la potestad de Satanás a él (Hch 26:18); el que practica el pecado es del diablo (1 Jn 3:8).\n• No se puede servir a Dios y al diablo; no nos unamos en yugo desigual (2 Co 6:14).\n• Dios no quiere la muerte del impío, sino que se aparte y viva (Ez 18:23): nos dio la misión de predicar.\n• No nos justifiquemos detrás de la gracia (Ro 6:1-2); el cristiano vive para hacer la voluntad de Dios.\n• Si no influenciamos, nos influenciarán: seamos luz.", "file": "Apuntes-Mensaje-Vision-31oct.html"}</script>
+<script>var D = JSON.parse(document.getElementById('data').textContent);
+var KEY = 'apuntes:' + document.title;
+function store(k,v){ try{ if(v===undefined){ return localStorage.getItem(KEY+':'+k); } localStorage.setItem(KEY+':'+k,v); }catch(e){ return null; } }
+function toast(t){ var el=document.getElementById('toast'); el.textContent=t; el.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(function(){el.style.display='none';},2200); }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+/* ---------- tema y letra ---------- */
+function toggleTheme(){
+  var r=document.documentElement;
+  var dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? "light" : "dark"; store('theme', r.dataset.theme);
+}
+function fontStep(d){
+  var cur = parseFloat(store('fs')||'16'); cur = Math.max(13, Math.min(24, cur + d*1.5));
+  document.documentElement.style.setProperty('--fs', cur+'px'); store('fs', String(cur));
+}
+(function(){ var t=store('theme'); if(t) document.documentElement.dataset.theme=t; var f=store('fs'); if(f) document.documentElement.style.setProperty('--fs', f+'px'); })();
+
+/* ---------- ventana emergente (glosario, citas, cadenas) ---------- */
+var pop = document.getElementById('pop');
+function openPop(anchor, html){
+  pop.innerHTML = '<button class="x" aria-label="Cerrar" onclick="closePop()">×</button>' + html;
+  pop.classList.add('on');
+  var r = anchor.getBoundingClientRect(), w = pop.offsetWidth;
+  var left = Math.min(Math.max(12, r.left + window.scrollX), window.scrollX + document.documentElement.clientWidth - w - 12);
+  var top = r.bottom + window.scrollY + 8;
+  if (r.bottom + pop.offsetHeight + 16 > window.innerHeight && r.top > pop.offsetHeight + 16) top = r.top + window.scrollY - pop.offsetHeight - 8;
+  pop.style.left = left+'px'; pop.style.top = top+'px';
+}
+function closePop(){ pop.classList.remove('on'); }
+function verseHtml(ref){
+  var v = D.verses[ref];
+  if(!v) return '<p>No encontré este pasaje en tu RVR1960.</p>';
+  return v.map(function(x){ return '<sup>'+x[0]+'</sup>'+esc(x[1]); }).join(' ');
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest('.g'), vr = e.target.closest('.vref'), ch = e.target.closest('.chain');
+  if (g){ var t = D.glos[g.dataset.g]; if(t) openPop(g, '<h4>'+esc(t.t)+'</h4><div>'+t.d+'</div><div class="src">Fuente: '+esc(t.s)+'</div>'); e.stopPropagation(); return; }
+  if (vr){ openPop(vr, '<h4>'+esc(vr.dataset.ref)+'</h4><div style="font-family:Fraunces,Georgia,serif">'+verseHtml(vr.dataset.ref)+'</div><div class="src">RVR1960</div>'); e.stopPropagation(); return; }
+  if (ch){ var c = D.chains[ch.dataset.chain]; if(!c) return;
+    var items = c.r.map(function(ref){ var v=D.verses[ref]; return '<div><b>'+esc(ref)+'</b> '+(v? esc(v.map(function(x){return x[1];}).join(' ')) : '')+'</div>'; }).join('');
+    openPop(ch, '<h4>Cadena '+esc(ch.dataset.chain)+' · '+esc(c.t)+'</h4><div class="small">'+c.r.length+' eslabones, en orden bíblico</div><div class="list">'+items+'</div><div class="src">Thompson + RVR1960</div>'); e.stopPropagation(); return; }
+  if (!e.target.closest('.pop')) closePop();
+});
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closePop(); });
+
+/* ---------- glosario ---------- */
+(function(){
+  var keys = Object.keys(D.glos).filter(function(k){return k!=='subrayado';}).sort(function(a,b){ return D.glos[a].t.localeCompare(D.glos[b].t,'es'); });
+  document.getElementById('glos').innerHTML = keys.map(function(k){ var t=D.glos[k]; return '<dt>'+esc(t.t)+'</dt><dd>'+t.d+' <span class="src">('+esc(t.s)+')</span></dd>'; }).join('');
+})();
+
+/* ---------- lectura en voz alta ---------- */
+var A = { q:[], i:0, on:false, playing:false, token:0, voice:null, rate:1, errs:0 };
+var SEL = 'h1, .sub, h2, .q, p, li, .key, .me, .study, .warn, .verse .r, .chip, tr, dt, dd';
+function readable(root){
+  var all = Array.prototype.slice.call(root.querySelectorAll(SEL));
+  return all.filter(function(el){
+    if (el.closest('details, .noprint, .player, .pop, nav, .bar, #rep, #plan, #ver')) return false;
+    if (el.matches('tr') && el.querySelector('th')) return false;
+    var p = el.parentElement.closest(SEL); return !p || !root.contains(p);
+  });
+}
+var ABBR = {'Gn':'Génesis','Éx':'Éxodo','Ex':'Éxodo','Lv':'Levítico','Nm':'Números','Dt':'Deuteronomio','Jos':'Josué','Jue':'Jueces','1 S':'1 Samuel','2 S':'2 Samuel','1 R':'1 Reyes','2 R':'2 Reyes','Sal':'Salmos','Pr':'Proverbios','Is':'Isaías','Jer':'Jeremías','Ez':'Ezequiel','Dn':'Daniel','Mal':'Malaquías','Mt':'Mateo','Mr':'Marcos','Lc':'Lucas','Jn':'Juan','Hch':'Hechos','Ro':'Romanos','1 Co':'1 Corintios','2 Co':'2 Corintios','Gá':'Gálatas','Ef':'Efesios','Fil':'Filipenses','Col':'Colosenses','Cl':'Colosenses','1 Ts':'1 Tesalonicenses','2 Ts':'2 Tesalonicenses','1 Ti':'1 Timoteo','2 Ti':'2 Timoteo','Tit':'Tito','He':'Hebreos','Stg':'Santiago','1 P':'1 Pedro','2 P':'2 Pedro','1 Jn':'1 Juan','Ap':'Apocalipsis'};
+var ABBR_RE = new RegExp('(^|[\\s(;,])(' + Object.keys(ABBR).sort(function(a,b){return b.length-a.length;}).map(function(k){return k.replace(/ /g,'\\s');}).join('|') + ')\\.?\\s(?=\\d)', 'g');
+function speakText(el){
+  var c = el.cloneNode(true);
+  c.querySelectorAll('details, .chains, .say, sup, .src').forEach(function(n){ n.remove(); });
+  c.querySelectorAll('.vref').forEach(function(n){ n.textContent = n.dataset.ref; });
+  c.querySelectorAll('button.chain').forEach(function(n){ n.textContent = n.textContent.split('·').pop().trim(); });
+  c.querySelectorAll('td, th, small, li, dt, dd, br').forEach(function(n){ var last=(n.textContent||'').trim().slice(-1); n.append(/[.!?;:…»”)]/.test(last) ? ' ' : '. '); });
+  var t = c.textContent.replace(/\s+/g,' ').replace(/:c\b/g,'').replace(/[🔊💾📋⏮⏭⏸⏹▶✨•]/g,'').replace(/→/g,', ').replace(/\bXD\b/g,'equis de');
+  t = t.replace(ABBR_RE, function(m, pre, ab){ return pre + ABBR[ab.replace(/\s+/g,' ')] + ' '; })
+       .replace(/\bcp\.\s/g,'compárese ').replace(/\bvv\.\s/g,'versículos ').replace(/\bv\.\s/g,'versículo ').replace(/\bLit\.\s/g,'Literalmente ')
+       .replace(/\b([123])\s(Samuel|Reyes|Crónicas)\b/g,function(m,n,b){ return ['Primero','Segundo','Tercero'][n-1]+' de '+b; })
+       .replace(/\b([123])\s(Corintios|Tesalonicenses|Timoteo|Pedro|Juan)\b/g,function(m,n,b){ return ['Primera','Segunda','Tercera'][n-1]+' de '+b; })
+       .replace(/(\d+):(\d+)-(\d+)/g,'$1, versículos $2 al $3').replace(/(\d+):(\d+)/g,'$1, versículo $2');
+  return t.replace(/\s+([.,;])/g,'$1').replace(/\.\s*\./g,'.').trim();
+}
+function chunks(t){
+  var out=[], parts=t.match(/[^.!?;…]+[.!?;…»”)]*\s*/g)||[t], cur='';
+  parts.forEach(function(p){
+    if(p.length>240){ (p.match(/[^,]+,?\s*/g)||[p]).forEach(function(q){ if((cur+q).length>220 && cur){ out.push(cur.trim()); cur=q; } else cur+=q; }); return; }
+    if((cur+p).length>220 && cur){ out.push(cur.trim()); cur=p; } else cur+=p;
+  });
+  if(cur.trim()) out.push(cur.trim()); return out;
+}
+function buildQueue(from){
+  var els = readable(document.querySelector('.wrap')), q=[];
+  els.forEach(function(el){ var t=speakText(el); if(t) chunks(t).forEach(function(c){ q.push({el:el,t:c}); }); });
+  A.q=q; A.i=0;
+  if(from){ for(var k=0;k<q.length;k++){ if(from.contains(q[k].el)){ A.i=k; break; } } }
+}
+function voices(){
+  if(!('speechSynthesis' in window)) return [];
+  return speechSynthesis.getVoices().filter(function(v){ return v.name && v.lang && /^es/i.test(v.lang) && !/undefined/i.test(v.name); })
+    .sort(function(a,b){ function s(v){ return (/natural/i.test(v.name)?0:10) + (/es-PE/i.test(v.lang)?0:/es-(MX|US|419|CO|AR|CL)/i.test(v.lang)?1:2); } return s(a)-s(b); });
+}
+function fillVoices(){
+  var sel=document.getElementById('pVoice'), vs=voices(), saved=store('voice');
+  sel.innerHTML = vs.map(function(v,i){ return '<option value="'+i+'">'+esc(v.name.replace(/^Microsoft\s+/,'').replace(/\s*Online \(Natural\)/,' (Natural)'))+' · '+v.lang+'</option>'; }).join('') || '<option>Sin voces en español</option>';
+  var idx = Math.max(0, vs.findIndex(function(v){ return v.name===saved; }));
+  sel.value = String(idx); A.voice = vs[idx] || null;
+}
+if('speechSynthesis' in window){ fillVoices(); speechSynthesis.onvoiceschanged = fillVoices; }
+function hl(el){ document.querySelectorAll('.reading').forEach(function(n){n.classList.remove('reading');}); if(el){ el.classList.add('reading'); el.scrollIntoView({block:'center',behavior:'smooth'}); } }
+function speakNext(){
+  if(!A.playing) return;
+  if(A.i>=A.q.length){ stopAll(); toast('Fin de la lectura'); return; }
+  var it=A.q[A.i], u=new SpeechSynthesisUtterance(it.t), my=++A.token;
+  u.lang = A.voice ? A.voice.lang : 'es-PE'; if(A.voice) u.voice=A.voice; u.rate=A.rate;
+  u.onend = function(){ if(my!==A.token) return; A.errs=0; A.i++; speakNext(); };
+  u.onerror = function(ev){ if(my!==A.token || ev.error==='interrupted' || ev.error==='canceled') return;
+    if(++A.errs>=3){ stopAll(); toast('No se pudo usar la voz. Prueba otra voz o abre el archivo en Edge o Chrome.'); return; }
+    A.i++; speakNext(); };
+  hl(it.el);
+  var h = it.el.closest('section'); h = h && h.querySelector('h2');
+  document.getElementById('pNow').textContent = (h? h.textContent.replace('🔊','').trim()+' — ' : '') + it.t;
+  speechSynthesis.speak(u);
+}
+function startFrom(el){
+  if(!('speechSynthesis' in window)){ toast('Tu navegador no tiene lectura en voz alta'); return; }
+  if(!voices().length){ toast('No encontré voces en español; se usará la voz por defecto'); }
+  speechSynthesis.cancel(); A.token++; buildQueue(el); A.playing=true;
+  document.getElementById('player').classList.add('on'); document.getElementById('pPlay').textContent='⏸'; speakNext();
+}
+function pauseResume(){
+  if(A.playing){ A.playing=false; A.token++; speechSynthesis.cancel(); document.getElementById('pPlay').textContent='▶'; }
+  else { A.playing=true; document.getElementById('pPlay').textContent='⏸'; speakNext(); }
+}
+function jump(d){ A.token++; speechSynthesis.cancel(); var cur=A.q[A.i]&&A.q[A.i].el;
+  if(d>0){ while(A.i<A.q.length && A.q[A.i].el===cur) A.i++; } else { while(A.i>0 && A.q[A.i-1].el===cur) A.i--; if(A.i>0){ var prev=A.q[A.i-1].el; A.i--; while(A.i>0 && A.q[A.i-1].el===prev) A.i--; } }
+  if(A.playing) speakNext(); else hl(A.q[A.i]&&A.q[A.i].el); }
+function stopAll(){ A.playing=false; A.token++; if('speechSynthesis' in window) speechSynthesis.cancel(); hl(null); document.getElementById('player').classList.remove('on'); }
+document.getElementById('playAll').onclick=function(){ startFrom(null); };
+document.getElementById('pPlay').onclick=pauseResume;
+document.getElementById('pStop').onclick=stopAll;
+document.getElementById('pNext').onclick=function(){ jump(1); };
+document.getElementById('pPrev').onclick=function(){ jump(-1); };
+document.getElementById('pRate').onchange=function(){ A.rate=parseFloat(this.value); store('rate',this.value); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+document.getElementById('pVoice').onchange=function(){ var v=voices()[+this.value]; A.voice=v||null; if(v) store('voice',v.name); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+(function(){ var r=store('rate'); if(r){ A.rate=parseFloat(r); document.getElementById('pRate').value=r; } })();
+document.querySelectorAll('h2 .say').forEach(function(b){ b.title='Escuchar esta sección'; b.onclick=function(){ startFrom(b.closest('section')); }; });
+
+/* ---------- memorizar ---------- */
+var MEM = D.mem.split(' '), memLevel=0, memOrder=MEM.map(function(_,i){return i;}).sort(function(a,b){ return ((a*7919)%MEM.length)-((b*7919)%MEM.length); });
+function memRender(){
+  var hide = Math.round(MEM.length * memLevel/5), hidden = {};
+  memOrder.slice(0,hide).forEach(function(i){ hidden[i]=1; });
+  document.getElementById('mem').innerHTML = MEM.map(function(w,i){ return '<span class="w'+(hidden[i]?' h':'')+'">'+esc(w)+'</span>'; }).join(' ');
+}
+function memStep(d){ memLevel = d===0 ? 0 : Math.max(0, Math.min(5, memLevel+d)); memRender(); }
+document.getElementById('mem').addEventListener('click', function(e){ var w=e.target.closest('.w.h'); if(w) w.classList.remove('h'); });
+memRender();
+
+/* ---------- autoevaluación ---------- */
+(function(){
+  var box=document.getElementById('quiz'), ok=0, done=0;
+  box.innerHTML = D.quiz.map(function(q,qi){
+    return '<div class="qq">'+(qi+1)+'. '+esc(q.p)+'</div>' + q.o.map(function(o,oi){ return '<button class="opt" data-q="'+qi+'" data-o="'+oi+'">'+esc(o)+'</button>'; }).join('') + '<p class="exp" id="exp'+qi+'" hidden></p>';
+  }).join('');
+  box.addEventListener('click', function(e){
+    var b=e.target.closest('.opt'); if(!b) return; var qi=+b.dataset.q, q=D.quiz[qi];
+    if(box.querySelector('.opt[data-q="'+qi+'"].ok, .opt[data-q="'+qi+'"].bad')) return;
+    var right = +b.dataset.o===q.a; b.classList.add(right?'ok':'bad');
+    if(!right) box.querySelector('.opt[data-q="'+qi+'"][data-o="'+q.a+'"]').classList.add('ok');
+    var ex=document.getElementById('exp'+qi); ex.hidden=false; ex.textContent=(right?'¡Bien! ':'Casi. ')+q.e;
+    done++; if(right) ok++; if(done===D.quiz.length) document.getElementById('score').textContent='Resultado: '+ok+' de '+done+'.';
+  });
+})();
+
+/* ---------- notas personales ---------- */
+document.querySelectorAll('[data-save]').forEach(function(el){
+  var k='f:'+el.dataset.save, v=store(k);
+  if(el.type==='checkbox'){ if(v!==null) el.checked = v==='1'; el.onchange=function(){ store(k, el.checked?'1':'0'); }; }
+  else { if(v!==null && !el.value) el.value=v; el.oninput=function(){ store(k, el.value); }; }
+});
+function saveCopy(){
+  stopAll(); closePop();
+  document.querySelectorAll('textarea').forEach(function(t){ t.textContent=t.value; });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(c){ if(c.checked) c.setAttribute('checked',''); else c.removeAttribute('checked'); });
+  var html='<!doctype html>\n'+document.documentElement.outerHTML;
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  a.download=(D.file||'apuntes').replace(/\.html$/,'')+'-con-mis-notas.html'; document.body.appendChild(a); a.click(); a.remove();
+  toast('Copia descargada');
+}
+function copySummary(){
+  var t=D.summary, n=document.querySelector('textarea[data-save="notas"]').value.trim(); if(n) t+='\n\n📝 Mis reflexiones:\n'+n;
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Resumen copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Resumen copiado'); }, fallback); } else fallback();
+}
+</script></body></html>

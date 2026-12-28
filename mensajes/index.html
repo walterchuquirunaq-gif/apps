@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mensajes de iglesia</title>
+<meta name="description" content="Biblioteca de Domingos, Visión, Shalom, Escuelita y Estudios, con el mensaje más reciente al abrir y búsqueda por calendario.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e5a5f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101614" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png">
+<link rel="apple-touch-icon" href="icono-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mensajes">
+<style>
+:root{
+  --bg:#eef0e8;--card:#f8f9f4;--ink:#1b2421;--muted:#5d6a64;--line:#cfd5c8;--line2:#b5bfb0;
+  --accent:#0e5a5f;--accent-soft:#d6e6e2;--on-accent:#f8f9f4;--hl:#ffe66b;
+  --dom:#0e5a5f;--vis:#c8621d;--sha:#5e4da6;--esc:#2d7d4a;--est:#335d8a;
+  --dom-soft:#d6e6e2;--vis-soft:#f8e6d8;--sha-soft:#e8e4f7;--esc-soft:#dceddf;--est-soft:#dce6f2;
+  --f-ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-ser:Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;--line2:#3f4f48;
+  --accent:#6cc4c0;--accent-soft:#183a3a;--on-accent:#101614;--hl:#7a6a12;
+  --dom:#6cc4c0;--vis:#f0a368;--sha:#b8abf5;--esc:#7ed19a;--est:#8db8e8;
+  --dom-soft:#183a3a;--vis-soft:#38261a;--sha-soft:#282240;--esc-soft:#1a3324;--est-soft:#1c2c3d;color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;--line2:#3f4f48;
+  --accent:#6cc4c0;--accent-soft:#183a3a;--on-accent:#101614;--hl:#7a6a12;
+  --dom:#6cc4c0;--vis:#f0a368;--sha:#b8abf5;--esc:#7ed19a;--est:#8db8e8;
+  --dom-soft:#183a3a;--vis-soft:#38261a;--sha-soft:#282240;--esc-soft:#1a3324;--est-soft:#1c2c3d;color-scheme:dark;}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:400 15px/1.45 var(--f-ui);overflow:hidden}
+button,input{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+
+/* Layout principal: barra compacta + visor iframe a pantalla completa */
+.shell{display:flex;flex-direction:column;height:100dvh;width:100%}
+.topbar{
+  flex:none;display:flex;align-items:center;gap:6px;
+  padding:calc(6px + env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 6px max(10px,env(safe-area-inset-left));
+  background:var(--card);border-bottom:1px solid var(--line);min-height:50px;z-index:20
+}
+.tb-btn{
+  flex:none;display:inline-flex;align-items:center;gap:5px;
+  min-height:36px;padding:0 11px;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);
+  font-weight:600;font-size:13px;cursor:pointer;white-space:nowrap
+}
+.tb-btn:hover{border-color:var(--accent)}
+.tb-btn.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.tb-btn.icon{padding:0;width:36px;justify-content:center;font-size:15px}
+.tb-btn:disabled{opacity:.4;cursor:default}
+.tb-info{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:7px;padding-inline:4px}
+.tb-info .txt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tb-info b{font:700 13.5px var(--f-ser)}
+.tb-info small{color:var(--muted);font-size:12px;margin-left:6px}
+.badge{flex:none;padding:2px 8px;border-radius:999px;font-weight:700;font-size:11px;letter-spacing:.02em;white-space:nowrap;background:var(--accent-soft);color:var(--accent)}
+.badge.domingos{background:var(--dom-soft);color:var(--dom)}
+.badge.vision{background:var(--vis-soft);color:var(--vis)}
+.badge.shalom{background:var(--sha-soft);color:var(--sha)}
+.badge.escuelita{background:var(--esc-soft);color:var(--esc)}
+.badge.estudios{background:var(--est-soft);color:var(--est)}
+
+#visor{flex:1 1 auto;width:100%;border:0;background:var(--bg);display:block}
+
+/* Toast discreto */
+.toast{
+  position:fixed;left:50%;bottom:18px;transform:translateX(-50%);
+  background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;
+  font-weight:600;font-size:13px;box-shadow:0 6px 20px rgba(0,0,0,.25);
+  z-index:80;max-width:calc(100vw - 24px);text-align:center;display:none
+}
+.toast.on{display:block}
+
+/* Overlay de Biblioteca */
+.overlay{
+  position:fixed;inset:0;z-index:50;background:var(--bg);
+  display:flex;flex-direction:column;height:100dvh
+}
+.overlay[hidden]{display:none!important}
+.ov-head{
+  flex:none;display:flex;align-items:center;gap:10px;
+  padding:calc(10px + env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left));
+  background:var(--card);border-bottom:1px solid var(--line)
+}
+.ov-head h1{margin:0;font:700 20px/1.15 var(--f-ser);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ov-body{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px max(14px,env(safe-area-inset-right)) calc(34px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.ov-inner{max-width:920px;margin:0 auto}
+
+.ov-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.search{flex:1 1 220px}
+.search input{width:100%;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);outline:none;font-size:14.5px}
+.search input:focus{border-color:var(--accent)}
+.tabs{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
+.tab{border:0;background:transparent;padding:6px 14px;border-radius:999px;font-weight:700;font-size:13px;cursor:pointer;color:var(--muted)}
+.tab.on{background:var(--accent);color:var(--on-accent)}
+
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.act-btn{min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);font-weight:700;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.act-btn:hover{background:var(--accent-soft)}
+.act-btn:disabled{opacity:.55;cursor:default}
+.status{font-size:12.5px;color:var(--muted);flex:1 1 180px}
+.pbar{height:4px;background:var(--line);border-radius:999px;overflow:hidden;margin-top:8px;display:none}
+.pbar.on{display:block}
+.pbar i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 6px}
+.chip{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;font-size:12.5px}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+
+/* Lista */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px;margin-top:12px}
+.card{
+  text-align:left;display:flex;flex-direction:column;gap:5px;padding:13px 14px;
+  border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;
+  transition:border-color .15s,transform .15s
+}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card.actual{border:2px solid var(--accent);background:var(--accent-soft)}
+.card .top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted)}
+.card b{font:700 16.5px/1.22 var(--f-ser)}
+.card .sub{font-size:13px;color:var(--muted);line-height:1.38;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.new-tag{background:var(--hl);color:#1b2421;font-size:10px;font-weight:800;padding:1px 6px;border-radius:999px;margin-left:4px;text-transform:uppercase}
+.empty{color:var(--muted);padding:20px 0;font-size:14.5px}
+
+/* Calendario mensual */
+.cal-wrap{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:12px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.cal-head h2{margin:0;font:700 19px var(--f-ser);text-transform:capitalize}
+.mes-pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.mpill{padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:12px;font-weight:600;cursor:pointer}
+.mpill.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal-dow{text-align:center;font-size:11.5px;font-weight:700;color:var(--muted);padding:4px 0}
+.cal-day{
+  min-height:48px;border:1px solid transparent;border-radius:10px;background:transparent;
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+  padding:5px 2px;gap:4px;font-size:13px;font-weight:600;color:var(--muted)
+}
+.cal-day.empty{visibility:hidden}
+.cal-day.has{background:var(--bg);border-color:var(--line);color:var(--ink);cursor:pointer}
+.cal-day.has:hover{border-color:var(--accent)}
+.cal-day.sel{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:3px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.dot.domingos{background:var(--dom)}
+.dot.vision{background:var(--vis)}
+.dot.shalom{background:var(--sha)}
+.dot.escuelita{background:var(--esc)}
+.dot.estudios{background:var(--est)}
+.cal-day.sel .dot{outline:1.5px solid var(--on-accent)}
+.cal-legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;font-size:11.5px;color:var(--muted)}
+.cal-legend span{display:inline-flex;align-items:center;gap:5px}
+.cal-subhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 4px;font-size:13px;color:var(--muted)}
+.cal-subhead button{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;font-size:12.5px;text-decoration:underline}
+
+@media (max-width:640px){
+  .tb-info small,.tb-label{display:none}
+  .tb-btn.pri{padding:0 10px}
+  .tb-btn.icon{width:34px;min-height:34px}
+  .cal-day{min-height:42px;font-size:12.5px}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <button class="tb-btn pri" id="btnBib" type="button" aria-label="Abrir biblioteca">📚 <span class="tb-label">Biblioteca</span></button>
+    <button class="tb-btn icon" id="btnCal" type="button" aria-label="Abrir calendario" title="Calendario">📅</button>
+    <div class="tb-info" id="tbInfo">
+      <span class="badge" id="tbBadge">…</span>
+      <span class="txt"><b id="tbTitle">Cargando…</b><small id="tbDate"></small></span>
+    </div>
+    <button class="tb-btn icon" id="btnPrev" type="button" aria-label="Mensaje más reciente" title="Más reciente">◀</button>
+    <button class="tb-btn icon" id="btnNext" type="button" aria-label="Mensaje anterior" title="Anterior">▶</button>
+    <a class="tb-btn icon" id="btnPop" href="#" target="_blank" rel="noopener" aria-label="Abrir en pestaña nueva" title="Abrir solo">↗</a>
+    <button class="tb-btn icon" id="btnTema" type="button" aria-label="Cambiar entre claro y oscuro" title="Claro / oscuro">◐</button>
+  </header>
+  <iframe id="visor" title="Mensaje seleccionado" sandbox="allow-same-origin allow-scripts allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox"></iframe>
+</div>
+
+<div class="overlay" id="overlay" hidden role="dialog" aria-modal="true" aria-label="Biblioteca de mensajes">
+  <div class="ov-head">
+    <h1>Biblioteca de mensajes</h1>
+    <button class="tb-btn pri" id="btnClose" type="button">✕ Volver al mensaje</button>
+  </div>
+  <div class="ov-body">
+    <div class="ov-inner">
+      <div class="ov-row">
+        <div class="search"><input id="q" type="search" placeholder="Buscar por título, pasaje, fecha o carpeta…"></div>
+        <div class="tabs" role="tablist">
+          <button class="tab on" data-vista="lista" role="tab" aria-selected="true">Lista</button>
+          <button class="tab" data-vista="cal" role="tab" aria-selected="false">Calendario</button>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="act-btn" id="btnSync" type="button">↻ Buscar nuevos</button>
+        <button class="act-btn" id="btnOffline" type="button">⬇ Guardar todo sin internet</button>
+        <span class="status" id="status" aria-live="polite"></span>
+      </div>
+      <div class="pbar" id="pbar"><i id="pfill"></i></div>
+      <div class="chips" id="chips"></div>
+      <div id="vistaLista"></div>
+      <div id="vistaCal" hidden></div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" aria-live="polite"></div>
+
+<script type="application/json" id="catalogo-inicial">[{"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-Domingo-27dic.html", "fecha_iso": "2026-12-27", "fecha_txt": "27 dic 2026", "titulo": "Un solo amo, sin afán", "sub": "Mateo 6:24-34 y Romanos 6:18 — no podemos servir a Dios y al dinero; cuando Cristo es nuestro Señor, confiamos en el cuidado del Padre.", "kic": "Mensaje del domingo · 27 de diciembre de 2026 · Pastor Godo", "frase": "No podemos ser esclavos de Dios y del dinero: cuando Cristo es nuestro único amo, dejamos de vivir gobernados por la angustia y buscamos primero su reino, confiando en el cuidado fiel de…", "kb": 266}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-Domingo-20dic.html", "fecha_iso": "2026-12-20", "fecha_txt": "20 dic 2026", "titulo": "La Palabra que se hizo carne", "sub": "Pastor Rubén · Juan 1:1-18", "kic": "Mensaje de Navidad · Domingo 20 de diciembre de 2026", "frase": "En esta Navidad Dios nos habla con su mejor Palabra, Jesús: una palabra triunfante que existe desde siempre, una palabra de gracia que no merecemos y una palabra cercana que vino a…", "kb": 216}, {"cat": "Escuelita", "carpeta": "escuelita", "url": "escuelita/Apuntes-Escuela-Biblica-19dic.html", "fecha_iso": "2026-12-19", "fecha_txt": "19 dic 2026", "titulo": "Tormenta, ofrenda y Navidad", "sub": "Tres ponencias: la fe en medio de la tormenta, el corazón al ofrendar y lo que de verdad celebramos en Navidad.", "kic": "Escuela bíblica · sábado 19 de diciembre de 2026 · Hna. Nancy, Ruth y Ana Cristina", "frase": "En la tormenta, en la ofrenda y en la Navidad, Dios mira el corazón: que confíe en su presencia, que dé con alegría y que su voluntad se vea en mi vida todo el año.", "kb": 298}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-Domingo-13dic-mejorado.html", "fecha_iso": "2026-12-13", "fecha_txt": "13 dic 2026", "titulo": "La lámpara del cuerpo", "sub": "Mateo 6:22-23 — cuidar lo que entra por los ojos para vivir en la luz de Cristo.", "kic": "Mensaje del domingo · 13 de diciembre de 2026", "frase": "Lo que entra por nuestros ojos y oídos moldea el corazón: si fijamos la mirada en Cristo viviremos en luz, pero si alimentamos lo malo caeremos en tinieblas y autoengaño.", "kb": 206}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/Shalom-Mensaje-Pequenas-decisiones-12dic.html", "fecha_iso": "2026-12-12", "fecha_txt": "12 dic 2026", "titulo": "Pequeñas decisiones, grandes cambios", "sub": "", "kic": "", "frase": "Lo que haces poquito, pero todos los días, con Dios, te va cambiando: entrénate para Dios, porque Él ya es tu Salvador.", "kb": 187}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-Domingo-06dic.html", "fecha_iso": "2026-12-06", "fecha_txt": "06 dic 2026", "titulo": "Emanuel: Dios con nosotros", "sub": "Mateo 1:18-23 · Dios se acercó, vino a salvarnos y quiere estar en tu vida", "kic": "Mensaje del domingo", "frase": "Emanuel es la prueba de que Dios no se quedó lejos: se hizo hombre, dio su vida para salvarnos, resucitó y promete estar con nosotros todos los días.", "kb": 129}, {"cat": "Visión", "carpeta": "vision", "url": "vision/Apuntes-Mensaje-Vision-06dic.html", "fecha_iso": "2026-12-06", "fecha_txt": "06 dic 2026", "titulo": "Tesoros en el cielo", "sub": "Mateo 6:19-21 · Donde esté tu tesoro, allí estará tu corazón", "kic": "Mensaje de visión · Pastor Godo", "frase": "Saber mucho de la Biblia no basta: Jesús nos llama a poner el corazón y el tiempo en lo eterno, no en lo que se oxida, se roba o se devalúa.", "kb": 134}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/Shalom-Mensaje-Juntos-pero-no-revueltos-05dic.html", "fecha_iso": "2026-12-05", "fecha_txt": "05 dic 2026", "titulo": "Juntos pero no revueltos", "sub": "", "kic": "", "frase": "Decide en tu corazón agradar a Dios, aun cuando nadie te ve y todos hacen otra cosa.", "kb": 145}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-Domingo-29nov.html", "fecha_iso": "2026-11-29", "fecha_txt": "29 nov 2026", "titulo": "El ayuno", "sub": "Mateo 6:17 — dejar de comer para concentrarnos en lo más importante: Dios.", "kic": "Mensaje del domingo · 29 de noviembre de 2026 · Pastor Rubén", "frase": "El ayuno que Dios bendice nace de una gran necesidad espiritual: reconocemos que sin Él no podemos, buscamos su guía y la recompensa es verlo actuar.", "kb": 162}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/Ideas-Cena-29nov.html", "fecha_iso": "2026-11-29", "fecha_txt": "29 nov 2026", "titulo": "Un mensaje que mire a Dios", "sub": "", "kic": "", "frase": "Adoramos a Dios por quién es y por lo que nos da, y el que se siente lejos descubre que ese Dios lo ama y lo acerca a su mesa. El gancho empieza en otra escena y llega al Cordero, al pan…", "kb": 177}, {"cat": "Visión", "carpeta": "vision", "url": "vision/Apuntes-Vision-28nov.html", "fecha_iso": "2026-11-28", "fecha_txt": "28 nov 2026", "titulo": "Catolicismo romano", "sub": "Historia y primeras diferencias", "kic": "Mensaje de Visión · Hermano Sandro", "frase": "Conocer la historia del catolicismo ayuda a ver las diferencias y a volver a la Biblia como autoridad.", "kb": 122}, {"cat": "Escuelita", "carpeta": "escuelita", "url": "escuelita/Escuelita-Leccion7-Jesus-en-Nazaret-21nov.html", "fecha_iso": "2026-11-21", "fecha_txt": "21 nov 2026", "titulo": "Jesús en Nazaret", "sub": "", "kic": "", "frase": "Jesús es el Mesías, el escogido y enviado por Dios: su pueblo no lo creyó, pero Pedro sí supo quién era.", "kb": 199}, {"cat": "Estudios", "carpeta": "estudios", "url": "estudios/Estudio-Curso-Predicacion.html", "fecha_iso": "2026-11-20", "fecha_txt": "20 nov 2026", "titulo": "Predicar y enseñar la Palabra", "sub": "Por qué predicamos, cómo sacar el mensaje del texto, qué tipos de sermón hay, cómo se prepara uno paso a paso, cómo se entrega y quién es llamado a hacerlo.", "kic": "Curso «de pastor a pastor» · Libro 2 de 12 · Guía de estudio", "frase": "Dios hace crecer su Reino por medio de su Palabra; nuestro trabajo es sembrarla fielmente, sacando el mensaje del texto y no de nuestras ideas, y entregarlo bien.", "kb": 181}, {"cat": "Estudios", "carpeta": "estudios", "url": "estudios/Estudio-Curso-Nuevo-Testamento.html", "fecha_iso": "2026-11-20", "fecha_txt": "20 nov 2026", "titulo": "El Nuevo Testamento, de Mateo a Apocalipsis", "sub": "La historia de Jesús y su reino: de dónde viene, cómo se escribió, qué dicen los Evangelios, cómo creció la iglesia y qué enseña cada carta.", "kic": "Curso «de pastor a pastor» · Libro 3 de 12 · Guía de estudio", "frase": "El Nuevo Testamento es la historia de Jesús y su reino: cumple lo que el Antiguo prometió, lo anuncian los Evangelios, lo lleva la iglesia hasta lo último de la tierra y termina con…", "kb": 228}, {"cat": "Visión", "carpeta": "vision", "url": "vision/Apuntes-Mensaje-Vision-16nov-mejorado.html", "fecha_iso": "2026-11-16", "fecha_txt": "16 nov 2026", "titulo": "La música y el mundo", "sub": "Cómo discernir lo que escucho a la luz de la Biblia, sin mundanalidad y sin legalismo.", "kic": "Mensaje de Visión · 16 de noviembre de 2026 · versión mejorada", "frase": "Antes de escuchar algo, lo pasamos por el filtro de la Biblia (¿conviene?, ¿edifica?, ¿glorifica a Dios?) para no amoldarnos al mundo; y usamos la libertad con gratitud y por amor al…", "kb": 244}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-Domingo-15nov.html", "fecha_iso": "2026-11-15", "fecha_txt": "15 nov 2026", "titulo": "Dar sin buscar aplausos", "sub": "Mateo 6:1-4 — ayudar al necesitado para Dios y no para que nos vean.", "kic": "Mensaje del domingo · 15 de noviembre de 2026 · Pastor Eddy", "frase": "Dar y servir es para Dios y para el que lo necesita, no para que nos aplaudan: el Padre ve lo secreto, y lo que Él quiere es nuestro corazón.", "kb": 152}, {"cat": "Escuelita", "carpeta": "escuelita", "url": "escuelita/Escuelita-Leccion6-Jesus-y-sus-discipulos-14nov.html", "fecha_iso": "2026-11-14", "fecha_txt": "14 nov 2026", "titulo": "Jesús y sus discípulos", "sub": "", "kic": "", "frase": "Jesús llama a sus amigos para que aprendan de Él, y así puedan ayudar a otros a conocerlo.", "kb": 194}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/Shalom-Mensaje-HijoProdigo-14nov.html", "fecha_iso": "2026-11-14", "fecha_txt": "14 nov 2026", "titulo": "El Padre que corrió", "sub": "", "kic": "", "frase": "No tienes que arreglarte para volver a Dios: Dios no se quedó quieto, se movió primero hacia ti, en Jesús.", "kb": 125}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-Domingo-08nov.html", "fecha_iso": "2026-11-08", "fecha_txt": "08 nov 2026", "titulo": "Cómo terminar con la enemistad", "sub": "Mateo 5:43-48 — amar al enemigo porque así nos amó el Padre.", "kic": "Mensaje del domingo · 8 de noviembre de 2026 · P. Rubén", "frase": "La enemistad no se termina eliminando al enemigo, sino amándolo: siendo como nuestro Padre, que bendice a todos y nos amó cuando nosotros éramos sus enemigos.", "kb": 107}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/Shalom-Mensaje-Transformados-CORTO-15min.html", "fecha_iso": "2026-11-07", "fecha_txt": "07 nov 2026", "titulo": "Transformados para Transformar (15 min)", "sub": "", "kic": "", "frase": "El cambio lo hace Dios en nosotros, y por eso la gloria es solo para Él. Nosotros nos esforzamos, apoyados en Él, y nos cambia para que otros lo conozcan.", "kb": 96}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/Shalom-Mensaje-Transformados-para-Transformar.html", "fecha_iso": "2026-11-07", "fecha_txt": "07 nov 2026", "titulo": "Transformados para Transformar", "sub": "", "kic": "", "frase": "El cambio lo hace Dios en nosotros, y por eso la gloria es solo para Él. Nosotros nos esforzamos, pero apoyados en Él. Nos cambia porque nos quiere y para que otros lo conozcan.", "kb": 112}, {"cat": "Visión", "carpeta": "vision", "url": "vision/Apuntes-Mensaje-Vision-07nov.html", "fecha_iso": "2026-11-07", "fecha_txt": "07 nov 2026", "titulo": "Perfil bajo, poder alto", "sub": "", "kic": "", "frase": "Dios no busca jóvenes perfectos ni con talentos extraordinarios: busca jóvenes dispuestos a pagar el precio de una búsqueda apasionada.", "kb": 109}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/Estudio-Hijo-Prodigo-Cena-04nov.html", "fecha_iso": "2026-11-04", "fecha_txt": "04 nov 2026", "titulo": "El Padre que corrió", "sub": "La parábola del hijo pródigo (Lucas 15), la cruz y la Cena del Señor: qué dice el texto, qué dicen otros textos y dónde hay que tener cuidado para no tergiversar.", "kic": "Estudio personal · para el mensaje de la cena · 4 nov 2026", "frase": "Tu idea se sostiene: Dios no se quedó quieto y corrió hacia nosotros. Solo ten presente que la parábola nos muestra el corazón del Padre, y que son otros textos (Juan 3:16, Romanos 5:8,…", "kb": 142}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-Domingo-01nov.html", "fecha_iso": "2026-11-01", "fecha_txt": "01 nov 2026", "titulo": "Responder sin venganza", "sub": "Mateo 5:38-42 · La otra mejilla, la capa y la segunda milla", "kic": "Mensaje del domingo 1 de noviembre · P. Godo", "frase": "Jesús nos enseña a resistir el mal sin venganza: buscar la salida más digna y no violenta, por amor, con un corazón transformado por el Espíritu.", "kb": 102}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-MarcosWitt-01nov.html", "fecha_iso": "2026-11-01", "fecha_txt": "01 nov 2026", "titulo": "Del lamento al baile", "sub": "Juan 2:1-11 · Invita, ofrece, coopera y persevera", "kic": "Mensaje del domingo 1 de noviembre · Marcos Witt (según resumen)", "frase": "Dios quiere cambiar tu tristeza en gozo: invítalo, ponle en las manos lo poco que tienes, haz tu parte y no te canses de perseverar.", "kb": 106}, {"cat": "Visión", "carpeta": "vision", "url": "vision/Apuntes-Mensaje-Vision-31oct.html", "fecha_iso": "2026-10-31", "fecha_txt": "31 oct 2026", "titulo": "Luz y tinieblas: ¿qué piensa Dios?", "sub": "", "kic": "", "frase": "Dios es luz y en él no hay tinieblas; por eso no se puede servir a Dios y al diablo a la vez. Como hijos de luz, no nos mezclamos con las tinieblas, sino que alumbramos a quienes viven…", "kb": 83}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/shalom-mensaje-zaqueo.html", "fecha_iso": "2026-10-26", "fecha_txt": "26 oct 2026", "titulo": "Jesús sabe tu nombre", "sub": "", "kic": "", "frase": "Jesús no se queda en tu etiqueta: sabe tu nombre, vino a buscarte y hoy quiere entrar a tu vida.", "kb": 98}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Apuntes-Mensaje-Palabra-25oct.html", "fecha_iso": "2026-10-25", "fecha_txt": "25 oct 2026", "titulo": "¿Cuánto vale tu palabra?", "sub": "", "kic": "", "frase": "Dios está presente en cada conversación; por eso mi palabra no necesita juramentos: en el reino de Dios basta un «sí» o un «no» dicho con claridad, porque ahí se habla con la verdad y el…", "kb": 121}, {"cat": "Visión", "carpeta": "vision", "url": "vision/Apuntes-Mensaje-Vision-24oct.html", "fecha_iso": "2026-10-24", "fecha_txt": "24 oct 2026", "titulo": "Con la luz de Cristo en plena oscuridad", "sub": "", "kic": "", "frase": "Como hijos de luz, no participamos de lo que Dios llama tinieblas. No lo hacemos por miedo, sino porque sabemos quiénes somos en Cristo. Y la luz se nota más justo cuando todo alrededor…", "kb": 139}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/dones-y-proposito-mensaje.html", "fecha_iso": "2026-10-14", "fecha_txt": "14 oct 2026", "titulo": "Dones y propósito: diseñados para algo más", "sub": "Shalom · Bloque Propósito", "kic": "", "frase": "Dios te creó con un propósito, y ese propósito se descubre al entregarle a Él lo que eres y lo que tienes.", "kb": 16}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/repaso_fin_de_semana_iglesia_11102026.html", "fecha_iso": "2026-10-11", "fecha_txt": "11 oct 2026", "titulo": "Un corazón dispuesto a cambiar", "sub": "Repaso del fin de semana · 11 oct", "kic": "", "frase": "", "kb": 25}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/repaso_fin_de_semana_iglesia_04102026.html", "fecha_iso": "2026-10-04", "fecha_txt": "04 oct 2026", "titulo": "Repaso del fin de semana (4 oct)", "sub": "Apuntes del fin de semana · 4 oct", "kic": "", "frase": "", "kb": 44}, {"cat": "Shalom", "carpeta": "shalom", "url": "shalom/Estudio-Jesus-te-ama-gracia-que-basta.html", "fecha_iso": "2026-10-01", "fecha_txt": "Estudio Shalom", "titulo": "Jesús te ama: gracia que basta", "sub": "", "kic": "", "frase": "Jesús te ama, y su gracia basta. Se recibe por la fe, no por saber mucho.", "kb": 205}, {"cat": "Domingos", "carpeta": "domingos", "url": "domingos/Mensaje-Domingo-28sep.html", "fecha_iso": "2026-09-28", "fecha_txt": "28 sep 2026", "titulo": "Dos mensajes, un mismo Libro", "sub": "Mensaje de iglesia · 28 sep", "kic": "", "frase": "", "kb": 101}]</script>
+<script>
+const MESES = {"enero":1,"ene":1,"febrero":2,"feb":2,"marzo":3,"mar":3,"abril":4,"abr":4,"mayo":5,"may":5,"junio":6,"jun":6,"julio":7,"jul":7,"agosto":8,"ago":8,"setiembre":9,"septiembre":9,"sep":9,"set":9,"octubre":10,"oct":10,"noviembre":11,"nov":11,"diciembre":12,"dic":12};
+const MESES_C = ["","ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const MESES_L = ["","enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const CAT_LABELS = {domingos:"Domingos",vision:"Visión",shalom:"Shalom",escuelita:"Escuelita",estudios:"Estudios"};
+const CAT_ORDER = ["domingos","vision","shalom","escuelita","estudios"];
+const LS_META = "mensajes:meta-v2", LS_LISTA = "mensajes:lista-v2", LS_TEMA = "mensajes:tema";
+
+const norm = s => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const esc = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pad2 = n => String(n).padStart(2, "0");
+const lsGet = k => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch(e) { return null; } };
+const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} };
+const fmtFecha = iso => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+  return m ? (m[3] + " " + MESES_C[+m[2]] + " " + m[1]) : (iso || "");
+};
+const capFirst = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+const catLabel = carpeta => CAT_LABELS[carpeta] || capFirst(carpeta.replace(/[-_]+/g, " "));
+
+// Extrae fecha ISO desde texto (.kicker) o nombre de archivo
+function inferirFecha(kicker, fname, anioRef) {
+  const yr = anioRef || new Date().getFullYear();
+  const tk = norm(kicker || "");
+  // "27 de diciembre de 2026"
+  let m = /\b(\d{1,2})\s+de\s+(enero|febrero|marzo|abril|mayo|junio|julio|agosto|sep?tiembre|octubre|noviembre|diciembre)(?:\s+de\s+(\d{4}))?\b/.exec(tk);
+  if (m) return `${m[3] || yr}-${pad2(MESES[m[2]])}-${pad2(m[1])}`;
+  // "2027-01-03" en kicker o nombre
+  const fn = norm(fname || "");
+  m = /\b(20\d{2})-(\d{2})-(\d{2})\b/.exec(fn) || /\b(20\d{2})-(\d{2})-(\d{2})\b/.exec(tk);
+  if (m) return `${m[1]}-${m[2]}-${m[3]}`;
+  // "04102026" (DDMMAAAA)
+  m = /(?<!\d)(\d{2})(\d{2})(20\d{2})(?!\d)/.exec(fn);
+  if (m && +m[1] >= 1 && +m[1] <= 31 && +m[2] >= 1 && +m[2] <= 12) return `${m[3]}-${m[2]}-${m[1]}`;
+  // "03ene", "27dic", "14nov"
+  m = /(?<!\d)(\d{1,2})(ene|feb|mar|abr|may|jun|jul|ago|sep|set|oct|nov|dic)(?![a-z])/.exec(fn);
+  if (m && +m[1] >= 1 && +m[1] <= 31) return `${yr}-${pad2(MESES[m[2]])}-${pad2(m[1])}`;
+  // "septiembre 28", "enero-3"
+  m = /\b(enero|febrero|marzo|abril|mayo|junio|julio|agosto|sep?tiembre|octubre|noviembre|diciembre)[\s_-]+(\d{1,2})\b/.exec(fn);
+  if (m && +m[2] >= 1 && +m[2] <= 31) return `${yr}-${pad2(MESES[m[1]])}-${pad2(m[2])}`;
+  return "";
+}
+
+function limpiarTitulo(t) {
+  return String(t || "")
+    .replace(/\s+/g, " ")
+    .replace(/\s+([,.;:!?])/g, "$1")
+    .replace(/^(Domingo|Visión|Shalom|Estudio|Escuelita|Escuela bíblica|Mensaje(?: del domingo| de visión)?)\s*[·\-–]\s*/i, "")
+    .trim();
+}
+
+function parsearHtmlMeta(html, url, carpeta) {
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  const getTxt = sel => { const el = doc.querySelector(sel); return el ? el.textContent.replace(/\s+/g, " ").replace(/\s+([,.;:!?])/g, "$1").trim() : ""; };
+  const h1 = getTxt("h1"), tit = getTxt("title"), sub = getTxt("p.sub"), kic = getTxt(".kicker"), key = getTxt(".key");
+  const fname = decodeURIComponent(url.split("/").pop()).replace(/\.html?$/i, "");
+  let titulo = limpiarTitulo(h1 || tit) || fname.replace(/[-_]+/g, " ");
+  let frase = key;
+  if (frase.length > 190) frase = frase.slice(0, 187).replace(/\s+\S*$/, "") + "…";
+  const fecha_iso = inferirFecha(kic, fname, new Date().getFullYear());
+  return {
+    carpeta,
+    cat: catLabel(carpeta),
+    url,
+    fecha_iso: fecha_iso || "0000-00-00",
+    fecha_txt: fecha_iso ? fmtFecha(fecha_iso) : "Sin fecha",
+    titulo,
+    sub,
+    kic,
+    frase,
+    nuevo: true
+  };
+}
+
+function ordenar(arr) {
+  return arr.slice().sort((a, b) => {
+    const d = (b.fecha_iso || "").localeCompare(a.fecha_iso || "");
+    if (d !== 0) return d;
+    if ((a.carpeta === "domingos") !== (b.carpeta === "domingos")) return a.carpeta === "domingos" ? -1 : 1;
+    return (a.titulo || "").localeCompare(b.titulo || "", "es");
+  });
+}
+
+// Estado
+let ITEMS = ordenar(JSON.parse(document.getElementById("catalogo-inicial").textContent));
+const savedLista = lsGet(LS_LISTA);
+if (Array.isArray(savedLista) && savedLista.length) {
+  const byUrl = new Map(ITEMS.map(x => [x.url, x]));
+  for (const x of savedLista) if (x && x.url && !byUrl.has(x.url)) byUrl.set(x.url, x);
+  ITEMS = ordenar([...byUrl.values()]);
+}
+let actualUrl = "";
+let userNavigated = false;
+let catAct = "Todos", vistaAct = "lista", qTxt = "";
+let calMes = (ITEMS[0] && /^\d{4}-\d{2}/.test(ITEMS[0].fecha_iso)) ? ITEMS[0].fecha_iso.slice(0, 7) : (new Date().getFullYear() + "-" + pad2(new Date().getMonth() + 1));
+let calDia = "";
+
+const R = document.documentElement;
+const toast = txt => {
+  const el = document.getElementById("toast");
+  el.textContent = txt; el.classList.add("on");
+  clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove("on"), 3200);
+};
+
+// Tema claro / oscuro
+const setTema = t => { R.dataset.theme = t; try { localStorage.setItem(LS_TEMA, t); } catch(e) {} };
+try { const s = localStorage.getItem(LS_TEMA); if (s) R.dataset.theme = s; } catch(e) {}
+document.getElementById("btnTema").onclick = () => {
+  const dark = R.dataset.theme ? R.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches;
+  setTema(dark ? "light" : "dark");
+};
+
+function abrirMensaje(url, manual) {
+  const it = ITEMS.find(x => x.url === url) || ITEMS[0];
+  if (!it) return;
+  if (manual) userNavigated = true;
+  actualUrl = it.url;
+  document.getElementById("visor").src = it.url;
+  const b = document.getElementById("tbBadge");
+  b.textContent = it.cat; b.className = "badge " + it.carpeta;
+  document.getElementById("tbTitle").textContent = it.titulo;
+  document.getElementById("tbDate").textContent = it.fecha_txt;
+  document.getElementById("btnPop").href = it.url;
+  document.title = it.cat + " · " + it.titulo;
+  const idx = ITEMS.findIndex(x => x.url === it.url);
+  document.getElementById("btnPrev").disabled = idx <= 0;
+  document.getElementById("btnNext").disabled = idx < 0 || idx >= ITEMS.length - 1;
+  try { history.replaceState(null, "", "#" + encodeURI(it.url)); } catch(e) {}
+  if (!document.getElementById("overlay").hidden) cerrarBiblioteca();
+}
+
+function abrirBiblioteca(vista) {
+  if (vista) vistaAct = vista;
+  document.querySelectorAll(".tab").forEach(t => {
+    const on = t.dataset.vista === vistaAct;
+    t.classList.toggle("on", on); t.setAttribute("aria-selected", on);
+  });
+  document.getElementById("overlay").hidden = false;
+  renderBiblioteca();
+}
+function cerrarBiblioteca() { document.getElementById("overlay").hidden = true; }
+
+document.getElementById("btnBib").onclick = () => abrirBiblioteca("lista");
+document.getElementById("btnCal").onclick = () => abrirBiblioteca("cal");
+document.getElementById("btnClose").onclick = cerrarBiblioteca;
+document.getElementById("btnPrev").onclick = () => {
+  const idx = ITEMS.findIndex(x => x.url === actualUrl);
+  if (idx > 0) abrirMensaje(ITEMS[idx - 1].url, true);
+};
+document.getElementById("btnNext").onclick = () => {
+  const idx = ITEMS.findIndex(x => x.url === actualUrl);
+  if (idx >= 0 && idx < ITEMS.length - 1) abrirMensaje(ITEMS[idx + 1].url, true);
+};
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !document.getElementById("overlay").hidden) cerrarBiblioteca(); });
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => abrirBiblioteca(t.dataset.vista));
+document.getElementById("q").oninput = e => { qTxt = e.target.value; renderBiblioteca(); };
+
+function filtrados(ignorarMes) {
+  const qn = norm(qTxt.trim());
+  return ITEMS.filter(it => {
+    if (catAct !== "Todos" && it.carpeta !== catAct) return false;
+    if (!ignorarMes && vistaAct === "cal" && calDia && it.fecha_iso !== calDia) return false;
+    if (!qn) return true;
+    return norm(it.titulo + " " + it.sub + " " + it.frase + " " + it.kic + " " + it.fecha_txt + " " + it.cat + " " + it.carpeta).includes(qn);
+  });
+}
+
+function tarjetaHtml(it) {
+  return '<button type="button" class="card' + (it.url === actualUrl ? " actual" : "") + '" data-url="' + esc(it.url) + '">' +
+    '<div class="top"><span><span class="badge ' + esc(it.carpeta) + '">' + esc(it.cat) + '</span>' +
+    (it.nuevo ? '<span class="new-tag">Nuevo</span>' : '') + '</span><span>' + esc(it.fecha_txt) + '</span></div>' +
+    '<b>' + esc(it.titulo) + '</b>' +
+    (it.sub || it.frase ? '<div class="sub">' + esc(it.sub || it.frase) + '</div>' : '') +
+    '</button>';
+}
+
+function renderChips() {
+  const counts = {};
+  const carpetasPresentes = [...new Set([...CAT_ORDER, ...ITEMS.map(x => x.carpeta)])].filter(c => ITEMS.some(x => x.carpeta === c));
+  for (const it of ITEMS) counts[it.carpeta] = (counts[it.carpeta] || 0) + 1;
+  const el = document.getElementById("chips");
+  el.innerHTML = '<button type="button" class="chip' + (catAct === "Todos" ? " on" : "") + '" data-cat="Todos">Todos (' + ITEMS.length + ')</button>' +
+    carpetasPresentes.map(c => '<button type="button" class="chip' + (catAct === c ? " on" : "") + '" data-cat="' + esc(c) + '">' + esc(catLabel(c)) + ' (' + counts[c] + ')</button>').join("");
+  el.querySelectorAll(".chip").forEach(b => b.onclick = () => { catAct = b.dataset.cat; calDia = ""; renderBiblioteca(); });
+}
+
+function renderLista() {
+  const el = document.getElementById("vistaLista");
+  const arr = filtrados(true);
+  if (!arr.length) { el.innerHTML = '<p class="empty">No encontré mensajes con ese filtro.</p>'; return; }
+  el.innerHTML = '<div class="grid">' + arr.map(tarjetaHtml).join("") + '</div>';
+  el.querySelectorAll(".card").forEach(c => c.onclick = () => abrirMensaje(c.dataset.url, true));
+}
+
+function moverMes(ym, delta) {
+  const [y, m] = ym.split("-").map(Number);
+  const d = new Date(y, m - 1 + delta, 1);
+  return d.getFullYear() + "-" + pad2(d.getMonth() + 1);
+}
+
+function renderCal() {
+  const el = document.getElementById("vistaCal");
+  const baseArr = filtrados(true);
+  const mesesSet = [...new Set(baseArr.map(x => x.fecha_iso.slice(0, 7)).filter(x => /^20\d{2}-\d{2}$/.test(x)))].sort().reverse();
+  if (!/^20\d{2}-\d{2}$/.test(calMes)) calMes = mesesSet[0] || (new Date().getFullYear() + "-" + pad2(new Date().getMonth() + 1));
+
+  const [y, m] = calMes.split("-").map(Number);
+  const firstDow = (new Date(y, m - 1, 1).getDay() + 6) % 7; // lunes=0..domingo=6
+  const daysInMonth = new Date(y, m, 0).getDate();
+  const byDay = {};
+  for (const it of baseArr) {
+    if (it.fecha_iso.startsWith(calMes + "-")) (byDay[it.fecha_iso] = byDay[it.fecha_iso] || []).push(it);
+  }
+
+  let cells = ["L","M","X","J","V","S","D"].map(d => '<div class="cal-dow">' + d + '</div>').join("");
+  for (let i = 0; i < firstDow; i++) cells += '<div class="cal-day empty"></div>';
+  for (let d = 1; d <= daysInMonth; d++) {
+    const iso = calMes + "-" + pad2(d);
+    const list = byDay[iso] || [];
+    const sel = calDia === iso;
+    if (list.length) {
+      const dots = [...new Set(list.map(x => x.carpeta))].slice(0, 4).map(c => '<i class="dot ' + esc(c) + '"></i>').join("");
+      cells += '<button type="button" class="cal-day has' + (sel ? " sel" : "") + '" data-iso="' + iso + '" aria-label="' + d + ' de ' + MESES_L[m] + ': ' + list.length + ' mensaje(s)">' + d + '<span class="dots">' + dots + '</span></button>';
+    } else {
+      cells += '<div class="cal-day">' + d + '</div>';
+    }
+  }
+
+  const pills = mesesSet.map(ym => {
+    const [yy, mm] = ym.split("-").map(Number);
+    return '<button type="button" class="mpill' + (ym === calMes ? " on" : "") + '" data-ym="' + ym + '">' + capFirst(MESES_C[mm]) + ' ' + yy + '</button>';
+  }).join("");
+
+  const mostrar = calDia ? (byDay[calDia] || []) : baseArr.filter(x => x.fecha_iso.startsWith(calMes + "-"));
+  const subLabel = calDia ? ("Mensajes del " + fmtFecha(calDia) + " (" + mostrar.length + ")") : ("Mensajes de " + MESES_L[m] + " " + y + " (" + mostrar.length + ")");
+  const ley = CAT_ORDER.map(c => '<span><i class="dot ' + c + '"></i>' + CAT_LABELS[c] + '</span>').join("");
+
+  el.innerHTML =
+    '<div class="cal-wrap">' +
+      '<div class="cal-head">' +
+        '<button type="button" class="tb-btn icon" id="calPrev" aria-label="Mes anterior">◀</button>' +
+        '<h2>' + MESES_L[m] + ' ' + y + '</h2>' +
+        '<button type="button" class="tb-btn icon" id="calNext" aria-label="Mes siguiente">▶</button>' +
+      '</div>' +
+      (pills ? '<div class="mes-pills">' + pills + '</div>' : '') +
+      '<div class="cal-grid">' + cells + '</div>' +
+      '<div class="cal-legend">' + ley + '</div>' +
+    '</div>' +
+    '<div class="cal-subhead"><span>' + subLabel + '</span>' + (calDia ? '<button type="button" id="calClear">Ver todo el mes</button>' : '') + '</div>' +
+    (mostrar.length ? '<div class="grid">' + mostrar.map(tarjetaHtml).join("") + '</div>' : '<p class="empty">No hay mensajes registrados en este mes con el filtro actual.</p>');
+
+  el.querySelector("#calPrev").onclick = () => { calMes = moverMes(calMes, -1); calDia = ""; renderCal(); };
+  el.querySelector("#calNext").onclick = () => { calMes = moverMes(calMes, 1); calDia = ""; renderCal(); };
+  const cc = el.querySelector("#calClear"); if (cc) cc.onclick = () => { calDia = ""; renderCal(); };
+  el.querySelectorAll(".mpill").forEach(b => b.onclick = () => { calMes = b.dataset.ym; calDia = ""; renderCal(); });
+  el.querySelectorAll(".cal-day.has").forEach(b => b.onclick = () => { calDia = (calDia === b.dataset.iso) ? "" : b.dataset.iso; renderCal(); });
+  el.querySelectorAll(".card").forEach(c => c.onclick = () => abrirMensaje(c.dataset.url, true));
+}
+
+function renderBiblioteca() {
+  renderChips();
+  document.getElementById("vistaLista").hidden = vistaAct !== "lista";
+  document.getElementById("vistaCal").hidden = vistaAct !== "cal";
+  if (vistaAct === "lista") renderLista(); else renderCal();
+}
+
+// Detectar owner/repo/prefijo desde GitHub Pages
+function detectarRepo() {
+  let owner = "walterchuquirunaq-gif", repo = "apps", prefix = "mensajes/";
+  if (/\.github\.io$/i.test(location.hostname)) {
+    owner = location.hostname.replace(/\.github\.io$/i, "");
+    const parts = location.pathname.split("/").filter(Boolean);
+    if (parts.length && parts[parts.length - 1].endsWith(".html")) parts.pop();
+    if (parts.length >= 1) {
+      repo = parts[0];
+      prefix = parts.slice(1).join("/") + (parts.length > 1 ? "/" : "");
+    }
+  }
+  return { owner, repo, prefix };
+}
+
+async function sincronizarGitHub(manual) {
+  const st = document.getElementById("status");
+  if (!/^https?:$/.test(location.protocol)) {
+    if (manual) st.textContent = "La detección automática funciona al abrir desde GitHub Pages.";
+    return;
+  }
+  const btn = document.getElementById("btnSync");
+  btn.disabled = true;
+  if (manual) st.textContent = "Buscando mensajes nuevos en GitHub…";
+
+  try {
+    // 1. Intentar refrescar catalogo.json
+    const byUrl = new Map(ITEMS.map(x => [x.url, x]));
+    try {
+      const rc = await fetch("catalogo.json", {cache: "no-cache"});
+      if (rc.ok) {
+        const arr = await rc.json();
+        if (Array.isArray(arr)) for (const x of arr) if (x && x.url && !byUrl.has(x.url)) byUrl.set(x.url, x);
+      }
+    } catch(e) {}
+
+    // 2. Listar carpetas en GitHub vía Trees API
+    const { owner, repo, prefix } = detectarRepo();
+    let tree = null;
+    for (const branch of ["main", "master"]) {
+      const api = `https://api.github.com/repos/${owner}/${repo}/git/trees/${branch}?recursive=1`;
+      const rt = await fetch(api, {cache: "no-cache"});
+      if (rt.ok) { const j = await rt.json(); if (Array.isArray(j.tree)) { tree = j.tree; break; } }
+    }
+    if (!tree) throw new Error("No se pudo consultar GitHub ahora");
+
+    const metaCache = lsGet(LS_META) || {};
+    const nuevos = [];
+    for (const node of tree) {
+      if (node.type !== "blob" || !/\.html?$/i.test(node.path)) continue;
+      if (!node.path.startsWith(prefix)) continue;
+      const rel = node.path.slice(prefix.length);
+      const segs = rel.split("/");
+      if (segs.length < 2) continue; // ignorar index.html en raíz
+      const carpeta = segs[0].toLowerCase();
+      if (carpeta.startsWith("_") || carpeta.startsWith(".") || carpeta === "madurez" || carpeta === "paginas") continue;
+      if (byUrl.has(rel)) continue;
+      if (metaCache[rel]) {
+        byUrl.set(rel, metaCache[rel]);
+        nuevos.push(metaCache[rel]);
+        continue;
+      }
+      try {
+        const rh = await fetch(rel, {cache: "no-cache"});
+        if (rh.ok) {
+          const meta = parsearHtmlMeta(await rh.text(), rel, carpeta);
+          metaCache[rel] = meta;
+          byUrl.set(rel, meta);
+          nuevos.push(meta);
+        }
+      } catch(e) {}
+    }
+    lsSet(LS_META, metaCache);
+
+    const prevTop = ITEMS[0] ? ITEMS[0].url : "";
+    const prevTopFecha = ITEMS[0] ? ITEMS[0].fecha_iso : "";
+    ITEMS = ordenar([...byUrl.values()]);
+    lsSet(LS_LISTA, ITEMS);
+
+    if (nuevos.length) {
+      st.textContent = `Se encontraron ${nuevos.length} mensaje(s) nuevo(s). Total: ${ITEMS.length}.`;
+      const top = ITEMS[0];
+      if (!userNavigated && !location.hash && top && top.url !== prevTop && top.fecha_iso >= prevTopFecha) {
+        abrirMensaje(top.url, false);
+        toast("Nuevo mensaje: " + top.titulo);
+      } else {
+        toast(`+${nuevos.length} mensaje(s) nuevo(s) en la biblioteca`);
+      }
+      if (!document.getElementById("overlay").hidden) renderBiblioteca();
+    } else if (manual) {
+      st.textContent = `Todo al día (${ITEMS.length} mensajes).`;
+    }
+  } catch(err) {
+    if (manual) st.textContent = "No pude revisar GitHub ahora (mostrando copia guardada).";
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+document.getElementById("btnSync").onclick = () => sincronizarGitHub(true);
+
+// Descarga offline completa
+document.getElementById("btnOffline").onclick = async function() {
+  const btn = this, bar = document.getElementById("pbar"), fill = document.getElementById("pfill"), st = document.getElementById("status");
+  if (!/^https?:$/.test(location.protocol)) { st.textContent = "Esta opción se activa al abrir desde GitHub Pages."; return; }
+  btn.disabled = true; bar.classList.add("on"); fill.style.width = "0%";
+  let ok = 0;
+  for (let i = 0; i < ITEMS.length; i++) {
+    try {
+      const r = await fetch(ITEMS[i].url, {cache: "reload"});
+      if (r.ok) {
+        ok++;
+        if ("caches" in window) { const c = await caches.open("mensajes-v2"); await c.put(new URL(ITEMS[i].url, location.href).href, r.clone()); }
+      }
+    } catch(e) {}
+    fill.style.width = Math.round(((i + 1) / ITEMS.length) * 100) + "%";
+    st.textContent = `Guardando ${i + 1} de ${ITEMS.length} mensajes…`;
+  }
+  st.textContent = ok === ITEMS.length ? `Listo: ${ok} mensajes guardados sin internet.` : `Guardados ${ok} de ${ITEMS.length}. Revisa tu conexión.`;
+  btn.disabled = false;
+};
+
+// Arranque: abrir el hash si existe o el mensaje más reciente
+const hashUrl = decodeURIComponent(location.hash.slice(1));
+const inicial = ITEMS.find(x => x.url === hashUrl) || ITEMS[0];
+if (inicial) abrirMensaje(inicial.url, Boolean(hashUrl && hashUrl === inicial.url));
+
+if (/^https?:$/.test(location.protocol)) {
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function(){});
+  setTimeout(() => sincronizarGitHub(false), 600);
+}
+</script>
+</body>
+</html>

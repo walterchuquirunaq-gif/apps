@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Cursos de discipulado",
+  "short_name": "Cursos",
+  "description": "Vida, Amistad, Madurez, Ministerio y Misión, con el manual y explicaciones profundas.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0e4f5f",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

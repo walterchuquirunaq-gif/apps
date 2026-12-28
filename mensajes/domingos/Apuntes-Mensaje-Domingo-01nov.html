@@ -1,0 +1,734 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mensaje del domingo 1 nov · Responder sin venganza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef0e8;--card:#f8f9f4;--ink:#1b2421;--muted:#5d6a64;--line:#cfd5c8;
+  --accent:#0e5a5f;--accent-soft:#d6e6e2;--verse:#0e5a5f;--verse-soft:#f8f9f4;
+  --me:#6b5600;--me-soft:#fbf0b4;--warn:#b8402b;--warn-soft:#fbeeea;
+  --study:#2d4f8f;--study-soft:#dde6f4;--hl:#ffe66b;--hl-ink:#1b2421;
+  --fs:18px;
+  --f-head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+    --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+    --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+    --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+  --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+  --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+  --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.72 var(--f-body);-webkit-font-smoothing:antialiased}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:700px;margin:0 auto;padding:64px 18px 120px}
+header{padding:48px 0 24px;margin-bottom:6px}
+.kicker{font:500 .85rem var(--f-head);color:var(--muted);margin:0 0 .6rem}
+h1{font:700 clamp(2.1rem,6.2vw,3.4rem)/1.04 var(--f-head);letter-spacing:-.02em;margin:0 0 .5rem}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--hl) 62% 92%,transparent 92%) no-repeat;background-size:100% 100%}
+.sub{color:var(--muted);font-size:1.05rem;margin:0}
+h2{font:700 1.65rem/1.14 var(--f-head);letter-spacing:-.01em;margin:0 0 1rem;display:flex;gap:.7rem;align-items:baseline}
+h2 .n{font:700 .95rem var(--f-head);color:var(--accent);min-width:1.4rem}
+h2 .say{margin-left:auto}
+section{padding:44px 0 8px;border-top:1px solid var(--line);scroll-margin-top:56px}
+p{margin:.6rem 0}
+ul,ol{padding-left:1.2rem;margin:.4rem 0 .8rem}
+li{margin:.3rem 0}
+a{color:var(--study)}
+.q{font-weight:600}
+.key{border-left:6px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:1.1rem 0;font:600 1.15rem/1.45 var(--f-head)}
+.me{margin:1.1rem 0;padding:.75rem 1rem;background:var(--me-soft);border-radius:3px 12px 12px 3px}
+.me b.tag{font:700 .8rem var(--f-head);color:var(--me)}
+.warn{margin:1.1rem 0;padding:.8rem 1rem;border:2px dashed var(--warn);border-radius:12px;font-size:.95rem}
+.warn b.tag{font:700 .8rem var(--f-head);color:var(--warn)}
+.study{margin:1.1rem 0;padding:.8rem 1rem;background:var(--study-soft);border-radius:3px 12px 12px 3px;font-size:.95rem}
+.study b.tag{font:700 .8rem var(--f-head);color:var(--study)}
+.verse{margin:1.4rem 0;padding:1.1rem 1.2rem 1.1rem 1.4rem;background:var(--verse-soft);border-radius:2px 14px 14px 2px;border-left:6px solid var(--verse);box-shadow:0 1px 0 var(--line)}
+.verse .r{font:700 .85rem var(--f-head);color:var(--verse);margin-bottom:.3rem}
+.verse p{margin:.1rem 0;font-size:1.1rem;line-height:1.7}
+.verse sup{font:700 .65rem var(--f-head);color:var(--verse);margin-right:.2rem}
+.hl{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/100% 70%;color:var(--hl-ink);padding:0 .05em}
+details{margin-top:6px;font-size:.92rem}
+summary{cursor:pointer;color:var(--verse);font:600 .85rem var(--f-head)}
+details p{font-family:var(--f-body)!important;font-size:.92rem!important;color:var(--muted)}
+.chains{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chain{border:1.5px solid var(--study);color:var(--study);background:transparent;border-radius:999px;padding:1px 10px;font:600 .78rem var(--f-head);cursor:pointer}
+.chain:hover{background:var(--study);color:var(--card)}
+.vref{color:var(--verse);font-weight:600;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit;font-weight:600}
+.g{border-bottom:2px dotted var(--study);cursor:help}
+.small{font-size:.85rem;color:var(--muted)}
+.draw{color:var(--muted);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.chip{background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-weight:500}
+.chip small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.pp{border-left:5px solid var(--c,var(--accent));padding:.1rem 0 .1rem .9rem;margin:.9rem 0}
+.pp>b:first-child{font:700 .85rem var(--f-head);color:var(--c,var(--accent));display:block}
+.pp ul{margin:.3rem 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font:500 .8rem var(--f-head);color:var(--muted);margin-top:18px}
+.legend span::before{content:"";display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.4rem;vertical-align:-1px}
+.l1::before{background:var(--accent)}.l2::before{background:var(--hl)}.l3::before{background:var(--warn)}.l4::before{background:var(--verse)}.l5::before{background:var(--study)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+nav.toc a{font:500 .8rem var(--f-head);text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+button{font:inherit;color:inherit}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font:600 .8rem var(--f-head)}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.say{background:none;border:1px solid var(--line);border-radius:999px;font:600 .72rem var(--f-head);padding:2px 9px;cursor:pointer;color:var(--muted)}
+.say:hover{color:var(--accent);border-color:var(--accent)}
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px;justify-content:flex-end;padding:10px 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .t{margin-right:auto;font:600 .85rem var(--f-head);color:var(--muted);align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:9px max(14px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.player .pfill{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.player .pfill svg{width:32px;height:38px;overflow:visible}
+.player .pfill .pct{font:600 .8rem var(--f-head);font-variant-numeric:tabular-nums;min-width:2.9em;color:var(--muted)}
+.player .pfill.completo svg{filter:drop-shadow(0 0 6px var(--hl))}
+.player .gota{opacity:0}
+.player .pfill.completo .gota{animation:gota 1.6s ease-in infinite}
+.player .pfill.completo .gota:nth-of-type(2){animation-delay:.8s}
+@keyframes gota{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+.player .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.player .pinfo{flex:1 1 220px;min-width:0}
+.player .now{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player input[type=range]{width:100%;accent-color:var(--accent);margin:4px 0 0}
+.player select{font:inherit;font-size:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 6px;max-width:200px}
+.player .btn.pri{width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:1rem}
+@media (max-width:620px){.player{gap:4px 10px}.player .pinfo{order:3;flex-basis:100%}.player select{max-width:100px}#pVoice{display:none}.player .btn{padding:4px 9px}}
+code{overflow-wrap:anywhere}
+.reading{outline:3px solid var(--hl);outline-offset:3px;border-radius:8px;background-color:var(--hl)!important;color:var(--hl-ink)!important}
+.pop{position:absolute;z-index:40;max-width:min(420px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:12px 14px;font-size:.92rem;display:none}
+.pop.on{display:block}
+.pop h4{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pop .src{font-size:.75rem;color:var(--muted);margin-top:6px}
+.pop .list{max-height:50vh;overflow:auto;margin-top:6px}
+.pop .list div{padding:6px 0;border-bottom:1px solid var(--line)}
+.pop .list b{color:var(--verse)}
+.pop .x{float:right;background:none;border:0;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+dl.glos{margin:0}
+dl.glos dt{font-weight:700;margin-top:10px}
+dl.glos dd{margin:2px 0 0 0}
+dl.glos .src{font-size:.75rem;color:var(--muted)}
+.mem{font-size:1.1rem;line-height:1.9;background:var(--card);border-left:6px solid var(--verse);border-radius:2px 12px 12px 2px;padding:12px 14px}
+.mem .w{transition:.15s}
+.mem .w.h{color:transparent;background:var(--line);border-radius:4px;cursor:pointer}
+.quiz .qq{margin:14px 0 6px;font-weight:600}
+.quiz .opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
+.quiz .opt.ok{border-color:var(--verse);background:var(--accent-soft)}
+.quiz .opt.bad{border-color:var(--warn);background:var(--warn-soft)}
+.quiz .exp{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+.plan .d{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.plan .d b{min-width:84px;font-family:var(--f-head)}
+textarea{width:100%;min-height:120px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.toast{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font:600 .85rem var(--f-head);z-index:50;display:none}
+/* —— capa de movimiento (todo en el propio archivo, sin internet) —— */
+.prog{position:fixed;inset:0 0 auto 0;height:4px;z-index:60;pointer-events:none}
+.prog i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+body{padding-bottom:132px}
+.rail{display:none;position:fixed;z-index:25}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:block;text-decoration:none;color:var(--muted);font:500 .82rem/1.3 var(--f-head)}
+.rail a::before{content:"";display:inline-block;box-sizing:border-box;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.25s}
+.rail a.seen::before{border-color:var(--accent);background:var(--accent)}
+.rail a.now{color:var(--ink);font-weight:700}
+.rail a.now::before{transform:scale(1.35);box-shadow:0 0 0 4px var(--accent-soft)}
+/* paisaje que cambia: en la columna izquierda (pantallas anchas) o en una franja bajo la barra */
+.escena{position:relative;overflow:hidden;background:#cfd5c8}
+.escena svg{display:block;width:100%;height:100%}
+.escena .pie{position:absolute;left:10px;bottom:8px;right:10px;font:600 .72rem var(--f-head);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.65)}
+.escena stop{transition:stop-color 1.4s ease}
+.escena .an{transition:fill 1.4s ease,opacity 1.4s ease,transform 1.8s ease}
+.strip{position:fixed;top:var(--barh,50px);left:0;right:0;height:108px;z-index:15;border-bottom:1px solid var(--line)}
+.strip .escena{height:100%}
+body.sin-escena .strip{display:none}
+body:not(.sin-escena) .wrap{padding-top:176px}
+body:not(.sin-escena) section{scroll-margin-top:170px}
+@media (min-width:1240px){
+  .strip{display:none}
+  body:not(.sin-escena) .wrap{padding-top:64px}
+  body:not(.sin-escena) section{scroll-margin-top:56px}
+  .rail{display:block;top:78px;left:calc(50% - 350px - 230px);width:200px;max-height:calc(100vh - 220px);overflow:auto}
+  .rail .escena{width:200px;height:230px;border-radius:12px;margin-bottom:14px}
+  body.sin-escena .rail .escena{display:none}
+  .rail ol{position:relative;padding-left:30px}
+  .rail ol::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;background:var(--line)}
+  .rail .line{position:absolute;left:4px;top:8px;width:2px;background:var(--accent);height:0;transition:height .35s ease}
+  .rail a{position:relative;padding:.38rem 0}
+  .rail a::before{position:absolute;left:-30px;top:.62rem}
+}
+/* pausa para respirar */
+.pausa{margin:1.6rem 0;padding:20px;border-radius:14px;background:#1b2240;color:#e7eaf6;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.pausa .circulo{width:68px;height:68px;border-radius:50%;background:radial-gradient(circle,#f6d98e 0%,#c9a24c 55%,rgba(201,162,76,.15) 70%);transform:scale(.75)}
+.pausa.activa .circulo{animation:respira 8s ease-in-out infinite}
+@keyframes respira{0%,100%{transform:scale(.7)}50%{transform:scale(1.15)}}
+.pausa h3{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pausa p{margin:0 0 10px;font-size:.95rem;color:#c5cbe4}
+.pausa .btn{background:#2b3563;color:#fff;border-color:#4a5590}
+.pausa .estado{font:600 .85rem var(--f-head);margin-left:10px;color:#f6d98e}
+@media (prefers-reduced-motion:no-preference){
+  .js h1 em{background-size:0% 100%;animation:draw 1.2s .3s cubic-bezier(.3,.7,.2,1) forwards}
+  @keyframes draw{to{background-size:100% 100%}}
+  .js h2{clip-path:inset(0 100% 0 0);transition:clip-path .7s cubic-bezier(.2,.7,.2,1)}
+  .js section.in h2{clip-path:inset(0 0 0 0)}
+  .js .pp{opacity:0;transform:translateX(-10px);transition:.45s ease}
+  .js .pp.in{opacity:1;transform:none}
+  .js .hl{background-size:0% 70%;transition:background-size 1.1s cubic-bezier(.3,.7,.2,1) .25s}
+  .js .verse.in .hl{background-size:100% 70%}
+}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .js .hl,.js .verse.in .hl{transition:none;background-size:0% 70%;animation:sweep linear both;animation-timeline:view();animation-range:entry 35% cover 52%}
+    @keyframes sweep{to{background-size:100% 70%}}
+    .js .verse p{animation:wake linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+    @keyframes wake{from{opacity:.35}to{opacity:1}}
+    .prog i{transform:scaleX(0);animation:fill linear both;animation-timeline:scroll(root)}
+    @keyframes fill{to{transform:scaleX(1)}}
+  }
+}
+@media (prefers-reduced-motion:reduce){.escena stop,.escena .an{transition:none}.pausa.activa .circulo{animation:none}.player .pfill.completo .gota{animation:none}}
+@media (max-width:560px){.bar .t{display:none}}
+@media print{.bar,.player,.pop,nav.toc,.say,.noprint,.toast,.rail,.prog,.strip,.pausa{display:none!important}body{background:#fff;color:#000;padding-bottom:0}.wrap,body:not(.sin-escena) .wrap{padding-top:0}section{break-inside:avoid;border-top:0}.js h2,.js .pp{clip-path:none;opacity:1;transform:none}.js .hl{background-size:100% 70%;animation:none}.js .verse p{animation:none;opacity:1}.mem .w.h{color:inherit;background:none}}
+/* —— extras de este archivo: pestañas y leyenda de personas —— */
+.tabs{display:flex;gap:8px;margin:22px 0 4px}
+.tabs .tb{flex:1;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;font:700 .95rem var(--f-head);cursor:pointer;text-align:center}
+.tabs .tb small{display:block;font:500 .72rem var(--f-head);color:var(--muted);margin-top:2px}
+.tabs .tb[aria-selected="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.tab[hidden]{display:none}
+.who{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font:600 .8rem var(--f-head);margin:10px 0}
+.who span{color:var(--c)}
+.who span::before{content:"";display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.35rem;background:var(--c);vertical-align:-1px}
+.fld{display:block;margin:8px 0;font:600 .85rem var(--f-head)}.fld input{display:block;width:100%;margin-top:4px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+#imprimible{display:none}
+.asist{font-size:.95rem}
+.asist .no{color:var(--warn)}
+@media print{#imprimible{display:none}body.modo-resumen #imprimible{display:block}body.modo-resumen .wrap>*:not(#imprimible){display:none!important}.tab[hidden]{display:block!important}.tab+.tab{break-before:page}.tabs{display:none}}
+</style><meta name="robots" content="noindex">
+</head><body>
+<div class="bar">
+  <span class="t">Mensaje del domingo · 1 nov</span>
+  <button class="btn pri" id="playAll" title="Escuchar todo">🔊 Escuchar</button>
+  <button class="btn" onclick="fontStep(-1)" title="Letra más pequeña">A−</button>
+  <button class="btn" onclick="fontStep(1)" title="Letra más grande">A+</button>
+  <button class="btn" onclick="toggleTheme()" title="Modo claro / oscuro">☀︎/☾</button>
+</div>
+<div class="wrap">
+  <header>
+    <p class="kicker">Mensaje del domingo 1 de noviembre · P. Godo</p>
+    <h1>Responder sin <em>venganza</em></h1>
+    <p class="sub">Mateo 5:38-42 · La otra mejilla, la capa y la segunda milla</p>
+    <div class="legend"><span class="l1">Idea del mensaje</span><span class="l2">Mis notas</span><span class="l4">Versículo (RVR1960)</span><span class="l5">Estudio (lo agregué yo)</span><span class="l3">Para revisar</span></div>
+    <p class="small noprint">Toca las <span class="g" data-g="subrayado">palabras con línea punteada</span> para ver qué significan. Las citas con línea punteada se abren con su texto.</p>
+  </header>
+
+<!-- ============================ MENSAJE ============================ -->
+<div id="tab-mensaje">
+  <nav class="toc"><a href="#s10">En una frase</a><a href="#s11">La pregunta</a><a href="#s12">El ojo por ojo</a><a href="#s13">Sociedad vengativa</a><a href="#s14">Mejilla</a><a href="#s15">Túnica y capa</a><a href="#s16">Segunda milla</a><a href="#s17">Con amor</a></nav>
+
+  <section id="s10"><h2>En una frase <button class="say">🔊</button></h2>
+    <div class="key">Jesús nos enseña a resistir el mal sin venganza: buscar la salida más digna y no violenta, por amor, con un corazón transformado por el Espíritu.</div>
+    <p class="small">Domingo 1 de noviembre · P. Godo</p>
+  </section>
+
+  <section id="s11" data-escena="noche"><h2><span class="n">1</span> La pregunta <button class="say">🔊</button></h2>
+    <p class="q">¿Qué pasaría si alguien viene, te insulta, te pega y te quiere quitar tu celular? ¿Cómo responderías?</p>
+    <div class="me"><b class="tag">MIS NOTAS</b> Depende, pero mal seguro.</div>
+    <p class="q">¿Cuál es la ética cristiana en momentos así?</p>
+    <p>La conducta del creyente. Eso es lo que debe distinguir a un creyente. En <b>Mateo 5:38-42</b> Jesús está dando su interpretación correcta de la ley.</p>
+    <div class="verse"><div class="r">Mateo 5:38-42 · RVR1960</div><p><sup>38</sup>Oísteis que fue dicho: Ojo por ojo, y diente por diente. <sup>39</sup>Pero yo os digo: <span class="hl">No resistáis al que es malo</span>; antes, a cualquiera que te hiera en la mejilla derecha, vuélvele también la otra; <sup>40</sup>y al que quiera ponerte a pleito y quitarte la túnica, déjale también la capa; <sup>41</sup>y a cualquiera que te obligue a llevar carga por una milla, ve con él dos. <sup>42</sup>Al que te pida, dale; y al que quiera tomar de ti prestado, no se lo rehúses.</p><details><summary>Ver en Nueva Traducción Viviente</summary><p><sup>38</sup>Han oído la ley que dice que el castigo debe ser acorde a la gravedad del daño: «Ojo por ojo, y diente por diente». <sup>39</sup>Pero yo digo: no resistas a la persona mala. Si alguien te da una bofetada en la mejilla derecha, ofrécele también la otra mejilla. <sup>40</sup>Si te demandan ante el tribunal y te quitan la camisa, dales también tu abrigo. <sup>41</sup>Si un soldado te exige que lleves su equipo por un kilómetro, llévalo dos. <sup>42</sup>Dale a los que te pidan y no des la espalda a quienes te pidan prestado.</p></details></div>
+  </section>
+
+  <section id="s12"><h2><span class="n">2</span> La ley y el «ojo por ojo» <button class="say">🔊</button></h2>
+    <ul>
+      <li>La <b><span class="g" data-g="leyes">ley moral</span></b> se basa en los diez mandamientos.</li>
+      <li>La <b>ley ceremonial</b> (espiritual, ¿ritual?): <span class="me" style="display:inline;padding:0 .4rem">no anoté... ip pipipi [¡Tal cual!]</span></li>
+      <li>La <b>ley civil</b> es la de comportarse: la <span class="g" data-g="talion">ley de Talión</span>.</li>
+    </ul>
+    <p>En <button class="vref" data-ref="Levítico 24:18-20">Levítico 24:18-20</button> aparece la <b>ley de la equivalencia</b>: no se debe dar menos ni más de lo que él hizo.</p>
+    <div class="verse"><div class="r">Levítico 24:19-20 · RVR1960</div><p><sup>19</sup>Y el que causare lesión en su prójimo, según hizo, así le sea hecho: <sup>20</sup>rotura por rotura, <span class="hl">ojo por ojo, diente por diente</span>; según la lesión que haya hecho a otro, tal se hará a él.</p></div>
+    <p><b>Caso de Jacob y su hija Dina:</b> un príncipe abusa de ella; con la ley de Talión la respuesta debía ser igual, pero ellos fueron y mataron a todo el pueblo. Eso no ha cambiado hasta hoy; ejemplo: ¡las <span class="g" data-g="ronda">rondas campesinas</span>!</p>
+    <div class="warn"><b class="tag">PARA REVISAR</b> Según <button class="vref" data-ref="Génesis 34:25-26">Gn 34:25-26</button>, quienes mataron a todo varón de la ciudad fueron <b>Simeón y Leví</b>, hijos de Jacob, y lo hicieron con engaño. Jacob no aprobó eso. Además, la ley de Talión (siglos después) nunca habría permitido tanto: exigía el <b>mismo</b> daño, no más.</div>
+    <div class="study"><b class="tag">ESTUDIO · MacArthur (nota a Mt 5:38)</b> «Ojo por ojo» se dio para <b>limitar</b> el castigo a lo justo en casos civiles, a cargo de jueces. <b>Nunca</b> se pensó para justificar la venganza personal. Y Jesús no cambia la ley: explica su sentido verdadero.</div>
+    <div class="study"><b class="tag">LO AGREGUÉ YO · fuente web</b> El principio ya aparece en el <span class="g" data-g="hammurabi">Código de Hammurabi</span> (Babilonia), el código legal completo más antiguo que se conoce. Servía para limitar la venganza: igualar el daño al castigo, y que lo aplicara el Estado y no la víctima. <a href="https://www.newworldencyclopedia.org/entry/An_eye_for_an_eye" target="_blank" rel="noopener">New World Encyclopedia</a>.</div>
+    <div class="chains"><button class="chain" data-chain="2414">2414 · Venganza</button></div>
+  </section>
+
+  <section id="s13"><h2><span class="n">3</span> Una sociedad vengativa <button class="say">🔊</button></h2>
+    <ul><li>Los humanos tendemos a desquitarnos.</li>
+    <li>En las películas hay venganza; en las novelas, en las noticias. Todo es venganza y violencia.</li></ul>
+    <div class="key">Vivimos en una sociedad híper vengativa.</div>
+    <ul><li>Jesús nos enseña a resistir la violencia <b>no</b> con venganza, sino respondiendo con la no violencia. Resistir el ataque de manera que no haya violencia.</li>
+    <li><button class="vref" data-ref="Levítico 19:18">Lv 19:18</button>: «no te vengarás».</li>
+    <li>Nos enseña a rechazar la conducta del mundo con la conducta de la iglesia. Esto se ve en el trabajo, en la calle, en la familia.</li></ul>
+    <div class="verse"><div class="r">Levítico 19:18 · RVR1960</div><p><sup>18</sup><span class="hl">No te vengarás</span>, ni guardarás rencor a los hijos de tu pueblo, sino amarás a tu prójimo como a ti mismo. Yo Jehová.</p></div>
+    <div class="study"><b class="tag">LO AGREGUÉ YO</b> Pablo dice lo mismo en <button class="vref" data-ref="Romanos 12:17-21">Ro 12:17-21</button>: no pagar mal por mal y vencer el mal con el bien.</div>
+    <div class="chains"><button class="chain" data-chain="2412">2412 · Represalia</button></div>
+  </section>
+
+  <section id="s14"><h2><span class="n">4</span> v.39 · La otra mejilla <button class="say">🔊</button></h2>
+    <ul>
+      <li>«No todo es literal.»</li>
+      <li>No enfrentar con violencia a la persona mala (¿no tiene valores, conciencia, educación?).</li>
+      <li>No pagar con violencia: Jesús prohíbe la <b>venganza personal</b>.</li>
+    </ul>
+    <p class="q">¿Dejamos al agresor hacer lo que quiere?</p>
+    <div class="key">Jesús no dice que no enfrentes una amenaza contra tu vida, sino que apuntes al daño de los insultos, donde no hay peligro.</div>
+    <div class="me"><b class="tag">MIS NOTAS</b> «Devolver la mejilla». Ejemplo: hay gente que pega y que da la otra mejilla; eso no quiere decir [lo mismo].</div>
+    <p><b>La cultura de entonces:</b> pegar con el dorso de la mano derecha era una forma de insultar. Era como decir «tú no sirves para nada»; se lo hacían a uno como a un esclavo. Tampoco se tocaba la barba; no se peleaban como en el bullying de antes, así se solucionaban.</p>
+    <p>Esa ofensa también está en la Biblia: <button class="vref" data-ref="2 Samuel 10:4-5">2 Sam 10:4-5</button>. Cortaron la mitad de la barba a los enviados de David, y David les dijo que se quedaran allá porque era humillación.</p>
+    <div class="warn"><b class="tag">PARA REVISAR</b> En tus notas dice «David envía sus soldados y <i>les</i> cortan…». En el texto, quien rapó la mitad de la barba fue <b>Hanún</b>, rey de los amonitas, a los <b>siervos de David</b> que iban de visita. David solo les dijo que esperaran en Jericó. Lo dejé tal como el pastor lo explicó, pero esta es la versión de la Biblia.</div>
+    <div class="verse"><div class="r">2 Samuel 10:4-5 · RVR1960</div><p><sup>4</sup>Entonces Hanún tomó los siervos de David, <span class="hl">les rapó la mitad de la barba</span>, les cortó los vestidos por la mitad hasta las nalgas, y los despidió. <sup>5</sup>Cuando se le hizo saber esto a David, envió a encontrarles, porque ellos estaban en extremo avergonzados; y el rey mandó que les dijeran: Quedaos en Jericó hasta que os vuelva a nacer la barba, y entonces volved.</p></div>
+    <p>Jesús quería decir: <b>busca la manera más digna de solucionar el problema</b>. Quien recibía el golpe podía denunciarlo, y por eso el otro no podía pegarle así. Se solucionaba de manera digna. Es decir: busca la manera no violenta de resolverlo.</p>
+    <ul><li>Las discusiones son pleito porque ambos quieren ganar.</li><li>Buscar una calma para no caer en el pleito de la otra persona.</li></ul>
+    <div class="study"><b class="tag">ESTUDIO · MacArthur (nota a Mt 5:39)</b> Esto trata de asuntos de <b>venganza personal</b>, no de delitos criminales ni de agresión militar. Jesús lo aplica a cuatro cosas: la dignidad (v.39), los pleitos por nuestras cosas (v.40), nuestra libertad personal (v.41) y los derechos de propiedad (v.42): «una completa renuncia a nuestros derechos personales».</div>
+    <div class="chains"><button class="chain" data-chain="2408">2408 · Benignidad</button></div>
+  </section>
+
+  <section id="s15"><h2><span class="n">5</span> v.40 · La túnica y la capa <button class="say">🔊</button></h2>
+    <p>«Aquel que quiera llevarte a <span class="g" data-g="pleito">pleito</span>, si te quiere quitar la <span class="g" data-g="tunica">túnica</span>, déjale también la <span class="g" data-g="tunica">capa</span>.»</p>
+    <ul>
+      <li><button class="vref" data-ref="Éxodo 22:26-27">Éx 22:26-27</button>: la costumbre era quitarle todo; por eso Dios dice que cuando el pobre clame, Él oirá, porque es misericordioso.</li>
+      <li>La <b>capa</b> era para dormir, muy valiosa. La <b>túnica</b> era para el cuerpo.</li>
+      <li>Jesús habla de <span class="g" data-g="prestamista">prestamistas</span> malvados (fariseos) que querían sacar el dinero sin miedo, y usa ese ejemplo.</li>
+    </ul>
+    <div class="verse"><div class="r">Éxodo 22:26-27 · RVR1960</div><p><sup>26</sup>Si tomares en <span class="g" data-g="prenda">prenda</span> el vestido de tu prójimo, a la puesta del sol se lo devolverás. <sup>27</sup>Porque sólo eso es su cubierta, es su vestido para cubrir su cuerpo. <span class="hl">¿En qué dormirá?</span> Y cuando él clamare a mí, yo le oiré, porque soy misericordioso.</p></div>
+    <ul>
+      <li>Si te quitan la túnica, dale también la capa: es <b>darle salida a tus problemas</b>.</li>
+      <li>No es darle un bien material, sino que no se cometa ese abuso.</li>
+      <li>Él podía exigir la capa, pero la vergüenza era para el abusador. Al recibir, sería la peor persona; la víctima saldría de pie, pero dignamente. Hay muchas formas de aplicarlo hoy.</li>
+    </ul>
+    <p><b>Ejemplo:</b> quieren quitarle algo a una familia para que paguen; los juicios están para quitar dinero. ¿Por qué tienen que ir a juicios del mundo, si deben ser ejemplo?</p>
+    <div class="study"><b class="tag">LO AGREGUÉ YO</b> Pablo habla igual a los de Corinto: <button class="vref" data-ref="1 Corintios 6:1-7">1 Co 6:1-7</button>. La cadena de Thompson «Pleitos» une Mt 5:25, Mt 5:40 y 1 Co 6:1.</div>
+    <div class="chains"><button class="chain" data-chain="3854">3854 · Pleitos</button><button class="chain" data-chain="823">823 · Misericordia</button></div>
+  </section>
+
+  <section id="s16"><h2><span class="n">6</span> v.41-42 · La segunda milla <button class="say">🔊</button></h2>
+    <p><b>¿Qué pasaba en ese tiempo?</b> Roma había colonizado, y los soldados tenían el derecho de exigir que les carguen el equipaje por una <span class="g" data-g="milla">milla</span>. Era una forma de humillación.</p>
+    <ul>
+      <li>Pablo manda a soportarse las cargas unos a otros (<button class="vref" data-ref="Gálatas 6:2">Gá 6:2</button>).</li>
+      <li>Si el judío llevaba el equipaje con odio, al llegar se lo tiraba y se iba enojado, después de cumplir.</li>
+      <li>Jesús manda actuar con voluntad, sin ofender, ir tranquilo. ¿Te imaginas a un soldado a quien le dicen «lo voy a llevar una milla más»?</li>
+    </ul>
+    <div class="verse"><div class="r">Mateo 5:41 · RVR1960</div><p><sup>41</sup>y a cualquiera que te obligue a llevar carga por una milla, <span class="hl">ve con él dos</span>.</p><details><summary>Ver en Nueva Traducción Viviente</summary><p><sup>41</sup>Si un soldado te exige que lleves su equipo por un kilómetro, llévalo dos.</p></details></div>
+    <p>«El soldado no podía obligar dos millas; pero lo que Jesús enseña es que si alguien exige que trabajes más, exige horas extra.»</p>
+    <div class="warn"><b class="tag">PARA REVISAR</b> Esa frase quedó confusa en tus apuntes. Mi lectura: si en el trabajo te piden más (horas extra), hazlo de buena gana; así la segunda milla es un servicio y no una humillación. Dime si el pastor lo dijo así.</div>
+    <p>El colegio Diego Thomson tiene un lema: <button class="vref" data-ref="Colosenses 3:23">Colosenses 3:23</button>. La segunda milla es todo para la gloria de Dios.</p>
+    <div class="verse"><div class="r">Colosenses 3:23 · RVR1960</div><p><sup>23</sup>Y todo lo que hagáis, <span class="hl">hacedlo de corazón, como para el Señor</span> y no para los hombres;</p></div>
+    <div class="study"><b class="tag">ESTUDIO · MacArthur (nota a Mt 5:41)</b> «Obligue» habla de coerción o fuerza; el ejemplo en el NT es cuando los soldados romanos <b>obligaron</b> a Simón de Cirene a cargar la cruz de Jesús (<button class="vref" data-ref="Mateo 27:32">Mt 27:32</button>). <b>Fuente web:</b> los soldados podían obligar a cualquiera a cargar su equipo hasta una milla; ir la segunda milla devolvía la dignidad a quien era obligado. <a href="https://stmichaelscleveland.org/qna/two-miles/" target="_blank" rel="noopener">St. Michael's Cleveland</a>.</div>
+    <div class="warn"><b class="tag">PARA REVISAR</b> Tus notas no traen nada del <b>v.42</b> («al que te pida, dale»); lo dejé en el pasaje de arriba. El dato del colegio Diego Thomson lo tomé tal cual de tu nota, no lo verifiqué.</div>
+    <div class="chains"><button class="chain" data-chain="2229">2229 · Benevolencia</button></div>
+  </section>
+
+  <section id="s17" data-escena="casa"><h2><span class="n">7</span> Con un corazón transformado, por amor <button class="say">🔊</button></h2>
+    <div class="key">No por nuestra propia fuerza, sino con un corazón transformado por el Espíritu; recién ahí podremos cumplir estas cosas.</div>
+    <ul>
+      <li>Jesús lo cumplió: soportó, caminó la segunda milla, entregó sus capas, entregó la otra mejilla, <b>y lo hizo por amor</b>.</li>
+      <li>Si nosotros lo hacemos por amor... Jesús dijo: «Padre, perdónalos porque no saben lo que hacen». Tenemos que alcanzar esa estatura de Cristo.</li>
+    </ul>
+    <div class="verse"><div class="r">Lucas 23:34 · RVR1960</div><p><sup>34</sup>Y Jesús decía: <span class="hl">Padre, perdónalos, porque no saben lo que hacen</span>. Y repartieron entre sí sus vestidos, echando suertes.</p></div>
+    <div class="study"><b class="tag">LO AGREGUÉ YO · para conectar</b>
+      <ul><li><button class="vref" data-ref="Isaías 50:6">Is 50:6</button>: el Siervo da sus mejillas «a los que me mesaban la barba»; es la mejilla y la barba de la que habló el pastor.</li>
+      <li><button class="vref" data-ref="Juan 19:23-24">Jn 19:23-24</button>: los soldados reparten sus vestidos y echan suertes por la túnica; Jesús dio hasta su ropa.</li>
+      <li>La «estatura de Cristo» viene de <button class="vref" data-ref="Efesios 4:13">Ef 4:13</button>.</li></ul></div>
+    <div class="pausa" data-seg="30" data-fin="Padre, perdónalos, porque no saben lo que hacen."><div class="circulo" aria-hidden="true"></div><div><h3>Pausa</h3><p>Treinta segundos. Respira al ritmo del círculo y piensa en alguien a quien te cuesta perdonar: «Padre, perdónalos».</p><button class="btn" type="button">Empezar pausa</button><span class="estado" aria-live="polite"></span></div></div>
+  </section>
+</div>
+
+<section id="ap"><h2>Para aplicar <button class="say">🔊</button></h2><ol><li class="q">¿A quién tengo ganas de «devolvérsela» hoy?</li><li class="q">¿Cuál sería la salida más digna y sin violencia en esa situación?</li><li class="q">¿Dónde puedo caminar la «segunda milla» esta semana (trabajo, casa, calle)?</li></ol><label class="chk"><input type="checkbox" data-save="c1"> Pensar con calma una respuesta sin violencia para una situación difícil.</label><label class="chk"><input type="checkbox" data-save="c2"> Hacer algo esta semana de buena gana, como para el Señor.</label><label class="chk"><input type="checkbox" data-save="c3"> Orar por alguien que me ha ofendido.</label><h3 style="font:700 1rem var(--f-head);margin:.6rem 0 .1rem">Preguntas para el pastor <span class="small">(las agregué yo)</span></h3><ul><li>Ante una amenaza real contra la vida, ¿cómo se ve «no resistir al que es malo»?</li><li>¿Cuándo es correcto acudir a una autoridad o a un juicio, y cuándo no?</li></ul><h3 style="font:700 1rem var(--f-head);margin:.6rem 0 .1rem">Para mi devocional del domingo</h3><label class="fld">Pasaje de la Biblia<input type="text" data-save="pasaje" value="Mateo 5:38-42"></label><label class="fld">Título o tema<input type="text" data-save="tema" value="Responder sin venganza"></label><h3 style="font:700 1rem var(--f-head);margin:.6rem 0 .1rem">Mis reflexiones: cómo lo voy a aplicar a mi vida</h3><textarea data-save="notas" placeholder="Escribe aquí lo que Dios te mostró…"></textarea><p class="noprint" style="margin-top:10px"><button class="btn pri" onclick="copyTodo()">📋 Copiar todo para mi reflexión</button> <button class="btn" onclick="saveCopy()">💾 Descargar copia con mis notas</button> <button class="btn" onclick="copySummary()">📋 Copiar resumen para WhatsApp</button></p><p class="small noprint">«Copiar todo» deja los puntos del mensaje, los versículos y tus reflexiones listos para pegar en el día del domingo de tu devocional.</p></section><section id="rep" class="noprint"><h2>Repaso <button class="say">🔊</button></h2><p class="q">Memoriza Romanos 12:21 (la elegí yo, tú no anotaste uno)</p><div class="mem" id="mem"></div><p><button class="btn" onclick="memStep(1)">Ocultar más palabras</button> <button class="btn" onclick="memStep(-1)">Mostrar algunas</button> <button class="btn" onclick="memStep(0)">Ver todo</button></p><p class="q" style="margin-top:1.2rem">Autoevaluación</p><div class="quiz" id="quiz"></div><p class="small" id="score"></p></section><section id="plan"><h2>Plan de lectura de 5 días <button class="say">🔊</button></h2><div class="plan"><div class="d"><b>Día 1</b><span>La otra mejilla, la capa y la milla: <button class="vref" data-ref="Mateo 5:38-48">Mateo 5:38-48</button></span></div><div class="d"><b>Día 2</b><span>Vencer el mal con el bien: <button class="vref" data-ref="Romanos 12:14-21">Romanos 12:14-21</button></span></div><div class="d"><b>Día 3</b><span>Cristo no devolvía el insulto: <button class="vref" data-ref="1 Pedro 2:19-25">1 Pedro 2:19-25</button></span></div><div class="d"><b>Día 4</b><span>La capa dada en prenda: <button class="vref" data-ref="Éxodo 22:21-27">Éxodo 22:21-27</button></span></div><div class="d"><b>Día 5</b><span>«Padre, perdónalos»: <button class="vref" data-ref="Lucas 23:32-38">Lucas 23:32-38</button></span></div></div></section><section id="glo"><h2>Glosario <button class="say">🔊</button></h2><dl class="glos" id="glos"></dl></section><section id="ver"><h2>Notas de verificación</h2><ul class="small"><li><b>Versículos:</b> todo el texto bíblico sale de tu archivo RVR1960 (cada fragmento mostrado se comprobó contra el archivo). Los desplegables «Nueva Traducción Viviente» salen de tu archivo NTV.</li><li><b>MacArthur y Thompson:</b> salen de tus archivos. Descarté de Thompson las cadenas cuyo título no tenía que ver con el versículo.</li><li><b>Datos de fuentes web:</b> ley de Talión (<a href="https://www.newworldencyclopedia.org/entry/An_eye_for_an_eye" target="_blank" rel="noopener">New World Encyclopedia</a>) y la milla del soldado (<a href="https://stmichaelscleveland.org/qna/two-miles/" target="_blank" rel="noopener">St. Michael's Cleveland</a>).</li><li><b>No verificado:</b> el lema del colegio Diego Thomson y los datos culturales del pastor (dorso de la mano, denuncia ante el juez).</li><li><b>Versículo de memoria:</b> Romanos 12:21 lo elegí yo; tus apuntes no traían uno para este mensaje.</li><li><b>Lo que agregué yo</b> va en cajas azules o con la etiqueta «lo agregué yo». Lo que dijeron el pastor y el grupo está tal como lo anotaste, con la redacción apenas ordenada.</li><li>El audio usa las voces de tu navegador; en Edge o Chrome suenan mejor.</li></ul></section>
+</div>
+
+<div class="player" id="player" role="region" aria-label="Lectura en voz alta">
+  <div class="row">
+    <button class="btn" id="pPrev" title="Anterior">⏮</button>
+    <button class="btn pri" id="pPlay" title="Reproducir / pausar">⏸</button>
+    <button class="btn" id="pNext" title="Siguiente">⏭</button>
+    <button class="btn" id="pStop" title="Detener">⏹</button>
+    <select id="pRate" title="Velocidad"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select>
+    <select id="pVoice" title="Voz"></select>
+  </div>
+  <div class="now" id="pNow"></div>
+</div>
+<div class="pop" id="pop" role="dialog"></div>
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="data">{"verses": {"1 Corintios 6:1-7": [[1, "¿Osa alguno de vosotros, cuando tiene algo contra otro, ir a juicio delante de los injustos, y no delante de los santos?"], [2, "¿O no sabéis que los santos han de juzgar al mundo? Y si el mundo ha de ser juzgado por vosotros, ¿sois indignos de juzgar cosas muy pequeñas?"], [3, "¿O no sabéis que hemos de juzgar a los ángeles? ¿Cuánto más las cosas de esta vida?"], [4, "Si, pues, tenéis juicios sobre cosas de esta vida, ¿ponéis para juzgar a los que son de menor estima en la iglesia?"], [5, "Para avergonzaros lo digo. ¿Pues qué, no hay entre vosotros sabio, ni aun uno, que pueda juzgar entre sus hermanos,"], [6, "sino que el hermano con el hermano pleitea en juicio, y esto ante los incrédulos?"], [7, "Así que, por cierto es ya una falta en vosotros que tengáis pleitos entre vosotros mismos. ¿Por qué no sufrís más bien el agravio? ¿Por qué no sufrís más bien el ser defraudados?"]], "1 Pedro 2:19-25": [[19, "Porque esto merece aprobación, si alguno a causa de la conciencia delante de Dios, sufre molestias padeciendo injustamente."], [20, "Pues ¿qué gloria es, si pecando sois abofeteados, y lo soportáis? Mas si haciendo lo bueno sufrís, y lo soportáis, esto ciertamente es aprobado delante de Dios."], [21, "Pues para esto fuisteis llamados; porque también Cristo padeció por nosotros, dejándonos ejemplo, para que sigáis sus pisadas;"], [22, "el cual no hizo pecado, ni se halló engaño en su boca;"], [23, "quien cuando le maldecían, no respondía con maldición; cuando padecía, no amenazaba, sino encomendaba la causa al que juzga justamente;"], [24, "quien llevó él mismo nuestros pecados en su cuerpo sobre el madero, para que nosotros, estando muertos a los pecados, vivamos a la justicia; y por cuya herida fuisteis sanados."], [25, "Porque vosotros erais como ovejas descarriadas, pero ahora habéis vuelto al Pastor y Obispo de vuestras almas."]], "2 Samuel 10:4-5": [[4, "Entonces Hanún tomó los siervos de David, les rapó la mitad de la barba, les cortó los vestidos por la mitad hasta las nalgas, y los despidió."], [5, "Cuando se le hizo saber esto a David, envió a encontrarles, porque ellos estaban en extremo avergonzados; y el rey mandó que les dijeran: Quedaos en Jericó hasta que os vuelva a nacer la barba, y entonces volved."]], "Colosenses 3:23": [[23, "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres;"]], "Efesios 4:13": [[13, "hasta que todos lleguemos a la unidad de la fe y del conocimiento del Hijo de Dios, a un varón perfecto, a la medida de la estatura de la plenitud de Cristo;"]], "Gálatas 6:2": [[2, "Sobrellevad los unos las cargas de los otros, y cumplid así la ley de Cristo."]], "Génesis 34:25-26": [[25, "Pero sucedió que al tercer día, cuando sentían ellos el mayor dolor, dos de los hijos de Jacob, Simeón y Leví, hermanos de Dina, tomaron cada uno su espada, y vinieron contra la ciudad, que estaba desprevenida, y mataron a todo varón."], [26, "Y a Hamor y a Siquem su hijo los mataron a filo de espada; y tomaron a Dina de casa de Siquem, y se fueron."]], "Isaías 50:6": [[6, "Di mi cuerpo a los heridores, y mis mejillas a los que me mesaban la barba; no escondí mi rostro de injurias y de esputos."]], "Juan 19:23-24": [[23, "Cuando los soldados hubieron crucificado a Jesús, tomaron sus vestidos, e hicieron cuatro partes, una para cada soldado. Tomaron también su túnica, la cual era sin costura, de un solo tejido de arriba abajo."], [24, "Entonces dijeron entre sí: No la partamos, sino echemos suertes sobre ella, a ver de quién será. Esto fue para que se cumpliese la Escritura, que dice: Repartieron entre sí mis vestidos, Y sobre mi ropa echaron suertes. Y así lo hicieron los soldados."]], "Levítico 19:18": [[18, "No te vengarás, ni guardarás rencor a los hijos de tu pueblo, sino amarás a tu prójimo como a ti mismo. Yo Jehová."]], "Levítico 24:18-20": [[18, "El que hiere a algún animal ha de restituirlo, animal por animal."], [19, "Y el que causare lesión en su prójimo, según hizo, así le sea hecho:"], [20, "rotura por rotura, ojo por ojo, diente por diente; según la lesión que haya hecho a otro, tal se hará a él."]], "Lucas 23:32-38": [[32, "Llevaban también con él a otros dos, que eran malhechores, para ser muertos."], [33, "Y cuando llegaron al lugar llamado de la Calavera, le crucificaron allí, y a los malhechores, uno a la derecha y otro a la izquierda."], [34, "Y Jesús decía: Padre, perdónalos, porque no saben lo que hacen. Y repartieron entre sí sus vestidos, echando suertes."], [35, "Y el pueblo estaba mirando; y aun los gobernantes se burlaban de él, diciendo: A otros salvó; sálvese a sí mismo, si éste es el Cristo, el escogido de Dios."], [36, "Los soldados también le escarnecían, acercándose y presentándole vinagre,"], [37, "y diciendo: Si tú eres el Rey de los judíos, sálvate a ti mismo."], [38, "Había también sobre él un título escrito con letras griegas, latinas y hebreas: ÉSTE ES EL REY DE LOS JUDÍOS."]], "Mateo 27:32": [[32, "Cuando salían, hallaron a un hombre de Cirene que se llamaba Simón; a éste obligaron a que llevase la cruz."]], "Mateo 5:38-48": [[38, "Oísteis que fue dicho: Ojo por ojo, y diente por diente."], [39, "Pero yo os digo: No resistáis al que es malo; antes, a cualquiera que te hiera en la mejilla derecha, vuélvele también la otra;"], [40, "y al que quiera ponerte a pleito y quitarte la túnica, déjale también la capa;"], [41, "y a cualquiera que te obligue a llevar carga por una milla, ve con él dos."], [42, "Al que te pida, dale; y al que quiera tomar de ti prestado, no se lo rehúses."], [43, "Oísteis que fue dicho: Amarás a tu prójimo, y aborrecerás a tu enemigo."], [44, "Pero yo os digo: Amad a vuestros enemigos, bendecid a los que os maldicen, haced bien a los que os aborrecen, y orad por los que os ultrajan y os persiguen;"], [45, "para que seáis hijos de vuestro Padre que está en los cielos, que hace salir su sol sobre malos y buenos, y que hace llover sobre justos e injustos."], [46, "Porque si amáis a los que os aman, ¿qué recompensa tendréis? ¿No hacen también lo mismo los publicanos?"], [47, "Y si saludáis a vuestros hermanos solamente, ¿qué hacéis de más? ¿No hacen también así los gentiles?"], [48, "Sed, pues, vosotros perfectos, como vuestro Padre que está en los cielos es perfecto."]], "Romanos 12:14-21": [[14, "Bendecid a los que os persiguen; bendecid, y no maldigáis."], [15, "Gozaos con los que se gozan; llorad con los que lloran."], [16, "Unánimes entre vosotros; no altivos, sino asociándoos con los humildes. No seáis sabios en vuestra propia opinión."], [17, "No paguéis a nadie mal por mal; procurad lo bueno delante de todos los hombres."], [18, "Si es posible, en cuanto dependa de vosotros, estad en paz con todos los hombres."], [19, "No os venguéis vosotros mismos, amados míos, sino dejad lugar a la ira de Dios; porque escrito está: Mía es la venganza, yo pagaré, dice el Señor."], [20, "Así que, si tu enemigo tuviere hambre, dale de comer; si tuviere sed, dale de beber; pues haciendo esto, ascuas de fuego amontonarás sobre su cabeza."], [21, "No seas vencido de lo malo, sino vence con el bien el mal."]], "Romanos 12:17-21": [[17, "No paguéis a nadie mal por mal; procurad lo bueno delante de todos los hombres."], [18, "Si es posible, en cuanto dependa de vosotros, estad en paz con todos los hombres."], [19, "No os venguéis vosotros mismos, amados míos, sino dejad lugar a la ira de Dios; porque escrito está: Mía es la venganza, yo pagaré, dice el Señor."], [20, "Así que, si tu enemigo tuviere hambre, dale de comer; si tuviere sed, dale de beber; pues haciendo esto, ascuas de fuego amontonarás sobre su cabeza."], [21, "No seas vencido de lo malo, sino vence con el bien el mal."]], "Éxodo 22:21-27": [[21, "Y al extranjero no engañarás ni angustiarás, porque extranjeros fuisteis vosotros en la tierra de Egipto."], [22, "A ninguna viuda ni huérfano afligiréis."], [23, "Porque si tú llegas a afligirles, y ellos clamaren a mí, ciertamente oiré yo su clamor;"], [24, "y mi furor se encenderá, y os mataré a espada, y vuestras mujeres serán viudas, y huérfanos vuestros hijos."], [25, "Cuando prestares dinero a uno de mi pueblo, al pobre que está contigo, no te portarás con él como logrero, ni le impondrás usura."], [26, "Si tomares en prenda el vestido de tu prójimo, a la puesta del sol se lo devolverás."], [27, "Porque sólo eso es su cubierta, es su vestido para cubrir su cuerpo. ¿En qué dormirá? Y cuando él clamare a mí, yo le oiré, porque soy misericordioso."]], "Éxodo 22:26-27": [[26, "Si tomares en prenda el vestido de tu prójimo, a la puesta del sol se lo devolverás."], [27, "Porque sólo eso es su cubierta, es su vestido para cubrir su cuerpo. ¿En qué dormirá? Y cuando él clamare a mí, yo le oiré, porque soy misericordioso."]], "Levítico 19:9": [[9, "Cuando siegues la mies de tu tierra, no segarás hasta el último rincón de ella, ni espigarás tu tierra segada."]], "Levítico 25:35": [[35, "Y cuando tu hermano empobreciere y se acogiere a ti, tú lo ampararás; como forastero y extranjero vivirá contigo."]], "Deuteronomio 15:8": [[8, "sino abrirás a él tu mano liberalmente, y en efecto le prestarás lo que necesite."]], "Deuteronomio 15:12": [[12, "Si se vendiere a ti tu hermano hebreo o hebrea, y te hubiere servido seis años, al séptimo le despedirás libre."]], "Deuteronomio 15:13": [[13, "Y cuando lo despidieres libre, no le enviarás con las manos vacías."]], "Deuteronomio 15:14": [[14, "Le abastecerás liberalmente de tus ovejas, de tu era y de tu lagar; le darás de aquello en que Jehová te hubiere bendecido."]], "Deuteronomio 24:20": [[20, "Cuando sacudas tus olivos, no recorrerás las ramas que hayas dejado tras de ti; serán para el extranjero, para el huérfano y para la viuda."]], "Deuteronomio 26:12": [[12, "Cuando acabes de diezmar todo el diezmo de tus frutos en el año tercero, el año del diezmo, darás también al levita, al extranjero, al huérfano y a la viuda; y comerán en tus aldeas, y se saciarán."]], "Rut 2:8": [[8, "Entonces Booz dijo a Rut: Oye, hija mía, no vayas a espigar a otro campo, ni pases de aquí; y aquí estarás junto a mis criadas."]], "1 Crónicas 16:29": [[29, "Dad a Jehová la honra debida a su nombre; Traed ofrenda, y venid delante de él; Postraos delante de Jehová en la hermosura de la santidad."]], "2 Crónicas 31:4": [[4, "Mandó también al pueblo que habitaba en Jerusalén, que diese la porción correspondiente a los sacerdotes y levitas, para que ellos se dedicasen a la ley de Jehová."]], "Esdras 1:4": [[4, "Y a todo el que haya quedado, en cualquier lugar donde more, ayúdenle los hombres de su lugar con plata, oro, bienes y ganados, además de ofrendas voluntarias para la casa de Dios, la cual está en Jerusalén."]], "Nehemías 8:10": [[10, "Luego les dijo: Id, comed grosuras, y bebed vino dulce, y enviad porciones a los que no tienen nada preparado; porque día santo es a nuestro Señor; no os entristezcáis, porque el gozo de Jehová es vuestra fuerza."]], "Proverbios 3:28": [[28, "No digas a tu prójimo: Anda, y vuelve, Y mañana te daré, Cuando tienes contigo qué darle."]], "Proverbios 25:21": [[21, "Si el que te aborrece tuviere hambre, dale de comer pan, Y si tuviere sed, dale de beber agua;"]], "Eclesiastés 11:1": [[1, "Echa tu pan sobre las aguas; porque después de muchos días lo hallarás."]], "Isaías 58:7": [[7, "¿No es que partas tu pan con el hambriento, y a los pobres errantes albergues en casa; que cuando veas al desnudo, lo cubras, y no te escondas de tu hermano?"]], "Ezequiel 18:7": [[7, "ni oprimiere a ninguno; que al deudor devolviere su prenda, que no cometiere robo, y que diere de su pan al hambriento y cubriere al desnudo con vestido,"]], "Ezequiel 18:16": [[16, "ni oprimiere a nadie, la prenda no retuviere, ni cometiere robos; al hambriento diere de su pan, y cubriere con vestido al desnudo;"]], "Mateo 5:42": [[42, "Al que te pida, dale; y al que quiera tomar de ti prestado, no se lo rehúses."]], "Mateo 10:42": [[42, "Y cualquiera que dé a uno de estos pequeñitos un vaso de agua fría solamente, por cuanto es discípulo, de cierto os digo que no perderá su recompensa."]], "Lucas 3:11": [[11, "Y respondiendo, les dijo: El que tiene dos túnicas, dé al que no tiene; y el que tiene qué comer, haga lo mismo."]], "Lucas 6:30": [[30, "A cualquiera que te pida, dale; y al que tome lo que es tuyo, no pidas que te lo devuelva."]], "Lucas 12:37": [[37, "Bienaventurados aquellos siervos a los cuales su señor, cuando venga, halle velando; de cierto os digo que se ceñirá, y hará que se sienten a la mesa, y vendrá a servirles."]], "Lucas 18:22": [[22, "Jesús, oyendo esto, le dijo: Aún te falta una cosa: vende todo lo que tienes, y dalo a los pobres, y tendrás tesoro en el cielo; y ven, sígueme."]], "Hechos 20:35": [[35, "En todo os he enseñado que, trabajando así, se debe ayudar a los necesitados, y recordar las palabras del Señor Jesús, que dijo: Más bienaventurado es dar que recibir."]], "Romanos 15:26": [[26, "Porque Macedonia y Acaya tuvieron a bien hacer una ofrenda para los pobres que hay entre los santos que están en Jerusalén."]], "1 Corintios 16:1": [[1, "En cuanto a la ofrenda para los santos, haced vosotros también de la manera que ordené en las iglesias de Galacia."]], "2 Corintios 8:7": [[7, "Por tanto, como en todo abundáis, en fe, en palabra, en ciencia, en toda solicitud, y en vuestro amor para con nosotros, abundad también en esta gracia."]], "2 Corintios 9:1": [[1, "Cuanto a la ministración para los santos, es por demás que yo os escriba;"]], "Gálatas 6:6": [[6, "El que es enseñado en la palabra, haga partícipe de toda cosa buena al que lo instruye."]], "Gálatas 6:10": [[10, "Así que, según tengamos oportunidad, hagamos bien a todos, y mayormente a los de la familia de la fe."]], "Efesios 4:28": [[28, "El que hurtaba, no hurte más, sino trabaje, haciendo con sus manos lo que es bueno, para que tenga qué compartir con el que padece necesidad."]], "Filipenses 4:15": [[15, "Y sabéis también vosotros, oh filipenses, que al principio de la predicación del evangelio, cuando partí de Macedonia, ninguna iglesia participó conmigo en razón de dar y recibir, sino vosotros solos;"]], "1 Timoteo 6:18": [[18, "Que hagan bien, que sean ricos en buenas obras, dadivosos, generosos;"]], "Hebreos 13:16": [[16, "Y de hacer bien y de la ayuda mutua no os olvidéis; porque de tales sacrificios se agrada Dios."]], "1 Juan 3:17": [[17, "Pero el que tiene bienes de este mundo y ve a su hermano tener necesidad, y cierra contra él su corazón, ¿cómo mora el amor de Dios en él?"]], "1 Samuel 24:7": [[7, "Así reprimió David a sus hombres con palabras, y no les permitió que se levantasen contra Saúl. Y Saúl, saliendo de la cueva, siguió su camino."]], "1 Samuel 24:10": [[10, "He aquí han visto hoy tus ojos cómo Jehová te ha puesto hoy en mis manos en la cueva; y me dijeron que te matase, pero te perdoné, porque dije: No extenderé mi mano contra mi señor, porque es el ungido de Jehová."]], "1 Samuel 26:11": [[11, "guárdeme Jehová de extender mi mano contra el ungido de Jehová. Pero toma ahora la lanza que está a su cabecera, y la vasija de agua, y vámonos."]], "1 Reyes 12:7": [[7, "Y ellos le hablaron diciendo: Si tú fueres hoy siervo de este pueblo y lo sirvieres, y respondiéndoles buenas palabras les hablares, ellos te servirán para siempre."]], "2 Reyes 6:22": [[22, "Él le respondió: No los mates. ¿Matarías tú a los que tomaste cautivos con tu espada y con tu arco? Pon delante de ellos pan y agua, para que coman y beban, y vuelvan a sus señores."]], "Proverbios 15:1": [[1, "La blanda respuesta quita la ira; Mas la palabra áspera hace subir el furor."]], "Proverbios 25:15": [[15, "Con larga paciencia se aplaca el príncipe, Y la lengua blanda quebranta los huesos."]], "Eclesiastés 10:4": [[4, "Si el espíritu del príncipe se exaltare contra ti, no dejes tu lugar; porque la mansedumbre hará cesar grandes ofensas."]], "Mateo 5:39": [[39, "Pero yo os digo: No resistáis al que es malo; antes, a cualquiera que te hiera en la mejilla derecha, vuélvele también la otra;"]], "1 Corintios 13:8": [[8, "El amor nunca deja de ser; pero las profecías se acabarán, y cesarán las lenguas, y la ciencia acabará."]], "Efesios 4:2": [[2, "con toda humildad y mansedumbre, soportándoos con paciencia los unos a los otros en amor,"]], "Efesios 6:9": [[9, "Y vosotros, amos, haced con ellos lo mismo, dejando las amenazas, sabiendo que el Señor de ellos y vuestro está en los cielos, y que para él no hay acepción de personas."]], "Filipenses 4:5": [[5, "Vuestra gentileza sea conocida de todos los hombres. El Señor está cerca."]], "Colosenses 3:13": [[13, "soportándoos unos a otros, y perdonándoos unos a otros si alguno tuviere queja contra otro. De la manera que Cristo os perdonó, así también hacedlo vosotros."]], "Apocalipsis 2:4": [[4, "Pero tengo contra ti, que has dejado tu primer amor."]], "Éxodo 23:4": [[4, "Si encontrares el buey de tu enemigo o su asno extraviado, vuelve a llevárselo."]], "1 Samuel 11:13": [[13, "Y Saúl dijo: No morirá hoy ninguno, porque hoy Jehová ha dado salvación en Israel."]], "Proverbios 24:29": [[29, "No digas: Como me hizo, así le haré; Daré el pago al hombre según su obra."]], "Mateo 5:44": [[44, "Pero yo os digo: Amad a vuestros enemigos, bendecid a los que os maldicen, haced bien a los que os aborrecen, y orad por los que os ultrajan y os persiguen;"]], "Mateo 26:52": [[52, "Entonces Jesús le dijo: Vuelve tu espada a su lugar; porque todos los que tomen espada, a espada perecerán."]], "Lucas 6:29": [[29, "Al que te hiera en una mejilla, preséntale también la otra; y al que te quite la capa, ni aun la túnica le niegues."]], "Lucas 22:49": [[49, "Viendo los que estaban con él lo que había de acontecer, le dijeron: Señor, ¿heriremos a espada?"]], "Juan 18:10": [[10, "Entonces Simón Pedro, que tenía una espada, la desenvainó, e hirió al siervo del sumo sacerdote, y le cortó la oreja derecha. Y el siervo se llamaba Malco."]], "Romanos 12:17": [[17, "No paguéis a nadie mal por mal; procurad lo bueno delante de todos los hombres."]], "Romanos 12:19": [[19, "No os venguéis vosotros mismos, amados míos, sino dejad lugar a la ira de Dios; porque escrito está: Mía es la venganza, yo pagaré, dice el Señor."]], "1 Corintios 6:7": [[7, "Así que, por cierto es ya una falta en vosotros que tengáis pleitos entre vosotros mismos. ¿Por qué no sufrís más bien el agravio? ¿Por qué no sufrís más bien el ser defraudados?"]], "1 Pedro 3:9": [[9, "no devolviendo mal por mal, ni maldición por maldición, sino por el contrario, bendiciendo, sabiendo que fuisteis llamados para que heredaseis bendición."]], "Jueces 12:1": [[1, "Entonces se reunieron los varones de Efraín, y pasaron hacia el norte, y dijeron a Jefté: ¿Por qué fuiste a hacer guerra contra los hijos de Amón, y no nos llamaste para que fuéramos contigo? Nosotros quemaremos tu casa contigo."]], "Jueces 15:10": [[10, "Y los varones de Judá les dijeron: ¿Por qué habéis subido contra nosotros? Y ellos respondieron: A prender a Sansón hemos subido, para hacerle como él nos ha hecho."]], "1 Samuel 25:13": [[13, "Entonces David dijo a sus hombres: Cíñase cada uno su espada. Y se ciñó cada uno su espada y también David se ciñó su espada; y subieron tras David como cuatrocientos hombres, y dejaron doscientos con el bagaje."]], "2 Samuel 13:28": [[28, "Y Absalón había dado orden a sus criados, diciendo: Os ruego que miréis cuando el corazón de Amnón esté alegre por el vino; y al decir yo: Herid a Amnón, entonces matadle, y no temáis, pues yo os lo he mandado. Esforzaos, pues, y sed valientes."]], "1 Reyes 19:2": [[2, "Entonces envió Jezabel a Elías un mensajero, diciendo: Así me hagan los dioses, y aun me añadan, si mañana a estas horas yo no he puesto tu persona como la de uno de ellos."]], "1 Reyes 22:26": [[26, "Entonces el rey de Israel dijo: Toma a Micaías, y llévalo a Amón gobernador de la ciudad, y a Joás hijo del rey;"]], "2 Reyes 6:31": [[31, "Y él dijo: Así me haga Dios, y aun me añada, si la cabeza de Eliseo hijo de Safat queda sobre él hoy."]], "2 Reyes 15:16": [[16, "Entonces Manahem saqueó a Tifsa, y a todos los que estaban en ella, y también sus alrededores desde Tirsa; la saqueó porque no le habían abierto las puertas, y abrió el vientre a todas sus mujeres que estaban encintas."]], "2 Crónicas 22:10": [[10, "Entonces Atalía madre de Ocozías, viendo que su hijo era muerto, se levantó y exterminó toda la descendencia real de la casa de Judá."]], "2 Crónicas 25:13": [[13, "Mas los del ejército que Amasías había despedido, para que no fuesen con él a la guerra, invadieron las ciudades de Judá, desde Samaria hasta Bet-horón, y mataron a tres mil de ellos, y tomaron gran despojo."]], "Ester 3:6": [[6, "Pero tuvo en poco poner mano en Mardoqueo solamente, pues ya le habían declarado cuál era el pueblo de Mardoqueo; y procuró Amán destruir a todos los judíos que había en el reino de Asuero, al pueblo de Mardoqueo."]], "Jeremías 52:27": [[27, "Y el rey de Babilonia los hirió, y los mató en Ribla en tierra de Hamat. Así Judá fue transportada de su tierra."]], "Ezequiel 25:12": [[12, "Así ha dicho Jehová el Señor: Por lo que hizo Edom, tomando venganza de la casa de Judá, pues delinquieron en extremo, y se vengaron de ellos;"]], "Ezequiel 25:15": [[15, "Así ha dicho Jehová el Señor: Por lo que hicieron los filisteos con venganza, cuando se vengaron con despecho de ánimo, destruyendo por antiguas enemistades;"]], "Mateo 5:38": [[38, "Oísteis que fue dicho: Ojo por ojo, y diente por diente."]], "Mateo 14:8": [[8, "Ella, instruida primero por su madre, dijo: Dame aquí en un plato la cabeza de Juan el Bautista."]], "Marcos 6:24": [[24, "Saliendo ella, dijo a su madre: ¿Qué pediré? Y ella le dijo: La cabeza de Juan el Bautista."]], "Lucas 4:29": [[29, "y levantándose, le echaron fuera de la ciudad, y le llevaron hasta la cumbre del monte sobre el cual estaba edificada la ciudad de ellos, para despeñarle."]], "Hechos 5:33": [[33, "Ellos, oyendo esto, se enfurecían y querían matarlos."]], "Hechos 23:12": [[12, "Venido el día, algunos de los judíos tramaron un complot y se juramentaron bajo maldición, diciendo que no comerían ni beberían hasta que hubiesen dado muerte a Pablo."]], "Mateo 5:25": [[25, "Ponte de acuerdo con tu adversario pronto, entre tanto que estás con él en el camino, no sea que el adversario te entregue al juez, y el juez al alguacil, y seas echado en la cárcel."]], "Mateo 5:40": [[40, "y al que quiera ponerte a pleito y quitarte la túnica, déjale también la capa;"]], "1 Corintios 6:1": [[1, "¿Osa alguno de vosotros, cuando tiene algo contra otro, ir a juicio delante de los injustos, y no delante de los santos?"]], "Éxodo 22:26": [[26, "Si tomares en prenda el vestido de tu prójimo, a la puesta del sol se lo devolverás."]], "2 Samuel 19:22": [[22, "David entonces dijo: ¿Qué tengo yo con vosotros, hijos de Sarvia, para que hoy me seáis adversarios? ¿Ha de morir hoy alguno en Israel? ¿Pues no sé yo que hoy soy rey sobre Israel?"]], "2 Samuel 21:7": [[7, "Y perdonó el rey a Mefi-boset hijo de Jonatán, hijo de Saúl, por el juramento de Jehová que hubo entre ellos, entre David y Jonatán hijo de Saúl."]], "1 Reyes 2:26": [[26, "Y el rey dijo al sacerdote Abiatar: Vete a Anatot, a tus heredades, pues eres digno de muerte; pero no te mataré hoy, por cuanto has llevado el arca de Jehová el Señor delante de David mi padre, y además has sido afligido en todas las cosas en que fue afligido mi padre."]], "Proverbios 3:3": [[3, "Nunca se aparten de ti la misericordia y la verdad; Átalas a tu cuello, Escríbelas en la tabla de tu corazón;"]], "Proverbios 11:17": [[17, "A su alma hace bien el hombre misericordioso; Mas el cruel se atormenta a sí mismo."]], "Proverbios 14:21": [[21, "Peca el que menosprecia a su prójimo; Mas el que tiene misericordia de los pobres es bienaventurado."]], "Proverbios 14:31": [[31, "El que oprime al pobre afrenta a su Hacedor; Mas el que tiene misericordia del pobre, lo honra."]], "Proverbios 20:28": [[28, "Misericordia y verdad guardan al rey, Y con clemencia se sustenta su trono."]], "Isaías 16:5": [[5, "Y se dispondrá el trono en misericordia; y sobre él se sentará firmemente, en el tabernáculo de David, quien juzgue y busque el juicio, y apresure la justicia."]], "Jeremías 38:9": [[9, "Mi señor el rey, mal hicieron estos varones en todo lo que han hecho con el profeta Jeremías, al cual hicieron echar en la cisterna; porque allí morirá de hambre, pues no hay más pan en la ciudad."]], "Oseas 12:6": [[6, "Tú, pues, vuélvete a tu Dios; guarda misericordia y juicio, y en tu Dios confía siempre."]], "Miqueas 6:8": [[8, "Oh hombre, él te ha declarado lo que es bueno, y qué pide Jehová de ti: solamente hacer justicia, y amar misericordia, y humillarte ante tu Dios."]], "Zacarías 7:9": [[9, "Así habló Jehová de los ejércitos, diciendo: Juzgad conforme a la verdad, y haced misericordia y piedad cada cual con su hermano;"]], "Mateo 5:7": [[7, "Bienaventurados los misericordiosos, porque ellos alcanzarán misericordia."]], "Mateo 7:2": [[2, "Porque con el juicio con que juzgáis, seréis juzgados, y con la medida con que medís, os será medido."]], "Mateo 18:33": [[33, "¿No debías tú también tener misericordia de tu consiervo, como yo tuve misericordia de ti?"]], "Lucas 6:36": [[36, "Sed, pues, misericordiosos, como también vuestro Padre es misericordioso."]], "Lucas 10:38": [[38, "Aconteció que yendo de camino, entró en una aldea; y una mujer llamada Marta le recibió en su casa."]], "Santiago 2:13": [[13, "Porque juicio sin misericordia se hará con aquel que no hiciere misericordia; y la misericordia triunfa sobre el juicio."]], "Santiago 3:17": [[17, "Pero la sabiduría que es de lo alto es primeramente pura, después pacífica, amable, benigna, llena de misericordia y de buenos frutos, sin incertidumbre ni hipocresía."]]}, "chains": {"2229": {"t": "Benevolencia", "r": ["Levítico 19:9", "Levítico 25:35", "Deuteronomio 15:8", "Deuteronomio 15:12", "Deuteronomio 15:13", "Deuteronomio 15:14", "Deuteronomio 24:20", "Deuteronomio 26:12", "Rut 2:8", "1 Crónicas 16:29", "2 Crónicas 31:4", "Esdras 1:4", "Nehemías 8:10", "Proverbios 3:28", "Proverbios 25:21", "Eclesiastés 11:1", "Isaías 58:7", "Ezequiel 18:7", "Ezequiel 18:16", "Mateo 5:42", "Mateo 10:42", "Lucas 3:11", "Lucas 6:30", "Lucas 12:37", "Lucas 18:22", "Hechos 20:35", "Romanos 15:26", "1 Corintios 16:1", "2 Corintios 8:7", "2 Corintios 9:1", "Gálatas 6:6", "Gálatas 6:10", "Efesios 4:28", "Filipenses 4:15", "1 Timoteo 6:18", "Hebreos 13:16", "1 Juan 3:17"]}, "2408": {"t": "Benignidad", "r": ["1 Samuel 24:7", "1 Samuel 24:10", "1 Samuel 26:11", "1 Reyes 12:7", "2 Reyes 6:22", "Proverbios 15:1", "Proverbios 25:15", "Eclesiastés 10:4", "Mateo 5:39", "1 Corintios 13:8", "Efesios 4:2", "Efesios 6:9", "Filipenses 4:5", "Colosenses 3:13", "Apocalipsis 2:4"]}, "2412": {"t": "Represalia", "r": ["Éxodo 23:4", "Levítico 19:18", "1 Samuel 11:13", "2 Reyes 6:22", "Proverbios 24:29", "Mateo 5:39", "Mateo 5:44", "Mateo 26:52", "Lucas 6:29", "Lucas 22:49", "Juan 18:10", "Romanos 12:17", "Romanos 12:19", "1 Corintios 6:7", "1 Pedro 3:9"]}, "2414": {"t": "Venganza", "r": ["Jueces 12:1", "Jueces 15:10", "1 Samuel 25:13", "2 Samuel 13:28", "1 Reyes 19:2", "1 Reyes 22:26", "2 Reyes 6:31", "2 Reyes 15:16", "2 Crónicas 22:10", "2 Crónicas 25:13", "Ester 3:6", "Jeremías 52:27", "Ezequiel 25:12", "Ezequiel 25:15", "Mateo 5:38", "Mateo 14:8", "Marcos 6:24", "Lucas 4:29", "Hechos 5:33", "Hechos 23:12"]}, "3854": {"t": "Pleitos", "r": ["Mateo 5:25", "Mateo 5:40", "1 Corintios 6:1"]}, "823": {"t": "Misericordia", "r": ["Éxodo 22:26", "2 Samuel 19:22", "2 Samuel 21:7", "1 Reyes 2:26", "Proverbios 3:3", "Proverbios 11:17", "Proverbios 14:21", "Proverbios 14:31", "Proverbios 20:28", "Isaías 16:5", "Jeremías 38:9", "Oseas 12:6", "Miqueas 6:8", "Zacarías 7:9", "Mateo 5:7", "Mateo 7:2", "Mateo 18:33", "Lucas 6:36", "Lucas 10:38", "Santiago 2:13", "Santiago 3:17"]}}, "glos": {"subrayado": {"t": "Palabras con línea punteada", "d": "Son términos que quizá no usas todos los días. Toca una y verás su significado.", "s": "explicación de Claude"}, "leyes": {"t": "Ley moral, ceremonial y civil", "d": "Forma práctica de ordenar la ley de Moisés: la <b>moral<\/b> (los diez mandamientos), la <b>ceremonial<\/b> (ritos y sacrificios) y la <b>civil<\/b> (reglas para la vida en sociedad y los castigos). El pastor la usó así.", "s": "el pastor; explicación de Claude"}, "talion": {"t": "Ley de Talión", "d": "Principio de que el castigo sea igual al daño (ojo por ojo). Pensado para limitar la venganza: ni más ni menos de lo que se hizo.", "s": "MacArthur, nota a Mateo 5:38; New World Encyclopedia"}, "ronda": {"t": "Rondas campesinas", "d": "Organizaciones de vecinos del campo en el Perú que cuidan su comunidad y resuelven conflictos entre ellos.", "s": "explicación de Claude"}, "tunica": {"t": "Túnica y capa", "d": "La <b>túnica<\/b> era la prenda de abajo, para el cuerpo. La <b>capa<\/b> era el manto grueso con el que se abrigaban y dormían; era valioso. La ley decía devolver la capa en prenda antes de la puesta del sol.", "s": "el pastor; Éxodo 22:26-27 (RVR1960)"}, "prenda": {"t": "Prenda", "d": "Objeto que alguien deja como garantía de un préstamo. La ley mandaba devolver la capa dada en prenda antes de la puesta del sol.", "s": "Éxodo 22:26-27 (RVR1960)"}, "pleito": {"t": "Pleito", "d": "Disputa llevada a juicio; también, una pelea o discusión.", "s": "explicación de Claude"}, "hammurabi": {"t": "Código de Hammurabi", "d": "Antiguo código de leyes de Babilonia, el más completo que se conoce; ya trae el principio de igualar castigo y daño.", "s": "New World Encyclopedia"}, "milla": {"t": "Milla", "d": "Medida romana de distancia, cerca de un kilómetro y medio. La NTV de tu archivo la traduce como «kilómetro».", "s": "explicación de Claude; NTV"}, "prestamista": {"t": "Prestamista", "d": "Quien presta dinero y cobra a cambio. Aquí, los que se aprovechaban de los pobres quedándose con sus pertenencias.", "s": "explicación de Claude"}}, "mem": "No seas vencido de lo malo, sino vence con el bien el mal.", "quiz": [{"p": "En Mateo 5:38, ¿para qué se dio originalmente el «ojo por ojo»?", "o": ["Para justificar la venganza personal", "Para limitar el castigo a lo justo en casos civiles", "Para castigar solo a los extranjeros", "Para sustituir los diez mandamientos"], "a": 1, "e": "MacArthur: se dio para limitar el castigo, a cargo de jueces. Nunca fue para venganza personal."}, {"p": "¿Qué NO está diciendo Jesús con «vuélvele también la otra»?", "o": ["Que busques una salida digna y sin violencia", "Que no te vengues", "Que no puedas protegerte si tu vida está en peligro", "Que no pagues mal por mal"], "a": 2, "e": "El pastor dijo que Jesús no habla de amenazas contra tu vida, sino de insultos y ofensas donde no hay peligro."}, {"p": "¿Para qué servía la capa, según el mensaje?", "o": ["Para el calor del verano", "Para dormir; era muy valiosa", "Solo para ceremonias", "Para cargar equipaje"], "a": 1, "e": "La capa era para dormir y abrigarse; la túnica, para el cuerpo. La ley mandaba devolverla en prenda antes de la puesta del sol (Éx 22:26-27)."}, {"p": "¿Qué podía exigir un soldado romano a quien pasaba?", "o": ["Que le cargara el equipaje por una milla", "Que le diera su casa", "Que trabajara una semana", "Que pagara un impuesto especial"], "a": 0, "e": "Los soldados podían obligar a cargar su equipaje una milla. Jesús enseña a ir la segunda milla con buena voluntad."}, {"p": "¿Qué hace posible vivir así, según el mensaje?", "o": ["Nuestra propia fuerza", "Un corazón transformado por el Espíritu, por amor", "Evitar a la gente agresiva", "Conocer bien la ley"], "a": 1, "e": "No es por nuestra fuerza: es con un corazón transformado por el Espíritu, como Jesús, que lo hizo por amor."}], "summary": "🙏 *Mensaje del domingo 1 de noviembre, P. Godo (Mateo 5:38-42)*\n• «Ojo por ojo» servía para limitar el castigo, no para vengarse.\n• Jesús: no pagar con violencia; buscar la salida más digna.\n• La otra mejilla, la capa y la segunda milla: por amor, con un corazón transformado por el Espíritu.", "devo": "El pastor explicó Mateo 5:38-42. El «ojo por ojo» (Lv 24:18-20) servía para limitar el castigo a lo justo; Jesús enseña a no pagar con violencia y a buscar la salida más digna: la otra mejilla (un insulto, no una amenaza a la vida), la capa (no cometer el abuso) y la segunda milla (hacerlo de buena voluntad). Solo es posible con un corazón transformado por el Espíritu, por amor, como Jesús: «Padre, perdónalos».", "file": "Apuntes-Mensaje-Domingo-01nov.html", "icono": "cruz"}</script>
+<script>
+var D = JSON.parse(document.getElementById('data').textContent);
+var KEY = 'apuntes:' + document.title;
+function store(k,v){ try{ if(v===undefined){ return localStorage.getItem(KEY+':'+k); } localStorage.setItem(KEY+':'+k,v); }catch(e){ return null; } }
+function toast(t){ var el=document.getElementById('toast'); el.textContent=t; el.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(function(){el.style.display='none';},2200); }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+/* ---------- tema y letra ---------- */
+function toggleTheme(){
+  var r=document.documentElement;
+  var dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? "light" : "dark"; store('theme', r.dataset.theme);
+}
+function fontStep(d){
+  var cur = parseFloat(store('fs')||'16'); cur = Math.max(13, Math.min(24, cur + d*1.5));
+  document.documentElement.style.setProperty('--fs', cur+'px'); store('fs', String(cur));
+}
+(function(){ var t=store('theme'); if(t) document.documentElement.dataset.theme=t; var f=store('fs'); if(f) document.documentElement.style.setProperty('--fs', f+'px'); })();
+
+/* ---------- ventana emergente (glosario, citas, cadenas) ---------- */
+var pop = document.getElementById('pop');
+function openPop(anchor, html){
+  pop.innerHTML = '<button class="x" aria-label="Cerrar" onclick="closePop()">×</button>' + html;
+  pop.classList.add('on');
+  var r = anchor.getBoundingClientRect(), w = pop.offsetWidth;
+  var left = Math.min(Math.max(12, r.left + window.scrollX), window.scrollX + document.documentElement.clientWidth - w - 12);
+  var top = r.bottom + window.scrollY + 8;
+  if (r.bottom + pop.offsetHeight + 16 > window.innerHeight && r.top > pop.offsetHeight + 16) top = r.top + window.scrollY - pop.offsetHeight - 8;
+  pop.style.left = left+'px'; pop.style.top = top+'px';
+}
+function closePop(){ pop.classList.remove('on'); }
+function verseHtml(ref){
+  var v = D.verses[ref];
+  if(!v) return '<p>No encontré este pasaje en tu RVR1960.</p>';
+  return v.map(function(x){ return '<sup>'+x[0]+'</sup>'+esc(x[1]); }).join(' ');
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest('.g'), vr = e.target.closest('.vref'), ch = e.target.closest('.chain');
+  if (g){ var t = D.glos[g.dataset.g]; if(t) openPop(g, '<h4>'+esc(t.t)+'</h4><div>'+t.d+'</div><div class="src">Fuente: '+esc(t.s)+'</div>'); e.stopPropagation(); return; }
+  if (vr){ openPop(vr, '<h4>'+esc(vr.dataset.ref)+'</h4><div style="font-family:var(--f-body)">'+verseHtml(vr.dataset.ref)+'</div><div class="src">RVR1960</div>'); e.stopPropagation(); return; }
+  if (ch){ var c = D.chains[ch.dataset.chain]; if(!c) return;
+    var items = c.r.map(function(ref){ var v=D.verses[ref]; return '<div><b>'+esc(ref)+'</b> '+(v? esc(v.map(function(x){return x[1];}).join(' ')) : '')+'</div>'; }).join('');
+    openPop(ch, '<h4>Cadena '+esc(ch.dataset.chain)+' · '+esc(c.t)+'</h4><div class="small">'+c.r.length+' eslabones, en orden bíblico</div><div class="list">'+items+'</div><div class="src">Thompson + RVR1960</div>'); e.stopPropagation(); return; }
+  if (!e.target.closest('.pop')) closePop();
+});
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closePop(); });
+
+/* ---------- glosario ---------- */
+(function(){
+  var keys = Object.keys(D.glos).filter(function(k){return k!=='subrayado';}).sort(function(a,b){ return D.glos[a].t.localeCompare(D.glos[b].t,'es'); });
+  document.getElementById('glos').innerHTML = keys.map(function(k){ var t=D.glos[k]; return '<dt>'+esc(t.t)+'</dt><dd>'+t.d+' <span class="src">('+esc(t.s)+')</span></dd>'; }).join('');
+})();
+
+/* ---------- lectura en voz alta ---------- */
+var A = { q:[], i:0, on:false, playing:false, token:0, voice:null, rate:1, errs:0 };
+var SEL = 'h1, .sub, h2, .q, p, li, .key, .me, .study, .warn, .verse .r, .chip, tr, dt, dd';
+function readable(root){
+  var all = Array.prototype.slice.call(root.querySelectorAll(SEL));
+  return all.filter(function(el){
+    if (el.closest('details, .noprint, .player, .pop, nav, .bar, #rep, #plan, #ver')) return false;
+    if (el.matches('tr') && el.querySelector('th')) return false;
+    var p = el.parentElement.closest(SEL); return !p || !root.contains(p);
+  });
+}
+var ABBR = {'Gn':'Génesis','Éx':'Éxodo','Ex':'Éxodo','Lv':'Levítico','Nm':'Números','Dt':'Deuteronomio','Jos':'Josué','Jue':'Jueces','1 S':'1 Samuel','2 S':'2 Samuel','1 R':'1 Reyes','2 R':'2 Reyes','Sal':'Salmos','Pr':'Proverbios','Is':'Isaías','Jer':'Jeremías','Ez':'Ezequiel','Dn':'Daniel','Mal':'Malaquías','Mt':'Mateo','Mr':'Marcos','Lc':'Lucas','Jn':'Juan','Hch':'Hechos','Ro':'Romanos','1 Co':'1 Corintios','2 Co':'2 Corintios','Gá':'Gálatas','Ef':'Efesios','Fil':'Filipenses','Col':'Colosenses','Cl':'Colosenses','1 Ts':'1 Tesalonicenses','2 Ts':'2 Tesalonicenses','1 Ti':'1 Timoteo','2 Ti':'2 Timoteo','Tit':'Tito','He':'Hebreos','Stg':'Santiago','1 P':'1 Pedro','2 P':'2 Pedro','1 Jn':'1 Juan','Ap':'Apocalipsis'};
+var ABBR_RE = new RegExp('(^|[\\s(;,])(' + Object.keys(ABBR).sort(function(a,b){return b.length-a.length;}).map(function(k){return k.replace(/ /g,'\\s');}).join('|') + ')\\.?\\s(?=\\d)', 'g');
+function speakText(el){
+  var c = el.cloneNode(true);
+  c.querySelectorAll('details, .chains, .say, sup, .src').forEach(function(n){ n.remove(); });
+  c.querySelectorAll('.vref').forEach(function(n){ n.textContent = n.dataset.ref; });
+  c.querySelectorAll('button.chain').forEach(function(n){ n.textContent = n.textContent.split('·').pop().trim(); });
+  c.querySelectorAll('td, th, small, li, dt, dd, br').forEach(function(n){ var last=(n.textContent||'').trim().slice(-1); n.append(/[.!?;:…»”)]/.test(last) ? ' ' : '. '); });
+  var t = c.textContent.replace(/\s+/g,' ').replace(/:c\b/g,'').replace(/[🔊💾📋⏮⏭⏸⏹▶✨•]/g,'').replace(/→/g,', ').replace(/\bXD\b/g,'equis de');
+  t = t.replace(ABBR_RE, function(m, pre, ab){ return pre + ABBR[ab.replace(/\s+/g,' ')] + ' '; })
+       .replace(/\bcp\.\s/g,'compárese ').replace(/\bvv\.\s/g,'versículos ').replace(/\bv\.\s/g,'versículo ').replace(/\bLit\.\s/g,'Literalmente ')
+       .replace(/\b([123])\s(Samuel|Reyes|Crónicas)\b/g,function(m,n,b){ return ['Primero','Segundo','Tercero'][n-1]+' de '+b; })
+       .replace(/\b([123])\s(Corintios|Tesalonicenses|Timoteo|Pedro|Juan)\b/g,function(m,n,b){ return ['Primera','Segunda','Tercera'][n-1]+' de '+b; })
+       .replace(/(\d+):(\d+)-(\d+)/g,'$1, versículos $2 al $3').replace(/(\d+):(\d+)/g,'$1, versículo $2');
+  return t.replace(/\s+([.,;])/g,'$1').replace(/\.\s*\./g,'.').trim();
+}
+function chunks(t){
+  var out=[], parts=t.match(/[^.!?;…]+[.!?;…»”)]*\s*/g)||[t], cur='';
+  parts.forEach(function(p){
+    if(p.length>240){ (p.match(/[^,]+,?\s*/g)||[p]).forEach(function(q){ if((cur+q).length>220 && cur){ out.push(cur.trim()); cur=q; } else cur+=q; }); return; }
+    if((cur+p).length>220 && cur){ out.push(cur.trim()); cur=p; } else cur+=p;
+  });
+  if(cur.trim()) out.push(cur.trim()); return out;
+}
+function buildQueue(from){
+  var els = readable(document.querySelector('.wrap')), q=[];
+  els.forEach(function(el){ var t=speakText(el); if(t) chunks(t).forEach(function(c){ q.push({el:el,t:c}); }); });
+  A.q=q; A.i=0;
+  if(from){ for(var k=0;k<q.length;k++){ if(from.contains(q[k].el)){ A.i=k; break; } } }
+}
+function voices(){
+  if(!('speechSynthesis' in window)) return [];
+  return speechSynthesis.getVoices().filter(function(v){ return v.name && v.lang && /^es/i.test(v.lang) && !/undefined/i.test(v.name); })
+    .sort(function(a,b){ function s(v){ return (/natural/i.test(v.name)?0:10) + (/es-PE/i.test(v.lang)?0:/es-(MX|US|419|CO|AR|CL)/i.test(v.lang)?1:2); } return s(a)-s(b); });
+}
+function fillVoices(){
+  var sel=document.getElementById('pVoice'), vs=voices(), saved=store('voice');
+  sel.innerHTML = vs.map(function(v,i){ return '<option value="'+i+'">'+esc(v.name.replace(/^Microsoft\s+/,'').replace(/\s*Online \(Natural\)/,' (Natural)'))+' · '+v.lang+'</option>'; }).join('') || '<option>Sin voces en español</option>';
+  var idx = Math.max(0, vs.findIndex(function(v){ return v.name===saved; }));
+  sel.value = String(idx); A.voice = vs[idx] || null;
+}
+if('speechSynthesis' in window){ fillVoices(); speechSynthesis.onvoiceschanged = fillVoices; }
+function hl(el){ document.querySelectorAll('.reading').forEach(function(n){n.classList.remove('reading');}); if(el){ el.classList.add('reading'); el.scrollIntoView({block:'center',behavior:'smooth'}); } }
+function speakNext(){
+  if(!A.playing) return;
+  if(A.i>=A.q.length){ stopAll(); toast('Fin de la lectura'); return; }
+  var it=A.q[A.i], u=new SpeechSynthesisUtterance(it.t), my=++A.token;
+  u.lang = A.voice ? A.voice.lang : 'es-PE'; if(A.voice) u.voice=A.voice; u.rate=A.rate;
+  u.onend = function(){ if(my!==A.token) return; A.errs=0; A.i++; speakNext(); };
+  u.onerror = function(ev){ if(my!==A.token || ev.error==='interrupted' || ev.error==='canceled') return;
+    if(++A.errs>=3){ stopAll(); toast('No se pudo usar la voz. Prueba otra voz o abre el archivo en Edge o Chrome.'); return; }
+    A.i++; speakNext(); };
+  hl(it.el);
+  var h = it.el.closest('section'); h = h && h.querySelector('h2');
+  document.getElementById('pNow').textContent = (h? h.textContent.replace('🔊','').trim()+' — ' : '') + it.t;
+  speechSynthesis.speak(u);
+}
+function visibleEl(){
+  var els = readable(document.querySelector('.wrap')), mid = innerHeight/2, best = null, bd = 1e9;
+  els.forEach(function(e){ var r = e.getBoundingClientRect(); if(r.bottom < 120 || r.top > innerHeight) return; var d = Math.abs((r.top + r.bottom)/2 - mid); if(d < bd){ bd = d; best = e; } });
+  return best;
+}
+function startFrom(el){
+  if(!('speechSynthesis' in window)){ toast('Tu navegador no tiene lectura en voz alta'); return; }
+  if(!voices().length){ toast('No encontré voces en español; se usará la voz por defecto'); }
+  speechSynthesis.cancel(); A.token++; buildQueue(el); A.playing=true;
+  document.getElementById('player').classList.add('on'); document.getElementById('pPlay').textContent='⏸'; speakNext();
+}
+function pauseResume(){
+  if(!A.q.length){ startFrom(visibleEl()); return; }
+  if(A.playing){ A.playing=false; A.token++; speechSynthesis.cancel(); document.getElementById('pPlay').textContent='▶'; }
+  else { A.playing=true; document.getElementById('pPlay').textContent='⏸'; speakNext(); }
+}
+function jump(d){ A.token++; speechSynthesis.cancel(); var cur=A.q[A.i]&&A.q[A.i].el;
+  if(d>0){ while(A.i<A.q.length && A.q[A.i].el===cur) A.i++; } else { while(A.i>0 && A.q[A.i-1].el===cur) A.i--; if(A.i>0){ var prev=A.q[A.i-1].el; A.i--; while(A.i>0 && A.q[A.i-1].el===prev) A.i--; } }
+  if(A.playing) speakNext(); else hl(A.q[A.i]&&A.q[A.i].el); }
+function stopAll(){ A.playing=false; A.token++; if('speechSynthesis' in window) speechSynthesis.cancel(); hl(null); document.getElementById('pPlay').textContent='▶'; }
+document.getElementById('playAll').onclick=function(){ startFrom(visibleEl()); };
+document.getElementById('pPlay').onclick=pauseResume;
+document.getElementById('pStop').onclick=stopAll;
+document.getElementById('pNext').onclick=function(){ jump(1); };
+document.getElementById('pPrev').onclick=function(){ jump(-1); };
+document.getElementById('pRate').onchange=function(){ A.rate=parseFloat(this.value); store('rate',this.value); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+document.getElementById('pVoice').onchange=function(){ var v=voices()[+this.value]; A.voice=v||null; if(v) store('voice',v.name); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+(function(){ var r=store('rate'); if(r){ A.rate=parseFloat(r); document.getElementById('pRate').value=r; } })();
+document.querySelectorAll('h2 .say').forEach(function(b){ b.title='Escuchar esta sección'; b.onclick=function(){ startFrom(b.closest('section')); }; });
+
+/* ---------- memorizar ---------- */
+var MEM = D.mem.split(' '), memLevel=0, memOrder=MEM.map(function(_,i){return i;}).sort(function(a,b){ return ((a*7919)%MEM.length)-((b*7919)%MEM.length); });
+function memRender(){
+  var hide = Math.round(MEM.length * memLevel/5), hidden = {};
+  memOrder.slice(0,hide).forEach(function(i){ hidden[i]=1; });
+  document.getElementById('mem').innerHTML = MEM.map(function(w,i){ return '<span class="w'+(hidden[i]?' h':'')+'">'+esc(w)+'</span>'; }).join(' ');
+}
+function memStep(d){ memLevel = d===0 ? 0 : Math.max(0, Math.min(5, memLevel+d)); memRender(); }
+document.getElementById('mem').addEventListener('click', function(e){ var w=e.target.closest('.w.h'); if(w) w.classList.remove('h'); });
+memRender();
+
+/* ---------- autoevaluación ---------- */
+(function(){
+  var box=document.getElementById('quiz'), ok=0, done=0;
+  box.innerHTML = D.quiz.map(function(q,qi){
+    return '<div class="qq">'+(qi+1)+'. '+esc(q.p)+'</div>' + q.o.map(function(o,oi){ return '<button class="opt" data-q="'+qi+'" data-o="'+oi+'">'+esc(o)+'</button>'; }).join('') + '<p class="exp" id="exp'+qi+'" hidden></p>';
+  }).join('');
+  box.addEventListener('click', function(e){
+    var b=e.target.closest('.opt'); if(!b) return; var qi=+b.dataset.q, q=D.quiz[qi];
+    if(box.querySelector('.opt[data-q="'+qi+'"].ok, .opt[data-q="'+qi+'"].bad')) return;
+    var right = +b.dataset.o===q.a; b.classList.add(right?'ok':'bad');
+    if(!right) box.querySelector('.opt[data-q="'+qi+'"][data-o="'+q.a+'"]').classList.add('ok');
+    var ex=document.getElementById('exp'+qi); ex.hidden=false; ex.textContent=(right?'¡Bien! ':'Casi. ')+q.e;
+    done++; if(right) ok++; if(done===D.quiz.length) document.getElementById('score').textContent='Resultado: '+ok+' de '+done+'.';
+  });
+})();
+
+/* ---------- notas personales ---------- */
+document.querySelectorAll('[data-save]').forEach(function(el){
+  var k='f:'+el.dataset.save, v=store(k);
+  if(el.type==='checkbox'){ if(v!==null) el.checked = v==='1'; el.onchange=function(){ store(k, el.checked?'1':'0'); }; }
+  else { if(v!==null && !el.value) el.value=v; el.oninput=function(){ store(k, el.value); }; }
+});
+function saveCopy(){
+  stopAll(); closePop();
+  document.querySelectorAll('textarea').forEach(function(t){ t.textContent=t.value; });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(c){ if(c.checked) c.setAttribute('checked',''); else c.removeAttribute('checked'); });
+  var html='<!doctype html>\n'+document.documentElement.outerHTML;
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  a.download=(D.file||'apuntes').replace(/\.html$/,'')+'-con-mis-notas.html'; document.body.appendChild(a); a.click(); a.remove();
+  toast('Copia descargada');
+}
+function copySummary(){
+  var t=D.summary, n=document.querySelector('textarea[data-save="notas"]').value.trim(); if(n) t+='\n\n📝 Mis reflexiones:\n'+n;
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Resumen copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Resumen copiado'); }, fallback); } else fallback();
+}
+
+/* ---------- capa visual: progreso, paisaje, ícono que se llena, riel y pausa ---------- */
+(function(){
+  var R = document.documentElement; R.classList.add('js');
+  if(!document.querySelector('link[href*="Bricolage"]')){ var fl = document.createElement('link'); fl.rel = 'stylesheet'; fl.href = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap'; document.head.appendChild(fl); }
+  var NS = 'http://www.w3.org/2000/svg';
+  function $(id){ return document.getElementById(id); }
+  var bar = document.querySelector('.bar'); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px');
+
+  /* barra de progreso */
+  var prog = document.createElement('div'); prog.className = 'prog'; prog.setAttribute('aria-hidden','true'); prog.innerHTML = '<i></i>';
+  document.body.insertBefore(prog, document.body.firstChild); var pf = prog.firstChild;
+
+  /* ---- ícono del reproductor (D.icono: copa, cruz, vela o libro) ---- */
+  var ICO = {
+    copa:{d:'M6 6H34C34 20 28 26 20 27C12 26 6 20 6 6Z', top:6, bot:27, extra:'<path d="M20 27V39M12 42H28" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle class="gota" cx="5" cy="9" r="1.8" fill="var(--hl)"/><circle class="gota" cx="35" cy="9" r="1.8" fill="var(--hl)"/>'},
+    cruz:{d:'M17 3H23V15H35V21H23V45H17V21H5V15H17Z', top:3, bot:45, extra:''},
+    vela:{d:'M13 19H27V43H13Z', top:19, bot:43, extra:'<path d="M20 4C24 10 25 13 20 16C15 13 16 10 20 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 43H30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'},
+    libro:{d:'M4 10C12 8 17 9 20 12C23 9 28 8 36 10V38C28 36 23 37 20 40C17 37 12 36 4 38Z', top:8, bot:40, extra:'<path d="M20 12V40" stroke="currentColor" stroke-width="1.5" fill="none"/>'}
+  };
+  var ic = ICO[(D && D.icono) || 'libro'] || ICO.libro;
+  var pl = $('player'); pl.classList.add('on');
+  var fillBox = document.createElement('div'); fillBox.className = 'pfill'; fillBox.title = 'Tu avance en la lectura';
+  fillBox.innerHTML = '<svg viewBox="0 0 40 48" aria-hidden="true"><defs><clipPath id="pClip"><path d="'+ic.d+'"/></clipPath></defs><rect id="pFillR" x="0" y="'+ic.bot+'" width="40" height="0" fill="var(--hl)" clip-path="url(#pClip)"/><path d="'+ic.d+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'+ic.extra+'</svg><span class="pct" id="pPct">0%</span>';
+  pl.insertBefore(fillBox, pl.firstChild);
+  var info = document.createElement('div'); info.className = 'pinfo';
+  var now = $('pNow'); pl.appendChild(info); info.appendChild(now);
+  var rng = document.createElement('input'); rng.type = 'range'; rng.id = 'pRange'; rng.min = 0; rng.value = 0; rng.setAttribute('aria-label','Posición en el mensaje'); info.appendChild(rng);
+  $('pPlay').textContent = '▶'; $('pStop').title = 'Detener';
+
+  /* ---- paisaje ---- */
+  var ESC = {
+    amanecer:{s1:'#F0C29A',s2:'#F8E8CB',sol:205,luna:0,est:0,som:0,ven:.25,m:'#A5B4A8',h1:'#86A585',h2:'#628A67',pie:'Amanecer'},
+    dia:{s1:'#86BEE3',s2:'#DCEFF7',sol:72,luna:0,est:0,som:0,ven:.1,m:'#9FB4B0',h1:'#7FA67A',h2:'#5B8A5E',pie:'Mediodía'},
+    tarde:{s1:'#E6AE72',s2:'#F7DEB4',sol:150,luna:0,est:0,som:0,ven:.35,m:'#A69A8A',h1:'#879A6E',h2:'#62784F',pie:'Atardecer'},
+    noche:{s1:'#0F1430',s2:'#2E3460',sol:330,luna:1,est:1,som:.42,ven:.95,m:'#2B3448',h1:'#22332B',h2:'#192720',pie:'Noche'},
+    casa:{s1:'#F2B076',s2:'#FCE8C4',sol:118,luna:0,est:0,som:0,ven:1,m:'#B3A99C',h1:'#8FAE7F',h2:'#66915F',pie:'En casa'}
+  };
+  var esc = document.createElement('div'); esc.className = 'escena';
+  var stars = ''; for(var k=0;k<46;k++){ stars += '<circle cx="'+((k*73+17)%300)+'" cy="'+((k*151+11)%185)+'" r="'+((k%3)*.45+.5)+'"/>'; }
+  esc.innerHTML = '<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Paisaje que cambia mientras lees: amanece, anochece y llegas a casa">'+
+    '<defs><linearGradient id="eCielo" x1="0" y1="0" x2="0" y2="1"><stop id="eC1" offset="0" stop-color="#F2C9A0"/><stop id="eC2" offset="1" stop-color="#F7E7C8"/></linearGradient>'+
+    '<radialGradient id="eSol"><stop offset="0" stop-color="#FFF4C9"/><stop offset=".4" stop-color="#F8D57E"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient>'+
+    '<radialGradient id="eLuz"><stop offset="0" stop-color="#FFD98A" stop-opacity=".9"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs>'+
+    '<rect width="300" height="400" fill="url(#eCielo)"/>'+
+    '<g id="eEst" class="an" opacity="0" fill="#fff">'+stars+'</g>'+
+    '<g id="eSol" class="an" style="transform:translate(215px,250px)"><circle r="50" fill="url(#eSol)"/><circle r="17" fill="#FBE3A0"/></g>'+
+    '<g id="eLuna" class="an" opacity="0"><path transform="translate(70 92)" d="M0-14A14 14 0 1 0 14 0A11 11 0 1 1 0-14Z" fill="#F4F1D8"/></g>'+
+    '<path id="eMt" class="an" d="M0 215L40 172L78 198L122 140L166 188L208 150L252 192L300 160L300 270L0 270Z" fill="#9DB0A6"/>'+
+    '<path id="eH1" class="an" d="M0 252C60 218 120 232 170 224S262 206 300 216L300 400L0 400Z" fill="#7FA07F"/>'+
+    '<g transform="translate(228 186)"><path d="M0 14L13 3L26 14V30H0Z" fill="#ECE4D6"/><path d="M-3 15L13 1L29 15" fill="none" stroke="#7A4E3A" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="21" width="5" height="9" fill="#7A4E3A"/><rect id="eV1" class="an" x="3" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/><rect id="eV2" class="an" x="18" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/></g>'+
+    '<path id="eH2" class="an" d="M0 322C70 296 150 344 212 326S280 300 300 308L300 400L0 400Z" fill="#5E8463"/>'+
+    '<path id="eSenda" d="M60 400C90 382 180 388 190 352S128 306 172 284S236 254 241 218" fill="none" stroke="#EADFC4" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 7" opacity=".9"/>'+
+    '<g fill="#4E7553" opacity=".9"><path d="M160 392l3-10l3 10zM168 394l2-8l3 8z"/><path d="M250 372l3-10l3 10zM258 374l2-8l3 8z"/><path d="M14 330l3-9l3 9z"/></g>'+
+    '<rect id="eSom" class="an" width="300" height="400" fill="#070B1C" opacity="0"/>'+
+    '<g id="eViajero"><g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="5" r="2" fill="#FFD36B"/></g></g></svg><div class="pie" id="ePie"></div>';
+  var strip = document.createElement('div'); strip.className = 'strip';
+  var rail = document.createElement('nav'); rail.className = 'rail'; rail.setAttribute('aria-label','Secciones');
+  rail.innerHTML = '<ol><span class="line"></span></ol>';
+  document.body.appendChild(strip); document.body.appendChild(rail);
+  var ol = rail.querySelector('ol'), line = rail.querySelector('.line');
+  function place(){ var wide = innerWidth >= 1240; var host = wide ? rail : strip; if(esc.parentNode !== host){ host.insertBefore(esc, host.firstChild); } }
+  place();
+  var sinEsc = store('sinesc') === '1'; if(sinEsc) document.body.classList.add('sin-escena');
+  if(bar){ var bp = document.createElement('button'); bp.className = 'btn'; bp.id = 'bPais'; bp.type = 'button'; bp.textContent = 'Paisaje'; bp.title = 'Mostrar u ocultar el paisaje';
+    bp.onclick = function(){ document.body.classList.toggle('sin-escena'); store('sinesc', document.body.classList.contains('sin-escena') ? '1' : '0'); R.style.setProperty('--barh', bar.offsetHeight + 'px'); };
+    bar.insertBefore(bp, bar.querySelector('button[onclick^="fontStep(-1)"]') || null); }
+  var escActual = null, svgSenda = $('eSenda'), largo = svgSenda.getTotalLength(), viaj = $('eViajero');
+  function setEsc(n){
+    var e = ESC[n]; if(!e || n === escActual) return; escActual = n;
+    $('eC1').style.stopColor = e.s1; $('eC2').style.stopColor = e.s2;
+    $('eSol').style.transform = 'translate(215px,' + e.sol + 'px)';
+    $('eEst').style.opacity = e.est; $('eLuna').style.opacity = e.luna; $('eSom').style.opacity = e.som;
+    $('eV1').style.opacity = e.ven; $('eV2').style.opacity = e.ven;
+    $('eMt').style.fill = e.m; $('eH1').style.fill = e.h1; $('eH2').style.fill = e.h2;
+  }
+  function moverViajero(p){
+    p = Math.max(0, Math.min(1, p)); var pt = svgSenda.getPointAtLength(p*largo), s = 1.7 - .9*p;
+    viaj.setAttribute('transform', 'translate('+pt.x.toFixed(1)+' '+pt.y.toFixed(1)+') scale('+s.toFixed(3)+')');
+  }
+
+  /* ---- riel de secciones ---- */
+  var secs = [], links = [], sig = '';
+  function label(s){ var h = s.querySelector('h2'); if(!h) return ''; var c = h.cloneNode(true);
+    [].forEach.call(c.querySelectorAll('.n,.say,.min,button'), function(n){ n.remove(); }); return c.textContent.trim(); }
+  function build(){
+    var all = [].filter.call(document.querySelectorAll('.wrap section[id]'), function(s){ return s.offsetParent !== null && label(s); });
+    var s2 = all.map(function(s){ return s.id; }).join('|'); if(s2 === sig) return; sig = s2; secs = all;
+    [].slice.call(ol.querySelectorAll('a')).forEach(function(a){ a.remove(); }); links = [];
+    secs.forEach(function(s){ var a = document.createElement('a'); a.href = '#' + s.id; a.textContent = label(s); a.title = a.textContent; ol.appendChild(a); links.push(a); });
+  }
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.12}) : null;
+  function watch(){ [].forEach.call(document.querySelectorAll('.wrap section, .verse, .pp'), function(n){ if(io && !n._w){ n._w = 1; io.observe(n); } else if(!io){ n.classList.add('in'); } }); }
+  function escAuto(c){
+    var cont = secs.filter(function(s){ return /^s\d+$/.test(s.id); }), s = secs[c], k = cont.indexOf(s);
+    if(k < 0) return 'casa'; var f = cont.length > 1 ? k/(cont.length-1) : 0;
+    return f < .12 ? 'amanecer' : f < .4 ? 'dia' : f < .65 ? 'tarde' : f < .88 ? 'noche' : 'casa';
+  }
+
+  /* ---- lista de lo que se puede escuchar (para la barra de posición) ---- */
+  var RD = [];
+  function refreshRD(){ RD = readable(document.querySelector('.wrap')); rng.max = Math.max(0, RD.length - 1); }
+  rng.addEventListener('input', function(){ var el = RD[+rng.value]; if(!el) return; if(A.playing){ startFrom(el); } else { el.scrollIntoView({block:'center'}); } });
+
+  function upd(){
+    build(); watch(); if(!secs.length) return;
+    if(!RD.length) refreshRD();
+    var y = innerHeight*.4, c = 0;
+    secs.forEach(function(s,i){ if(s.getBoundingClientRect().top < y){ c = i; links[i].classList.add('seen'); } });
+    links.forEach(function(a,i){ a.classList.toggle('now', i === c); });
+    var h = R, p = h.scrollTop / ((h.scrollHeight - innerHeight) || 1); p = Math.max(0, Math.min(1, p));
+    pf.style.setProperty('--p', p);
+    var nm = secs[c].dataset.escena || escAuto(c); setEsc(nm);
+    $('ePie').textContent = ESC[nm].pie;
+    moverViajero(p);
+    if(innerWidth >= 1240){ line.style.height = (links[c].offsetTop + 14) + 'px'; }
+    var alto = (ic.bot - ic.top) * p, fr = $('pFillR'); fr.setAttribute('y', (ic.bot - alto).toFixed(2)); fr.setAttribute('height', alto.toFixed(2));
+    $('pPct').textContent = Math.round(p*100) + '%'; fillBox.classList.toggle('completo', p > .97);
+    var mid = innerHeight/2, bi = 0, bd = 1e9;
+    if(A.playing && A.q[A.i]){ var ix = RD.indexOf(A.q[A.i].el); if(ix >= 0) bi = ix; }
+    else { RD.forEach(function(e,i){ var r = e.getBoundingClientRect(), d = Math.abs((r.top+r.bottom)/2 - mid); if(d < bd){ bd = d; bi = i; } });
+      now.textContent = 'Toca ▶ para escuchar desde aquí · ' + links[c].textContent; }
+    rng.value = bi;
+  }
+  addEventListener('resize', function(){ place(); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px'); upd(); });
+  addEventListener('scroll', upd, {passive:true});
+  document.addEventListener('click', function(){ setTimeout(function(){ refreshRD(); upd(); }, 60); });
+  addEventListener('load', function(){ refreshRD(); upd(); }); refreshRD(); upd();
+
+  /* ---- pausa para respirar (opcional: <div class="pausa">…</div>) ---- */
+  [].forEach.call(document.querySelectorAll('.pausa'), function(box){
+    var btn = box.querySelector('button'), est = box.querySelector('.estado'), busy = false, tot = parseInt(box.dataset.seg || '30', 10);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      if(busy) return; busy = true; if(typeof stopAll === 'function') stopAll(); btn.disabled = true; box.classList.add('activa'); var s = tot, rj;
+      function tic(){ var fase = Math.floor((tot - s)/4) % 2 === 0 ? 'Inhala' : 'Exhala'; est.textContent = fase + ' · ' + s + ' s';
+        if(s <= 0){ clearInterval(rj); box.classList.remove('activa'); est.textContent = box.dataset.fin || 'Listo.'; btn.disabled = false; busy = false; return; } s--; }
+      tic(); rj = setInterval(tic, 1000);
+    });
+  });
+})();
+
+</script>
+<script>
+function buildTodo(){
+  var C=function(el){ var c=el.cloneNode(true);
+    [].forEach.call(c.querySelectorAll('.say,button.chain,.small'),function(n){n.remove();});
+    [].forEach.call(c.querySelectorAll('sup'),function(n){n.textContent='('+n.textContent+') ';});
+    [].forEach.call(c.querySelectorAll('li'),function(li){li.prepend('• '); li.append('\n');});
+    [].forEach.call(c.querySelectorAll('.pp>b'),function(n){n.append(': ');});
+    return c.textContent.replace(/[ \t]+/g,' ').replace(/\s*\n\s*/g,'\n').trim(); };
+  var g=function(k){ var e=document.querySelector('[data-save="'+k+'"]'); return e?e.value.trim():''; };
+  var out=[document.title.toUpperCase()];
+  if(g('pasaje')) out.push('Pasaje: '+g('pasaje')); if(g('tema')) out.push('Título o tema: '+g('tema'));
+  [].forEach.call(document.querySelectorAll('.wrap > div[id^="tab-"] > section'),function(sec){
+    var h=sec.querySelector('h2'); out.push('\n== '+(h?h.textContent.replace('🔊','').replace(/\s+/g,' ').trim():'')+' ==');
+    [].forEach.call(sec.children,function(el){
+      if(el.matches('h2,.study,.warn,.chains,.pausa,nav,.who')) return;
+      if(el.classList.contains('verse')){ var r=el.querySelector('.r'), p=el.querySelector('p'); out.push('📖 '+r.textContent+': '+C(p)); return; }
+      var t=C(el); if(t) out.push(t); });
+  });
+  var acc=[].map.call(document.querySelectorAll('.chk input:checked'),function(i){return '✔ '+i.parentElement.textContent.trim();});
+  out.push('\n== Mis reflexiones: cómo lo voy a aplicar a mi vida ==');
+  out.push(g('notas')||'(escribe aquí)'); if(acc.length) out.push(acc.join('\n'));
+  return out.join('\n');
+}
+function copyTodo(){
+  var t=buildTodo();
+  function fb(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Copiado: pégalo en tu reflexión'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Copiado: pégalo en tu reflexión'); }, fb); } else fb();
+}
+</script>
+</body></html>

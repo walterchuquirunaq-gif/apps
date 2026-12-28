@@ -1,0 +1,49 @@
+APP BIBLIOTECA "MENSAJES DE IGLESIA" EN GITHUB PAGES
+=====================================================
+Dirección de la app:  https://walterchuquirunaq-gif.github.io/apps/mensajes/
+Repositorio:          walterchuquirunaq-gif/apps  (público)
+
+QUÉ HAY EN LA CARPETA "mensajes"
+  index.html               lector + biblioteca + calendario (abre sola el mensaje más nuevo)
+  catalogo.json            catálogo base inicial (la app además busca archivos nuevos sola en GitHub)
+  sw.js                    caché offline (mensajes-v2)
+  manifest.webmanifest     nombre e íconos para instalarla
+  icono-*.png              íconos
+  domingos/                mensajes del domingo
+  vision/                  mensajes de Visión
+  shalom/                  mensajes y estudios de Shalom
+  escuelita/               lecciones de Escuelita Bíblica
+  estudios/                estudios adicionales (Pastor a Pastor, etc.)
+
+NO incluye: Madurez, Rebaños ni listas privadas de asistencia/seguimiento.
+
+PRIMERA VEZ (subir todo)
+  1. github.com > repositorio "apps" > Add file > Upload files.
+  2. Arrastra la carpeta "mensajes" ENTERA (con todas sus subcarpetas).
+  3. Commit changes. Espera 1 o 2 minutos.
+  4. Abre la dirección de arriba en tu celular y dale "Instalar app" / "Agregar a inicio".
+
+CADA VEZ QUE TENGAS UN MENSAJE NUEVO (a mano, sin editar índices)
+  1. En GitHub, entra a apps > mensajes > la carpeta que corresponda:
+     - domingos/
+     - vision/
+     - shalom/
+     - escuelita/
+     - estudios/
+     (Si creas una carpeta nueva dentro de mensajes/, que NO empiece por "_" ni se llame "madurez",
+      la app también la detecta automáticamente.)
+  2. Add file > Upload files > arrastra el archivo .html nuevo > Commit changes.
+  3. Espera 1 o 2 minutos y abre la app: ella consulta GitHub, lee la fecha y el título del HTML,
+     lo agrega sola a la biblioteca y al calendario, y muestra el más reciente al abrir.
+  - Si quieres forzar la revisión al instante: abre "Biblioteca" y toca "Buscar nuevos".
+
+CÓMO FECHAR LOS ARCHIVOS NUEVOS
+  La app primero busca la fecha dentro del texto .kicker del HTML (por ejemplo:
+  "3 de enero de 2027"). Si el HTML no tiene .kicker, la lee del nombre del archivo:
+  - AAAA-MM-DD  (ej. 2027-01-03-tema.html)
+  - DDMMAAAA    (ej. 03012027-tema.html)
+  - DDmmm       (ej. Apuntes-Mensaje-Domingo-03ene.html)
+  - mes DD      (ej. Mensaje-enero-3.html)
+
+PRIVACIDAD
+  El repositorio es público: no subas nombres personales ni datos de asistencia.

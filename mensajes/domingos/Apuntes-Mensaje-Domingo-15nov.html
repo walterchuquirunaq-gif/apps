@@ -1,0 +1,903 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mensaje del domingo · Dar sin buscar aplausos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>:root{
+  --bg:#eef0e8;--card:#f8f9f4;--ink:#1b2421;--muted:#5d6a64;--line:#cfd5c8;
+  --accent:#0e5a5f;--accent-soft:#d6e6e2;--verse:#0e5a5f;--verse-soft:#f8f9f4;
+  --me:#6b5600;--me-soft:#fbf0b4;--warn:#b8402b;--warn-soft:#fbeeea;
+  --study:#2d4f8f;--study-soft:#dde6f4;--hl:#ffe66b;--hl-ink:#1b2421;
+  --fs:18px;
+  --f-head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+    --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+    --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+    --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+  --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+  --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+  --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.72 var(--f-body);-webkit-font-smoothing:antialiased}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:700px;margin:0 auto;padding:64px 18px 120px}
+header{padding:48px 0 24px;margin-bottom:6px}
+.kicker{font:500 .85rem var(--f-head);color:var(--muted);margin:0 0 .6rem}
+h1{font:700 clamp(2.1rem,6.2vw,3.4rem)/1.04 var(--f-head);letter-spacing:-.02em;margin:0 0 .5rem}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--hl) 62% 92%,transparent 92%) no-repeat;background-size:100% 100%}
+.sub{color:var(--muted);font-size:1.05rem;margin:0}
+h2{font:700 1.65rem/1.14 var(--f-head);letter-spacing:-.01em;margin:0 0 1rem;display:flex;gap:.7rem;align-items:baseline}
+h2 .n{font:700 .95rem var(--f-head);color:var(--accent);min-width:1.4rem}
+h2 .say{margin-left:auto}
+section{padding:44px 0 8px;border-top:1px solid var(--line);scroll-margin-top:56px}
+p{margin:.6rem 0}
+ul,ol{padding-left:1.2rem;margin:.4rem 0 .8rem}
+li{margin:.3rem 0}
+a{color:var(--study)}
+.q{font-weight:600}
+.key{border-left:6px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:1.1rem 0;font:600 1.15rem/1.45 var(--f-head)}
+.me{margin:1.1rem 0;padding:.75rem 1rem;background:var(--me-soft);border-radius:3px 12px 12px 3px}
+.me b.tag{font:700 .8rem var(--f-head);color:var(--me)}
+.warn{margin:1.1rem 0;padding:.8rem 1rem;border:2px dashed var(--warn);border-radius:12px;font-size:.95rem}
+.warn b.tag{font:700 .8rem var(--f-head);color:var(--warn)}
+.study{margin:1.1rem 0;padding:.8rem 1rem;background:var(--study-soft);border-radius:3px 12px 12px 3px;font-size:.95rem}
+.study b.tag{font:700 .8rem var(--f-head);color:var(--study)}
+.verse{margin:1.4rem 0;padding:1.1rem 1.2rem 1.1rem 1.4rem;background:var(--verse-soft);border-radius:2px 14px 14px 2px;border-left:6px solid var(--verse);box-shadow:0 1px 0 var(--line)}
+.verse .r{font:700 .85rem var(--f-head);color:var(--verse);margin-bottom:.3rem}
+.verse p{margin:.1rem 0;font-size:1.1rem;line-height:1.7}
+.verse sup{font:700 .65rem var(--f-head);color:var(--verse);margin-right:.2rem}
+.hl{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/100% 70%;color:var(--hl-ink);padding:0 .05em}
+details{margin-top:6px;font-size:.92rem}
+summary{cursor:pointer;color:var(--verse);font:600 .85rem var(--f-head)}
+details p{font-family:var(--f-body)!important;font-size:.92rem!important;color:var(--muted)}
+.chains{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chain{border:1.5px solid var(--study);color:var(--study);background:transparent;border-radius:999px;padding:1px 10px;font:600 .78rem var(--f-head);cursor:pointer}
+.chain:hover{background:var(--study);color:var(--card)}
+.vref{color:var(--verse);font-weight:600;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit;font-weight:600}
+.g{border-bottom:2px dotted var(--study);cursor:help}
+.small{font-size:.85rem;color:var(--muted)}
+.draw{color:var(--muted);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.chip{background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-weight:500}
+.chip small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.pp{border-left:5px solid var(--c,var(--accent));padding:.1rem 0 .1rem .9rem;margin:.9rem 0}
+.pp>b:first-child{font:700 .85rem var(--f-head);color:var(--c,var(--accent));display:block}
+.pp ul{margin:.3rem 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font:500 .8rem var(--f-head);color:var(--muted);margin-top:18px}
+.legend span::before{content:"";display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.4rem;vertical-align:-1px}
+.l1::before{background:var(--accent)}.l2::before{background:var(--hl)}.l3::before{background:var(--warn)}.l4::before{background:var(--verse)}.l5::before{background:var(--study)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+nav.toc a{font:500 .8rem var(--f-head);text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+button{font:inherit;color:inherit}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font:600 .8rem var(--f-head)}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.say{background:none;border:1px solid var(--line);border-radius:999px;font:600 .72rem var(--f-head);padding:2px 9px;cursor:pointer;color:var(--muted)}
+.say:hover{color:var(--accent);border-color:var(--accent)}
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px;justify-content:flex-end;padding:10px 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .t{margin-right:auto;font:600 .85rem var(--f-head);color:var(--muted);align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:9px max(14px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.player .pfill{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.player .pfill svg{width:32px;height:38px;overflow:visible}
+.player .pfill .pct{font:600 .8rem var(--f-head);font-variant-numeric:tabular-nums;min-width:2.9em;color:var(--muted)}
+.player .pfill.completo svg{filter:drop-shadow(0 0 6px var(--hl))}
+.player .gota{opacity:0}
+.player .pfill.completo .gota{animation:gota 1.6s ease-in infinite}
+.player .pfill.completo .gota:nth-of-type(2){animation-delay:.8s}
+@keyframes gota{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+.player .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.player .pinfo{flex:1 1 220px;min-width:0}
+.player .now{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player input[type=range]{width:100%;accent-color:var(--accent);margin:4px 0 0}
+.player select{font:inherit;font-size:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 6px;max-width:200px}
+.player .btn.pri{width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:1rem}
+/* pestaña para plegar la barra de lectura */
+.player .ptab{order:-1;margin-left:auto;font:600 .75rem var(--f-head);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;color:var(--muted)}
+.player .ptab:hover{color:var(--accent);border-color:var(--accent)}
+.player.min{left:auto;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));flex-wrap:nowrap;gap:8px;padding:5px 8px 5px 12px;border:1px solid var(--line);border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.player.min>*:not(.pfill):not(.ptab){display:none}
+.player.min .pfill svg{width:20px;height:24px}
+.player.min .ptab{order:0;margin-left:0}
+body.pmin{padding-bottom:70px}
+@media (max-width:620px){.player{gap:4px 10px}.player .pinfo{order:3;flex-basis:100%}.player select{max-width:100px}#pVoice{display:none}.player .btn{padding:4px 9px}}
+code{overflow-wrap:anywhere}
+.reading{outline:3px solid var(--hl);outline-offset:3px;border-radius:8px;background-color:var(--hl)!important;color:var(--hl-ink)!important}
+.pop{position:absolute;z-index:40;max-width:min(420px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:12px 14px;font-size:.92rem;display:none}
+.pop.on{display:block}
+.pop h4{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pop .src{font-size:.75rem;color:var(--muted);margin-top:6px}
+.pop .list{max-height:50vh;overflow:auto;margin-top:6px}
+.pop .list div{padding:6px 0;border-bottom:1px solid var(--line)}
+.pop .list b{color:var(--verse)}
+.pop .x{float:right;background:none;border:0;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+dl.glos{margin:0}
+dl.glos dt{font-weight:700;margin-top:10px}
+dl.glos dd{margin:2px 0 0 0}
+dl.glos .src{font-size:.75rem;color:var(--muted)}
+.mem{font-size:1.1rem;line-height:1.9;background:var(--card);border-left:6px solid var(--verse);border-radius:2px 12px 12px 2px;padding:12px 14px}
+.mem .w{transition:.15s}
+.mem .w.h{color:transparent;background:var(--line);border-radius:4px;cursor:pointer}
+.quiz .qq{margin:14px 0 6px;font-weight:600}
+.quiz .opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
+.quiz .opt.ok{border-color:var(--verse);background:var(--accent-soft)}
+.quiz .opt.bad{border-color:var(--warn);background:var(--warn-soft)}
+.quiz .exp{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+.plan .d{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.plan .d b{min-width:84px;font-family:var(--f-head)}
+textarea{width:100%;min-height:120px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.toast{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font:600 .85rem var(--f-head);z-index:50;display:none}
+/* — capa de movimiento (todo en el propio archivo, sin internet) — */
+.prog{position:fixed;inset:0 0 auto 0;height:4px;z-index:60;pointer-events:none}
+.prog i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+body{padding-bottom:132px}
+.rail{display:none;position:fixed;z-index:25}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:block;text-decoration:none;color:var(--muted);font:500 .82rem/1.3 var(--f-head)}
+.rail a::before{content:"";display:inline-block;box-sizing:border-box;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.25s}
+.rail a.seen::before{border-color:var(--accent);background:var(--accent)}
+.rail a.now{color:var(--ink);font-weight:700}
+.rail a.now::before{transform:scale(1.35);box-shadow:0 0 0 4px var(--accent-soft)}
+/* paisaje que cambia: en la columna izquierda (pantallas anchas) o en una franja bajo la barra */
+.escena{position:relative;overflow:hidden;background:#cfd5c8}
+.escena svg{display:block;width:100%;height:100%}
+.escena .pie{position:absolute;left:10px;bottom:8px;right:10px;font:600 .72rem var(--f-head);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.65)}
+.escena stop{transition:stop-color 1.4s ease}
+.escena .an{transition:fill 1.4s ease,opacity 1.4s ease,transform 1.8s ease}
+.strip{position:fixed;top:var(--barh,50px);left:0;right:0;height:108px;z-index:15;border-bottom:1px solid var(--line)}
+.strip .escena{height:100%}
+body.sin-escena .strip{display:none}
+body:not(.sin-escena) .wrap{padding-top:176px}
+body:not(.sin-escena) section{scroll-margin-top:170px}
+@media (min-width:1240px){
+  .strip{display:none}
+  body:not(.sin-escena) .wrap{padding-top:64px}
+  body:not(.sin-escena) section{scroll-margin-top:56px}
+  .rail{display:block;top:78px;left:calc(50% - 350px - 230px);width:200px;max-height:calc(100vh - 220px);overflow:auto}
+  .rail .escena{width:200px;height:230px;border-radius:12px;margin-bottom:14px}
+  body.sin-escena .rail .escena{display:none}
+  .rail ol{position:relative;padding-left:30px}
+  .rail ol::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;background:var(--line)}
+  .rail .line{position:absolute;left:4px;top:8px;width:2px;background:var(--accent);height:0;transition:height .35s ease}
+  .rail a{position:relative;padding:.38rem 0}
+  .rail a::before{position:absolute;left:-30px;top:.62rem}
+}
+/* pausa para respirar */
+.pausa{margin:1.6rem 0;padding:26px 20px;border-radius:14px;background:#1b2240;color:#e7eaf6;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.pausa .circulo{width:84px;height:84px;will-change:transform;border-radius:50%;background:radial-gradient(circle,#f6d98e 0%,#c9a24c 55%,rgba(201,162,76,.15) 70%);transform:scale(.75)}
+.pausa h3{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pausa p{margin:0 0 10px;font-size:.95rem;color:#c5cbe4}
+.pausa .btn{background:#2b3563;color:#fff;border-color:#4a5590}
+.pausa .estado{font:600 .85rem var(--f-head);margin-left:10px;color:#f6d98e}
+@media (prefers-reduced-motion:no-preference){
+  .js h1 em{background-size:0% 100%;animation:draw 1.2s .3s cubic-bezier(.3,.7,.2,1) forwards}
+  @keyframes draw{to{background-size:100% 100%}}
+  .js h2{clip-path:inset(0 100% 0 0);transition:clip-path .7s cubic-bezier(.2,.7,.2,1)}
+  .js section.in h2{clip-path:inset(0 0 0 0)}
+  .js .pp{opacity:0;transform:translateX(-10px);transition:.45s ease}
+  .js .pp.in{opacity:1;transform:none}
+  .js .hl{background-size:0% 70%;transition:background-size 1.1s cubic-bezier(.3,.7,.2,1) .25s}
+  .js .verse.in .hl{background-size:100% 70%}
+}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .js .hl,.js .verse.in .hl{transition:none;background-size:0% 70%;animation:sweep linear both;animation-timeline:view();animation-range:entry 35% cover 52%}
+    @keyframes sweep{to{background-size:100% 70%}}
+    .js .verse p{animation:wake linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+    @keyframes wake{from{opacity:.35}to{opacity:1}}
+    .prog i{transform:scaleX(0);animation:fill linear both;animation-timeline:scroll(root)}
+    @keyframes fill{to{transform:scaleX(1)}}
+  }
+}
+@media (prefers-reduced-motion:reduce){.escena stop,.escena .an{transition:none}.player .pfill.completo .gota{animation:none}}
+@media (max-width:560px){.bar .t{display:none}}
+@media print{.bar,.player,.pop,nav.toc,.say,.noprint,.toast,.rail,.prog,.strip,.pausa{display:none!important}body{background:#fff;color:#000;padding-bottom:0}.wrap,body:not(.sin-escena) .wrap{padding-top:0}section{break-inside:avoid;border-top:0}.js h2,.js .pp{clip-path:none;opacity:1;transform:none}.js .hl{background-size:100% 70%;animation:none}.js .verse p{animation:none;opacity:1}.mem .w.h{color:inherit;background:none}}
+
+.pop{max-height:70vh;overflow:auto}</style><meta name="robots" content="noindex">
+</head><body>
+<div class="bar">
+  <span class="t">Domingo · Dar sin buscar aplausos</span>
+  <button class="btn pri" id="playAll" title="Escuchar todo el mensaje">🔊 Escuchar</button>
+  <button class="btn" onclick="fontStep(-1)" title="Letra más pequeña">A−</button>
+  <button class="btn" onclick="fontStep(1)" title="Letra más grande">A+</button>
+  <button class="btn" onclick="toggleTheme()" title="Modo claro / oscuro">☀︎/☾</button>
+</div>
+<div class="wrap">
+<header>
+  <p class="kicker">Mensaje del domingo · 15 de noviembre de 2026 · Pastor Eddy</p>
+  <h1>Dar sin buscar <em>aplausos</em></h1>
+  <p class="sub">Mateo 6:1-4 — ayudar al necesitado para Dios y no para que nos vean.</p>
+  <div class="legend"><span class="l1">Idea del mensaje</span><span class="l2">Mis notas</span><span class="l4">Versículo</span><span class="l5">Estudio (lo agregué yo)</span><span class="l3">Para revisar</span></div>
+  <p class="small noprint">Toca las palabras <span class="g" data-g="subrayado">subrayadas</span> para ver qué significan, las citas en verde para leer el versículo y las cadenas azules para seguir el tema en toda la Biblia.</p>
+</header>
+
+<nav class="toc">
+  <a href="#s0">En una frase</a><a href="#s1">¿Esperamos aplausos?</a><a href="#s2">La justicia de Dios</a><a href="#s3">La actitud al dar</a><a href="#s4">El corazón en el servicio</a><a href="#s5">La recompensa del Padre</a><a href="#s6">Reflexión final</a><a href="#ap">Para aplicar</a><a href="#rep">Repaso</a><a href="#plan">Plan</a><a href="#glo">Glosario</a><a href="#ver">Verificación</a>
+</nav>
+
+<section id="s0"><h2>En una frase <button class="say">🔊</button></h2>
+  <div class="key">Dar y servir es para Dios y para el que lo necesita, no para que nos aplaudan: el Padre ve lo secreto, y lo que Él quiere es nuestro corazón.</div>
+</section>
+
+<section id="s1"><h2><span class="n">1</span> ¿Esperamos que nos aplaudan? <button class="say">🔊</button></h2>
+  <p class="q">¿Cuántos queremos que, al hacer una obra buena, alguien nos alabe o nos exalte por lo que hemos hecho?</p>
+  <p>Los seres humanos somos sociales, y en el mundo secular se busca algo positivo: la aprobación. Por eso Jesús habló de manera directa.</p>
+  <p><b>Mateo 6:1-24</b> <button class="vref" data-ref="Mateo 6:1-24">leer el pasaje</button></p>
+  <ul>
+    <li>No se debe actuar buscando alabanza.</li>
+  </ul>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur (Mt 6:1-18)</b>
+    <p>Aquí Jesús amplía lo que dijo en 5:20: la rectitud de los fariseos era deficiente, y lo muestra con tres actos: las <span class="g" data-g="limosna">limosnas</span> (vv. 1-4), la oración (vv. 5-15) y el ayuno (vv. 16-18). Eran actos de adoración a Dios, nunca para exaltar la propia rectitud ni ganar la admiración de otros.</p>
+  </div>
+  <div class="study"><b class="tag">ESTUDIO · Wiersbe (Mateo 6)</b>
+    <p>Wiersbe resume el capítulo como la verdadera justicia practicada en la vida del creyente, y dice que la clave es el v. 1: nuestra relación con Dios debe ser secreta, para que Dios la vea y no para que la gente la aplauda.</p>
+  </div>
+  <div class="warn"><b class="tag">PARA REVISAR</b> Mateo 6:1-24 es más que el tema de hoy: limosna (vv. 1-4), oración (vv. 5-15), ayuno (vv. 16-18), tesoros (vv. 19-21) y los dos señores (vv. 22-24). Por lo que anotaste, el mensaje se centró en los vv. 1-4.</div>
+  <div class="chains"><button class="chain" data-chain="1399">1399 · Exhibición</button><button class="chain" data-chain="3307">3307 · Hipocresía</button></div>
+</section>
+
+<section id="s2"><h2><span class="n">2</span> La justicia que Dios quiere <button class="say">🔊</button></h2>
+  <div class="verse"><div class="r">Mateo 5:20 · RVR1960</div><p><sup>20</sup>Porque os digo que <span class="hl">si vuestra <span class="g" data-g="justicia">justicia</span> no fuere mayor que la de los <span class="g" data-g="fariseos">escribas y fariseos</span></span>, no entraréis en el reino de los cielos.</p><details><summary>NTV</summary><p><sup>20</sup>Les advierto: a menos que su justicia supere a la de los maestros de la ley religiosa y a la de los fariseos, nunca entrarán en el reino del cielo.</p></details></div>
+  <ul>
+    <li>A esos hipócritas nos llama a seguir su justicia.</li>
+    <li>Aprender a ofrendar y extender la mano es para los creyentes.</li>
+    <li>Podemos pertenecer a la clase media o pobre, y aun así podemos apoyarnos unos a otros. En la iglesia primitiva se apoyaban para que a nadie le faltara nada (<button class="vref" data-ref="Hechos 4:34-35">Hch 4:34-35</button>).</li>
+    <li>«Estoy interesado en apoyar al prójimo».</li>
+  </ul>
+  <div class="warn"><b class="tag">PARA REVISAR</b> Mateo 5:20 dice que nuestra justicia debe ser <b>mayor</b> que la de los escribas y fariseos, no que sigamos la de ellos. Si el pastor quiso decir que Jesús nos llama a seguir la justicia de Dios (no la de esos hipócritas), encaja con el resto del mensaje; lo dejé tal cual en tus notas.</div>
+
+  <div class="verse"><div class="r">Mateo 6:1 · RVR1960</div><p><sup>1</sup><span class="hl">Guardaos de hacer vuestra <span class="g" data-g="justicia">justicia</span> delante de los hombres, para ser vistos de ellos</span>; de otra manera no tendréis <span class="g" data-g="recompensa">recompensa</span> de vuestro Padre que está en los cielos.</p><details><summary>NTV</summary><p><sup>1</sup>¡Tengan cuidado! No hagan sus buenas acciones en público para que los demás los admiren, porque perderán la recompensa de su Padre, que está en el cielo.</p></details></div>
+  <ul>
+    <li><b>Justicia</b>: práctica de Dios que debemos desarrollar.</li>
+    <li>Deuteronomio 6:25 habla de observar los mandamientos.</li>
+    <li>Obediencia a la palabra de Dios.</li>
+  </ul>
+  <div class="verse"><div class="r">Deuteronomio 6:25 · RVR1960</div><p><sup>25</sup>Y tendremos <span class="g" data-g="justicia">justicia</span> cuando cuidemos de <span class="hl">poner por obra todos estos mandamientos</span> delante de Jehová nuestro Dios, como él nos ha mandado.</p></div>
+  <p class="q">Dios quiere que entendamos: ¿qué es la justicia de Dios?</p>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur</b>
+    <p><b>Dt 6:25.</b> «Tendremos justicia» es una relación verdadera y personal con Dios que se manifiesta en la vida de cada uno. No hay lugar para el legalismo ni para preocuparse por lo externo, porque el motivo de esa justicia tiene que ser el amor a Dios (v. 5).</p>
+    <p><b>Mt 5:20.</b> El fariseísmo ablandaba la ley al enfatizar solo la obediencia externa; Jesús muestra que la ley reclama una conformidad interna con su espíritu. Y como los pecadores solo logran una justicia defectuosa, la única que justifica es la justicia perfecta de Dios, dada a quien cree (Gn 15:6; Ro 4:5).</p>
+  </div>
+  <div class="study"><b class="tag">ESTUDIO · comparación RVR / NTV (lo agregué yo)</b>
+    <p>En Mt 6:1 la RVR1960 dice «vuestra justicia» y la NTV «sus buenas acciones». Las dos hablan de lo mismo: las obras de piedad que Jesús desglosa enseguida (limosna, oración y ayuno).</p>
+  </div>
+  <div class="chains"><button class="chain" data-chain="3266">3266 · Justicia</button><button class="chain" data-chain="3491">3491 · Fariseos</button><button class="chain" data-chain="3252">3252 · Recompensas</button></div>
+</section>
+
+<section id="s3"><h2><span class="n">3</span> La actitud al dar <button class="say">🔊</button></h2>
+  <p class="q">Si vamos por la calle y nos piden limosna, ¿qué vamos a hacer? ¿Irías a una calle solo para dar una limosna?</p>
+  <div class="key">A veces polarizamos los puntos: no es que no debamos dejarnos ver. Lo importante es ¿con qué sentido haces estas obras de caridad?</div>
+  <ul>
+    <li>En la TV salen personas ayudando. ¿Para qué lo hacen? ¿Para ser aplaudidos por los demás o como levantamiento público?</li>
+    <li>Los fariseos solían escribir papeles y colocarlos en la frente y en los brazos.</li>
+  </ul>
+  <div class="verse"><div class="r">Mateo 6:2-3 · RVR1960</div><p><sup>2</sup>Cuando, pues, des <span class="g" data-g="limosna">limosna</span>, <span class="hl">no hagas tocar trompeta delante de ti</span>, como hacen los <span class="g" data-g="hipocrita">hipócritas</span> en las <span class="g" data-g="sinagoga">sinagogas</span> y en las calles, para ser alabados por los hombres; de cierto os digo que ya tienen su recompensa. <sup>3</sup>Mas cuando tú des limosna, <span class="hl">no sepa tu izquierda lo que hace tu derecha</span>,</p><details><summary>NTV</summary><p><sup>2</sup>Cuando le des a alguien que pasa necesidad, no hagas lo que hacen los hipócritas que tocan la trompeta en las sinagogas y en las calles para llamar la atención a sus actos de caridad. Les digo la verdad, no recibirán otra recompensa más que ésa. <sup>3</sup>Pero tú, cuando le des a alguien que pasa necesidad, que no sepa tu mano izquierda lo que hace tu derecha.</p></details></div>
+  <ul>
+    <li>Habla sobre ser luz. Dios quiere ver nuestro corazón y cómo lo estamos haciendo.</li>
+    <li>El «ser vistos» viene del griego <span class="g" data-g="theaomai">«theaomai»</span> (como teatro, hacer espectáculo). Jesús nos manda a no hacer espectáculo.</li>
+    <li>Si prestas, evalúa si te puede devolver; y si no puede, dalo como ofrenda.</li>
+  </ul>
+  <p>A veces han querido esconderse en un rincón, y eso no es así (la idea de que «ni tu mejor amigo debe enterarse de lo que estás haciendo»). Se trata de ver la necesidad de los demás y estar dispuesto a apoyarlo.</p>
+  <p>En el curso de Madurez dijeron: «No los conozco a todos». Pero si conoces a alguien, o ves que puede tener una necesidad, debemos ver la forma de ayudarlo.</p>
+
+  <div class="warn"><b class="tag">PARA REVISAR</b> «Ser vistos» está en Mateo 6:<b>1</b> («para ser vistos de ellos»), no en los vv. 2-3. El verbo griego es de la familia de «theaomai»; Mt 23:5 lo usa igual con las filacterias. Que esa familia de palabras tenga que ver con «teatro» y espectáculo es correcto (lo comprobé en Blue Letter Bible; link en «Verificación»).</div>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur (Mt 6:2)</b>
+    <p><span class="g" data-g="hipocrita">«Hipócritas»</span> viene del teatro griego: era el personaje que usaba una máscara. En el NT suele describir a alguien que se engaña a sí mismo. Y «ya tienen su recompensa» significa que su recompensa fue haber sido vistos, y nada más: Dios no recompensa la hipocresía.</p>
+  </div>
+
+  <p class="q">¿Y «ser luz»? ¿Entonces sí debemos dejarnos ver?</p>
+  <div class="verse"><div class="r">Mateo 5:16 · RVR1960</div><p><sup>16</sup>Así alumbre vuestra luz delante de los hombres, <span class="hl">para que vean vuestras buenas obras, y glorifiquen a vuestro Padre</span> que está en los cielos.</p><details><summary>NTV</summary><p><sup>16</sup>De la misma manera, dejen que sus buenas acciones brillen a la vista de todos, para que todos alaben a su Padre celestial.</p></details></div>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur (Mt 5:16) + lo agregué yo</b>
+    <p>MacArthur: una vida piadosa da un testimonio convincente del poder salvador de Dios, y eso lo glorifica. Lo que cambia entre 5:16 y 6:1 es el <b>para qué</b>: en 5:16, «para que glorifiquen a vuestro Padre»; en 6:1, «para ser vistos de ellos». La acción puede verse igual; el corazón no. Por eso el pastor dijo que no se trata de esconderse, sino del sentido.</p>
+  </div>
+
+  <p class="q">Las filacterias: los «papeles» en la frente y los brazos</p>
+  <div class="verse"><div class="r">Mateo 23:5 · RVR1960</div><p><sup>5</sup><span class="hl">Antes, hacen todas sus obras para ser vistos por los hombres</span>. Pues ensanchan sus <span class="g" data-g="filacterias">filacterias</span>, y extienden los flecos de sus mantos;</p><details><summary>NTV</summary><p><sup>5</sup>Todo lo que hacen es para aparentar. En los brazos se ponen anchas cajas de oración con versículos de la Escritura, y usan túnicas con flecos muy largos.</p></details></div>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur (Mt 23:5)</b>
+    <p>Las <span class="g" data-g="filacterias">filacterias</span> eran cajas de cuero con pergaminos escritos (Éx 13:1-10, 11-16; Dt 6:4-9; 11:13-21), que se llevaban en la frente y en el brazo izquierdo al orar. Venían de entender literalmente textos como Éx 13:9 y Dt 6:8. Los fariseos ensanchaban las correas para que se notaran. Y sobre los flecos del manto, MacArthur dice que Jesús mismo los vistió: el problema no era el objeto, sino hacerlo más grande para parecer más espiritual.</p>
+  </div>
+  <div class="study"><b class="tag">ESTUDIO · lo agregué yo</b>
+    <p><b>Lo de «que no sepa tu izquierda lo que hace tu derecha» (v. 3).</b> Es una forma de hablar: dar sin alarde, sin llevar la cuenta ni darte palmaditas. Calza con lo que aclaró el pastor: no es esconderse de todos, es ayudar sin hacer espectáculo. Pregúntale al pastor si lo quiso decir así.</p>
+    <p><b>Lo de prestar.</b> Lucas 6:34-35 va en la misma línea: <button class="vref" data-ref="Lucas 6:34-35">Lc 6:34-35</button> dice «prestad, no esperando de ello nada». Lo que dijo el pastor parece una guía práctica; yo no lo cambié.</p>
+  </div>
+  <div class="chains"><button class="chain" data-chain="1399">1399 · Exhibición</button><button class="chain" data-chain="1430">1430 · Fariseísmo</button><button class="chain" data-chain="3307">3307 · Hipocresía</button><button class="chain" data-chain="2233">2233 · Dar</button></div>
+</section>
+
+<section id="s4"><h2><span class="n">4</span> El corazón en el servicio <button class="say">🔊</button></h2>
+  <p class="q">¿Podemos estar en el lugar correcto y en el momento correcto?</p>
+  <p>Solo con eso no basta. Puedes estar haciendo todo «correctamente», pero si tu mente está en otras cosas y tu corazón no está en servir a Dios o a tus hermanos, terminas haciéndolo por obligación.</p>
+  <div class="key">¡Dios no quiere tus obras, Él quiere nuestro corazón!</div>
+  <div class="warn"><b class="tag">PARA REVISAR</b> Dios sí quiere obras: Efesios 2:10 dice que fuimos creados «para buenas obras». Lo que rechaza son las obras sin corazón (Mt 15:8; Is 29:13: «este pueblo de labios me honra, mas su corazón está lejos de mí»). MacArthur sobre Ef 2:10: las buenas obras no producen la salvación, pero son su fruto y su evidencia. Entiendo que el pastor quiso decir «no solo obras»; lo dejé como lo anotaste.</div>
+
+  <p>Debemos estar conscientes de estar en la presencia de Dios. Hagámoslo como para Dios y no como para los hombres.</p>
+  <div class="verse"><div class="r">Colosenses 3:23 · RVR1960</div><p><sup>23</sup>Y todo lo que hagáis, <span class="hl">hacedlo de corazón, como para el Señor y no para los hombres</span>;</p><details><summary>NTV</summary><p><sup>23</sup>Trabajen de buena gana en todo lo que hagan, como si fuera para el Señor y no para la gente.</p></details></div>
+  <p>A veces podemos ofrendar buscando un beneficio propio o alabanza. La limosna se enfoca en quitar la necesidad.</p>
+  <div class="verse"><div class="r">Deuteronomio 14:28-29 · RVR1960</div><p><sup>28</sup>Al fin de cada tres años sacarás todo el <span class="g" data-g="diezmo">diezmo</span> de tus productos de aquel año, y lo guardarás en tus ciudades. <sup>29</sup>Y vendrá el <span class="g" data-g="levita">levita</span>, que no tiene parte ni heredad contigo, y <span class="hl">el extranjero, el huérfano y la viuda</span> que hubiere en tus poblaciones, y comerán y serán saciados; para que Jehová tu Dios te bendiga en toda obra que tus manos hicieren.</p><details><summary>NTV</summary><p><sup>28</sup>Al final de cada tercer año, lleva todo el diezmo de la cosecha de ese año a la ciudad más cercana y almacénalo allí. <sup>29</sup>Dáselo a los levitas —quienes no recibirán ninguna asignación de tierra como las demás tribus— y también a los extranjeros que vivan en medio de ti, a los huérfanos y a las viudas de tus ciudades, para que coman y se sacien. Entonces el SEÑOR tu Dios te bendecirá en todo tu trabajo.</p></details></div>
+  <p class="q">Todos los hijos de Dios tienen que ser <span class="g" data-g="caritativo">caritativos</span>. ¿Estamos dispuestos a dar aun en nuestra necesidad o en nuestra pobreza?</p>
+  <ul>
+    <li>Dios no quiere que todos los actos tengan como fin ser adorados por los hombres y que Él quede en segundo plano.</li>
+    <li>Por eso debemos guardarnos y darle el primer lugar a Dios.</li>
+  </ul>
+  <p><b>Referencias del pastor</b></p>
+  <div class="grid">
+    <div class="chip"><button class="vref" data-ref="2 Corintios 9:1-8">2 Co 9:1-8</button></div>
+    <div class="chip"><button class="vref" data-ref="2 Corintios 8:3-8">2 Co 8:3-8</button><small>el ejemplo de dar, como la viuda que ofrendó en su pobreza</small></div>
+    <div class="chip"><button class="vref" data-ref="2 Corintios 8:13-14">2 Co 8:13</button></div>
+    <div class="chip"><button class="vref" data-ref="Gálatas 6:9-10">Gá 6:9-10</button><small>ayudar en la necesidad</small></div>
+  </div>
+  <p>Debemos desprendernos de lo material para los que lo necesitan, teniendo cuidado con la <span class="g" data-g="vanagloria">vanagloria</span>. (¿Por qué se usan las redes sociales? A veces para hacer visibles todas las caridades.)</p>
+
+  <div class="verse"><div class="r">2 Corintios 8:2-3 · RVR1960</div><p><sup>2</sup>que en grande prueba de tribulación, la abundancia de su gozo y <span class="hl">su profunda pobreza abundaron en riquezas de su <span class="g" data-g="generosidad">generosidad</span></span>. <sup>3</sup>Pues doy testimonio de que con agrado han dado conforme a sus fuerzas, y aun más allá de sus fuerzas,</p></div>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur (2 Co 8:2-3)</b>
+    <p>Los macedonios eran pobres en extremo, pero su gozo desbordó en generosidad. Pablo resalta tres cosas de su ofrenda voluntaria: <b>«conforme a sus fuerzas»</b> (de manera proporcional: Dios no fija una cantidad), <b>«aun más allá de sus fuerzas»</b> (dar cuesta, es un sacrificio; cp. Mr 12:41-44) y <b>«con agrado»</b> (por voluntad propia, sin presión).</p>
+  </div>
+  <div class="warn"><b class="tag">PARA REVISAR</b> La viuda no aparece en 2 Corintios 8: es la de Marcos 12:41-44 (y Lc 21:1-4). Lo de 2 Co 8:3-8 es el ejemplo de las iglesias de Macedonia. MacArthur sí las conecta: remite a Mr 12:41-44 en su nota sobre 8:3. Y ojo con 8:13: Pablo no pide que ellos pasen apuros para que otros descansen, sino igualdad (v. 14). Dar con sacrificio no es dar sin sabiduría.</div>
+  <div class="verse"><div class="r">Marcos 12:42-44 · RVR1960</div><p><sup>42</sup>Y vino una viuda pobre, y echó dos blancas, o sea un cuadrante. <sup>43</sup>Entonces llamando a sus discípulos, les dijo: De cierto os digo que esta viuda pobre echó más que todos los que han echado en el arca; <sup>44</sup>porque todos han echado de lo que les sobra; pero ésta, <span class="hl">de su pobreza echó todo lo que tenía, todo su sustento</span>.</p><details><summary>NTV</summary><p><sup>42</sup>Entonces llegó una viuda pobre y echó dos monedas pequeñas. <sup>43</sup>Jesús llamó a sus discípulos y les dijo: Les digo la verdad, esta viuda pobre ha dado más que todos los demás que ofrendan. <sup>44</sup>Pues ellos dieron una mínima parte de lo que les sobraba, pero ella, con lo pobre que es, dio todo lo que tenía para vivir.</p></details></div>
+
+  <div class="verse"><div class="r">2 Corintios 9:7 · RVR1960</div><p><sup>7</sup>Cada uno dé como propuso en su corazón: <span class="hl">no con tristeza, ni por necesidad, porque Dios ama al <span class="g" data-g="dador">dador alegre</span></span>.</p><details><summary>NTV</summary><p><sup>7</sup>Cada uno debe decidir en su corazón cuánto dar; y no den de mala gana ni bajo presión, porque Dios ama a la persona que da con alegría.</p></details></div>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur y Wiersbe (2 Co 9:7)</b>
+    <p>MacArthur: «como propuso» indica un plan pensado de antemano, de corazón y voluntario, no impulsivo ni obligado. «Con tristeza» es dar por un deber formal, sin gozo; «por necesidad» es dar bajo presión y legalismo. Y «alegre» es la palabra de la que sale «hilaridad»: Dios ama al corazón entusiasta con cada oportunidad de ser generoso. Wiersbe añade que el v. 7 se aplica mal con frecuencia: habla menos de <i>cuánto</i> damos y más de <i>cómo</i> lo damos.</p>
+    <p>Esto calza con lo que dijo el pastor de hacerlo «por obligación»: dar por obligación es perderse el gozo de dar.</p>
+  </div>
+  <div class="verse"><div class="r">Gálatas 6:9-10 · RVR1960</div><p><sup>9</sup>No nos cansemos, pues, de hacer bien; porque a su tiempo segaremos, si no desmayamos. <sup>10</sup>Así que, según tengamos oportunidad, <span class="hl">hagamos bien a todos, y mayormente a los de la familia de la fe</span>.</p></div>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur (Gá 6:10)</b>
+    <p>«Oportunidad» no es un momento ocasional sino un período fijo: toda la vida del creyente es un privilegio para servir a otros en el nombre de Cristo. Y amar a los hermanos en la fe es la prueba básica de nuestro amor a Dios.</p>
+  </div>
+  <div class="chains"><button class="chain" data-chain="2233">2233 · Dar</button><button class="chain" data-chain="2239">2239 · Mezquindad</button><button class="chain" data-chain="3829">3829 · Hacer el bien</button><button class="chain" data-chain="2229">2229 · Benevolencia</button></div>
+</section>
+
+<section id="s5"><h2><span class="n">5</span> La recompensa del Padre <button class="say">🔊</button></h2>
+  <div class="verse"><div class="r">Mateo 6:4 · RVR1960</div><p><sup>4</sup>para que sea tu <span class="g" data-g="limosna">limosna</span> en secreto; y <span class="hl">tu Padre que ve en lo secreto</span> te <span class="g" data-g="recompensa">recompensará</span> en público.</p><details><summary>NTV</summary><p><sup>4</sup>Entrega tu ayuda en privado, y tu Padre, quien todo lo ve, te recompensará.</p></details></div>
+  <ul>
+    <li>La mirada del Padre que ve en lo secreto.</li>
+    <li>Hacer con autenticidad lo que se hace, sin segundas intenciones.</li>
+    <li>Si haces las cosas de corazón, tendrás la recompensa de Dios.</li>
+    <li>No hago las cosas para que los demás me vean, sino para Dios. Si queremos que alguien lo sepa, Dios ya lo sabe y Él nos recompensa.</li>
+  </ul>
+  <p>El Padre nos ve y Él dará la recompensa que merecemos.</p>
+  <div class="key">La persona que anda buscando una <span class="g" data-g="retribucion">retribución</span> no lo hace por amor. Pero la que hace las cosas por amor, la recompensa es mayor.</div>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur y Wiersbe</b>
+    <p>MacArthur sobre «que ve en lo secreto»: Dios es <span class="g" data-g="omnisciente">omnisciente</span> (cp. Mt 6:6, 18; Jer 17:10; He 4:13). Y Wiersbe, sobre el v. 1: Dios no permite dos recompensas, una de los humanos y otra del cielo. A los fariseos les encantaba hacer propaganda de sus ofrendas (Mc 12:38-40).</p>
+  </div>
+  <div class="study"><b class="tag">ESTUDIO · lo agregué yo (comprobado en tu RVR)</b>
+    <p>Jesús repite dos frases en los tres ejemplos: para los hipócritas, «ya tienen su recompensa» (Mt 6:2, 5, 16); para quien lo hace en secreto, «tu Padre que ve en lo secreto te recompensará» (Mt 6:4, 6, 18). La recompensa de la gente y la del Padre no se juntan: hay que escoger a quién le damos.</p>
+  </div>
+  <p class="q">¿Por amor, o por retribución? El amor cambia todo:</p>
+  <div class="verse"><div class="r">1 Corintios 13:3 · RVR1960</div><p><sup>3</sup>Y si repartiese todos mis bienes para dar de comer a los pobres, y si entregase mi cuerpo para ser quemado, <span class="hl">y no tengo amor, de nada me sirve</span>.</p><details><summary>NTV</summary><p><sup>3</sup>Si diera todo lo que tengo a los pobres y hasta sacrificara mi cuerpo, podría jactarme de eso; pero si no amara a los demás, no habría logrado nada.</p></details></div>
+  <div class="study"><b class="tag">ESTUDIO · MacArthur (1 Co 13:3)</b>
+    <p>Ni siquiera ofrecer todas las posesiones, ni morir quemado, traería beneficio espiritual alguno si no nace del amor al Cuerpo de Cristo.</p>
+  </div>
+  <div class="verse"><div class="r">1 Samuel 16:7 · RVR1960</div><p><sup>7</sup>Y Jehová respondió a Samuel: No mires a su parecer, ni a lo grande de su estatura, porque yo lo desecho; porque Jehová no mira lo que mira el hombre; pues el hombre mira lo que está delante de sus ojos, pero <span class="hl">Jehová mira el corazón</span>.</p><details><summary>NTV</summary><p><sup>7</sup>Pero el SEÑOR le dijo a Samuel: —No juzgues por su apariencia o por su estatura, porque yo lo he rechazado. El SEÑOR no ve las cosas de la manera en que tú las ves. La gente juzga por las apariencias, pero el SEÑOR mira el corazón.</p></details></div>
+  <div class="warn"><b class="tag">PARA REVISAR</b> «La recompensa que merecemos» puede sonar a pago. La recompensa del Padre es lo que Él da por gracia a quien le obedece de corazón; no es algo que le exijamos (cp. Lc 17:10). Y fíjate que la RVR1960 dice «te recompensará en público» en Mt 6:4 y la NTV solo «te recompensará». Esa diferencia suele venir de que no todos los manuscritos griegos traen «en público»; no lo comprobé a fondo. Lo que sí queda claro en todo el pasaje es que la recompensa la da el Padre.</div>
+  <div class="chains"><button class="chain" data-chain="3252">3252 · Recompensas</button><button class="chain" data-chain="886">886 · El corazón escudriñado</button></div>
+</section>
+
+<section id="s6"><h2><span class="n">6</span> Reflexión final <button class="say">🔊</button></h2>
+  <div class="key">¿Quieres tener el reconocimiento de los hombres o el de Dios?</div>
+  <div class="verse"><div class="r">Juan 12:43 · RVR1960</div><p><sup>43</sup>Porque <span class="hl">amaban más la gloria de los hombres que la gloria de Dios</span>.</p><details><summary>NTV</summary><p><sup>43</sup>porque amaban más la aprobación humana que la aprobación de Dios.</p></details></div>
+  <div class="study"><b class="tag">ESTUDIO · lo agregué yo</b>
+    <p>Pablo se hizo la misma pregunta: <button class="vref" data-ref="Gálatas 1:10">Gá 1:10</button> («¿busco ahora el favor de los hombres, o el de Dios?»). Y recuerda que Jesús no nos pide ocultarnos (Mt 5:16): nos pide que el aplauso no sea el motor.</p>
+  </div>
+</section>
+
+<section id="ap"><h2>Para aplicar <button class="say">🔊</button></h2>
+  <p class="small">Las preguntas y acciones de esta sección son sugerencias mías.</p>
+  <p><b>Pasaje:</b> <input data-save="pasaje" value="Mateo 6:1-4" style="font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 8px;max-width:100%"></p>
+  <p><b>Tema:</b> <input data-save="tema" value="Dar sin buscar aplausos" style="font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 8px;max-width:100%"></p>
+  <ol>
+    <li class="q">¿Qué buena obra hice últimamente que quería que alguien notara? ¿Qué sentí cuando nadie la notó?</li>
+    <li class="q">¿Qué publico (o dejo ver) de lo que doy o sirvo? ¿Para qué lo hago?</li>
+    <li class="q">¿A quién conozco que tiene una necesidad y todavía no he ayudado?</li>
+  </ol>
+  <label class="chk"><input type="checkbox" data-save="c1"> Esta semana voy a ayudar a alguien de forma concreta y sin contárselo a nadie.</label>
+  <label class="chk"><input type="checkbox" data-save="c2"> Voy a revisar si lo que hago por la iglesia lo hago «por obligación» o con el corazón (2 Co 9:7).</label>
+  <label class="chk"><input type="checkbox" data-save="c3"> Voy a pensar antes de subir algo a redes: ¿para qué lo subo?</label>
+  <label class="chk"><input type="checkbox" data-save="c4"> Voy a pedirle al Señor que me muestre una necesidad cerca de mí.</label>
+  <p class="small"><b>Para preguntarle al pastor:</b> ¿Dónde está la línea entre mostrar la buena obra para que otros glorifiquen a Dios (Mt 5:16) y mostrarla para ser vistos (Mt 6:1)? ¿Y cómo ayudamos a alguien que no conocemos bien?</p>
+  <p><b>Mis reflexiones</b></p>
+  <textarea data-save="notas" placeholder="De qué trata y cómo lo aplico…"></textarea>
+  <p class="noprint" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">
+    <button class="btn pri" onclick="copyTodo()">📋 Copiar todo para mi reflexión</button>
+    <button class="btn" onclick="saveCopy()">💾 Descargar copia con mis notas</button>
+    <button class="btn" onclick="copySummary()">Copiar resumen para WhatsApp</button>
+  </p>
+</section>
+
+<section id="rep" class="noprint"><h2>Repaso</h2>
+  <p><b>Memoriza</b> (Mateo 6:4, lo escogí yo; tus apuntes no traían uno):</p>
+  <div class="mem" id="mem"></div>
+  <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" onclick="memStep(1)">Ocultar más</button><button class="btn" onclick="memStep(-1)">Mostrar más</button><button class="btn" onclick="memStep(0)">Reiniciar</button></p>
+  <p><b>Autoevaluación</b></p>
+  <div class="quiz" id="quiz"></div><p class="small" id="score"></p>
+</section>
+
+<section id="plan"><h2>Plan de lectura (5 días)</h2>
+  <div class="plan">
+    <div class="d"><b>Día 1</b><span><button class="vref" data-ref="Mateo 5:13-16">Mateo 5:13-16</button> — la luz que se ve, para glorificar al Padre.</span></div>
+    <div class="d"><b>Día 2</b><span><button class="vref" data-ref="Mateo 6:1-4">Mateo 6:1-4</button> — el pasaje de hoy, leído despacio.</span></div>
+    <div class="d"><b>Día 3</b><span><button class="vref" data-ref="Mateo 6:5-8">Mateo 6:5-8</button> y <button class="vref" data-ref="Mateo 6:16-18">6:16-18</button> — lo mismo con la oración y el ayuno.</span></div>
+    <div class="d"><b>Día 4</b><span><button class="vref" data-ref="2 Corintios 8:1-9">2 Corintios 8:1-9</button> — la generosidad de los macedonios.</span></div>
+    <div class="d"><b>Día 5</b><span><button class="vref" data-ref="Marcos 12:41-44">Marcos 12:41-44</button> — la viuda que dio todo su sustento.</span></div>
+  </div>
+</section>
+
+<section id="glo"><h2>Glosario <button class="say">🔊</button></h2><dl class="glos" id="glos"></dl></section>
+
+<section id="ver"><h2>Notas de verificación</h2>
+  <ul>
+    <li>Todos los versículos se copiaron de tu RVR1960 (JSON de D:\Iglesia, copia corregida del 25 de octubre) y la NTV del JSON NTV, y se comprobaron palabra por palabra contra el JSON.</li>
+    <li>Fuentes de estudio usadas (3): MacArthur, Thompson (cadenas) y Wiersbe (Mateo 6 y 2 Corintios 8-9).</li>
+  </ul>
+  <div class="warn"><b class="tag">Detalles de los apuntes</b><br>
+    • <b>Fecha:</b> tus apuntes dicen «16 de noviembre (según fecha de escaneo)». El domingo fue el 15 de noviembre, así que puse esa fecha.<br>
+    • <b>Mateo 5:20:</b> dice que nuestra justicia sea <i>mayor</i> que la de los fariseos; ver la sección 2.<br>
+    • <b>«Ser vistos»:</b> está en Mt 6:1, no en 6:2-3 (sección 3).<br>
+    • <b>La viuda:</b> es de Marcos 12:41-44, no de 2 Co 8 (sección 4).<br>
+    • <b>«Dios no quiere tus obras»:</b> matiz en la sección 4.<br>
+    • <b>«Ser luz»:</b> es Mt 5:14-16; lo conecté en la sección 3.<br>
+    • El título «Dar sin buscar aplausos» y el resumen «En una frase» los puse yo.</div>
+  <ul>
+    <li><b>Dato lingüístico:</b> «ser vistos» en Mt 6:1 y 23:5 es de la familia del verbo griego <i>theaomai</i> («mirar, contemplar», en el griego antiguo a menudo de espectáculos públicos; de ahí también «teatro»). Fuente: <a href="https://www.blueletterbible.org/lexicon/g2300/tr" target="_blank" rel="noopener">Blue Letter Bible (Thayer)</a>.</li>
+    <li><b>Filacterias:</b> cajas de cuero con cuatro pasajes de la ley en pergamino (Éx 13:1-10, 11-16; Dt 6:4-9; 11:13-21), en la frente y el brazo. Fuentes: <a href="https://biblehub.com/topical/p/phylacteries.htm" target="_blank" rel="noopener">BibleHub (tópico «phylacteries»)</a> y <a href="https://www.biblegateway.com/resources/reformation-study-bible/Exod.13.9" target="_blank" rel="noopener">Reformation Study Bible (Éx 13:9)</a>, además de la nota de MacArthur.</li>
+    <li><b>Lo que no pude comprobar:</b> la frase «tu mejor amigo no debe enterarse» y las palabras exactas del pastor al contar la historia de la limosna en la calle; las copié tal cual de tus apuntes.</li>
+    <li>Lo agregado por mí va en azul («Estudio») o en rojo punteado («Para revisar»). El texto con fondo amarillo y las listas son lo que anotaste.</li>
+    <li>El audio usa las voces que tenga tu navegador (en Edge suelen sonar mejor las «Natural»).</li>
+  </ul>
+</section>
+</div>
+
+<div class="player" id="player" role="region" aria-label="Lectura en voz alta">
+  <div class="row">
+    <button class="btn" id="pPrev" title="Anterior">⏮</button>
+    <button class="btn pri" id="pPlay" title="Reproducir / pausar">⏸</button>
+    <button class="btn" id="pNext" title="Siguiente">⏭</button>
+    <button class="btn" id="pStop" title="Detener">⏹</button>
+    <select id="pRate" title="Velocidad"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select>
+    <select id="pVoice" title="Voz"></select>
+  </div>
+  <div class="now" id="pNow"></div>
+</div>
+<div class="pop" id="pop" role="dialog"></div>
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="data">{"verses": {"Mateo 6:1-24": [[1, "Guardaos de hacer vuestra justicia delante de los hombres, para ser vistos de ellos; de otra manera no tendréis recompensa de vuestro Padre que está en los cielos."], [2, "Cuando, pues, des limosna, no hagas tocar trompeta delante de ti, como hacen los hipócritas en las sinagogas y en las calles, para ser alabados por los hombres; de cierto os digo que ya tienen su recompensa."], [3, "Mas cuando tú des limosna, no sepa tu izquierda lo que hace tu derecha,"], [4, "para que sea tu limosna en secreto; y tu Padre que ve en lo secreto te recompensará en público."], [5, "Y cuando ores, no seas como los hipócritas; porque ellos aman el orar en pie en las sinagogas y en las esquinas de las calles, para ser vistos de los hombres; de cierto os digo que ya tienen su recompensa."], [6, "Mas tú, cuando ores, entra en tu aposento, y cerrada la puerta, ora a tu Padre que está en secreto; y tu Padre que ve en lo secreto te recompensará en público."], [7, "Y orando, no uséis vanas repeticiones, como los gentiles, que piensan que por su palabrería serán oídos."], [8, "No os hagáis, pues, semejantes a ellos; porque vuestro Padre sabe de qué cosas tenéis necesidad, antes que vosotros le pidáis."], [9, "Vosotros, pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre."], [10, "Venga tu reino. Hágase tu voluntad, como en el cielo, así también en la tierra."], [11, "El pan nuestro de cada día, dánoslo hoy."], [12, "Y perdónanos nuestras deudas, como también nosotros perdonamos a nuestros deudores."], [13, "Y no nos metas en tentación, mas líbranos del mal; porque tuyo es el reino, y el poder, y la gloria, por todos los siglos. Amén."], [14, "Porque si perdonáis a los hombres sus ofensas, os perdonará también a vosotros vuestro Padre celestial;"], [15, "mas si no perdonáis a los hombres sus ofensas, tampoco vuestro Padre os perdonará vuestras ofensas."], [16, "Cuando ayunéis, no seáis austeros, como los hipócritas; porque ellos demudan sus rostros para mostrar a los hombres que ayunan; de cierto os digo que ya tienen su recompensa."], [17, "Pero tú, cuando ayunes, unge tu cabeza y lava tu rostro,"], [18, "para no mostrar a los hombres que ayunas, sino a tu Padre que está en secreto; y tu Padre que ve en lo secreto te recompensará en público."], [19, "No os hagáis tesoros en la tierra, donde la polilla y el orín corrompen, y donde ladrones minan y hurtan;"], [20, "sino haceos tesoros en el cielo, donde ni la polilla ni el orín corrompen, y donde ladrones no minan ni hurtan."], [21, "Porque donde esté vuestro tesoro, allí estará también vuestro corazón."], [22, "La lámpara del cuerpo es el ojo; así que, si tu ojo es bueno, todo tu cuerpo estará lleno de luz;"], [23, "pero si tu ojo es maligno, todo tu cuerpo estará en tinieblas. Así que, si la luz que en ti hay es tinieblas, ¿cuántas no serán las mismas tinieblas?"], [24, "Ninguno puede servir a dos señores; porque o aborrecerá al uno y amará al otro, o estimará al uno y menospreciará al otro. No podéis servir a Dios y a las riquezas."]], "Mateo 6:1-4": [[1, "Guardaos de hacer vuestra justicia delante de los hombres, para ser vistos de ellos; de otra manera no tendréis recompensa de vuestro Padre que está en los cielos."], [2, "Cuando, pues, des limosna, no hagas tocar trompeta delante de ti, como hacen los hipócritas en las sinagogas y en las calles, para ser alabados por los hombres; de cierto os digo que ya tienen su recompensa."], [3, "Mas cuando tú des limosna, no sepa tu izquierda lo que hace tu derecha,"], [4, "para que sea tu limosna en secreto; y tu Padre que ve en lo secreto te recompensará en público."]], "2 Corintios 8:13-14": [[13, "Porque no digo esto para que haya para otros holgura, y para vosotros estrechez,"], [14, "sino para que en este tiempo, con igualdad, la abundancia vuestra supla la escasez de ellos, para que también la abundancia de ellos supla la necesidad vuestra, para que haya igualdad,"]], "2 Corintios 8:3-8": [[3, "Pues doy testimonio de que con agrado han dado conforme a sus fuerzas, y aun más allá de sus fuerzas,"], [4, "pidiéndonos con muchos ruegos que les concediésemos el privilegio de participar en este servicio para los santos."], [5, "Y no como lo esperábamos, sino que a sí mismos se dieron primeramente al Señor, y luego a nosotros por la voluntad de Dios;"], [6, "de manera que exhortamos a Tito para que tal como comenzó antes, asimismo acabe también entre vosotros esta obra de gracia."], [7, "Por tanto, como en todo abundáis, en fe, en palabra, en ciencia, en toda solicitud, y en vuestro amor para con nosotros, abundad también en esta gracia."], [8, "No hablo como quien manda, sino para poner a prueba, por medio de la diligencia de otros, también la sinceridad del amor vuestro."]], "Lucas 6:34-35": [[34, "Y si prestáis a aquellos de quienes esperáis recibir, ¿qué mérito tenéis? Porque también los pecadores prestan a los pecadores, para recibir otro tanto."], [35, "Amad, pues, a vuestros enemigos, y haced bien, y prestad, no esperando de ello nada; y será vuestro galardón grande, y seréis hijos del Altísimo; porque él es benigno para con los ingratos y malos."]], "Mateo 6:5-8": [[5, "Y cuando ores, no seas como los hipócritas; porque ellos aman el orar en pie en las sinagogas y en las esquinas de las calles, para ser vistos de los hombres; de cierto os digo que ya tienen su recompensa."], [6, "Mas tú, cuando ores, entra en tu aposento, y cerrada la puerta, ora a tu Padre que está en secreto; y tu Padre que ve en lo secreto te recompensará en público."], [7, "Y orando, no uséis vanas repeticiones, como los gentiles, que piensan que por su palabrería serán oídos."], [8, "No os hagáis, pues, semejantes a ellos; porque vuestro Padre sabe de qué cosas tenéis necesidad, antes que vosotros le pidáis."]], "2 Corintios 8:1-9": [[1, "Asimismo, hermanos, os hacemos saber la gracia de Dios que se ha dado a las iglesias de Macedonia;"], [2, "que en grande prueba de tribulación, la abundancia de su gozo y su profunda pobreza abundaron en riquezas de su generosidad."], [3, "Pues doy testimonio de que con agrado han dado conforme a sus fuerzas, y aun más allá de sus fuerzas,"], [4, "pidiéndonos con muchos ruegos que les concediésemos el privilegio de participar en este servicio para los santos."], [5, "Y no como lo esperábamos, sino que a sí mismos se dieron primeramente al Señor, y luego a nosotros por la voluntad de Dios;"], [6, "de manera que exhortamos a Tito para que tal como comenzó antes, asimismo acabe también entre vosotros esta obra de gracia."], [7, "Por tanto, como en todo abundáis, en fe, en palabra, en ciencia, en toda solicitud, y en vuestro amor para con nosotros, abundad también en esta gracia."], [8, "No hablo como quien manda, sino para poner a prueba, por medio de la diligencia de otros, también la sinceridad del amor vuestro."], [9, "Porque ya conocéis la gracia de nuestro Señor Jesucristo, que por amor a vosotros se hizo pobre, siendo rico, para que vosotros con su pobreza fueseis enriquecidos."]], "Hechos 4:34-35": [[34, "Así que no había entre ellos ningún necesitado; porque todos los que poseían heredades o casas, las vendían, y traían el precio de lo vendido,"], [35, "y lo ponían a los pies de los apóstoles; y se repartía a cada uno según su necesidad."]], "Gálatas 6:9-10": [[9, "No nos cansemos, pues, de hacer bien; porque a su tiempo segaremos, si no desmayamos."], [10, "Así que, según tengamos oportunidad, hagamos bien a todos, y mayormente a los de la familia de la fe."]], "Mateo 6:16-18": [[16, "Cuando ayunéis, no seáis austeros, como los hipócritas; porque ellos demudan sus rostros para mostrar a los hombres que ayunan; de cierto os digo que ya tienen su recompensa."], [17, "Pero tú, cuando ayunes, unge tu cabeza y lava tu rostro,"], [18, "para no mostrar a los hombres que ayunas, sino a tu Padre que está en secreto; y tu Padre que ve en lo secreto te recompensará en público."]], "Gálatas 1:10": [[10, "Pues, ¿busco ahora el favor de los hombres, o el de Dios? ¿O trato de agradar a los hombres? Pues si todavía agradara a los hombres, no sería siervo de Cristo."]], "Mateo 5:13-16": [[13, "Vosotros sois la sal de la tierra; pero si la sal se desvaneciere, ¿con qué será salada? No sirve más para nada, sino para ser echada fuera y hollada por los hombres."], [14, "Vosotros sois la luz del mundo; una ciudad asentada sobre un monte no se puede esconder."], [15, "Ni se enciende una luz y se pone debajo de un almud, sino sobre el candelero, y alumbra a todos los que están en casa."], [16, "Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos."]], "2 Corintios 9:1-8": [[1, "Cuanto a la ministración para los santos, es por demás que yo os escriba;"], [2, "pues conozco vuestra buena voluntad, de la cual yo me glorío entre los de Macedonia, que Acaya está preparada desde el año pasado; y vuestro celo ha estimulado a la mayoría."], [3, "Pero he enviado a los hermanos, para que nuestro gloriarnos de vosotros no sea vano en esta parte; para que como lo he dicho, estéis preparados;"], [4, "no sea que si vinieren conmigo algunos macedonios, y os hallaren desprevenidos, nos avergoncemos nosotros, por no decir vosotros, de esta nuestra confianza."], [5, "Por tanto, tuve por necesario exhortar a los hermanos que fuesen primero a vosotros y preparasen primero vuestra generosidad antes prometida, para que esté lista como de generosidad, y no como de exigencia nuestra."], [6, "Pero esto digo: El que siembra escasamente, también segará escasamente; y el que siembra generosamente, generosamente también segará."], [7, "Cada uno dé como propuso en su corazón: no con tristeza, ni por necesidad, porque Dios ama al dador alegre."], [8, "Y poderoso es Dios para hacer que abunde en vosotros toda gracia, a fin de que, teniendo siempre en todas las cosas todo lo suficiente, abundéis para toda buena obra;"]], "Marcos 12:41-44": [[41, "Estando Jesús sentado delante del arca de la ofrenda, miraba cómo el pueblo echaba dinero en el arca; y muchos ricos echaban mucho."], [42, "Y vino una viuda pobre, y echó dos blancas, o sea un cuadrante."], [43, "Entonces llamando a sus discípulos, les dijo: De cierto os digo que esta viuda pobre echó más que todos los que han echado en el arca;"], [44, "porque todos han echado de lo que les sobra; pero ésta, de su pobreza echó todo lo que tenía, todo su sustento."]], "Génesis 3:9": [[9, "Mas Jehová Dios llamó al hombre, y le dijo: ¿Dónde estás tú?"]], "Génesis 4:9": [[9, "Y Jehová dijo a Caín: ¿Dónde está Abel tu hermano? Y él respondió: No sé. ¿Soy yo acaso guarda de mi hermano?"]], "Génesis 6:12": [[12, "Y miró Dios la tierra, y he aquí que estaba corrompida; porque toda carne había corrompido su camino sobre la tierra."]], "Génesis 11:5": [[5, "Y descendió Jehová para ver la ciudad y la torre que edificaban los hijos de los hombres."]], "Génesis 18:21": [[21, "descenderé ahora, y veré si han consumado su obra según el clamor que ha venido hasta mí; y si no, lo sabré."]], "Números 5:16": [[16, "Y el sacerdote hará que ella se acerque y se ponga delante de Jehová."]], "Josué 7:14": [[14, "Os acercaréis, pues, mañana por vuestras tribus; y la tribu que Jehová tomare, se acercará por sus familias; y la familia que Jehová tomare, se acercará por sus casas; y la casa que Jehová tomare, se acercará por los varones;"]], "1 Samuel 2:2": [[2, "No hay santo como Jehová; Porque no hay ninguno fuera de ti, Y no hay refugio como el Dios nuestro."]], "1 Samuel 16:7": [[7, "Y Jehová respondió a Samuel: No mires a su parecer, ni a lo grande de su estatura, porque yo lo desecho; porque Jehová no mira lo que mira el hombre; pues el hombre mira lo que está delante de sus ojos, pero Jehová mira el corazón."]], "1 Reyes 8:39": [[39, "tú oirás en los cielos, en el lugar de tu morada, y perdonarás, y actuarás, y darás a cada uno conforme a sus caminos, cuyo corazón tú conoces (porque sólo tú conoces el corazón de todos los hijos de los hombres);"]], "2 Reyes 6:12": [[12, "Entonces uno de los siervos dijo: No, rey señor mío, sino que el profeta Eliseo está en Israel, el cual declara al rey de Israel las palabras que tú hablas en tu cámara más secreta."]], "1 Crónicas 28:9": [[9, "Y tú, Salomón, hijo mío, reconoce al Dios de tu padre, y sírvele con corazón perfecto y con ánimo voluntario; porque Jehová escudriña los corazones de todos, y entiende todo intento de los pensamientos. Si tú le buscares, lo hallarás; mas si lo dejares, él te desechará para siempre."]], "1 Crónicas 29:17": [[17, "Yo sé, Dios mío, que tú escudriñas los corazones, y que la rectitud te agrada; por eso yo con rectitud de mi corazón voluntariamente te he ofrecido todo esto, y ahora he visto con alegría que tu pueblo, reunido aquí ahora, ha dado para ti espontáneamente."]], "2 Crónicas 6:30": [[30, "tú oirás desde los cielos, desde el lugar de tu morada, y perdonarás, y darás a cada uno conforme a sus caminos, habiendo conocido su corazón; porque sólo tú conoces el corazón de los hijos de los hombres;"]], "Job 13:9": [[9, "¿Sería bueno que él os escudriñase? ¿Os burlaréis de él como quien se burla de algún hombre?"]], "Job 22:13": [[13, "¿Y dirás tú: ¿Qué sabe Dios? ¿Cómo juzgará a través de la oscuridad?"]], "Job 26:6": [[6, "El Seol está descubierto delante de él, y el Abadón no tiene cobertura."]], "Job 34:22": [[22, "No hay tinieblas ni sombra de muerte Donde se escondan los que hacen maldad."]], "Salmos 11:4": [[4, "Jehová está en su santo templo; Jehová tiene en el cielo su trono; Sus ojos ven, sus párpados examinan a los hijos de los hombres."]], "Salmos 14:2": [[2, "Jehová miró desde los cielos sobre los hijos de los hombres, Para ver si había algún entendido, Que buscara a Dios."]], "Salmos 26:2": [[2, "Escudríñame, oh Jehová, y pruébame; Examina mis íntimos pensamientos y mi corazón."]], "Salmos 33:14": [[14, "Desde el lugar de su morada miró Sobre todos los moradores de la tierra."]], "Salmos 90:8": [[8, "Pusiste nuestras maldades delante de ti, Nuestros yerros a la luz de tu rostro."]], "Salmos 139:1": [[1, "Al músico principal. Salmo de David. Oh Jehová, tú me has examinado y conocido."]], "Salmos 139:12": [[12, "Aun las tinieblas no encubren de ti, Y la noche resplandece como el día; Lo mismo te son las tinieblas que la luz."]], "Proverbios 15:3": [[3, "Los ojos de Jehová están en todo lugar, Mirando a los malos y a los buenos."]], "Proverbios 15:11": [[11, "El Seol y el Abadón están delante de Jehová; ¡Cuánto más los corazones de los hombres!"]], "Proverbios 21:2": [[2, "Todo camino del hombre es recto en su propia opinión; Pero Jehová pesa los corazones."]], "Isaías 30:28": [[28, "Su aliento, cual torrente que inunda; llegará hasta el cuello, para zarandear a las naciones con criba de destrucción; y el freno estará en las quijadas de los pueblos, haciéndoles errar."]], "Isaías 37:28": [[28, "He conocido tu condición, tu salida y tu entrada, y tu furor contra mí."]], "Jeremías 11:20": [[20, "Pero, oh Jehová de los ejércitos, que juzgas con justicia, que escudriñas la mente y el corazón, vea yo tu venganza de ellos; porque ante ti he expuesto mi causa."]], "Jeremías 12:3": [[3, "Pero tú, oh Jehová, me conoces; me viste, y probaste mi corazón para contigo; arrebátalos como a ovejas para el degolladero, y señálalos para el día de la matanza."]], "Jeremías 13:26": [[26, "Yo, pues, descubriré también tus faldas delante de tu rostro, y se manifestará tu ignominia,"]], "Jeremías 17:10": [[10, "Yo Jehová, que escudriño la mente, que pruebo el corazón, para dar a cada uno según su camino, según el fruto de sus obras."]], "Jeremías 20:12": [[12, "Oh Jehová de los ejércitos, que pruebas a los justos, que ves los pensamientos y el corazón, vea yo tu venganza de ellos; porque a ti he encomendado mi causa."]], "Jeremías 23:24": [[24, "¿Se ocultará alguno, dice Jehová, en escondrijos que yo no lo vea? ¿No lleno yo, dice Jehová, el cielo y la tierra?"]], "Daniel 5:26": [[26, "Ésta es la interpretación del asunto: MENE: Contó Dios tu reino, y le ha puesto fin."]], "Oseas 7:2": [[2, "Y no consideran en su corazón que tengo en memoria toda su maldad; ahora les rodearán sus obras; delante de mí están."]], "Amós 9:3": [[3, "Si se escondieren en la cumbre del Carmelo, allí los buscaré y los tomaré; y aunque se escondieren de delante de mis ojos en lo profundo del mar, allí mandaré a la serpiente y los morderá."]], "Sofonías 1:12": [[12, "Acontecerá en aquel tiempo que yo escudriñaré a Jerusalén con linterna, y castigaré a los hombres que reposan tranquilos como el vino asentado, los cuales dicen en su corazón: Jehová ni hará bien ni hará mal."]], "Zacarías 4:10": [[10, "Porque los que menospreciaron el día de las pequeñeces se alegrarán, y verán la plomada en la mano de Zorobabel. Estos siete son los ojos de Jehová, que recorren toda la tierra."]], "Mateo 3:12": [[12, "Su aventador está en su mano, y limpiará su era; y recogerá su trigo en el granero, y quemará la paja en fuego que nunca se apagará."]], "Mateo 6:4": [[4, "para que sea tu limosna en secreto; y tu Padre que ve en lo secreto te recompensará en público."]], "Mateo 6:18": [[18, "para no mostrar a los hombres que ayunas, sino a tu Padre que está en secreto; y tu Padre que ve en lo secreto te recompensará en público."]], "Mateo 22:11": [[11, "Y entró el rey para ver a los convidados, y vio allí a un hombre que no estaba vestido de boda."]], "Lucas 2:35": [[35, "(y una espada traspasará tu misma alma), para que sean revelados los pensamientos de muchos corazones."]], "Juan 4:16": [[16, "Jesús le dijo: Ve, llama a tu marido, y ven acá."]], "Hechos 1:24": [[24, "Y orando, dijeron: Tú, Señor, que conoces los corazones de todos, muestra cuál de estos dos has escogido,"]], "Hechos 8:21": [[21, "No tienes tú parte ni suerte en este asunto, porque tu corazón no es recto delante de Dios."]], "Hechos 15:8": [[8, "Y Dios, que conoce los corazones, les dio testimonio, dándoles el Espíritu Santo lo mismo que a nosotros;"]], "Romanos 8:27": [[27, "Mas el que escudriña los corazones sabe cuál es la intención del Espíritu, porque conforme a la voluntad de Dios intercede por los santos."]], "1 Corintios 14:25": [[25, "lo oculto de su corazón se hace manifiesto; y así, postrándose sobre el rostro, adorará a Dios, declarando que verdaderamente Dios está entre vosotros."]], "Hebreos 4:12": [[12, "Porque la palabra de Dios es viva y eficaz, y más cortante que toda espada de dos filos; y penetra hasta partir el alma y el espíritu, las coyunturas y los tuétanos, y discierne los pensamientos y las intenciones del corazón."]], "Apocalipsis 1:14": [[14, "Su cabeza y sus cabellos eran blancos como blanca lana, como nieve; sus ojos como llama de fuego;"]], "Apocalipsis 2:18": [[18, "Y escribe al ángel de la iglesia en Tiatira: El Hijo de Dios, el que tiene ojos como llama de fuego, y pies semejantes al bronce bruñido, dice esto:"]], "Apocalipsis 2:23": [[23, "Y a sus hijos heriré de muerte, y todas las iglesias sabrán que yo soy el que escudriña la mente y el corazón; y os daré a cada uno según vuestras obras."]], "2 Reyes 10:16": [[16, "y le dijo: Ven conmigo, y verás mi celo por Jehová. Lo pusieron, pues, en su carro."]], "Mateo 6:2": [[2, "Cuando, pues, des limosna, no hagas tocar trompeta delante de ti, como hacen los hipócritas en las sinagogas y en las calles, para ser alabados por los hombres; de cierto os digo que ya tienen su recompensa."]], "Mateo 6:5": [[5, "Y cuando ores, no seas como los hipócritas; porque ellos aman el orar en pie en las sinagogas y en las esquinas de las calles, para ser vistos de los hombres; de cierto os digo que ya tienen su recompensa."]], "Mateo 6:16": [[16, "Cuando ayunéis, no seáis austeros, como los hipócritas; porque ellos demudan sus rostros para mostrar a los hombres que ayunan; de cierto os digo que ya tienen su recompensa."]], "Mateo 23:5": [[5, "Antes, hacen todas sus obras para ser vistos por los hombres. Pues ensanchan sus filacterias, y extienden los flecos de sus mantos;"]], "Lucas 18:13": [[13, "Mas el publicano, estando lejos, no quería ni aun alzar los ojos al cielo, sino que se golpeaba el pecho, diciendo: Dios, sé propicio a mí, pecador."]], "Romanos 12:8": [[8, "el que exhorta, en la exhortación; el que reparte, con liberalidad; el que preside, con solicitud; el que hace misericordia, con alegría."]], "Isaías 65:5": [[5, "que dicen: Estate en tu lugar, no te acerques a mí, porque soy más santo que tú; éstos son humo en mi furor, fuego que arde todo el día."]], "Mateo 12:2": [[2, "Viéndolo los fariseos, le dijeron: He aquí tus discípulos hacen lo que no es lícito hacer en el día de reposo."]], "Mateo 23:4": [[4, "Porque atan cargas pesadas y difíciles de llevar, y las ponen sobre los hombros de los hombres; pero ellos ni con un dedo quieren moverlas."]], "Mateo 23:13": [[13, "Mas ¡ay de vosotros, escribas y fariseos, hipócritas! porque cerráis el reino de los cielos delante de los hombres; pues ni entráis vosotros, ni dejáis entrar a los que están entrando."]], "Mateo 23:23": [[23, "¡Ay de vosotros, escribas y fariseos, hipócritas! porque diezmáis la menta y el eneldo y el comino, y dejáis lo más importante de la ley: la justicia, la misericordia y la fe. Esto era necesario hacer, sin dejar de hacer aquello."]], "Mateo 23:27": [[27, "¡Ay de vosotros, escribas y fariseos, hipócritas! porque sois semejantes a sepulcros blanqueados, que por fuera, a la verdad, se muestran hermosos, mas por dentro están llenos de huesos de muertos y de toda inmundicia."]], "Marcos 2:16": [[16, "Y los escribas y los fariseos, viéndole comer con los publicanos y con los pecadores, dijeron a los discípulos: ¿Qué es esto, que él come y bebe con los publicanos y pecadores?"]], "Marcos 2:18": [[18, "Y los discípulos de Juan y los de los fariseos ayunaban; y vinieron, y le dijeron: ¿Por qué los discípulos de Juan y los de los fariseos ayunan, y tus discípulos no ayunan?"]], "Marcos 2:24": [[24, "Entonces los fariseos le dijeron: Mira, ¿por qué hacen en el día de reposo lo que no es lícito?"]], "Marcos 7:1": [[1, "Se juntaron a Jesús los fariseos, y algunos de los escribas, que habían venido de Jerusalén;"]], "Lucas 7:40": [[40, "Entonces respondiendo Jesús, le dijo: Simón, una cosa tengo que decirte. Y él le dijo: Di, Maestro."]], "Lucas 11:38": [[38, "El fariseo, cuando lo vio, se extrañó de que no se hubiese lavado antes de comer."]], "Lucas 11:42": [[42, "Mas ¡ay de vosotros, fariseos! que diezmáis la menta, y la ruda, y toda hortaliza, y pasáis por alto la justicia y el amor de Dios. Esto os era necesario hacer, sin dejar aquello."]], "Lucas 12:1": [[1, "En esto, juntándose por millares la multitud, tanto que unos a otros se atropellaban, comenzó a decir a sus discípulos, primeramente: Guardaos de la levadura de los fariseos, que es la hipocresía."]], "Juan 7:47": [[47, "Entonces los fariseos les respondieron: ¿También vosotros habéis sido engañados?"]], "Hechos 15:5": [[5, "Pero algunos de la secta de los fariseos, que habían creído, se levantaron diciendo: Es necesario circuncidarlos, y mandarles que guarden la ley de Moisés."]], "Levítico 19:9": [[9, "Cuando siegues la mies de tu tierra, no segarás hasta el último rincón de ella, ni espigarás tu tierra segada."]], "Levítico 25:35": [[35, "Y cuando tu hermano empobreciere y se acogiere a ti, tú lo ampararás; como forastero y extranjero vivirá contigo."]], "Deuteronomio 15:8": [[8, "sino abrirás a él tu mano liberalmente, y en efecto le prestarás lo que necesite."]], "Deuteronomio 15:12": [[12, "Si se vendiere a ti tu hermano hebreo o hebrea, y te hubiere servido seis años, al séptimo le despedirás libre."]], "Deuteronomio 15:13": [[13, "Y cuando lo despidieres libre, no le enviarás con las manos vacías."]], "Deuteronomio 15:14": [[14, "Le abastecerás liberalmente de tus ovejas, de tu era y de tu lagar; le darás de aquello en que Jehová te hubiere bendecido."]], "Deuteronomio 24:20": [[20, "Cuando sacudas tus olivos, no recorrerás las ramas que hayas dejado tras de ti; serán para el extranjero, para el huérfano y para la viuda."]], "Deuteronomio 26:12": [[12, "Cuando acabes de diezmar todo el diezmo de tus frutos en el año tercero, el año del diezmo, darás también al levita, al extranjero, al huérfano y a la viuda; y comerán en tus aldeas, y se saciarán."]], "Rut 2:8": [[8, "Entonces Booz dijo a Rut: Oye, hija mía, no vayas a espigar a otro campo, ni pases de aquí; y aquí estarás junto a mis criadas."]], "1 Crónicas 16:29": [[29, "Dad a Jehová la honra debida a su nombre; Traed ofrenda, y venid delante de él; Postraos delante de Jehová en la hermosura de la santidad."]], "2 Crónicas 31:4": [[4, "Mandó también al pueblo que habitaba en Jerusalén, que diese la porción correspondiente a los sacerdotes y levitas, para que ellos se dedicasen a la ley de Jehová."]], "Esdras 1:4": [[4, "Y a todo el que haya quedado, en cualquier lugar donde more, ayúdenle los hombres de su lugar con plata, oro, bienes y ganados, además de ofrendas voluntarias para la casa de Dios, la cual está en Jerusalén."]], "Nehemías 8:10": [[10, "Luego les dijo: Id, comed grosuras, y bebed vino dulce, y enviad porciones a los que no tienen nada preparado; porque día santo es a nuestro Señor; no os entristezcáis, porque el gozo de Jehová es vuestra fuerza."]], "Proverbios 3:28": [[28, "No digas a tu prójimo: Anda, y vuelve, Y mañana te daré, Cuando tienes contigo qué darle."]], "Proverbios 25:21": [[21, "Si el que te aborrece tuviere hambre, dale de comer pan, Y si tuviere sed, dale de beber agua;"]], "Eclesiastés 11:1": [[1, "Echa tu pan sobre las aguas; porque después de muchos días lo hallarás."]], "Isaías 58:7": [[7, "¿No es que partas tu pan con el hambriento, y a los pobres errantes albergues en casa; que cuando veas al desnudo, lo cubras, y no te escondas de tu hermano?"]], "Ezequiel 18:7": [[7, "ni oprimiere a ninguno; que al deudor devolviere su prenda, que no cometiere robo, y que diere de su pan al hambriento y cubriere al desnudo con vestido,"]], "Ezequiel 18:16": [[16, "ni oprimiere a nadie, la prenda no retuviere, ni cometiere robos; al hambriento diere de su pan, y cubriere con vestido al desnudo;"]], "Mateo 5:42": [[42, "Al que te pida, dale; y al que quiera tomar de ti prestado, no se lo rehúses."]], "Mateo 10:42": [[42, "Y cualquiera que dé a uno de estos pequeñitos un vaso de agua fría solamente, por cuanto es discípulo, de cierto os digo que no perderá su recompensa."]], "Lucas 3:11": [[11, "Y respondiendo, les dijo: El que tiene dos túnicas, dé al que no tiene; y el que tiene qué comer, haga lo mismo."]], "Lucas 6:30": [[30, "A cualquiera que te pida, dale; y al que tome lo que es tuyo, no pidas que te lo devuelva."]], "Lucas 12:37": [[37, "Bienaventurados aquellos siervos a los cuales su señor, cuando venga, halle velando; de cierto os digo que se ceñirá, y hará que se sienten a la mesa, y vendrá a servirles."]], "Lucas 18:22": [[22, "Jesús, oyendo esto, le dijo: Aún te falta una cosa: vende todo lo que tienes, y dalo a los pobres, y tendrás tesoro en el cielo; y ven, sígueme."]], "Hechos 20:35": [[35, "En todo os he enseñado que, trabajando así, se debe ayudar a los necesitados, y recordar las palabras del Señor Jesús, que dijo: Más bienaventurado es dar que recibir."]], "Romanos 15:26": [[26, "Porque Macedonia y Acaya tuvieron a bien hacer una ofrenda para los pobres que hay entre los santos que están en Jerusalén."]], "1 Corintios 16:1": [[1, "En cuanto a la ofrenda para los santos, haced vosotros también de la manera que ordené en las iglesias de Galacia."]], "2 Corintios 8:7": [[7, "Por tanto, como en todo abundáis, en fe, en palabra, en ciencia, en toda solicitud, y en vuestro amor para con nosotros, abundad también en esta gracia."]], "2 Corintios 9:1": [[1, "Cuanto a la ministración para los santos, es por demás que yo os escriba;"]], "Gálatas 6:6": [[6, "El que es enseñado en la palabra, haga partícipe de toda cosa buena al que lo instruye."]], "Gálatas 6:10": [[10, "Así que, según tengamos oportunidad, hagamos bien a todos, y mayormente a los de la familia de la fe."]], "Efesios 4:28": [[28, "El que hurtaba, no hurte más, sino trabaje, haciendo con sus manos lo que es bueno, para que tenga qué compartir con el que padece necesidad."]], "Filipenses 4:15": [[15, "Y sabéis también vosotros, oh filipenses, que al principio de la predicación del evangelio, cuando partí de Macedonia, ninguna iglesia participó conmigo en razón de dar y recibir, sino vosotros solos;"]], "1 Timoteo 6:18": [[18, "Que hagan bien, que sean ricos en buenas obras, dadivosos, generosos;"]], "Hebreos 13:16": [[16, "Y de hacer bien y de la ayuda mutua no os olvidéis; porque de tales sacrificios se agrada Dios."]], "1 Juan 3:17": [[17, "Pero el que tiene bienes de este mundo y ve a su hermano tener necesidad, y cierra contra él su corazón, ¿cómo mora el amor de Dios en él?"]], "Éxodo 30:15": [[15, "Ni el rico aumentará, ni el pobre disminuirá del medio siclo, cuando dieren la ofrenda a Jehová para hacer expiación por vuestras personas."]], "Deuteronomio 15:10": [[10, "Sin falta le darás, y no serás de mezquino corazón cuando le des; porque por ello te bendecirá Jehová tu Dios en todos tus hechos, y en todo lo que emprendas."]], "Deuteronomio 16:10": [[10, "Y harás la fiesta solemne de las semanas a Jehová tu Dios; de la abundancia voluntaria de tu mano será lo que dieres, según Jehová tu Dios te hubiere bendecido."]], "Deuteronomio 16:17": [[17, "cada uno con la ofrenda de su mano, conforme a la bendición que Jehová tu Dios te hubiere dado."]], "2 Samuel 24:24": [[24, "Y el rey dijo a Arauna: No, sino por precio te lo compraré; porque no ofreceré a Jehová mi Dios holocaustos que no me cuesten nada. Entonces David compró la era y los bueyes por cincuenta siclos de plata."]], "2 Crónicas 24:9": [[9, "e hicieron pregonar en Judá y en Jerusalén, que trajesen a Jehová la ofrenda que Moisés siervo de Dios había impuesto a Israel en el desierto."]], "2 Crónicas 31:5": [[5, "Y cuando este edicto fue divulgado, los hijos de Israel dieron muchas primicias de grano, vino, aceite, miel, y de todos los frutos de la tierra; trajeron asimismo en abundancia los diezmos de todas las cosas."]], "Esdras 2:69": [[69, "Según sus fuerzas dieron al tesorero de la obra sesenta y un mil dracmas de oro, cinco mil libras de plata, y cien túnicas sacerdotales."]], "Nehemías 10:37": [[37, "que traeríamos también las primicias de nuestras masas, y nuestras ofrendas, y del fruto de todo árbol, y del vino y del aceite, para los sacerdotes, a las cámaras de la casa de nuestro Dios, y el diezmo de nuestra tierra para los levitas; y que los levitas recibirían las décimas de nuestras labores en todas las ciudades;"]], "Eclesiastés 11:2": [[2, "Reparte a siete, y aun a ocho; porque no sabes el mal que vendrá sobre la tierra."]], "Mateo 5:23": [[23, "Por tanto, si traes tu ofrenda al altar, y allí te acuerdas de que tu hermano tiene algo contra ti,"]], "Mateo 6:3": [[3, "Mas cuando tú des limosna, no sepa tu izquierda lo que hace tu derecha,"]], "Mateo 10:8": [[8, "Sanad enfermos, limpiad leprosos, resucitad muertos, echad fuera demonios; de gracia recibisteis, dad de gracia."]], "Lucas 6:38": [[38, "Dad, y se os dará; medida buena, apretada, remecida y rebosando darán en vuestro regazo; porque con la misma medida con que medís, os volverán a medir."]], "Hechos 11:30": [[30, "lo cual en efecto hicieron, enviándolo a los ancianos por mano de Bernabé y de Saulo."]], "1 Corintios 16:2": [[2, "Cada primer día de la semana cada uno de vosotros ponga aparte algo, según haya prosperado, guardándolo, para que cuando yo llegue no se recojan entonces ofrendas."]], "2 Corintios 8:12": [[12, "Porque si primero hay la voluntad dispuesta, será acepta según lo que uno tiene, no según lo que no tiene."]], "2 Corintios 9:7": [[7, "Cada uno dé como propuso en su corazón: no con tristeza, ni por necesidad, porque Dios ama al dador alegre."]], "Nehemías 13:10": [[10, "Encontré asimismo que las porciones para los levitas no les habían sido dadas, y que los levitas y cantores que hacían el servicio habían huido cada uno a su heredad."]], "Job 31:16": [[16, "Si estorbé el contento de los pobres, E hice desfallecer los ojos de la viuda;"]], "Proverbios 11:24": [[24, "Hay quienes reparten, y les es añadido más; Y hay quienes retienen más de lo que es justo, pero vienen a pobreza."]], "Proverbios 21:13": [[13, "El que cierra su oído al clamor del pobre, También él clamará, y no será oído."]], "Proverbios 28:27": [[27, "El que da al pobre no tendrá pobreza; Mas el que aparta sus ojos tendrá muchas maldiciones."]], "Eclesiastés 5:13": [[13, "Hay un mal doloroso que he visto debajo del sol: las riquezas guardadas por sus dueños para su mal;"]], "Isaías 43:23": [[23, "No me trajiste a mí los animales de tus holocaustos, ni a mí me honraste con tus sacrificios; no te hice servir con ofrenda, ni te hice fatigar con incienso."]], "Hageo 1:4": [[4, "¿Es para vosotros tiempo, para vosotros, de habitar en vuestras casas artesonadas, y esta casa está desierta?"]], "Malaquías 1:8": [[8, "Y cuando ofrecéis el animal ciego para el sacrificio, ¿no es malo? Asimismo cuando ofrecéis el cojo o el enfermo, ¿no es malo? Preséntalo, pues, a tu príncipe; ¿acaso se agradará de ti, o le serás acepto? dice Jehová de los ejércitos."]], "Mateo 26:7": [[7, "vino a él una mujer, con un vaso de alabastro de perfume de gran precio, y lo derramó sobre la cabeza de él, estando sentado a la mesa."]], "Mateo 26:9": [[9, "Porque esto podía haberse vendido a gran precio, y haberse dado a los pobres."]], "Marcos 14:4": [[4, "Y hubo algunos que se enojaron dentro de sí, y dijeron: ¿Para qué se ha hecho este desperdicio de perfume?"]], "Juan 12:5": [[5, "¿Por qué no fue este perfume vendido por trescientos denarios, y dado a los pobres?"]], "Hechos 5:2": [[2, "y sustrajo del precio, sabiéndolo también su mujer; y trayendo sólo una parte, la puso a los pies de los apóstoles."]], "Santiago 2:16": [[16, "y alguno de vosotros les dice: Id en paz, calentaos y saciaos, pero no les dais las cosas que son necesarias para el cuerpo, ¿de qué aprovecha?"]], "Génesis 15:1": [[1, "Después de estas cosas vino la palabra de Jehová a Abram en visión, diciendo: No temas, Abram; yo soy tu escudo, y tu galardón será sobremanera grande."]], "Éxodo 1:20": [[20, "Y Dios hizo bien a las parteras; y el pueblo se multiplicó y se fortaleció en gran manera."]], "Salmos 19:9": [[9, "El temor de Jehová es limpio, que permanece para siempre; Los juicios de Jehová son verdad, todos justos."]], "Salmos 19:11": [[11, "Tu siervo es además amonestado con ellos; En guardarlos hay grande galardón."]], "Isaías 3:10": [[10, "Decid al justo que le irá bien, porque comerá de los frutos de sus manos."]], "Isaías 40:10": [[10, "He aquí que Jehová el Señor vendrá con poder, y su brazo señoreará; he aquí que su recompensa viene con él, y su paga delante de su rostro."]], "Isaías 49:4": [[4, "Pero yo dije: Por demás he trabajado, en vano y sin provecho he consumido mis fuerzas; pero mi causa está delante de Jehová, y mi recompensa con mi Dios."]], "Isaías 62:11": [[11, "He aquí que Jehová hizo oír hasta lo último de la tierra: Decid a la hija de Sion: He aquí viene tu Salvador; he aquí su recompensa con él, y delante de él su obra."]], "Jeremías 31:16": [[16, "Así ha dicho Jehová: Reprime del llanto tu voz, y de las lágrimas tus ojos; porque salario hay para tu trabajo, dice Jehová, y volverán de la tierra del enemigo."]], "Mateo 6:1": [[1, "Guardaos de hacer vuestra justicia delante de los hombres, para ser vistos de ellos; de otra manera no tendréis recompensa de vuestro Padre que está en los cielos."]], "Mateo 10:41": [[41, "El que recibe a un profeta por cuanto es profeta, recompensa de profeta recibirá; y el que recibe a un justo por cuanto es justo, recompensa de justo recibirá."]], "Mateo 24:48": [[48, "Pero si aquel siervo malo dijere en su corazón: Mi señor tarda en venir;"]], "Romanos 8:18": [[18, "Pues tengo por cierto que las aflicciones del tiempo presente no son comparables con la gloria venidera que en nosotros ha de manifestarse."]], "1 Corintios 9:17": [[17, "Por lo cual, si lo hago de buena voluntad, recompensa tendré; pero si de mala voluntad, la comisión me ha sido encomendada."]], "Colosenses 3:24": [[24, "sabiendo que del Señor recibiréis la recompensa de la herencia, porque a Cristo el Señor servís."]], "Hebreos 11:6": [[6, "Pero sin fe es imposible agradar a Dios; porque es necesario que el que se acerca a Dios crea que le hay, y que es galardonador de los que le buscan."]], "2 Juan 1:8": [[8, "Mirad por vosotros mismos, para que no perdáis el fruto de vuestro trabajo, sino que recibáis galardón completo."]], "Apocalipsis 22:12": [[12, "He aquí yo vengo pronto, y mi galardón conmigo, para recompensar a cada uno según sea su obra."]], "Deuteronomio 6:18": [[18, "Y haz lo recto y bueno ante los ojos de Jehová, para que te vaya bien, y entres y poseas la buena tierra que Jehová juró a tus padres;"]], "Deuteronomio 6:25": [[25, "Y tendremos justicia cuando cuidemos de poner por obra todos estos mandamientos delante de Jehová nuestro Dios, como él nos ha mandado."]], "Deuteronomio 12:25": [[25, "No comerás de ella, para que te vaya bien a ti y a tus hijos después de ti, cuando hicieres lo recto ante los ojos de Jehová."]], "Deuteronomio 13:18": [[18, "cuando obedecieres a la voz de Jehová tu Dios, guardando todos sus mandamientos que yo te mando hoy, para hacer lo recto ante los ojos de Jehová tu Dios."]], "Deuteronomio 24:13": [[13, "Sin falta le devolverás la prenda cuando el sol se ponga, para que pueda dormir en su ropa, y te bendiga; y te será justicia delante de Jehová tu Dios."]], "Proverbios 21:3": [[3, "Hacer justicia y juicio es a Jehová Más agradable que sacrificio."]], "Isaías 51:1": [[1, "Oídme, los que seguís la justicia, los que buscáis a Jehová. Mirad a la piedra de donde fuisteis cortados, y al hueco de la cantera de donde fuisteis arrancados."]], "Isaías 56:2": [[2, "Bienaventurado el hombre que hace esto, y el hijo de hombre que lo abraza; que guarda el día de reposo para no profanarlo, y que guarda su mano de hacer todo mal."]], "Jeremías 22:3": [[3, "Así ha dicho Jehová: Haced juicio y justicia, y librad al oprimido de mano del opresor, y no engañéis ni robéis al extranjero, ni al huérfano ni a la viuda, ni derraméis sangre inocente en este lugar."]], "Ezequiel 3:21": [[21, "Pero si al justo amonestares para que no peque, y no pecare, de cierto vivirá, porque fue amonestado; y tú habrás librado tu alma."]], "Ezequiel 18:5": [[5, "Y el hombre que fuere justo, e hiciere según el derecho y la justicia;"]], "Daniel 4:27": [[27, "Por tanto, oh rey, acepta mi consejo: tus pecados redime con justicia, y tus iniquidades haciendo misericordias para con los oprimidos, pues tal vez será eso una prolongación de tu tranquilidad."]], "Oseas 10:12": [[12, "Sembrad para vosotros en justicia, segad para vosotros en misericordia; haced para vosotros barbecho; porque es el tiempo de buscar a Jehová, hasta que venga y os enseñe justicia."]], "Amós 5:14": [[14, "Buscad lo bueno, y no lo malo, para que viváis; porque así Jehová Dios de los ejércitos estará con vosotros, como decís."]], "Amós 5:24": [[24, "Pero corra el juicio como las aguas, y la justicia como impetuoso arroyo."]], "Sofonías 2:3": [[3, "Buscad a Jehová todos los humildes de la tierra, los que pusisteis por obra su juicio; buscad justicia, buscad mansedumbre; quizás seréis guardados en el día del enojo de Jehová."]], "Mateo 5:20": [[20, "Porque os digo que si vuestra justicia no fuere mayor que la de los escribas y fariseos, no entraréis en el reino de los cielos."]], "Lucas 1:76": [[76, "Y tú, niño, profeta del Altísimo serás llamado; Porque irás delante de la presencia del Señor, para preparar sus caminos;"]], "Juan 16:11": [[11, "y de juicio, por cuanto el príncipe de este mundo ha sido ya juzgado."]], "Hechos 24:26": [[26, "Esperaba también con esto, que Pablo le diera dinero para que le soltase; por lo cual muchas veces lo hacía venir y hablaba con él."]], "Romanos 6:16": [[16, "¿No sabéis que si os sometéis a alguien como esclavos para obedecerle, sois esclavos de aquel a quien obedecéis, sea del pecado para muerte, o sea de la obediencia para justicia?"]], "Romanos 6:19": [[19, "Hablo como humano, por vuestra humana debilidad; que así como para iniquidad presentasteis vuestros miembros para servir a la inmundicia y a la iniquidad, así ahora para santificación presentad vuestros miembros para servir a la justicia."]], "Romanos 14:17": [[17, "porque el reino de Dios no es comida ni bebida, sino justicia, paz y gozo en el Espíritu Santo."]], "1 Corintios 15:34": [[34, "Velad debidamente, y no pequéis; porque algunos no conocen a Dios; para vergüenza vuestra lo digo."]], "Efesios 4:24": [[24, "y vestíos del nuevo hombre, creado según Dios en la justicia y santidad de la verdad."]], "Efesios 6:14": [[14, "Estad, pues, firmes, ceñidos vuestros lomos con la verdad, y vestidos con la coraza de justicia,"]], "Filipenses 1:12": [[12, "Quiero que sepáis, hermanos, que las cosas que me han sucedido, han redundado más bien para el progreso del evangelio,"]], "1 Timoteo 6:12": [[12, "Pelea la buena batalla de la fe, echa mano de la vida eterna, a la cual asimismo fuiste llamado, habiendo hecho la buena profesión delante de muchos testigos."]], "2 Timoteo 2:23": [[23, "Pero desecha las cuestiones necias e insensatas, sabiendo que engendran contiendas."]], "Tito 2:12": [[12, "enseñándonos que, renunciando a la impiedad y a los deseos mundanos, vivamos en este siglo sobria, justa y piadosamente,"]], "Santiago 3:18": [[18, "Y el fruto de justicia se siembra en paz para aquellos que hacen la paz."]], "Apocalipsis 22:11": [[11, "El que es injusto, sea injusto todavía; y el que es inmundo, sea inmundo todavía; y el que es justo, practique la justicia todavía; y el que es santo, santifíquese todavía."]], "2 Samuel 15:8": [[8, "Porque tu siervo hizo voto cuando estaba en Gesur en Siria, diciendo: Si Jehová me hiciere volver a Jerusalén, yo serviré a Jehová."]], "Salmos 28:3": [[3, "No me arrebates juntamente con los malos, Y con los que hacen iniquidad, Los cuales hablan paz con sus prójimos, Pero la maldad está en su corazón."]], "Salmos 55:21": [[21, "Los dichos de su boca son más blandos que mantequilla, Pero guerra hay en su corazón; Suaviza sus palabras más que el aceite, Mas ellas son espadas desnudas."]], "Proverbios 7:14": [[14, "Sacrificios de paz había prometido, Hoy he pagado mis votos;"]], "Proverbios 23:6": [[6, "No comas pan con el avaro, Ni codicies sus manjares;"]], "Proverbios 26:25": [[25, "Cuando hablare amigablemente, no le creas; Porque siete abominaciones hay en su corazón."]], "Isaías 32:6": [[6, "Porque el ruin hablará ruindades, y su corazón fabricará iniquidad, para cometer impiedad y para hablar escarnio contra Jehová, dejando vacía el alma hambrienta, y quitando la bebida al sediento."]], "Isaías 48:1": [[1, "Oíd esto, casa de Jacob, que os llamáis del nombre de Israel, los que salieron de las aguas de Judá, los que juran en el nombre de Jehová, y hacen memoria del Dios de Israel, mas no en verdad ni en justicia;"]], "Isaías 58:4": [[4, "He aquí que para contiendas y debates ayunáis y para herir con el puño inicuamente; no ayunéis como hoy, para que vuestra voz sea oída en lo alto."]], "Isaías 66:17": [[17, "Los que se santifican y los que se purifican en los huertos, unos tras otros, los que comen carne de cerdo y abominación y ratón, juntamente serán talados, dice Jehová."]], "Jeremías 3:10": [[10, "Con todo esto, su hermana la rebelde Judá no se volvió a mí de todo corazón, sino fingidamente, dice Jehová."]], "Jeremías 7:4": [[4, "No fiéis en palabras de mentira, diciendo: Templo de Jehová, templo de Jehová, templo de Jehová es éste."]], "Jeremías 9:8": [[8, "Saeta afilada es la lengua de ellos; engaño habla; con su boca dice paz a su amigo, y dentro de sí pone sus asechanzas."]], "Jeremías 12:2": [[2, "Los plantaste, y echaron raíces; crecieron y dieron fruto; cercano estás tú en sus bocas, pero lejos de sus corazones."]], "Jeremías 41:6": [[6, "Y de Mizpa les salió al encuentro, llorando, Ismael el hijo de Netanías. Y aconteció que cuando los encontró, les dijo: Venid a Gedalías hijo de Ahicam."]], "Jeremías 42:20": [[20, "¿Por qué hicisteis errar vuestras almas? Pues vosotros me enviasteis a Jehová vuestro Dios, diciendo: Ora por nosotros a Jehová nuestro Dios, y haznos saber todas las cosas que Jehová nuestro Dios dijere, y lo haremos."]], "Zacarías 7:5": [[5, "Habla a todo el pueblo del país, y a los sacerdotes, diciendo: Cuando ayunasteis y llorasteis en el quinto y en el séptimo mes estos setenta años, ¿habéis ayunado para mí?"]], "Mateo 22:16": [[16, "Y le enviaron los discípulos de ellos con los herodianos, diciendo: Maestro, sabemos que eres amante de la verdad, y que enseñas con verdad el camino de Dios, y que no te cuidas de nadie, porque no miras la apariencia de los hombres."]], "Mateo 23:28": [[28, "Así también vosotros por fuera, a la verdad, os mostráis justos a los hombres, pero por dentro estáis llenos de hipocresía e iniquidad."]], "Mateo 26:48": [[48, "Y el que le entregaba les había dado señal, diciendo: Al que yo besare, ése es; prendedle."]], "Mateo 27:24": [[24, "Viendo Pilato que nada adelantaba, sino que se hacía más alboroto, tomó agua y se lavó las manos delante del pueblo, diciendo: Inocente soy yo de la sangre de este justo; allá vosotros."]], "Marcos 12:15": [[15, "Mas él, percibiendo la hipocresía de ellos, les dijo: ¿Por qué me tentáis? Traedme la moneda para que la vea."]], "Lucas 11:40": [[40, "Necios, ¿el que hizo lo de fuera, no hizo también lo de adentro?"]], "Lucas 20:20": [[20, "Y acechándole enviaron espías que se simulasen justos, a fin de sorprenderle en alguna palabra, para entregarle al poder y autoridad del gobernador."]], "Romanos 12:10": [[10, "Amaos los unos a los otros con amor fraternal; en cuanto a honra, prefiriéndoos los unos a los otros."]], "1 Timoteo 4:2": [[2, "por la hipocresía de mentirosos que, teniendo cauterizada la conciencia,"]], "Santiago 2:1": [[1, "Hermanos míos, que vuestra fe en nuestro glorioso Señor Jesucristo sea sin acepción de personas."]], "1 Pedro 2:1": [[1, "Desechando, pues, toda malicia, todo engaño, hipocresía, envidias, y todas las detracciones,"]], "2 Pedro 2:13": [[13, "recibiendo el galardón de su injusticia, ya que tienen por delicia el gozar de deleites cada día. Éstos son inmundicias y manchas, quienes aun mientras comen con vosotros, se recrean en sus errores."]], "1 Juan 1:10": [[10, "Si decimos que no hemos pecado, le hacemos a él mentiroso, y su palabra no está en nosotros."]], "Mateo 3:7": [[7, "Al ver él que muchos de los fariseos y de los saduceos venían a su bautismo, les decía: ¡Generación de víboras! ¿Quién os enseñó a huir de la ira venidera?"]], "Mateo 12:14": [[14, "Y salidos los fariseos, tuvieron consejo contra Jesús para destruirle."]], "Mateo 12:24": [[24, "Mas los fariseos, al oírlo, decían: Éste no echa fuera los demonios sino por Beelzebú, príncipe de los demonios."]], "Mateo 16:11": [[11, "¿Cómo es que no entendéis que no fue por el pan que os dije que os guardaseis de la levadura de los fariseos y de los saduceos?"]], "Mateo 19:3": [[3, "Entonces vinieron a él los fariseos, tentándole y diciéndole: ¿Es lícito al hombre repudiar a su mujer por cualquier causa?"]], "Mateo 21:45": [[45, "Y oyendo sus parábolas los principales sacerdotes y los fariseos, entendieron que hablaba de ellos."]], "Mateo 22:15": [[15, "Entonces se fueron los fariseos y consultaron cómo sorprenderle en alguna palabra."]], "Mateo 22:34": [[34, "Entonces los fariseos, oyendo que había hecho callar a los saduceos, se juntaron a una."]], "Mateo 23:3": [[3, "Así que, todo lo que os digan que guardéis, guardadlo y hacedlo; mas no hagáis conforme a sus obras, porque dicen, y no hacen."]], "Marcos 3:6": [[6, "Y salidos los fariseos, tomaron consejo con los herodianos contra él para destruirle."]], "Marcos 10:2": [[2, "Y se acercaron los fariseos y le preguntaron, para tentarle, si era lícito al marido repudiar a su mujer."]], "Marcos 12:13": [[13, "Y le enviaron algunos de los fariseos y de los herodianos, para que le sorprendiesen en alguna palabra."]], "Lucas 5:31": [[31, "Respondiendo Jesús, les dijo: Los que están sanos no tienen necesidad de médico, sino los enfermos."]], "Lucas 7:35": [[35, "Mas la sabiduría es justificada por todos sus hijos."]], "Lucas 7:36": [[36, "Uno de los fariseos rogó a Jesús que comiese con él. Y habiendo entrado en casa del fariseo, se sentó a la mesa."]], "Lucas 11:37": [[37, "Luego que hubo hablado, le rogó un fariseo que comiese con él; y entrando Jesús en la casa, se sentó a la mesa."]], "Lucas 11:53": [[53, "Diciéndoles él estas cosas, los escribas y los fariseos comenzaron a estrecharle en gran manera, y a provocarle a que hablase de muchas cosas;"]], "Lucas 13:32": [[32, "Y les dijo: Id, y decid a aquella zorra: He aquí, echo fuera demonios y hago curaciones hoy y mañana, y al tercer día termino mi obra."]], "Lucas 14:1": [[1, "Aconteció un día de reposo, que habiendo entrado para comer en casa de un gobernante, que era fariseo, éstos le acechaban."]], "Lucas 14:3": [[3, "Entonces Jesús habló a los intérpretes de la ley y a los fariseos, diciendo: ¿Es lícito sanar en el día de reposo?"]], "Lucas 17:20": [[20, "Preguntado por los fariseos, cuándo había de venir el reino de Dios, les respondió y dijo: El reino de Dios no vendrá con advertencia,"]], "Lucas 18:10": [[10, "Dos hombres subieron al templo a orar: uno era fariseo, y el otro publicano."]], "Juan 1:25": [[25, "Y le preguntaron, y le dijeron: ¿Por qué, pues, bautizas, si tú no eres el Cristo, ni Elías, ni el profeta?"]], "Juan 3:2": [[2, "Éste vino a Jesús de noche, y le dijo: Rabí, sabemos que has venido de Dios como maestro; porque nadie puede hacer estas señales que tú haces, si no está Dios con él."]], "Juan 7:32": [[32, "Los fariseos oyeron a la gente que murmuraba de él estas cosas; y los principales sacerdotes y los fariseos enviaron alguaciles para que le prendiesen."]], "Juan 8:3": [[3, "Entonces los escribas y los fariseos le trajeron una mujer sorprendida en adulterio; y poniéndola en medio,"]], "Juan 9:13": [[13, "Llevaron ante los fariseos al que había sido ciego."]], "Juan 9:40": [[40, "Entonces algunos de los fariseos que estaban con él, al oír esto, le dijeron: ¿Acaso nosotros somos también ciegos?"]], "Juan 11:47": [[47, "Entonces los principales sacerdotes y los fariseos reunieron el concilio, y dijeron: ¿Qué haremos? Porque este hombre hace muchas señales."]], "Juan 11:57": [[57, "Y los principales sacerdotes y los fariseos habían dado orden de que si alguno supiese dónde estaba, lo manifestase, para que le prendiesen."]], "Juan 12:19": [[19, "Pero los fariseos dijeron entre sí: Ya veis que no conseguís nada. Mirad, el mundo se va tras él."]], "Juan 12:42": [[42, "Con todo eso, aun de los gobernantes, muchos creyeron en él; pero a causa de los fariseos no lo confesaban, para no ser expulsados de la sinagoga."]], "Hechos 5:34": [[34, "Entonces levantándose en el concilio un fariseo llamado Gamaliel, doctor de la ley, venerado de todo el pueblo, mandó que sacasen fuera por un momento a los apóstoles,"]], "Hechos 23:6": [[6, "Entonces Pablo, notando que una parte era de saduceos y otra de fariseos, alzó la voz en el concilio: Varones hermanos, yo soy fariseo, hijo de fariseo; acerca de la esperanza y de la resurrección de los muertos se me juzga."]], "Hechos 26:5": [[5, "los cuales también saben que yo desde el principio, si quieren testificarlo, conforme a la más rigurosa secta de nuestra religión, viví fariseo."]], "Filipenses 3:5": [[5, "circuncidado al octavo día, del linaje de Israel, de la tribu de Benjamín, hebreo de hebreos; en cuanto a la ley, fariseo;"]], "Éxodo 23:4": [[4, "Si encontrares el buey de tu enemigo o su asno extraviado, vuelve a llevárselo."]], "Salmos 34:14": [[14, "Apártate del mal, y haz el bien; Busca la paz, y síguela."]], "Salmos 37:3": [[3, "Confía en Jehová, y haz el bien; Y habitarás en la tierra, y te apacentarás de la verdad."]], "Eclesiastés 3:12": [[12, "Yo he conocido que no hay para ellos cosa mejor que alegrarse, y hacer bien en su vida;"]], "Mateo 12:12": [[12, "Pues ¿cuánto más vale un hombre que una oveja? Por consiguiente, es lícito hacer el bien en los días de reposo."]], "Marcos 14:7": [[7, "Siempre tendréis a los pobres con vosotros, y cuando queráis les podréis hacer bien; pero a mí no siempre me tendréis."]], "Lucas 6:35": [[35, "Amad, pues, a vuestros enemigos, y haced bien, y prestad, no esperando de ello nada; y será vuestro galardón grande, y seréis hijos del Altísimo; porque él es benigno para con los ingratos y malos."]], "Romanos 13:3": [[3, "Porque los magistrados no están para infundir temor al que hace el bien, sino al malo. ¿Quieres, pues, no temer la autoridad? Haz lo bueno, y tendrás alabanza de ella;"]], "Efesios 6:8": [[8, "sabiendo que el bien que cada uno hiciere, ése recibirá del Señor, sea siervo o sea libre."]], "Santiago 5:1": [[1, "¡Vamos ahora, ricos! Llorad y aullad por las miserias que os vendrán."]], "1 Pedro 3:10": [[10, "Porque: El que quiere amar la vida Y ver días buenos, Refrene su lengua de mal, Y sus labios no hablen engaño;"]], "1 Pedro 3:17": [[17, "Porque mejor es que padezcáis haciendo el bien, si la voluntad de Dios así lo quiere, que haciendo el mal."]], "3 Juan 1:11": [[11, "Amado, no imites lo malo, sino lo bueno. El que hace lo bueno es de Dios; pero el que hace lo malo, no ha visto a Dios."]]}, "chains": {"886": {"t": "El corazón escudriñado", "r": ["Génesis 3:9", "Génesis 4:9", "Génesis 6:12", "Génesis 11:5", "Génesis 18:21", "Números 5:16", "Josué 7:14", "1 Samuel 2:2", "1 Samuel 16:7", "1 Reyes 8:39", "2 Reyes 6:12", "1 Crónicas 28:9", "1 Crónicas 29:17", "2 Crónicas 6:30", "Job 13:9", "Job 22:13", "Job 26:6", "Job 34:22", "Salmos 11:4", "Salmos 14:2", "Salmos 26:2", "Salmos 33:14", "Salmos 90:8", "Salmos 139:1", "Salmos 139:12", "Proverbios 15:3", "Proverbios 15:11", "Proverbios 21:2", "Isaías 30:28", "Isaías 37:28", "Jeremías 11:20", "Jeremías 12:3", "Jeremías 13:26", "Jeremías 17:10", "Jeremías 20:12", "Jeremías 23:24", "Daniel 5:26", "Oseas 7:2", "Amós 9:3", "Sofonías 1:12", "Zacarías 4:10", "Mateo 3:12", "Mateo 6:4", "Mateo 6:18", "Mateo 22:11", "Lucas 2:35", "Juan 4:16", "Hechos 1:24", "Hechos 8:21", "Hechos 15:8", "Romanos 8:27", "1 Corintios 14:25", "Hebreos 4:12", "Apocalipsis 1:14", "Apocalipsis 2:18", "Apocalipsis 2:23"]}, "1399": {"t": "Exhibición", "r": ["2 Reyes 10:16", "Mateo 6:2", "Mateo 6:5", "Mateo 6:16", "Mateo 23:5", "Lucas 18:13", "Romanos 12:8"]}, "1430": {"t": "Fariseísmo", "r": ["Isaías 65:5", "Mateo 6:2", "Mateo 6:16", "Mateo 12:2", "Mateo 23:4", "Mateo 23:13", "Mateo 23:23", "Mateo 23:27", "Marcos 2:16", "Marcos 2:18", "Marcos 2:24", "Marcos 7:1", "Lucas 7:40", "Lucas 11:38", "Lucas 11:42", "Lucas 12:1", "Juan 7:47", "Hechos 15:5"]}, "2229": {"t": "Benevolencia", "r": ["Levítico 19:9", "Levítico 25:35", "Deuteronomio 15:8", "Deuteronomio 15:12", "Deuteronomio 15:13", "Deuteronomio 15:14", "Deuteronomio 24:20", "Deuteronomio 26:12", "Rut 2:8", "1 Crónicas 16:29", "2 Crónicas 31:4", "Esdras 1:4", "Nehemías 8:10", "Proverbios 3:28", "Proverbios 25:21", "Eclesiastés 11:1", "Isaías 58:7", "Ezequiel 18:7", "Ezequiel 18:16", "Mateo 5:42", "Mateo 10:42", "Lucas 3:11", "Lucas 6:30", "Lucas 12:37", "Lucas 18:22", "Hechos 20:35", "Romanos 15:26", "1 Corintios 16:1", "2 Corintios 8:7", "2 Corintios 9:1", "Gálatas 6:6", "Gálatas 6:10", "Efesios 4:28", "Filipenses 4:15", "1 Timoteo 6:18", "Hebreos 13:16", "1 Juan 3:17"]}, "2233": {"t": "Dar", "r": ["Éxodo 30:15", "Deuteronomio 15:10", "Deuteronomio 16:10", "Deuteronomio 16:17", "2 Samuel 24:24", "2 Crónicas 24:9", "2 Crónicas 31:5", "Esdras 2:69", "Nehemías 10:37", "Eclesiastés 11:2", "Mateo 5:23", "Mateo 5:42", "Mateo 6:3", "Mateo 10:8", "Lucas 6:38", "Lucas 12:37", "Hechos 11:30", "Romanos 12:8", "1 Corintios 16:2", "2 Corintios 8:12", "2 Corintios 9:7"]}, "2239": {"t": "Mezquindad", "r": ["Deuteronomio 15:10", "Nehemías 13:10", "Job 31:16", "Proverbios 11:24", "Proverbios 21:13", "Proverbios 28:27", "Eclesiastés 5:13", "Isaías 43:23", "Hageo 1:4", "Malaquías 1:8", "Mateo 26:7", "Mateo 26:9", "Marcos 14:4", "Juan 12:5", "Hechos 5:2", "2 Corintios 9:7", "Filipenses 4:15", "Santiago 2:16", "1 Juan 3:17"]}, "3252": {"t": "Recompensas", "r": ["Génesis 15:1", "Éxodo 1:20", "Salmos 19:9", "Salmos 19:11", "Proverbios 25:21", "Isaías 3:10", "Isaías 40:10", "Isaías 49:4", "Isaías 62:11", "Jeremías 31:16", "Mateo 6:1", "Mateo 6:4", "Mateo 6:18", "Mateo 10:41", "Mateo 24:48", "Romanos 8:18", "1 Corintios 9:17", "Colosenses 3:24", "Hebreos 11:6", "2 Juan 1:8", "Apocalipsis 22:12"]}, "3266": {"t": "Justicia", "r": ["Deuteronomio 6:18", "Deuteronomio 6:25", "Deuteronomio 12:25", "Deuteronomio 13:18", "Deuteronomio 24:13", "Proverbios 21:3", "Isaías 51:1", "Isaías 56:2", "Jeremías 22:3", "Ezequiel 3:21", "Ezequiel 18:5", "Daniel 4:27", "Oseas 10:12", "Amós 5:14", "Amós 5:24", "Sofonías 2:3", "Mateo 5:20", "Lucas 1:76", "Juan 16:11", "Hechos 24:26", "Romanos 6:16", "Romanos 6:19", "Romanos 14:17", "1 Corintios 15:34", "Efesios 4:24", "Efesios 6:14", "Filipenses 1:12", "1 Timoteo 6:12", "2 Timoteo 2:23", "Tito 2:12", "Santiago 3:18", "Apocalipsis 22:11"]}, "3307": {"t": "Hipocresía", "r": ["2 Samuel 15:8", "Salmos 28:3", "Salmos 55:21", "Proverbios 7:14", "Proverbios 23:6", "Proverbios 26:25", "Isaías 32:6", "Isaías 48:1", "Isaías 58:4", "Isaías 66:17", "Jeremías 3:10", "Jeremías 7:4", "Jeremías 9:8", "Jeremías 12:2", "Jeremías 41:6", "Jeremías 42:20", "Zacarías 7:5", "Mateo 6:2", "Mateo 22:16", "Mateo 23:28", "Mateo 26:48", "Mateo 27:24", "Marcos 12:15", "Lucas 11:40", "Lucas 12:1", "Lucas 20:20", "Romanos 12:10", "1 Timoteo 4:2", "Santiago 2:1", "1 Pedro 2:1", "2 Pedro 2:13", "1 Juan 1:10"]}, "3491": {"t": "Fariseos", "r": ["Mateo 3:7", "Mateo 5:20", "Mateo 12:14", "Mateo 12:24", "Mateo 16:11", "Mateo 19:3", "Mateo 21:45", "Mateo 22:15", "Mateo 22:34", "Mateo 23:3", "Marcos 3:6", "Marcos 7:1", "Marcos 10:2", "Marcos 12:13", "Lucas 5:31", "Lucas 7:35", "Lucas 7:36", "Lucas 11:37", "Lucas 11:53", "Lucas 13:32", "Lucas 14:1", "Lucas 14:3", "Lucas 17:20", "Lucas 18:10", "Juan 1:25", "Juan 3:2", "Juan 7:32", "Juan 8:3", "Juan 9:13", "Juan 9:40", "Juan 11:47", "Juan 11:57", "Juan 12:19", "Juan 12:42", "Hechos 5:34", "Hechos 23:6", "Hechos 26:5", "Filipenses 3:5"]}, "3829": {"t": "Hacer el bien", "r": ["Éxodo 23:4", "Salmos 34:14", "Salmos 37:3", "Eclesiastés 3:12", "Mateo 12:12", "Marcos 14:7", "Lucas 6:35", "Romanos 12:10", "Romanos 13:3", "Gálatas 6:10", "Efesios 6:8", "1 Timoteo 6:18", "Hebreos 13:16", "Santiago 5:1", "1 Pedro 3:10", "1 Pedro 3:17", "3 Juan 1:11"]}}, "glos": {"subrayado": {"t": "Palabras subrayadas", "d": "Las palabras con línea punteada azul tienen una explicación. Tócalas (o haz clic) para verla; aquí abajo están todas juntas.", "s": "Explicación de Claude"}, "limosna": {"t": "limosna", "d": "Dar dinero o ayuda a quien pasa necesidad. En Mt 6:1-4 es el primero de tres actos de piedad (limosna, oración y ayuno) que Jesús corrige.", "s": "MacArthur (Mt 6:1-18)"}, "hipocrita": {"t": "hipócritas", "d": "La palabra viene del teatro griego: era el actor que usaba una máscara. En el NT suele describir a quien se engaña a sí mismo y aparenta lo que no es por dentro.", "s": "MacArthur (Mt 6:2)"}, "theaomai": {"t": "theaomai (ser vistos)", "d": "«Ser vistos» en Mt 6:1 y 23:5 viene de la familia del verbo griego «theaomai»: mirar, contemplar; en el griego antiguo se usaba a menudo para espectáculos públicos, y de ahí sale también la palabra «teatro». Por eso el pastor dijo que Jesús manda a no hacer espectáculo.", "s": "comprobado en Blue Letter Bible (ver Verificación)"}, "filacterias": {"t": "filacterias", "d": "Cajas de cuero con pergaminos que tenían pasajes de la ley (Éx 13:1-10 y 11-16; Dt 6:4-9; 11:13-21). Se llevaban en la frente y en el brazo izquierdo al orar. Los fariseos ensanchaban las correas para que se notaran.", "s": "MacArthur (Mt 23:5)"}, "caritativo": {"t": "caritativo", "d": "Que ayuda a los demás con generosidad, sobre todo a los que pasan necesidad.", "s": "explicación de Claude"}, "vanagloria": {"t": "vanagloria", "d": "Orgullo vacío: las ganas de lucirse y de que otros te admiren por lo que haces o tienes.", "s": "explicación de Claude"}, "retribucion": {"t": "retribución", "d": "Lo que se da a cambio de algo: pago o devolución. Aquí, hacer algo bueno esperando recibir algo a cambio.", "s": "explicación de Claude"}, "omnisciente": {"t": "omnisciente", "d": "Que lo sabe todo. Dios ve lo que hacemos en secreto y también el corazón con que lo hacemos (cp. Jer 17:10; He 4:13).", "s": "MacArthur (Mt 6:4)"}, "justicia": {"t": "justicia", "d": "En Mt 6:1 son las obras de piedad que uno practica (dar, orar, ayunar). En Dt 6:25, es la relación verdadera con Dios que se nota en la vida, por amor a Él y sin legalismo.", "s": "MacArthur (Dt 6:25) y comparación RVR1960 / NTV"}, "fariseos": {"t": "escribas y fariseos", "d": "Maestros de la ley y líderes religiosos de la época. Su obediencia era sobre todo externa; Jesús pide una santidad más profunda, que nace de adentro.", "s": "MacArthur (Mt 5:20)"}, "sinagoga": {"t": "sinagoga", "d": "El lugar donde se reunían los judíos cada sábado a leer la Escritura y a orar.", "s": "explicación de Claude"}, "recompensa": {"t": "recompensa", "d": "Lo que Dios da a quien le obedece de corazón. No es un pago que le exijamos: Wiersbe resume que Dios no permite dos recompensas, una de los hombres y otra del cielo.", "s": "Wiersbe (Mateo 6)"}, "diezmo": {"t": "diezmo", "d": "La décima parte de la cosecha que el pueblo apartaba para Dios. En Dt 14:28-29, cada tres años se guardaba en las ciudades para ayudar a los necesitados.", "s": "explicación de Claude"}, "levita": {"t": "levita", "d": "Miembro de la tribu de Leví, que servía en el culto y no recibió un terreno propio; por eso dependía de las ofrendas.", "s": "explicación de Claude"}, "generosidad": {"t": "generosidad", "d": "En 2 Co 8:2, la palabra griega también se puede traducir «liberalidad» o «sinceridad»: lo opuesto a ser de doble ánimo. Los macedonios eran ricos en su enfoque exclusivo a hacer el bien.", "s": "MacArthur (2 Co 8:2)"}, "dador": {"t": "dador alegre", "d": "La palabra «alegre» es la de la que sale «hilaridad». Dios ama al corazón entusiasta que se emociona con cada oportunidad de ser generoso.", "s": "MacArthur (2 Co 9:7)"}}, "quiz": [{"p": "¿En qué versículo dice Jesús «para ser vistos de ellos»?", "o": ["Mateo 6:4, sobre la recompensa", "Mateo 6:1, sobre la justicia", "Mateo 6:2, sobre la trompeta", "Mateo 5:16, sobre la luz"], "a": 1, "e": "Está en Mateo 6:1. En 6:2 aparece la trompeta de los hipócritas (tus apuntes lo ponen en 6:2-3), en 6:4 la recompensa del Padre y en 5:16 la luz que sí debe verse."}, {"p": "¿Qué quiso decir el pastor con «ser vistos» (theaomai)?", "o": ["Mirar de reojo a los que piden ayuda", "Contar el dinero que se va a dar", "Esperar buen trato en el templo", "Hacer espectáculo, como en teatro"], "a": 3, "e": "La palabra es de la familia del griego «theaomai», usada para espectáculos públicos, de donde viene «teatro». No se trata de mirar a nadie ni de contar dinero, sino de dar para ser el centro de atención (Mt 6:1; 23:5)."}, {"p": "El pastor dijo que no es que no debamos dejarnos ver. ¿Qué quiso decir?", "o": ["Que el motivo importa más que si nos ven", "Que conviene avisar a todos lo que damos", "Que dar en público siempre es un pecado", "Que solo cuentan las obras que nadie sabe"], "a": 0, "e": "Jesús mismo dice «alumbre vuestra luz delante de los hombres» (Mt 5:16): lo que cambia es el motivo. Dar en público no es pecado en sí; dar para ser admirado, sí (Mt 6:1)."}, {"p": "¿Qué diferencia hay entre Mateo 5:16 y Mateo 6:1?", "o": ["En 5:16 hay que esconderse; en 6:1 hay que mostrarse", "En 6:1 se habla de dar, y en 5:16 se habla de orar", "Cambia el motivo: glorificar a Dios o recibir fama", "Ninguna: los dos mandan hacer toda obra en secreto"], "a": 2, "e": "En 5:16 el fin es que glorifiquen al Padre; en 6:1, que la gente los admire. La acción puede verse igual; el corazón no. Pensar que ambos piden secreto total es justo el error que el pastor aclaró."}, {"p": "Si Dios «no quiere tus obras, quiere tu corazón», ¿cómo lo entendemos sin chocar con Efesios 2:10?", "o": ["Las buenas obras sobran porque ya fuimos salvos", "Dios quiere obras que nacen de un corazón sincero", "Dios acepta las obras aunque el corazón esté lejos", "Primero hacemos obras y luego llega el corazón"], "a": 1, "e": "Ef 2:10 dice que fuimos creados «para buenas obras», y MacArthur las llama fruto y evidencia de la salvación. Lo que Dios rechaza son las obras sin corazón (Mt 15:8; Is 29:13)."}, {"p": "Prestaste dinero a un amigo que ya no podrá devolvértelo. Según las notas del mensaje, ¿qué haces?", "o": ["Cobrárselo con intereses y avisar a la iglesia", "Dejar de hablarle y contárselo a otros amigos", "Contarle a todos lo bueno que fuiste con él", "Verlo como ofrenda y no esperar nada de vuelta"], "a": 3, "e": "Tus apuntes dicen: si prestas, evalúa si te pueden devolver; si no, ofrenda. Va en la línea de Lc 6:34-35 («prestad, no esperando de ello nada»). Contarlo a todos sería volver a buscar aplausos (Mt 6:2)."}], "mem": "para que sea tu limosna en secreto; y tu Padre que ve en lo secreto te recompensará en público.", "summary": "📖 Dar sin buscar aplausos — Mensaje del domingo (15 nov 2026, Pastor Eddy)\n\nPasaje: Mateo 6:1-4.\n\nIdea: ayudar al necesitado es para Dios y para el que lo necesita, no para que nos aplaudan. Jesús no pide escondernos (Mt 5:16): lo que importa es el motivo.\n\nPuntos: 1) «Ser vistos» (Mt 6:1) es hacer espectáculo, como en un teatro. 2) Dios no quiere obras sin corazón (Mt 15:8) sino obras que nacen del corazón (Ef 2:10). 3) Dar con alegría y sin obligación (2 Co 9:7). 4) El Padre ve en lo secreto y Él recompensa (Mt 6:4).\n\nPara pensar: ¿quiero el reconocimiento de los hombres o el de Dios?", "file": "Apuntes-Mensaje-Domingo-15nov.html", "icono": "copa"}</script>
+<script>var D = JSON.parse(document.getElementById('data').textContent);
+var KEY = 'apuntes:' + document.title;
+function store(k,v){ try{ if(v===undefined){ return localStorage.getItem(KEY+':'+k); } localStorage.setItem(KEY+':'+k,v); }catch(e){ return null; } }
+function toast(t){ var el=document.getElementById('toast'); el.textContent=t; el.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(function(){el.style.display='none';},2200); }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+/* ---------- tema y letra ---------- */
+function toggleTheme(){
+  var r=document.documentElement;
+  var dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? "light" : "dark"; store('theme', r.dataset.theme);
+}
+function fontStep(d){
+  var cur = parseFloat(store('fs')||'18'); cur = Math.max(13, Math.min(24, cur + d*1.5));
+  document.documentElement.style.setProperty('--fs', cur+'px'); store('fs', String(cur));
+}
+(function(){ var t=store('theme'); if(t) document.documentElement.dataset.theme=t; var f=store('fs'); if(f) document.documentElement.style.setProperty('--fs', f+'px'); })();
+
+/* ---------- ventana emergente (glosario, citas, cadenas) ---------- */
+var pop = document.getElementById('pop');
+function openPop(anchor, html){
+  pop.innerHTML = '<button class="x" aria-label="Cerrar" onclick="closePop()">×</button>' + html;
+  pop.classList.add('on');
+  var r = anchor.getBoundingClientRect(), w = pop.offsetWidth;
+  var left = Math.min(Math.max(12, r.left + window.scrollX), window.scrollX + document.documentElement.clientWidth - w - 12);
+  var top = r.bottom + window.scrollY + 8;
+  if (r.bottom + pop.offsetHeight + 16 > window.innerHeight && r.top > pop.offsetHeight + 16) top = r.top + window.scrollY - pop.offsetHeight - 8;
+  pop.style.left = left+'px'; pop.style.top = top+'px';
+}
+function closePop(){ pop.classList.remove('on'); }
+function verseHtml(ref){
+  var v = D.verses[ref];
+  if(!v) return '<p>No encontré este pasaje en tu RVR1960.</p>';
+  return v.map(function(x){ return '<sup>'+x[0]+'</sup>'+esc(x[1]); }).join(' ');
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest('.g'), vr = e.target.closest('.vref'), ch = e.target.closest('.chain');
+  if (g){ var t = D.glos[g.dataset.g]; if(t) openPop(g, '<h4>'+esc(t.t)+'</h4><div>'+t.d+'</div><div class="src">Fuente: '+esc(t.s)+'</div>'); e.stopPropagation(); return; }
+  if (vr){ openPop(vr, '<h4>'+esc(vr.dataset.ref)+'</h4><div style="font-family:var(--f-body)">'+verseHtml(vr.dataset.ref)+'</div><div class="src">RVR1960</div>'); e.stopPropagation(); return; }
+  if (ch){ var c = D.chains[ch.dataset.chain]; if(!c) return;
+    var items = c.r.map(function(ref){ var v=D.verses[ref]; return '<div><b>'+esc(ref)+'</b> '+(v? esc(v.map(function(x){return x[1];}).join(' ')) : '')+'</div>'; }).join('');
+    openPop(ch, '<h4>Cadena '+esc(ch.dataset.chain)+' · '+esc(c.t)+'</h4><div class="small">'+c.r.length+' eslabones, en orden bíblico</div><div class="list">'+items+'</div><div class="src">Thompson + RVR1960</div>'); e.stopPropagation(); return; }
+  if (!e.target.closest('.pop')) closePop();
+});
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closePop(); });
+
+/* ---------- glosario ---------- */
+(function(){
+  var keys = Object.keys(D.glos).filter(function(k){return k!=='subrayado';}).sort(function(a,b){ return D.glos[a].t.localeCompare(D.glos[b].t,'es'); });
+  document.getElementById('glos').innerHTML = keys.map(function(k){ var t=D.glos[k]; return '<dt>'+esc(t.t)+'</dt><dd>'+t.d+' <span class="src">('+esc(t.s)+')</span></dd>'; }).join('');
+})();
+
+/* ---------- lectura en voz alta ---------- */
+var A = { q:[], i:0, on:false, playing:false, token:0, voice:null, rate:1, errs:0 };
+var SEL = 'h1, .sub, h2, .q, p, li, .key, .me, .study, .warn, .verse .r, .chip, tr, dt, dd';
+function readable(root){
+  var all = Array.prototype.slice.call(root.querySelectorAll(SEL));
+  return all.filter(function(el){
+    if (el.closest('details, .noprint, .player, .pop, nav, .bar, #rep, #plan, #ver')) return false;
+    if (el.matches('tr') && el.querySelector('th')) return false;
+    var p = el.parentElement.closest(SEL); return !p || !root.contains(p);
+  });
+}
+var ABBR = {'Gn':'Génesis','Éx':'Éxodo','Ex':'Éxodo','Lv':'Levítico','Nm':'Números','Dt':'Deuteronomio','Jos':'Josué','Jue':'Jueces','1 S':'1 Samuel','2 S':'2 Samuel','1 R':'1 Reyes','2 R':'2 Reyes','Sal':'Salmos','Pr':'Proverbios','Is':'Isaías','Jer':'Jeremías','Ez':'Ezequiel','Dn':'Daniel','Mal':'Malaquías','Mt':'Mateo','Mr':'Marcos','Lc':'Lucas','Jn':'Juan','Hch':'Hechos','Ro':'Romanos','1 Co':'1 Corintios','2 Co':'2 Corintios','Gá':'Gálatas','Ef':'Efesios','Fil':'Filipenses','Col':'Colosenses','Cl':'Colosenses','1 Ts':'1 Tesalonicenses','2 Ts':'2 Tesalonicenses','1 Ti':'1 Timoteo','2 Ti':'2 Timoteo','Tit':'Tito','He':'Hebreos','Stg':'Santiago','1 P':'1 Pedro','2 P':'2 Pedro','1 Jn':'1 Juan','Ap':'Apocalipsis'};
+var ABBR_RE = new RegExp('(^|[\\s(;,])(' + Object.keys(ABBR).sort(function(a,b){return b.length-a.length;}).map(function(k){return k.replace(/ /g,'\\s');}).join('|') + ')\\.?\\s(?=\\d)', 'g');
+function speakText(el){
+  var c = el.cloneNode(true);
+  c.querySelectorAll('details, .chains, .say, sup, .src').forEach(function(n){ n.remove(); });
+  c.querySelectorAll('.vref').forEach(function(n){ n.textContent = n.dataset.ref; });
+  c.querySelectorAll('button.chain').forEach(function(n){ n.textContent = n.textContent.split('·').pop().trim(); });
+  c.querySelectorAll('td, th, small, li, dt, dd, br').forEach(function(n){ var last=(n.textContent||'').trim().slice(-1); n.append(/[.!?;:…»”)]/.test(last) ? ' ' : '. '); });
+  var t = c.textContent.replace(/\s+/g,' ').replace(/:c\b/g,'').replace(/[🔊💾📋⏮⏭⏸⏹▶✨•]/g,'').replace(/→/g,', ').replace(/\bXD\b/g,'equis de');
+  t = t.replace(ABBR_RE, function(m, pre, ab){ return pre + ABBR[ab.replace(/\s+/g,' ')] + ' '; })
+       .replace(/\bcp\.\s/g,'compárese ').replace(/\bvv\.\s/g,'versículos ').replace(/\bv\.\s/g,'versículo ').replace(/\bLit\.\s/g,'Literalmente ')
+       .replace(/\b([123])\s(Samuel|Reyes|Crónicas)\b/g,function(m,n,b){ return ['Primero','Segundo','Tercero'][n-1]+' de '+b; })
+       .replace(/\b([123])\s(Corintios|Tesalonicenses|Timoteo|Pedro|Juan)\b/g,function(m,n,b){ return ['Primera','Segunda','Tercera'][n-1]+' de '+b; })
+       .replace(/(\d+):(\d+)-(\d+)/g,'$1, versículos $2 al $3').replace(/(\d+):(\d+)/g,'$1, versículo $2');
+  return t.replace(/\s+([.,;])/g,'$1').replace(/\.\s*\./g,'.').trim();
+}
+function chunks(t){
+  var out=[], parts=t.match(/[^.!?;…]+[.!?;…»”)]*\s*/g)||[t], cur='';
+  parts.forEach(function(p){
+    if(p.length>240){ (p.match(/[^,]+,?\s*/g)||[p]).forEach(function(q){ if((cur+q).length>220 && cur){ out.push(cur.trim()); cur=q; } else cur+=q; }); return; }
+    if((cur+p).length>220 && cur){ out.push(cur.trim()); cur=p; } else cur+=p;
+  });
+  if(cur.trim()) out.push(cur.trim()); return out;
+}
+function buildQueue(from){
+  var els = readable(document.querySelector('.wrap')), q=[];
+  els.forEach(function(el){ var t=speakText(el); if(t) chunks(t).forEach(function(c){ q.push({el:el,t:c}); }); });
+  A.q=q; A.i=0;
+  if(from){ for(var k=0;k<q.length;k++){ if(from.contains(q[k].el)){ A.i=k; break; } } }
+}
+function voices(){
+  if(!('speechSynthesis' in window)) return [];
+  return speechSynthesis.getVoices().filter(function(v){ return v.name && v.lang && /^es/i.test(v.lang) && !/undefined/i.test(v.name); })
+    .sort(function(a,b){ function s(v){ return (/natural/i.test(v.name)?0:10) + (/es-PE/i.test(v.lang)?0:/es-(MX|US|419|CO|AR|CL)/i.test(v.lang)?1:2); } return s(a)-s(b); });
+}
+function fillVoices(){
+  var sel=document.getElementById('pVoice'), vs=voices(), saved=store('voice');
+  sel.innerHTML = vs.map(function(v,i){ return '<option value="'+i+'">'+esc(v.name.replace(/^Microsoft\s+/,'').replace(/\s*Online \(Natural\)/,' (Natural)'))+' · '+v.lang+'</option>'; }).join('') || '<option>Sin voces en español</option>';
+  var idx = Math.max(0, vs.findIndex(function(v){ return v.name===saved; }));
+  sel.value = String(idx); A.voice = vs[idx] || null;
+}
+if('speechSynthesis' in window){ fillVoices(); speechSynthesis.onvoiceschanged = fillVoices; }
+function hl(el){ document.querySelectorAll('.reading').forEach(function(n){n.classList.remove('reading');}); if(el){ el.classList.add('reading'); el.scrollIntoView({block:'center',behavior:'smooth'}); } }
+function speakNext(){
+  if(!A.playing) return;
+  if(A.i>=A.q.length){ stopAll(); toast('Fin de la lectura'); return; }
+  var it=A.q[A.i], u=new SpeechSynthesisUtterance(it.t), my=++A.token;
+  u.lang = A.voice ? A.voice.lang : 'es-PE'; if(A.voice) u.voice=A.voice; u.rate=A.rate;
+  u.onend = function(){ if(my!==A.token) return; A.errs=0; A.i++; speakNext(); };
+  u.onerror = function(ev){ if(my!==A.token || ev.error==='interrupted' || ev.error==='canceled') return;
+    if(++A.errs>=3){ stopAll(); toast('No se pudo usar la voz. Prueba otra voz o abre el archivo en Edge o Chrome.'); return; }
+    A.i++; speakNext(); };
+  hl(it.el);
+  var h = it.el.closest('section'); h = h && h.querySelector('h2');
+  document.getElementById('pNow').textContent = (h? h.textContent.replace('🔊','').trim()+' — ' : '') + it.t;
+  speechSynthesis.speak(u);
+}
+function visibleEl(){
+  var els = readable(document.querySelector('.wrap')), mid = innerHeight/2, best = null, bd = 1e9;
+  els.forEach(function(e){ var r = e.getBoundingClientRect(); if(r.bottom < 120 || r.top > innerHeight) return; var d = Math.abs((r.top + r.bottom)/2 - mid); if(d < bd){ bd = d; best = e; } });
+  return best;
+}
+function startFrom(el){
+  if(!('speechSynthesis' in window)){ toast('Tu navegador no tiene lectura en voz alta'); return; }
+  if(!voices().length){ toast('No encontré voces en español; se usará la voz por defecto'); }
+  speechSynthesis.cancel(); A.token++; buildQueue(el); A.playing=true;
+  document.getElementById('player').classList.add('on'); document.getElementById('pPlay').textContent='⏸'; speakNext();
+}
+function pauseResume(){
+  if(!A.q.length){ startFrom(visibleEl()); return; }
+  if(A.playing){ A.playing=false; A.token++; speechSynthesis.cancel(); document.getElementById('pPlay').textContent='▶'; }
+  else { A.playing=true; document.getElementById('pPlay').textContent='⏸'; speakNext(); }
+}
+function jump(d){ A.token++; speechSynthesis.cancel(); var cur=A.q[A.i]&&A.q[A.i].el;
+  if(d>0){ while(A.i<A.q.length && A.q[A.i].el===cur) A.i++; } else { while(A.i>0 && A.q[A.i-1].el===cur) A.i--; if(A.i>0){ var prev=A.q[A.i-1].el; A.i--; while(A.i>0 && A.q[A.i-1].el===prev) A.i--; } }
+  if(A.playing) speakNext(); else hl(A.q[A.i]&&A.q[A.i].el); }
+function stopAll(){ A.playing=false; A.token++; if('speechSynthesis' in window) speechSynthesis.cancel(); hl(null); document.getElementById('pPlay').textContent='▶'; }
+document.getElementById('playAll').onclick=function(){ startFrom(visibleEl()); };
+document.getElementById('pPlay').onclick=pauseResume;
+document.getElementById('pStop').onclick=stopAll;
+document.getElementById('pNext').onclick=function(){ jump(1); };
+document.getElementById('pPrev').onclick=function(){ jump(-1); };
+document.getElementById('pRate').onchange=function(){ A.rate=parseFloat(this.value); store('rate',this.value); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+document.getElementById('pVoice').onchange=function(){ var v=voices()[+this.value]; A.voice=v||null; if(v) store('voice',v.name); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+(function(){ var r=store('rate'); if(r){ A.rate=parseFloat(r); document.getElementById('pRate').value=r; } })();
+document.querySelectorAll('h2 .say').forEach(function(b){ b.title='Escuchar esta sección'; b.onclick=function(){ var sc=b.closest('section'); buildQueue(sc); if(!A.q.some(function(x){ return sc.contains(x.el); })){ toast('Esta sección no tiene texto para leer'); return; } startFrom(sc); }; });
+
+/* ---------- memorizar ---------- */
+var MEM = D.mem.split(' '), memLevel=0, memOrder=MEM.map(function(_,i){return i;}).sort(function(a,b){ return ((a*7919)%MEM.length)-((b*7919)%MEM.length); });
+function memRender(){
+  var hide = Math.round(MEM.length * memLevel/5), hidden = {};
+  memOrder.slice(0,hide).forEach(function(i){ hidden[i]=1; });
+  document.getElementById('mem').innerHTML = MEM.map(function(w,i){ return '<span class="w'+(hidden[i]?' h':'')+'">'+esc(w)+'</span>'; }).join(' ');
+}
+function memStep(d){ memLevel = d===0 ? 0 : Math.max(0, Math.min(5, memLevel+d)); memRender(); }
+document.getElementById('mem').addEventListener('click', function(e){ var w=e.target.closest('.w.h'); if(w) w.classList.remove('h'); });
+memRender();
+
+/* ---------- autoevaluación ---------- */
+(function(){
+  var box=document.getElementById('quiz'), ok=0, done=0;
+  box.innerHTML = D.quiz.map(function(q,qi){
+    return '<div class="qq">'+(qi+1)+'. '+esc(q.p)+'</div>' + q.o.map(function(o,oi){ return '<button class="opt" data-q="'+qi+'" data-o="'+oi+'">'+esc(o)+'</button>'; }).join('') + '<p class="exp" id="exp'+qi+'" hidden></p>';
+  }).join('');
+  box.addEventListener('click', function(e){
+    var b=e.target.closest('.opt'); if(!b) return; var qi=+b.dataset.q, q=D.quiz[qi];
+    if(box.querySelector('.opt[data-q="'+qi+'"].ok, .opt[data-q="'+qi+'"].bad')) return;
+    var right = +b.dataset.o===q.a; b.classList.add(right?'ok':'bad');
+    if(!right) box.querySelector('.opt[data-q="'+qi+'"][data-o="'+q.a+'"]').classList.add('ok');
+    var ex=document.getElementById('exp'+qi); ex.hidden=false; ex.textContent=(right?'¡Bien! ':'Casi. ')+q.e;
+    done++; if(right) ok++; if(done===D.quiz.length) document.getElementById('score').textContent='Resultado: '+ok+' de '+done+'.';
+  });
+})();
+
+/* ---------- notas personales ---------- */
+document.querySelectorAll('[data-save]').forEach(function(el){
+  var k='f:'+el.dataset.save, v=store(k);
+  if(el.type==='checkbox'){ if(v!==null) el.checked = v==='1'; el.onchange=function(){ store(k, el.checked?'1':'0'); }; }
+  else { if(v!==null) el.value=v; el.oninput=function(){ store(k, el.value); }; }
+});
+function saveCopy(){
+  stopAll(); closePop();
+  document.querySelectorAll('textarea').forEach(function(t){ t.textContent=t.value; });
+  document.querySelectorAll('input[data-save]:not([type=checkbox])').forEach(function(i){ i.setAttribute('value',i.value); });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(c){ if(c.checked) c.setAttribute('checked',''); else c.removeAttribute('checked'); });
+  var cl=document.documentElement.cloneNode(true); [].forEach.call(cl.querySelectorAll('.strip,.rail'), function(e){ e.remove(); }); /* el paisaje y el riel se vuelven a crear al abrir la copia */
+  var html='<!doctype html>\n'+cl.outerHTML;
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  a.download=(D.file||'apuntes').replace(/\.html$/,'')+'-con-mis-notas.html'; document.body.appendChild(a); a.click(); a.remove();
+  toast('Copia descargada');
+}
+function copySummary(){
+  var t=D.summary, n=document.querySelector('textarea[data-save="notas"]').value.trim(); if(n) t+='\n\n📝 Mis reflexiones:\n'+n;
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Resumen copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Resumen copiado'); }, fallback); } else fallback();
+}
+
+/* ---------- copiar todo para mi reflexión (mensaje del domingo) ---------- */
+function buildTodo(){
+  function val(sel){ var e = document.querySelector(sel); return e ? (e.value || '').trim() : ''; }
+  var L = [], h1 = document.querySelector('h1'), kk = document.querySelector('.kicker');
+  L.push('📖 ' + (h1 ? h1.textContent.trim() : document.title) + (kk ? ' — ' + kk.textContent.trim() : ''));
+  var pas = val('[data-save="pasaje"]'), tem = val('[data-save="tema"]');
+  if(pas) L.push('Pasaje: ' + pas); if(tem) L.push('Tema: ' + tem); L.push('');
+  [].forEach.call(document.querySelectorAll('.wrap section[id]'), function(s){
+    if(!/^s\d+$/.test(s.id)) return;
+    var c = s.cloneNode(true);
+    [].forEach.call(c.querySelectorAll('.study, .warn, .chains, .pausa, nav, .who, details, .say, .n, textarea'), function(n){ n.remove(); });
+    var h = c.querySelector('h2'); L.push('■ ' + (h ? h.textContent.trim() : '')); if(h) h.remove();
+    [].forEach.call(c.querySelectorAll('.verse'), function(v){
+      var rr = v.querySelector('.r'), pp = v.querySelector('p'); if(!rr || !pp){ v.remove(); return; }
+      var r = rr.textContent.replace(/·.*$/, '').trim();
+      [].forEach.call(pp.querySelectorAll('sup'), function(n){ n.textContent = ' (' + n.textContent + ') '; });
+      var x = document.createElement('p'); x.textContent = '📖 ' + r + ': ' + pp.textContent.replace(/\s+/g, ' ').trim(); v.replaceWith(x);
+    });
+    [].forEach.call(c.querySelectorAll('p, li, .key, .me, .chip'), function(e){
+      if(e.parentElement.closest('p, li, .key, .me, .chip')) return;
+      var t = e.textContent.replace(/\s+/g, ' ').trim(); if(!t) return;
+      L.push((e.matches('li, .chip') ? '• ' : '') + t);
+    });
+    L.push('');
+  });
+  var n = val('textarea[data-save="notas"]');
+  if(n){ L.push('📝 Mis reflexiones:'); L.push(n); L.push(''); }
+  var acc = [].filter.call(document.querySelectorAll('#ap input[type=checkbox]'), function(c){ return c.checked; })
+    .map(function(c){ return '✔ ' + c.parentElement.textContent.trim(); });
+  if(acc.length){ L.push('Acciones:'); L = L.concat(acc); }
+  return L.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+function copyTodo(){
+  var t = buildTodo();
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Copiado todo: pégalo en tu reflexión'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Copiado todo: pégalo en tu reflexión'); }, fallback); } else fallback();
+}
+
+/* ---------- capa visual: progreso, paisaje, ícono que se llena, riel y pausa ---------- */
+(function(){
+  var R = document.documentElement; R.classList.add('js');
+  if(!document.querySelector('link[href*="Bricolage"]')){ var fl = document.createElement('link'); fl.rel = 'stylesheet'; fl.href = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap'; document.head.appendChild(fl); }
+  var NS = 'http://www.w3.org/2000/svg';
+  function $(id){ return document.getElementById(id); }
+  /* si es una «copia con mis notas», quita los controles que la capa ya había puesto */
+  (function(){ var pi = document.querySelector('.pinfo'), pn = $('pNow'), pp = $('player'); if(pi && pn && pp) pp.appendChild(pn);
+    ['.prog','.strip','.rail','.pfill','.ptab','.pinfo','#bPais'].forEach(function(q){ [].forEach.call(document.querySelectorAll(q), function(e){ e.remove(); }); }); })();
+  var bar = document.querySelector('.bar'); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px');
+
+  /* barra de progreso */
+  var prog = document.createElement('div'); prog.className = 'prog'; prog.setAttribute('aria-hidden','true'); prog.innerHTML = '<i></i>';
+  document.body.insertBefore(prog, document.body.firstChild); var pf = prog.firstChild;
+
+  /* ---- ícono del reproductor (D.icono: copa, cruz, vela o libro) ---- */
+  var ICO = {
+    copa:{d:'M6 6H34C34 20 28 26 20 27C12 26 6 20 6 6Z', top:6, bot:27, extra:'<path d="M20 27V39M12 42H28" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle class="gota" cx="5" cy="9" r="1.8" fill="var(--hl)"/><circle class="gota" cx="35" cy="9" r="1.8" fill="var(--hl)"/>'},
+    cruz:{d:'M17 3H23V15H35V21H23V45H17V21H5V15H17Z', top:3, bot:45, extra:''},
+    vela:{d:'M13 19H27V43H13Z', top:19, bot:43, extra:'<path d="M20 4C24 10 25 13 20 16C15 13 16 10 20 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 43H30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'},
+    libro:{d:'M4 10C12 8 17 9 20 12C23 9 28 8 36 10V38C28 36 23 37 20 40C17 37 12 36 4 38Z', top:8, bot:40, extra:'<path d="M20 12V40" stroke="currentColor" stroke-width="1.5" fill="none"/>'}
+  };
+  var ic = ICO[(D && D.icono) || 'libro'] || ICO.libro;
+  var pl = $('player'); pl.classList.add('on');
+  var fillBox = document.createElement('div'); fillBox.className = 'pfill'; fillBox.title = 'Tu avance en la lectura';
+  fillBox.innerHTML = '<svg viewBox="0 0 40 48" aria-hidden="true"><defs><clipPath id="pClip"><path d="'+ic.d+'"/></clipPath></defs><rect id="pFillR" x="0" y="'+ic.bot+'" width="40" height="0" fill="var(--hl)" clip-path="url(#pClip)"/><path d="'+ic.d+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'+ic.extra+'</svg><span class="pct" id="pPct">0%</span>';
+  pl.insertBefore(fillBox, pl.firstChild);
+  var tab = document.createElement('button'); tab.type = 'button'; tab.className = 'ptab';
+  function setMin(m){ pl.classList.toggle('min', m); document.body.classList.toggle('pmin', m); tab.textContent = m ? '▴ Mostrar' : '▾ Ocultar'; tab.title = m ? 'Mostrar la barra de lectura' : 'Ocultar la barra de lectura para ver más texto'; tab.setAttribute('aria-expanded', m ? 'false' : 'true'); store('pmin', m ? '1' : '0'); }
+  tab.onclick = function(){ setMin(!pl.classList.contains('min')); };
+  pl.insertBefore(tab, pl.firstChild); setMin(store('pmin') === '1');
+  var info = document.createElement('div'); info.className = 'pinfo';
+  var now = $('pNow'); pl.appendChild(info); info.appendChild(now);
+  var rng = document.createElement('input'); rng.type = 'range'; rng.id = 'pRange'; rng.min = 0; rng.value = 0; rng.setAttribute('aria-label','Posición en el mensaje'); info.appendChild(rng);
+  $('pPlay').textContent = '▶'; $('pStop').title = 'Detener';
+
+  /* ---- paisaje ---- */
+  var ESC = {
+    amanecer:{s1:'#F0C29A',s2:'#F8E8CB',sol:205,luna:0,est:0,som:0,ven:.25,m:'#A5B4A8',h1:'#86A585',h2:'#628A67',pie:'Amanecer'},
+    dia:{s1:'#86BEE3',s2:'#DCEFF7',sol:72,luna:0,est:0,som:0,ven:.1,m:'#9FB4B0',h1:'#7FA67A',h2:'#5B8A5E',pie:'Mediodía'},
+    tarde:{s1:'#E6AE72',s2:'#F7DEB4',sol:150,luna:0,est:0,som:0,ven:.35,m:'#A69A8A',h1:'#879A6E',h2:'#62784F',pie:'Atardecer'},
+    noche:{s1:'#0F1430',s2:'#2E3460',sol:330,luna:1,est:1,som:.42,ven:.95,m:'#2B3448',h1:'#22332B',h2:'#192720',pie:'Noche'},
+    casa:{s1:'#F2B076',s2:'#FCE8C4',sol:118,luna:0,est:0,som:0,ven:1,m:'#B3A99C',h1:'#8FAE7F',h2:'#66915F',pie:'En casa'}
+  };
+  var esc = document.createElement('div'); esc.className = 'escena';
+  var stars = ''; for(var k=0;k<46;k++){ stars += '<circle cx="'+((k*73+17)%300)+'" cy="'+((k*151+11)%185)+'" r="'+((k%3)*.45+.5)+'"/>'; }
+  esc.innerHTML = '<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Paisaje que cambia mientras lees: amanece, anochece y llegas a casa">'+
+    '<defs><linearGradient id="eCielo" x1="0" y1="0" x2="0" y2="1"><stop id="eC1" offset="0" stop-color="#F2C9A0"/><stop id="eC2" offset="1" stop-color="#F7E7C8"/></linearGradient>'+
+    '<radialGradient id="eSol"><stop offset="0" stop-color="#FFF4C9"/><stop offset=".4" stop-color="#F8D57E"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient>'+
+    '<radialGradient id="eLuz"><stop offset="0" stop-color="#FFD98A" stop-opacity=".9"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs>'+
+    '<rect width="300" height="400" fill="url(#eCielo)"/>'+
+    '<g id="eEst" class="an" opacity="0" fill="#fff">'+stars+'</g>'+
+    '<g id="eSol" class="an" style="transform:translate(215px,250px)"><circle r="50" fill="url(#eSol)"/><circle r="17" fill="#FBE3A0"/></g>'+
+    '<g id="eLuna" class="an" opacity="0"><path transform="translate(70 92)" d="M0-14A14 14 0 1 0 14 0A11 11 0 1 1 0-14Z" fill="#F4F1D8"/></g>'+
+    '<path id="eMt" class="an" d="M0 215L40 172L78 198L122 140L166 188L208 150L252 192L300 160L300 270L0 270Z" fill="#9DB0A6"/>'+
+    '<path id="eH1" class="an" d="M0 252C60 218 120 232 170 224S262 206 300 216L300 400L0 400Z" fill="#7FA07F"/>'+
+    '<g transform="translate(228 186)"><path d="M0 14L13 3L26 14V30H0Z" fill="#ECE4D6"/><path d="M-3 15L13 1L29 15" fill="none" stroke="#7A4E3A" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="21" width="5" height="9" fill="#7A4E3A"/><rect id="eV1" class="an" x="3" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/><rect id="eV2" class="an" x="18" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/></g>'+
+    '<path id="eH2" class="an" d="M0 322C70 296 150 344 212 326S280 300 300 308L300 400L0 400Z" fill="#5E8463"/>'+
+    '<path id="eSenda" d="M60 400C90 382 180 388 190 352S128 306 172 284S236 254 241 218" fill="none" stroke="#EADFC4" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 7" opacity=".9"/>'+
+    '<g fill="#4E7553" opacity=".9"><path d="M160 392l3-10l3 10zM168 394l2-8l3 8z"/><path d="M250 372l3-10l3 10zM258 374l2-8l3 8z"/><path d="M14 330l3-9l3 9z"/></g>'+
+    '<rect id="eSom" class="an" width="300" height="400" fill="#070B1C" opacity="0"/>'+
+    '<g id="eViajero"><g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="5" r="2" fill="#FFD36B"/></g></g></svg><div class="pie" id="ePie"></div>';
+  var strip = document.createElement('div'); strip.className = 'strip';
+  var rail = document.createElement('nav'); rail.className = 'rail'; rail.setAttribute('aria-label','Secciones');
+  rail.innerHTML = '<ol><span class="line"></span></ol>';
+  document.body.appendChild(strip); document.body.appendChild(rail);
+  var ol = rail.querySelector('ol'), line = rail.querySelector('.line');
+  /* franja horizontal (celular y tablet vertical): la casita queda a la derecha y el viajero camina de izquierda a derecha */
+  var escH = document.createElement('div'); escH.className = 'escena';
+  function buildH(W){
+    var k, st = '', mt = 'M0 78', hs = [46,30,52,26,48,34,54,28], n = Math.max(4, Math.round(W/62)), sx = W/n, f = function(x){ return x.toFixed(1); };
+    for(k=0;k<30;k++){ st += '<circle cx="'+((k*73+17)%W)+'" cy="'+((k*37+9)%58)+'" r="'+((k%3)*.4+.5)+'"/>'; }
+    for(k=0;k<n;k++){ mt += 'L'+f(k*sx+sx/2)+' '+(hs[k%8]+14)+'L'+f((k+1)*sx)+' 78'; }
+    mt += 'L'+W+' 78L0 78Z';
+    var hill1 = 'M0 80C'+f(W*.2)+' 66 '+f(W*.4)+' 82 '+f(W*.62)+' 72S'+f(W*.9)+' 66 '+W+' 74L'+W+' 108L0 108Z';
+    var hill2 = 'M0 96C'+f(W*.25)+' 84 '+f(W*.5)+' 100 '+f(W*.75)+' 90S'+f(W*.95)+' 90 '+W+' 92L'+W+' 108L0 108Z';
+    var senda = 'M28 98C'+f(W*.25)+' 78 '+f(W*.4)+' 104 '+f(W*.55)+' 91S'+f(W*.8)+' 92 '+(W-49)+' 82';
+    escH._w = W;
+    escH.innerHTML = '<svg viewBox="0 0 '+W+' 108" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Paisaje que cambia mientras lees: el viajero camina hacia su casa">'+
+      '<defs><linearGradient id="hCielo" x1="0" y1="0" x2="0" y2="1"><stop id="hC1" offset="0" stop-color="#F2C9A0"/><stop id="hC2" offset="1" stop-color="#F7E7C8"/></linearGradient>'+
+      '<radialGradient id="hSolG"><stop offset="0" stop-color="#FFF4C9"/><stop offset=".4" stop-color="#F8D57E"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient></defs>'+
+      '<rect width="'+W+'" height="108" fill="url(#hCielo)"/>'+
+      '<g id="hEst" class="an" opacity="0" fill="#fff">'+st+'</g>'+
+      '<g id="hSol" class="an" style="transform:translate('+Math.round(W*.34)+'px,40px)"><circle r="30" fill="url(#hSolG)"/><circle r="11" fill="#FBE3A0"/></g>'+
+      '<g id="hLuna" class="an" opacity="0"><path transform="translate('+Math.round(W*.2)+' 24)" d="M0-10A10 10 0 1 0 10 0A8 8 0 1 1 0-10Z" fill="#F4F1D8"/></g>'+
+      '<path id="hMt" class="an" d="'+mt+'" fill="#9DB0A6"/>'+
+      '<path id="hH1" class="an" d="'+hill1+'" fill="#7FA07F"/>'+
+      '<g transform="translate('+(W-62)+' 50)"><path d="M0 14L13 3L26 14V30H0Z" fill="#ECE4D6"/><path d="M-3 15L13 1L29 15" fill="none" stroke="#7A4E3A" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="21" width="5" height="9" fill="#7A4E3A"/><rect id="hV1" class="an" x="3" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/><rect id="hV2" class="an" x="18" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/></g>'+
+      '<path id="hH2" class="an" d="'+hill2+'" fill="#5E8463"/>'+
+      '<path id="hSenda" d="'+senda+'" fill="none" stroke="#EADFC4" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 6" opacity=".9"/>'+
+      '<rect id="hSom" class="an" width="'+W+'" height="108" fill="#070B1C" opacity="0"/>'+
+      '<g id="hViajero"><g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="5" r="2" fill="#FFD36B"/></g></g></svg><div class="pie" id="hPie" style="top:6px;bottom:auto"></div>';
+  }
+  function place(){
+    if(esc.parentNode !== rail){ rail.insertBefore(esc, rail.firstChild); }
+    if(escH.parentNode !== strip){ strip.insertBefore(escH, strip.firstChild); }
+    var W = Math.round(strip.clientWidth);
+    if(W > 0 && W !== escH._w){ buildH(W); applyEsc(escActual); moverViajero(lastP); }
+  }
+  place();
+  var sinEsc = store('sinesc') === '1'; if(sinEsc) document.body.classList.add('sin-escena');
+  if(bar){ var bp = document.createElement('button'); bp.className = 'btn'; bp.id = 'bPais'; bp.type = 'button'; bp.textContent = 'Paisaje'; bp.title = 'Mostrar u ocultar el paisaje';
+    bp.onclick = function(){ document.body.classList.toggle('sin-escena'); store('sinesc', document.body.classList.contains('sin-escena') ? '1' : '0'); R.style.setProperty('--barh', bar.offsetHeight + 'px'); place(); };
+    bar.insertBefore(bp, bar.querySelector('button[onclick^="fontStep(-1)"]') || null); R.style.setProperty('--barh', bar.offsetHeight + 'px'); }
+  var escActual = null, lastP = 0, svgSenda = $('eSenda'), viaj = $('eViajero');
+  function setEsc(n){ if(!ESC[n] || n === escActual) return; escActual = n; applyEsc(n); }
+  function applyEsc(n){
+    var e = ESC[n]; if(!e) return;
+    $('eC1').style.stopColor = e.s1; $('eC2').style.stopColor = e.s2;
+    $('eSol').style.transform = 'translate(215px,' + e.sol + 'px)';
+    $('eEst').style.opacity = e.est; $('eLuna').style.opacity = e.luna; $('eSom').style.opacity = e.som;
+    $('eV1').style.opacity = e.ven; $('eV2').style.opacity = e.ven;
+    $('eMt').style.fill = e.m; $('eH1').style.fill = e.h1; $('eH2').style.fill = e.h2;
+    if($('hC1')){
+      $('hC1').style.stopColor = e.s1; $('hC2').style.stopColor = e.s2;
+      $('hSol').style.transform = 'translate(' + Math.round(escH._w*.34) + 'px,' + Math.round(e.sol*.27) + 'px)';
+      $('hEst').style.opacity = e.est; $('hLuna').style.opacity = e.luna; $('hSom').style.opacity = e.som;
+      $('hV1').style.opacity = e.ven; $('hV2').style.opacity = e.ven;
+      $('hMt').style.fill = e.m; $('hH1').style.fill = e.h1; $('hH2').style.fill = e.h2;
+    }
+  }
+  function moverViajero(p){
+    p = Math.max(0, Math.min(1, p || 0)); lastP = p;
+    if(rail.getClientRects().length){ var pt = svgSenda.getPointAtLength(p*svgSenda.getTotalLength()), s = 1.7 - .9*p;
+      viaj.setAttribute('transform', 'translate('+pt.x.toFixed(1)+' '+pt.y.toFixed(1)+') scale('+s.toFixed(3)+')'); }
+    var hs = $('hSenda'); if(hs && strip.getClientRects().length){ var q = hs.getPointAtLength(p*hs.getTotalLength());
+      $('hViajero').setAttribute('transform', 'translate('+q.x.toFixed(1)+' '+q.y.toFixed(1)+') scale(.95)'); }
+  }
+
+  /* ---- riel de secciones ---- */
+  var secs = [], links = [], sig = '';
+  function label(s){ var h = s.querySelector('h2'); if(!h) return ''; var c = h.cloneNode(true);
+    [].forEach.call(c.querySelectorAll('.n,.say,.min,button'), function(n){ n.remove(); }); return c.textContent.trim(); }
+  function build(){
+    var all = [].filter.call(document.querySelectorAll('.wrap section[id]'), function(s){ return s.offsetParent !== null && label(s); });
+    var s2 = all.map(function(s){ return s.id; }).join('|'); if(s2 === sig) return; sig = s2; secs = all;
+    [].slice.call(ol.querySelectorAll('a')).forEach(function(a){ a.remove(); }); links = [];
+    secs.forEach(function(s){ var a = document.createElement('a'); a.href = '#' + s.id; a.textContent = label(s); a.title = a.textContent; ol.appendChild(a); links.push(a); });
+  }
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.12}) : null;
+  function watch(){ [].forEach.call(document.querySelectorAll('.wrap section, .verse, .pp'), function(n){ if(io && !n._w){ n._w = 1; io.observe(n); } else if(!io){ n.classList.add('in'); } }); }
+  function escAuto(c){
+    var cont = secs.filter(function(s){ return /^s\d+$/.test(s.id); }), s = secs[c], k = cont.indexOf(s);
+    if(k < 0) return 'casa'; var f = cont.length > 1 ? k/(cont.length-1) : 0;
+    return f < .12 ? 'amanecer' : f < .4 ? 'dia' : f < .65 ? 'tarde' : f < .88 ? 'noche' : 'casa';
+  }
+
+  /* ---- lista de lo que se puede escuchar (para la barra de posición) ---- */
+  var RD = [];
+  function refreshRD(){ RD = readable(document.querySelector('.wrap')); rng.max = Math.max(0, RD.length - 1); }
+  rng.addEventListener('input', function(){ var el = RD[+rng.value]; if(!el) return; if(A.playing){ startFrom(el); } else { el.scrollIntoView({block:'center'}); } });
+
+  function upd(){
+    build(); watch(); if(!secs.length) return;
+    if(!RD.length) refreshRD();
+    var y = innerHeight*.4, c = 0;
+    secs.forEach(function(s,i){ if(s.getBoundingClientRect().top < y){ c = i; links[i].classList.add('seen'); } });
+    links.forEach(function(a,i){ a.classList.toggle('now', i === c); });
+    var h = R, p = h.scrollTop / ((h.scrollHeight - innerHeight) || 1); p = Math.max(0, Math.min(1, p));
+    pf.style.setProperty('--p', p);
+    var nm = secs[c].dataset.escena || escAuto(c); setEsc(nm);
+    $('ePie').textContent = ESC[nm].pie; if($('hPie')) $('hPie').textContent = ESC[nm].pie;
+    moverViajero(p);
+    if(innerWidth >= 1240){ line.style.height = (links[c].offsetTop + 14) + 'px'; }
+    var alto = (ic.bot - ic.top) * p, fr = $('pFillR'); fr.setAttribute('y', (ic.bot - alto).toFixed(2)); fr.setAttribute('height', alto.toFixed(2));
+    $('pPct').textContent = Math.round(p*100) + '%'; fillBox.classList.toggle('completo', p > .97);
+    var mid = innerHeight/2, bi = 0, bd = 1e9;
+    if(A.playing && A.q[A.i]){ var ix = RD.indexOf(A.q[A.i].el); if(ix >= 0) bi = ix; }
+    else { RD.forEach(function(e,i){ var r = e.getBoundingClientRect(), d = Math.abs((r.top+r.bottom)/2 - mid); if(d < bd){ bd = d; bi = i; } });
+      now.textContent = 'Toca ▶ para escuchar desde aquí · ' + links[c].textContent; }
+    rng.value = bi;
+  }
+  addEventListener('resize', function(){ place(); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px'); upd(); });
+  addEventListener('scroll', upd, {passive:true});
+  document.addEventListener('click', function(){ setTimeout(function(){ refreshRD(); upd(); }, 60); });
+  addEventListener('load', function(){ refreshRD(); upd(); }); refreshRD(); upd();
+
+  /* ---- pausa para respirar (opcional: <div class="pausa">…</div>) ---- */
+  [].forEach.call(document.querySelectorAll('.pausa'), function(box){
+    var btn = box.querySelector('button'), est = box.querySelector('.estado'), busy = false, tot = parseInt(box.dataset.seg || '30', 10);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      if(busy) return; busy = true; if(typeof stopAll === 'function') stopAll(); btn.disabled = true; box.classList.add('activa'); var s = tot, rj, circ = box.querySelector('.circulo'), an = null;
+      if(circ && circ.animate){ an = circ.animate([{transform:'scale(.6)'},{transform:'scale(1.4)',offset:.5},{transform:'scale(.6)'}], {duration:8000, iterations:Infinity, easing:'ease-in-out'}); }
+      function tic(){ var fase = Math.floor((tot - s)/4) % 2 === 0 ? 'Inhala' : 'Exhala'; est.textContent = fase + ' · ' + s + ' s';
+        if(s <= 0){ clearInterval(rj); if(an){ an.cancel(); } box.classList.remove('activa'); est.textContent = box.dataset.fin || 'Listo.'; btn.disabled = false; busy = false; return; } s--; }
+      tic(); rj = setInterval(tic, 1000);
+    });
+  });
+})();
+</script></body></html>

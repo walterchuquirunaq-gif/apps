@@ -1,0 +1,772 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shalom · Jesús sabe tu nombre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f2;--card:#ffffff;--ink:#2b2622;--muted:#776c62;--line:#e8e0d5;
+  --accent:#9a4f2a;--accent-soft:#f6e8de;--verse:#2f5d50;--verse-soft:#e5f0ec;
+  --me:#5a4a9c;--me-soft:#ece8f8;--warn:#8a6a12;--warn-soft:#f8f0d8;
+  --study:#2a5a8a;--study-soft:#e4eef8;--hl:#fff1a8;--hl-ink:#2b2622;
+  --fs:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1b1916;--card:#25221e;--ink:#eee7dd;--muted:#a99d90;--line:#3a352f;
+    --accent:#e0956b;--accent-soft:#3a2a20;--verse:#8cc9b4;--verse-soft:#1f302a;
+    --me:#b8a9f0;--me-soft:#2c2840;--warn:#e3c56e;--warn-soft:#352d17;
+    --study:#8ab8e6;--study-soft:#1d2a38;--hl:#5a4d12;--hl-ink:#fff8dc;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1b1916;--card:#25221e;--ink:#eee7dd;--muted:#a99d90;--line:#3a352f;
+  --accent:#e0956b;--accent-soft:#3a2a20;--verse:#8cc9b4;--verse-soft:#1f302a;
+  --me:#b8a9f0;--me-soft:#2c2840;--warn:#e3c56e;--warn-soft:#352d17;
+  --study:#8ab8e6;--study-soft:#1d2a38;--hl:#5a4d12;--hl-ink:#fff8dc;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:64px 16px 120px}
+header{padding:8px 0 20px;border-bottom:2px solid var(--line);margin-bottom:18px}
+.kicker{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:Fraunces,Georgia,serif;font-size:2.1rem;line-height:1.15;margin:.3rem 0 .4rem}
+.sub{color:var(--muted)}
+h2{font-family:Fraunces,Georgia,serif;font-size:1.3rem;margin:0 0 .6rem;display:flex;gap:.6rem;align-items:baseline}
+h2 .n{color:var(--accent);font-size:1rem}
+h2 .say{margin-left:auto}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 14px;margin:0 0 18px;scroll-margin-top:60px}
+ul,ol{padding-left:1.2rem;margin:.4rem 0 .8rem}
+li{margin:.3rem 0}
+a{color:var(--study)}
+.q{font-weight:600;margin:14px 0 6px}
+.q::before{content:"¿? ";color:var(--accent)}
+.key{background:var(--accent-soft);border-left:4px solid var(--accent);padding:10px 14px;border-radius:8px;margin:12px 0;font-weight:500}
+.me{background:var(--me-soft);border-left:4px solid var(--me);padding:10px 14px;border-radius:8px;margin:12px 0}
+.me b.tag{color:var(--me)}
+.warn{background:var(--warn-soft);border-left:4px solid var(--warn);padding:10px 14px;border-radius:8px;margin:12px 0}
+.warn b.tag{color:var(--warn)}
+.study{background:var(--study-soft);border-left:4px solid var(--study);padding:10px 14px;border-radius:8px;margin:12px 0;font-size:.95rem}
+.study b.tag{color:var(--study)}
+.verse{background:var(--verse-soft);border-radius:10px;padding:12px 14px;margin:12px 0}
+.verse .r{font-weight:700;color:var(--verse);font-size:.9rem;margin-bottom:4px}
+.verse p{margin:.2rem 0;font-family:Fraunces,Georgia,serif;font-size:1.02rem}
+.verse sup{color:var(--verse);font-family:Inter,sans-serif;font-weight:600;font-size:.7rem;margin-right:2px}
+details{margin-top:6px;font-size:.92rem}
+summary{cursor:pointer;color:var(--verse);font-weight:600}
+details p{font-family:Inter,sans-serif!important;font-size:.92rem!important;color:var(--muted)}
+.chains{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chain{border:1px solid var(--study);color:var(--study);background:transparent;border-radius:999px;padding:1px 10px;font:600 .8rem Inter,sans-serif;cursor:pointer}
+.chain:hover{background:var(--study);color:var(--card)}
+.vref{color:var(--verse);font-weight:600;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+.g{border-bottom:2px dotted var(--study);cursor:help}
+.small{font-size:.85rem;color:var(--muted)}
+.draw{color:var(--muted);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.chip{background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-weight:500}
+.chip small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.85rem;color:var(--muted);margin-top:10px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.l1::before{background:var(--accent)}.l2::before{background:var(--me)}.l3::before{background:var(--warn)}.l4::before{background:var(--verse)}.l5::before{background:var(--study)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+nav.toc a{font-size:.8rem;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+button{font:inherit;color:inherit}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.85rem}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+.say{background:none;border:1px solid var(--line);border-radius:999px;font-size:.75rem;padding:2px 9px;cursor:pointer;color:var(--muted);font-family:Inter,sans-serif}
+.say:hover{color:var(--accent);border-color:var(--accent)}
+/* barra superior */
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px;justify-content:flex-end;padding:10px 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .t{margin-right:auto;font-weight:600;font-size:.85rem;color:var(--muted);align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* reproductor */
+.player{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;width:min(760px,calc(100% - 24px));background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.18);padding:10px 12px;display:none}
+.player.on{display:block}
+.player .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.player .now{font-size:.8rem;color:var(--muted);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player select{font:inherit;font-size:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 6px;max-width:220px}
+.reading{outline:3px solid var(--hl);outline-offset:3px;border-radius:8px;background-color:var(--hl)!important;color:var(--hl-ink)!important}
+/* popover */
+.pop{position:absolute;z-index:40;max-width:min(420px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:12px 14px;font-size:.92rem;display:none}
+.pop.on{display:block}
+.pop h4{margin:0 0 4px;font-family:Fraunces,Georgia,serif;font-size:1.05rem}
+.pop .src{font-size:.75rem;color:var(--muted);margin-top:6px}
+.pop .list{max-height:50vh;overflow:auto;margin-top:6px}
+.pop .list div{padding:6px 0;border-bottom:1px solid var(--line)}
+.pop .list b{color:var(--verse)}
+.pop .x{float:right;background:none;border:0;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+/* glosario */
+dl.glos{margin:0}
+dl.glos dt{font-weight:700;margin-top:10px}
+dl.glos dd{margin:2px 0 0 0}
+dl.glos .src{font-size:.75rem;color:var(--muted)}
+/* repaso */
+.mem{font-family:Fraunces,Georgia,serif;font-size:1.1rem;line-height:1.9;background:var(--verse-soft);border-radius:10px;padding:12px 14px}
+.mem .w{transition:.15s}
+.mem .w.h{color:transparent;background:var(--line);border-radius:4px;cursor:pointer}
+.quiz .qq{margin:14px 0 6px;font-weight:600}
+.quiz .opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer}
+.quiz .opt.ok{border-color:var(--verse);background:var(--verse-soft)}
+.quiz .opt.bad{border-color:#b54a3a;background:color-mix(in srgb,#b54a3a 14%,var(--bg))}
+.quiz .exp{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+.plan .d{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.plan .d b{min-width:84px}
+textarea{width:100%;min-height:120px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.toast{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font-size:.85rem;z-index:50;display:none}
+@media (max-width:560px){.bar .t{display:none}h1{font-size:1.75rem}}
+@media print{.bar,.player,.pop,nav.toc,.say,.noprint,.toast{display:none!important}body{background:#fff;color:#000}.wrap{padding-top:0}section{break-inside:avoid}.mem .w.h{color:inherit;background:none}}
+/* ---------- complemento Shalom / rebaño ---------- */
+h2 .min{font:500 .75rem Inter,sans-serif;color:var(--muted);white-space:nowrap}
+.guion{border-left:3px dashed var(--accent);padding:6px 14px;margin:12px 0;font-family:Fraunces,Georgia,serif;font-size:1.04rem}
+.guion::before{content:"Dilo así";display:block;font:600 .7rem Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.me textarea{min-height:84px;margin-top:8px}
+.steps{counter-reset:st;list-style:none;padding:0}
+.steps li{counter-increment:st;position:relative;padding-left:2.1rem;margin:.6rem 0}
+.steps li::before{content:counter(st);position:absolute;left:0;top:.05rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent);color:#fff;font:700 .8rem/1.5rem Inter,sans-serif;text-align:center}
+.ask{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0}
+.ask .k{font:600 .7rem Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ask p{margin:.2rem 0;font-weight:600}
+.ask details{margin-top:4px}
+.prayer{background:var(--verse-soft);border-radius:10px;padding:12px 16px;margin:12px 0;font-family:Fraunces,Georgia,serif;font-style:italic}
+.card-resp{border:2px dashed var(--line);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:.95rem}
+/* seguimiento de personas */
+.track .tools{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.track .tools label.btn{display:inline-flex;align-items:center}
+.track .stat{font-size:.85rem;color:var(--muted);margin:4px 0 8px}
+.track .p{border:1px solid var(--line);border-radius:12px;padding:10px;margin:8px 0;background:var(--bg);display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center}
+.track .p.done{opacity:.72}
+.track input[type=text],.track select{width:100%;min-width:0;font:inherit;font-size:.9rem;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.track input[data-k="n"]{font-weight:600}
+.track .cks{display:flex;gap:10px;flex-wrap:wrap}
+.track label.ck{display:flex;gap:5px;align-items:center;font-size:.85rem;white-space:nowrap}
+.track .del{background:none;border:1px solid transparent;border-radius:999px;color:var(--muted);cursor:pointer;font-size:.9rem;padding:2px 8px}
+.track .del.arm{border-color:#b54a3a;color:#b54a3a}
+.track .row2{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}
+.track .row2 label span{display:block;font-size:.72rem;color:var(--muted);margin-bottom:2px}
+.sp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.track .falta{font-size:.72rem;font-weight:600;color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:1px 8px;white-space:nowrap}
+.btn.arm{border-color:#b54a3a;color:#b54a3a}
+/* cronómetro */
+.timer{position:fixed;top:58px;right:12px;z-index:25;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.18);padding:10px 12px;width:min(270px,calc(100% - 24px));display:none}
+.timer.on{display:block}
+.timer .tm-now{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer .tm-time{font:700 1.9rem/1.2 Inter,sans-serif;font-variant-numeric:tabular-nums}
+.timer .tm-time small{font-size:.75rem;font-weight:500;color:var(--muted);margin-left:8px}
+.timer.over .tm-time span{color:#b54a3a}
+.timer .bar2{height:5px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:4px}
+.timer .bar2 i{display:block;height:100%;width:0;background:var(--accent)}
+.timer.over .bar2 i{background:#b54a3a}
+.timer .row{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+@media (max-width:560px){.bar{gap:4px;padding:10px 8px}.bar .btn{padding:5px 9px}
+  .track .p{grid-template-columns:minmax(0,1fr) auto}.track .p input[data-k="n"]{order:1}.track .del{order:2}.track .cks{order:3;grid-column:1/-1}.track .row2{order:4}}
+@media print{
+  .timer,.track{display:none!important}
+  body.only-hoja .wrap>:not(.hoja){display:none!important}
+  body.only-hoja .study,body.only-hoja .chains,body.only-hoja details,body.only-hoja .me,body.only-hoja .warn,body.only-hoja .noprint{display:none!important}
+  body.only-hoja section{border:0;padding:4px 0;margin:0 0 6px;break-inside:auto}
+  body.only-hoja .ask{padding:4px 10px;margin:4px 0;break-inside:avoid}
+  body.only-hoja .verse{padding:8px 10px;margin:6px 0}
+  body.only-hoja table td,body.only-hoja table th{padding:3px 4px}
+  body.only-hoja h2{margin-bottom:.3rem}
+  body.only-hoja header{padding:0 0 6px;margin-bottom:6px}
+  body.only-hoja .legend{display:none}
+}
+
+</style><meta name="robots" content="noindex">
+</head><body>
+<div class="bar">
+  <span class="t">Shalom · Jesús sabe tu nombre</span>
+  <button class="btn pri" id="playAll" title="Escuchar todo el mensaje">🔊 Escuchar</button>
+  <button class="btn" onclick="tmToggle()" title="Cronómetro por partes">⏱</button>
+  <button class="btn" onclick="printHoja()" title="Imprimir solo el bosquejo">🖨</button>
+  <button class="btn" onclick="fontStep(-1)" title="Letra más pequeña">A−</button>
+  <button class="btn" onclick="fontStep(1)" title="Letra más grande">A+</button>
+  <button class="btn" onclick="toggleTheme()" title="Modo claro / oscuro">☀︎/☾</button>
+</div>
+<div class="wrap">
+<header class="hoja">
+  <div class="kicker">Shalom · Mensaje evangelístico · Ejemplo de la plantilla</div>
+  <h1>Jesús sabe tu nombre</h1>
+  <div class="sub">Lucas 19:1-10 · Zaqueo · 28 minutos · para chicos de secundaria, creyentes y no creyentes</div>
+  <div class="legend"><span class="l1">Idea y guion</span><span class="l2">Tu parte (la llenas tú)</span><span class="l4">Versículo</span><span class="l5">Estudio (solo para ti)</span><span class="l3">Cuidado</span></div>
+  <p class="small noprint">Toca las palabras <span class="g" data-g="subrayado">subrayadas</span> para ver qué significan y las citas para leerlas. ⏱ abre el cronómetro por partes y 🖨 imprime solo el bosquejo de una página.</p>
+</header>
+<nav class="toc"><a href="#s0">Plan</a><a href="#s1">1 Gancho</a><a href="#s2">2 Texto</a><a href="#s3">3 Explicación</a><a href="#s4">4 Aplicación</a><a href="#s5">5 Invitación</a><a href="#seg">Después</a><a href="#bosq">Bosquejo</a><a href="#rep">Trivia</a><a href="#plan">5 días</a><a href="#glo">Glosario</a><a href="#ver">Verificación</a></nav>
+
+<section id="s0"><h2>En una frase <button class="say">🔊</button></h2>
+  <div class="key">Jesús no se queda en tu etiqueta: sabe tu nombre, vino a buscarte y hoy quiere entrar a tu vida.</div>
+  <table>
+    <tr><th>Parte</th><th>Tiempo</th><th>Para qué</th></tr>
+    <tr><td>1. Gancho</td><td>4 min</td><td>Que se enganchen y aparezca la pregunta: ¿lo que dicen de ti es lo que eres?</td></tr>
+    <tr><td>2. Texto</td><td>3 min</td><td>Leer Lucas 19:1-10 con dos voluntarios.</td></tr>
+    <tr><td>3. Explicación</td><td>10 min</td><td>Tres ideas del texto, cada una con una frase fácil de recordar.</td></tr>
+    <tr><td>4. Aplicación</td><td>5 min</td><td>Qué significa para quien todavía no sigue a Jesús, y un reto para quien ya lo sigue.</td></tr>
+    <tr><td>5. Invitación</td><td>6 min</td><td>El evangelio claro y una respuesta libre, sin presión.</td></tr>
+  </table>
+  <div class="grid">
+    <div class="chip">Materiales<span class="sp">. </span><small>Papelitos o notas adhesivas, plumones, cinta y una caja para las respuestas.</small></div>
+    <div class="chip">Para quien no cree<span class="sp">. </span><small>No tienes que arreglarte primero para venir a Jesús.</small></div>
+    <div class="chip">Para quien ya cree<span class="sp">. </span><small>¿Eres de los que murmuran o de los que invitan?</small></div>
+    <div class="chip">Versículo<span class="sp">. </span><small><button class="vref" data-ref="Lucas 19:10">Lc 19:10</button>, para memorizarlo juntos.</small></div>
+  </div>
+</section>
+
+<section id="s1"><h2><span class="n">1</span> Gancho <span class="min">4 min</span> <button class="say">🔊</button></h2>
+  <p><b>Dinámica: «Etiquetas».</b> Antes de empezar, pega en la espalda de tres voluntarios un papel con una palabra que ellos no ven: «Famoso», «Dormilón», «Genio». El grupo les habla según la etiqueta, sin decirla, y ellos adivinan qué dice.</p>
+  <div class="warn"><b class="tag">Cuidado:</b> solo etiquetas divertidas o positivas, nada que se burle de alguien del grupo.</div>
+  <div class="guion">Todos tenemos etiquetas: el callado, la chancona, el problemático, la que siempre llega tarde. Algunas son broma, pero otras se te pegan y empiezas a creer que eso eres. Hoy vamos a conocer a un hombre con una etiqueta pesadísima: toda su ciudad le decía «el pecador». Pero Jesús lo llamó de otra manera.</div>
+  <p class="q">¿Lo que la gente dice de ti es lo que realmente eres?</p>
+  <p class="small">Deja la pregunta en el aire; la responde el texto. Si no hay tiempo para la dinámica, pregunta: «¿Alguna vez te subiste a algo para ver mejor un concierto o un partido?».</p>
+  <div class="me"><b class="tag">Tu parte, opcional (1 min):</b> ¿alguna vez te pusieron una etiqueta, o tú se la pusiste a alguien, y después viste que no era justa? No la inventé: escríbela aquí si quieres usarla, sin exponer a nadie por su nombre.
+    <textarea data-save="exp1" placeholder="Mi experiencia…"></textarea></div>
+</section>
+
+<section id="s2"><h2><span class="n">2</span> Texto <span class="min">3 min</span> <button class="say">🔊</button></h2>
+  <p>Pide dos voluntarios: uno lee el narrador y otro las palabras de Jesús y de Zaqueo. Si hay chicos nuevos, lean la NTV; si todos tienen RVR, sigan la RVR.</p>
+  <div class="verse"><div class="r">Lucas 19:1-10 · RVR1960</div><p><sup>1</sup>Habiendo entrado Jesús en <span class="g" data-g="jerico">Jericó</span>, iba pasando por la ciudad. <sup>2</sup>Y sucedió que un varón llamado Zaqueo, que era jefe de los <span class="g" data-g="publicano">publicanos</span>, y rico, <sup>3</sup>procuraba ver quién era Jesús; pero no podía a causa de la multitud, pues era pequeño de estatura. <sup>4</sup>Y corriendo delante, subió a un árbol <span class="g" data-g="sicomoro">sicómoro</span> para verle; porque había de pasar por allí. <sup>5</sup>Cuando Jesús llegó a aquel lugar, mirando hacia arriba, le vio, y le dijo: Zaqueo, date prisa, desciende, porque hoy es necesario que <span class="g" data-g="posar">pose</span> yo en tu casa. <sup>6</sup>Entonces él descendió aprisa, y le recibió gozoso. <sup>7</sup>Al ver esto, todos <span class="g" data-g="murmurar">murmuraban</span>, diciendo que había entrado a posar con un hombre pecador. <sup>8</sup>Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy a los pobres; y si en algo he <span class="g" data-g="defraudar">defraudado</span> a alguno, se lo devuelvo <span class="g" data-g="cuadruplicado">cuadruplicado</span>. <sup>9</sup>Jesús le dijo: Hoy ha venido la salvación a esta casa; por cuanto él también es <span class="g" data-g="hijoabraham">hijo de Abraham</span>. <sup>10</sup>Porque el <span class="g" data-g="hijohombre">Hijo del Hombre</span> vino a buscar y a salvar lo que se había <span class="g" data-g="perdido">perdido</span>.</p><details><summary>Leer en NTV (más fácil para los chicos)</summary><p><sup>1</sup>Jesús entró en Jericó y comenzó a pasar por la ciudad. <sup>2</sup>Había allí un hombre llamado Zaqueo. Era jefe de los cobradores de impuestos de la región y se había hecho muy rico. <sup>3</sup>Zaqueo trató de mirar a Jesús pero era de poca estatura y no podía ver por encima de la multitud. <sup>4</sup>Así que se adelantó corriendo y se subió a una higuera sicómoro que estaba junto al camino, porque Jesús iba a pasar por allí. <sup>5</sup>Cuando Jesús pasó, miró a Zaqueo y lo llamó por su nombre: ¡Zaqueo! —le dijo —, ¡baja enseguida! Debo hospedarme hoy en tu casa. <sup>6</sup>Zaqueo bajó rápidamente y, lleno de entusiasmo y alegría, llevó a Jesús a su casa; <sup>7</sup>pero la gente estaba disgustada, y murmuraba: Fue a hospedarse en la casa de un pecador de mala fama. <sup>8</sup>Mientras tanto, Zaqueo se puso de pie delante del Señor y dijo: —Señor, daré la mitad de mi riqueza a los pobres y, si estafé a alguien con sus impuestos, le devolveré cuatro veces más. <sup>9</sup>Jesús respondió: —La salvación ha venido hoy a esta casa, porque este hombre ha demostrado ser un verdadero hijo de Abraham. <sup>10</sup>Pues el Hijo del Hombre vino a buscar y a salvar a los que están perdidos.</p></details></div>
+  <div class="study"><b class="tag">Contexto en 30 segundos (MacArthur):</b> Jericó era un centro comercial próspero, y Zaqueo probablemente supervisaba un distrito de impuestos con otros cobradores a su cargo: era rico. Un capítulo antes Jesús dijo «¡Cuán difícilmente entrarán en el reino de Dios los que tienen riquezas!» (<button class="vref" data-ref="Lucas 18:24">18:24</button>). Aquí se ve que para Dios nada es imposible (<button class="vref" data-ref="Lucas 18:27">18:27</button>).</div>
+  <div class="guion">Un publicano cobraba impuestos para Roma, el imperio que dominaba a Israel, y muchos cobraban de más para quedarse con la diferencia. Imagínate a alguien de tu barrio que trabaja para los que te oprimen y encima te roba. Así veían a Zaqueo, y él era el jefe.</div>
+</section>
+
+<section id="s3"><h2><span class="n">3</span> Explicación <span class="min">10 min</span> <button class="say">🔊</button></h2>
+  <h3>a) Zaqueo buscaba a Jesús… pero Jesús lo estaba buscando a él <span class="small">(vv. 3-5)</span></h3>
+  <ul>
+    <li>Zaqueo «procuraba ver quién era Jesús». Era bajo, la multitud no lo dejaba y corrió a subirse a un árbol. MacArthur dice que era una postura indigna para alguien importante, pero estaba desesperado por ver a Cristo.</li>
+    <li>Lo sorprendente es que Jesús «mirando hacia arriba, le vio» y lo llamó por su nombre: «Zaqueo».</li>
+    <li>«Hoy es necesario que pose yo en tu casa». Según MacArthur, es el único lugar de los Evangelios donde Jesús se invita solo a la casa de alguien.</li>
+  </ul>
+  <div class="key">Tú puedes estar buscando a Jesús por curiosidad, pero Él te buscó primero.</div>
+  <div class="chains"><button class="chain" data-chain="3449">3449 · El Salvador buscador</button><button class="chain" data-chain="456">456 · Buscar a Cristo</button></div>
+
+  <h3>b) La gente vio una etiqueta; Jesús vio a una persona <span class="small">(vv. 6-7)</span></h3>
+  <ul>
+    <li>«Todos murmuraban, diciendo que había entrado a posar con un hombre pecador». MacArthur señala que tanto los religiosos como la gente común aborrecían a Zaqueo.</li>
+    <li>Jesús no dijo que Zaqueo fuera bueno: era pecador de verdad. Pero vino justamente por los pecadores (<button class="vref" data-ref="Lucas 5:31-32">Lc 5:31-32</button>).</li>
+    <li>Zaqueo «descendió aprisa, y le recibió gozoso». Recibir a Jesús es la puerta de todo (<button class="vref" data-ref="Juan 1:12">Jn 1:12</button>).</li>
+  </ul>
+  <div class="key">Jesús no te define por tu etiqueta. Te llama por tu nombre.</div>
+  <div class="chains"><button class="chain" data-chain="201">201 · Amigo de los pecadores</button><button class="chain" data-chain="36">36 · Recibir a Cristo</button></div>
+
+  <h3>c) Cuando Jesús entra, la vida cambia <span class="small">(vv. 8-9)</span></h3>
+  <ul>
+    <li>Zaqueo da la mitad de sus bienes a los pobres y devuelve cuatro veces lo que robó. La ley pedía devolver lo robado más una quinta parte (<button class="vref" data-ref="Levítico 6:5">Lv 6:5</button>); el cuádruple era para quien robaba un animal (<button class="vref" data-ref="Éxodo 22:1">Éx 22:1</button>). Zaqueo se juzgó a sí mismo como un ladrón cualquiera.</li>
+    <li>MacArthur lo resume así: la <span class="g" data-g="restitucion">restitución</span> «era el fruto, mas no la condición, de su salvación». Zaqueo no cambió para que Jesús lo aceptara; Jesús lo aceptó y por eso cambió.</li>
+    <li>«Hoy ha venido la <span class="g" data-g="salvacion">salvación</span> a esta casa»: la salvación llegó con Jesús.</li>
+  </ul>
+  <div class="key">No cambias para que Jesús entre. Jesús entra y te cambia.</div>
+  <div class="chains"><button class="chain" data-chain="4060">4060 · Cristo como invitado</button><button class="chain" data-chain="929">929 · Conversión</button><button class="chain" data-chain="3322">3322 · Restitución</button></div>
+
+  <h3>Cierre: el versículo 10</h3>
+  <div class="guion">«El Hijo del Hombre vino a buscar y a salvar lo que se había perdido». Perdido no significa «malo sin remedio». Significa lejos de casa, como una oveja que no puede volver sola. Y la Biblia dice que todos estamos ahí: «todos pecaron» (Romanos 3:23).</div>
+  <div class="chains"><button class="chain" data-chain="988">988 · Ovejas perdidas</button><button class="chain" data-chain="968">968 · La misión de Cristo</button></div>
+  <div class="warn"><b class="tag">Para ti:</b> evita decir «Zaqueo cambió y por eso Dios lo bendijo». El orden del texto es: Jesús lo llama, Zaqueo lo recibe, su vida cambia y Jesús declara la salvación. Así no suena a «pórtate bien y te irá bien».</div>
+  <div class="study"><b class="tag">Nota de Claude:</b> algunos comentaristas leen «doy» y «devuelvo» (v. 8) como algo que Zaqueo ya hacía antes. La mayoría, como MacArthur, lo entiende como su respuesta al encuentro con Jesús, y los vv. 9-10 apoyan esa lectura. Para chicos basta con la idea principal.</div>
+</section>
+
+<section id="s4"><h2><span class="n">4</span> Aplicación <span class="min">5 min</span> <button class="say">🔊</button></h2>
+  <h3>Si todavía no sigues a Jesús</h3>
+  <ul>
+    <li><b>No tienes que arreglarte primero.</b> Zaqueo bajó del árbol tal como estaba, y Jesús entró a su casa antes de que devolviera un sol.</li>
+    <li><b>La curiosidad es un buen comienzo, pero no es el final.</b> Mirar a Jesús desde el árbol no es lo mismo que recibirlo en tu casa.</li>
+    <li><b>Lo que digan de ti no es la última palabra.</b> La última palabra la tiene Jesús, y Él sabe tu nombre.</li>
+    <li><b>Jesús dijo «hoy» dos veces</b> (vv. 5 y 9). No hace falta esperar a ser grande ni a «estar listo» (<button class="vref" data-ref="2 Corintios 6:2">2 Co 6:2</button>).</li>
+  </ul>
+  <div class="chains"><button class="chain" data-chain="1009">1009 · Curiosidad</button></div>
+  <h3>Si ya sigues a Jesús</h3>
+  <ul>
+    <li>¿Eres parte de la multitud que murmura o del grupo que invita? Piensa en un «Zaqueo» de tu salón: alguien a quien todos ya dieron por perdido.</li>
+    <li><b>Reto de la semana:</b> salúdalo, siéntate con él en el recreo o invítalo a Shalom.</li>
+  </ul>
+  <p class="q">En parejas, 1 minuto: ¿qué etiquetas le ponen a los chicos de nuestra edad? ¿Qué crees que ve Jesús cuando te mira?</p>
+  <div class="me"><b class="tag">Tu parte, opcional (30 s):</b> ¿cuándo sentiste que Dios te buscó a ti? Una frase basta.
+    <textarea data-save="exp2" placeholder="Cuando Dios me buscó…"></textarea></div>
+</section>
+
+<section id="s5"><h2><span class="n">5</span> Invitación <span class="min">6 min</span> <button class="say">🔊</button></h2>
+  <div class="guion">Zaqueo estaba arriba del árbol, mirando de lejos. Tal vez hoy tú estás igual: vienes a Shalom, escuchas, miras… pero desde el árbol. Jesús te dice lo mismo que a él: baja, hoy quiero entrar a tu vida.</div>
+  <h3>El evangelio en cuatro frases</h3>
+  <ol class="steps">
+    <li><b>Dios te ama y te conoce por tu nombre.</b> <button class="vref" data-ref="Juan 3:16">Jn 3:16</button></li>
+    <li><b>Todos nos perdimos:</b> el pecado nos alejó de Dios. <button class="vref" data-ref="Romanos 3:23">Ro 3:23</button> · <button class="vref" data-ref="Isaías 53:6">Is 53:6</button></li>
+    <li><b>Jesús vino a buscarte:</b> murió por tus pecados y resucitó. <button class="vref" data-ref="Romanos 5:8">Ro 5:8</button> · <button class="vref" data-ref="1 Corintios 15:3-4">1 Co 15:3-4</button></li>
+    <li><b>Recíbelo hoy por fe:</b> es un regalo, no un premio. <button class="vref" data-ref="Juan 1:12">Jn 1:12</button> · <button class="vref" data-ref="Romanos 10:9">Ro 10:9</button></li>
+  </ol>
+  <div class="verse"><div class="r">Efesios 2:8-9 · RVR1960</div><p><sup>8</sup>Porque por <span class="g" data-g="gracia">gracia</span> sois salvos por medio de la <span class="g" data-g="fe">fe</span>; y esto no de vosotros, pues es don de Dios; <sup>9</sup>no por obras, para que nadie se gloríe.</p><details><summary>Leer en NTV</summary><p><sup>8</sup>Dios los salvó por su gracia cuando creyeron. Ustedes no tienen ningún mérito en eso; es un regalo de Dios. <sup>9</sup>La salvación no es un premio por las cosas buenas que hayamos hecho, así que ninguno de nosotros puede jactarse de ser salvo.</p></details></div>
+  <div class="guion">Si hoy quieres recibir a Jesús, puedes decírselo con tus palabras. Te doy una oración de ejemplo. No son palabras mágicas: lo que importa es que confíes en Él.</div>
+  <div class="prayer">Señor Jesús, reconozco que me alejé de ti y que te necesito. Creo que moriste por mis pecados y que resucitaste. Hoy te recibo en mi vida. Perdóname, cámbiame y enséñame a seguirte. Amén.</div>
+  <h3>Cómo responder, sin presión</h3>
+  <div class="card-resp">En el papelito, marca una y ponle tu nombre si quieres que alguien te busque:<br>☐ Hoy recibí a Jesús &nbsp; ☐ Quiero saber más &nbsp; ☐ Oren por mí &nbsp; ☐ Ya sigo a Jesús y esta semana voy a invitar a ______</div>
+  <p>Y al final: «Si quieres conversar, quédate un ratito; aquí estamos los líderes».</p>
+  <div class="warn"><b class="tag">Antes de invitar:</b> no presiones ni cuentes manos como si fuera un logro; una decisión de verdad se acompaña. Habla despacio, deja un momento de silencio y ora. Con menores, el seguimiento se hace en la iglesia o en grupo, por un líder de su mismo sexo y con conocimiento de sus papás y del líder de Shalom.</div>
+</section>
+
+<section id="seg"><h2>Después del mensaje <button class="say">🔊</button></h2>
+  <p>Anota a quienes respondieron. La lista se guarda solo en este navegador; usa «Exportar lista» para tener una copia y no perderla.</p>
+  <div class="track noprint">
+    <div class="tools">
+      <button class="btn pri" onclick="tkAdd()">+ Persona</button>
+      <button class="btn" onclick="tkReport()">📋 Copiar reporte</button>
+      <button class="btn" onclick="tkExport()">⬇ Exportar lista</button>
+      <label class="btn">⬆ Importar<input type="file" accept=".json,application/json" hidden onchange="tkImport(this)"></label>
+    </div>
+    <p class="stat" id="trkStat"></p>
+    <div id="trk"></div>
+  </div>
+  <h3>Esta semana</h3>
+  <label class="chk"><input type="checkbox" data-save="c1"> Orar por cada nombre de la lista.</label>
+  <label class="chk"><input type="checkbox" data-save="c2"> Avisar al líder de Shalom quiénes respondieron.</label>
+  <label class="chk"><input type="checkbox" data-save="c3"> En 48 horas, saludar a cada uno por el medio que la iglesia aprueba.</label>
+  <label class="chk"><input type="checkbox" data-save="c4"> Compartirles el plan de 5 días (más abajo).</label>
+  <label class="chk"><input type="checkbox" data-save="c5"> Invitarlos al próximo Shalom.</label>
+  <h3>Mis notas para predicar</h3>
+  <textarea data-save="notas" placeholder="Cambios, ideas, cómo me fue…"></textarea>
+  <p class="noprint"><button class="btn" onclick="saveCopy()">💾 Descargar copia con mis notas</button> <button class="btn" onclick="copySummary()">📋 Copiar resumen para WhatsApp</button></p>
+</section>
+
+<section id="bosq" class="hoja"><h2>Bosquejo de una página <button class="say">🔊</button></h2>
+  <p><b>Idea:</b> Jesús no se queda en tu etiqueta: sabe tu nombre, vino a buscarte y hoy quiere entrar a tu vida.</p>
+  <ol>
+    <li><b>Gancho (4′):</b> dinámica de etiquetas. «¿Lo que dicen de ti es lo que eres?»</li>
+    <li><b>Texto (3′):</b> Lucas 19:1-10, con dos voluntarios.</li>
+    <li><b>Explicación (10′):</b><ul><li>Tú lo buscas, pero Él te buscó primero (vv. 3-5).</li><li>Jesús no te etiqueta, te llama por tu nombre (vv. 6-7).</li><li>No cambias para que Jesús entre; Jesús entra y te cambia (vv. 8-9).</li><li>Cierre con el v. 10: vino a buscar lo que se había perdido.</li></ul></li>
+    <li><b>Aplicación (5′):</b> si no sigues a Jesús, baja del árbol: no tienes que arreglarte primero, y es hoy. Si ya lo sigues, ¿murmuras o invitas? Parejas: ¿qué etiquetas nos ponen?</li>
+    <li><b>Invitación (6′):</b> «Baja del árbol». El evangelio en cuatro frases (Jn 3:16, Ro 3:23, Ro 5:8, Jn 1:12), Efesios 2:8-9, la oración de ejemplo, el papelito y «quédate si quieres conversar».</li>
+  </ol>
+</section>
+
+<section id="rep" class="noprint"><h2>Trivia y versículo <button class="say">🔊</button></h2>
+  <p class="small">Para cerrar con el grupo o para empezar el próximo Shalom. Ve ocultando palabras hasta que lo digan de memoria.</p>
+  <div class="mem" id="mem"></div>
+  <p><button class="btn" onclick="memStep(1)">Ocultar más</button> <button class="btn" onclick="memStep(-1)">Mostrar más</button> <button class="btn" onclick="memStep(0)">Reiniciar</button></p>
+  <div class="quiz" id="quiz"></div><p class="small" id="score"></p>
+</section>
+
+<section id="plan"><h2>Plan de 5 días para quien respondió <button class="say">🔊</button></h2>
+  <p class="small">Compártelo con quien marcó «Hoy recibí a Jesús» o «Quiero saber más».</p>
+  <div class="plan">
+    <div class="d"><b>Día 1</b><span><button class="vref" data-ref="Lucas 15:1-7">Lucas 15:1-7</button>: la oveja perdida. Jesús sale a buscarte.</span></div>
+    <div class="d"><b>Día 2</b><span><button class="vref" data-ref="Juan 3:16-17">Juan 3:16-17</button>: Dios no vino a condenarte, sino a salvarte.</span></div>
+    <div class="d"><b>Día 3</b><span><button class="vref" data-ref="Romanos 5:6-8">Romanos 5:6-8</button>: Cristo murió por nosotros cuando todavía éramos pecadores.</span></div>
+    <div class="d"><b>Día 4</b><span><button class="vref" data-ref="Efesios 2:8-10">Efesios 2:8-10</button>: salvos por gracia, para hacer el bien.</span></div>
+    <div class="d"><b>Día 5</b><span><button class="vref" data-ref="Juan 10:27-29">Juan 10:27-29</button>: sus ovejas oyen su voz y nadie las arrebata de su mano.</span></div>
+  </div>
+</section>
+
+<section id="glo"><h2>Glosario <button class="say">🔊</button></h2><dl class="glos" id="glos"></dl></section>
+
+<section id="ver"><h2>Notas de verificación <button class="say">🔊</button></h2>
+  <ul>
+    <li>Todo el texto bíblico sale de tu <b>rvr1960.json</b> y de <b>ntv_nueva_traduccion_viviente.json</b>; el generador comprobó que cada fragmento existe tal cual en esos archivos.</li>
+    <li>Las notas de estudio son de tu <b>macarthur_completo.json</b> (Lucas 19:2-10, 15:2 y Mateo 5:46 para «publicanos»). Las cadenas son de <b>thompson_completo.json</b>; los títulos de Lucas 19:7-8 estaban corridos un verso en el JSON, así que las elegí por tema y no por número de verso.</li>
+    <li>MacArthur escribe «cuadriplicado» en su nota; tu RVR1960 dice «cuadruplicado». Dejé la palabra de la RVR.</li>
+    <li>El árbol: el diccionario de Easton identifica el sicómoro de Lucas 19:4 como una higuera (<i>Ficus sycomorus</i>), por eso la NTV dice «higuera sicómoro». Fuente: <a href="https://search.biblegateway.com/resources/eastons-bible-dictionary/Sycamore">Easton's Bible Dictionary · Sycamore</a>.</li>
+    <li>Que los publicanos eran vistos como gente que trabajaba para Roma y contra su pueblo coincide con MacArthur (Mt 5:46) y con <a href="https://en.wikipedia.org/wiki/Zacchaeus">Wikipedia · Zacchaeus</a>.</li>
+    <li>Lo que agregué yo: la dinámica, los guiones «Dilo así», las frases para recordar, la oración de ejemplo, el papelito y la trivia. Tus experiencias quedan en blanco para que las escribas tú.</li>
+    <li>El audio usa las voces de tu navegador; en Edge suenan mejor las voces «Natural».</li>
+  </ul>
+</section>
+</div>
+<div class="timer" id="timer" role="region" aria-label="Cronómetro por partes">
+  <div class="tm-now" id="tmNow"></div>
+  <div class="tm-time"><span id="tmPart">00:00</span><small id="tmTot"></small></div>
+  <div class="bar2"><i id="tmBar"></i></div>
+  <div class="row">
+    <button class="btn" onclick="tmGo(-1)" title="Parte anterior">⏮</button>
+    <button class="btn pri" id="tmPlay" onclick="tmPlay()" title="Iniciar / pausar">▶</button>
+    <button class="btn" onclick="tmGo(1)" title="Siguiente parte">⏭</button>
+    <button class="btn" onclick="tmReset()" title="Reiniciar">↺</button>
+    <button class="btn" onclick="tmToggle()" title="Cerrar cronómetro">✕</button>
+  </div>
+</div>
+<div class="player" id="player" role="region" aria-label="Lectura en voz alta">
+  <div class="row">
+    <button class="btn" id="pPrev" title="Anterior">⏮</button>
+    <button class="btn pri" id="pPlay" title="Reproducir / pausar">⏸</button>
+    <button class="btn" id="pNext" title="Siguiente">⏭</button>
+    <button class="btn" id="pStop" title="Detener">⏹</button>
+    <select id="pRate" title="Velocidad"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select>
+    <select id="pVoice" title="Voz"></select>
+  </div>
+  <div class="now" id="pNow"></div>
+</div>
+<div class="pop" id="pop" role="dialog"></div>
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="data">{"mem": "Porque el Hijo del Hombre vino a buscar y a salvar lo que se había perdido. (Lucas 19:10)", "summary": "✝️ Shalom · Jesús sabe tu nombre (Lucas 19:1-10)\n\n1) Tú puedes buscar a Jesús por curiosidad, pero Él te buscó primero.\n2) Jesús no te define por tu etiqueta: te llama por tu nombre.\n3) No cambias para que Jesús entre; Jesús entra y te cambia.\n\n📖 «Porque el Hijo del Hombre vino a buscar y a salvar lo que se había perdido» (Lucas 19:10).\n\nPlan de 5 días: Lucas 15:1-7 · Juan 3:16-17 · Romanos 5:6-8 · Efesios 2:8-10 · Juan 10:27-29", "timer": [{"t": "Gancho", "m": 4, "s": "s1"}, {"t": "Texto", "m": 3, "s": "s2"}, {"t": "Explicación", "m": 10, "s": "s3"}, {"t": "Aplicación", "m": 5, "s": "s4"}, {"t": "Invitación", "m": 6, "s": "s5"}], "track": {"key": "shalom:respuestas", "titulo": "✝️ Shalom · respuestas", "tema": "Jesús sabe tu nombre (Lc 19:1-10)", "resp": "resp", "step": "paso", "done": "ok", "cols": [{"k": "n", "t": "Nombre", "type": "text"}, {"k": "ok", "t": "Hecho", "type": "check"}, {"k": "resp", "t": "Respuesta", "type": "select", "o": ["Hoy recibió a Jesús", "Quiere saber más", "Pidió oración", "Ya cree y va a invitar a alguien", "Quiere bautizarse"]}, {"k": "paso", "t": "Próximo paso", "type": "select", "o": ["Saludarlo esta semana", "Darle el plan de 5 días", "Invitarlo al próximo Shalom", "Avisar al líder y a sus papás", "Que converse con el pastor"]}, {"k": "quien", "t": "¿Quién lo acompaña?", "type": "text", "ph": "Líder de su mismo sexo"}, {"k": "pet", "t": "Petición o nota", "type": "text", "ph": "Opcional"}], "seed": []}, "quiz": [{"p": "¿Por qué Zaqueo no podía ver a Jesús?", "o": ["Estaba muy lejos", "Era pequeño de estatura y había mucha gente", "Llegó tarde", "No lo dejaban los romanos"], "a": 1, "e": "Lucas 19:3: «no podía a causa de la multitud, pues era pequeño de estatura»."}, {"p": "¿A qué árbol se subió?", "o": ["Un olivo", "Una palmera", "Un sicómoro", "Un cedro"], "a": 2, "e": "Lucas 19:4. Era un árbol con ramas bajas y anchas; la NTV lo llama «higuera sicómoro»."}, {"p": "¿Qué hizo Jesús al llegar al árbol?", "o": ["Siguió de largo", "Lo llamó por su nombre y se invitó a su casa", "Le pidió que devolviera el dinero", "Lo regañó delante de todos"], "a": 1, "e": "Lucas 19:5: «Zaqueo, date prisa, desciende, porque hoy es necesario que pose yo en tu casa»."}, {"p": "¿Qué decía la gente?", "o": ["Que Zaqueo era muy generoso", "Que Jesús había entrado a la casa de un hombre pecador", "Que Zaqueo era el más bajo de Jericó", "Nada, todos aplaudían"], "a": 1, "e": "Lucas 19:7: «todos murmuraban, diciendo que había entrado a posar con un hombre pecador»."}, {"p": "¿Por qué Zaqueo devolvió cuatro veces lo que había robado?", "o": ["Para que Jesús lo aceptara", "Porque Jesús ya lo había recibido y su vida cambió", "Porque la ley lo obligaba a pagar cuatro veces", "Porque lo descubrieron"], "a": 1, "e": "Fue el fruto, no la condición, de su salvación (MacArthur). Además, la ley pedía menos: lo robado más una quinta parte (Lv 6:5)."}, {"p": "Completa: «el Hijo del Hombre vino a buscar y a salvar…»", "o": ["a los buenos", "lo que se había perdido", "a los ricos", "a los religiosos"], "a": 1, "e": "Lucas 19:10, el versículo para memorizar."}], "glos": {"subrayado": {"t": "Palabras subrayadas", "d": "Tócalas para ver qué significan. Cada definición dice de dónde sale.", "s": "Ayuda"}, "jerico": {"t": "Jericó", "d": "Ciudad por donde pasaba Jesús camino a Jerusalén (Lc 19:11). Era un centro comercial muy próspero.", "s": "MacArthur, nota de Lc 19:2, y Lc 19:11"}, "publicano": {"t": "Publicano", "d": "Israelita pagado por los romanos para cobrar impuestos a su propio pueblo, muchas veces cobrando de más para quedarse con la diferencia. Llegaron a ser símbolo de la peor clase de personas. Zaqueo era el jefe.", "s": "MacArthur, notas de Mt 5:46 y Lc 19:2"}, "sicomoro": {"t": "Sicómoro", "d": "Árbol macizo con ramas bajas y anchas. Es una especie de higuera; la NTV dice «higuera sicómoro».", "s": "MacArthur, nota de Lc 19:4, y comparación RVR/NTV"}, "posar": {"t": "Posar", "d": "Hospedarse o quedarse en casa de alguien. La NTV dice «Debo hospedarme hoy en tu casa».", "s": "Comparación RVR/NTV"}, "murmurar": {"t": "Murmurar", "d": "Quejarse y criticar entre dientes, a espaldas de alguien. La NTV dice que la gente «estaba disgustada, y murmuraba».", "s": "Comparación RVR/NTV; MacArthur, nota de Lc 15:2"}, "defraudar": {"t": "Defraudar", "d": "Engañar a alguien para quitarle lo que le pertenece. La NTV dice «si estafé a alguien con sus impuestos».", "s": "Comparación RVR/NTV"}, "cuadruplicado": {"t": "Cuadruplicado", "d": "Cuatro veces más. La ley pedía devolver lo robado más una quinta parte (Lv 6:5); el cuádruple era para el robo de un animal (Éx 22:1). Zaqueo hizo más de lo exigido.", "s": "MacArthur, nota de Lc 19:8"}, "hijoabraham": {"t": "Hijo de Abraham", "d": "Descendiente de Abraham, del pueblo de Israel. Zaqueo era judío, de los que Cristo vino a salvar. La NTV: «ha demostrado ser un verdadero hijo de Abraham».", "s": "MacArthur, nota de Lc 19:9"}, "hijohombre": {"t": "Hijo del Hombre", "d": "El nombre que Jesús más usaba para sí mismo. Es un título del Mesías (Daniel 7:13-14) que habla de su humanidad y humildad, y también de su gloria eterna.", "s": "MacArthur, nota de Mt 8:20"}, "perdido": {"t": "Perdido", "d": "Lejos de Dios, como una oveja que se extravió y no puede volver sola (Is 53:6; Lc 15:4-7). Jesús vino a buscarla.", "s": "Thompson, cadena 988 «Ovejas perdidas»"}, "salvacion": {"t": "Salvación", "d": "Ser rescatado por Dios del pecado y de sus consecuencias para vivir con Él para siempre. Es un regalo que se recibe por fe (Ef 2:8-9).", "s": "Explicación de Claude con Ef 2:8-9"}, "gracia": {"t": "Gracia", "d": "El favor de Dios que no merecemos y que no podemos ganar. MacArthur, sobre Juan 1:12, dice que la salvación es un regalo de la gracia de Dios.", "s": "MacArthur, nota de Jn 1:12"}, "fe": {"t": "Fe", "d": "Confiar en Jesús, no solo saber cosas de Él. Recibir a Jesús es creer en todo lo que Él dice de sí mismo y depositar en Él toda la confianza.", "s": "MacArthur, nota de Jn 1:12"}, "potestad": {"t": "Potestad", "d": "Derecho o autoridad. En Juan 1:12, quienes reciben a Jesús reciben el derecho de llamarse hijos de Dios; la NTV dice «el derecho».", "s": "MacArthur, nota de Jn 1:12"}, "destituidos": {"t": "Destituidos", "d": "Privados, sin alcanzar algo. En Romanos 3:23 la NTV dice «nadie puede alcanzar la meta gloriosa establecida por Dios».", "s": "Comparación RVR/NTV"}, "unigenito": {"t": "Unigénito", "d": "Único hijo. La NTV dice «su único Hijo» (Juan 3:16).", "s": "Comparación RVR/NTV"}, "restitucion": {"t": "Restitución", "d": "Devolver lo que uno quitó injustamente. En Zaqueo fue la prueba de que su conversión era real.", "s": "Thompson, cadena 3322; MacArthur, nota de Lc 19:8"}}, "verses": {"1 Corintios 15:3-4": [[3, "Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo murió por nuestros pecados, conforme a las Escrituras;"], [4, "y que fue sepultado, y que resucitó al tercer día, conforme a las Escrituras;"]], "1 Juan 3:5": [[5, "Y sabéis que él apareció para quitar nuestros pecados, y no hay pecado en él."]], "1 Juan 3:8": [[8, "El que practica el pecado es del diablo; porque el diablo peca desde el principio. Para esto apareció el Hijo de Dios, para deshacer las obras del diablo."]], "1 Juan 4:14": [[14, "Y nosotros hemos visto y testificamos que el Padre ha enviado al Hijo, el Salvador del mundo."]], "1 Pedro 2:25": [[25, "Porque vosotros erais como ovejas descarriadas, pero ahora habéis vuelto al Pastor y Obispo de vuestras almas."]], "1 Reyes 20:34": [[34, "Y le dijo Ben-adad: Las ciudades que mi padre tomó al tuyo, yo las restituiré; y haz plazas en Damasco para ti, como mi padre las hizo en Samaria. Y yo, dijo Acab, te dejaré partir con este pacto. Hizo, pues, pacto con él, y le dejó ir."]], "1 Samuel 10:9": [[9, "Aconteció luego, que al volver él la espalda para apartarse de Samuel, le mudó Dios su corazón; y todas estas señales acontecieron en aquel día."]], "1 Samuel 6:19": [[19, "Entonces Dios hizo morir a los hombres de Bet-semes, porque habían mirado dentro del arca de Jehová; hizo morir del pueblo a cincuenta mil setenta hombres. Y lloró el pueblo, porque Jehová lo había herido con tan gran mortandad."]], "1 Tesalonicenses 1:9": [[9, "porque ellos mismos cuentan de nosotros la manera en que nos recibisteis, y cómo os convertisteis de los ídolos a Dios, para servir al Dios vivo y verdadero,"]], "1 Timoteo 3:16": [[16, "E indiscutiblemente, grande es el misterio de la piedad: Dios fue manifestado en carne, Justificado en el Espíritu, Visto de los ángeles, Predicado a los gentiles, Creído en el mundo, Recibido arriba en gloria."]], "2 Corintios 4:3": [[3, "Pero si nuestro evangelio está aún encubierto, entre los que se pierden está encubierto;"]], "2 Corintios 6:2": [[2, "Porque dice: En tiempo aceptable te he oído, Y en día de salvación te he socorrido. He aquí ahora el tiempo aceptable; he aquí ahora el día de salvación."]], "2 Reyes 5:17": [[17, "Entonces Naamán dijo: Te ruego, pues, ¿de esta tierra no se dará a tu siervo la carga de un par de mulas? Porque de aquí en adelante tu siervo no sacrificará holocausto ni ofrecerá sacrificio a otros dioses, sino a Jehová."]], "2 Reyes 8:6": [[6, "Y preguntando el rey a la mujer, ella se lo contó. Entonces el rey ordenó a un oficial, al cual dijo: Hazle devolver todas las cosas que eran suyas, y todos los frutos de sus tierras desde el día que dejó el país hasta ahora."]], "Colosenses 2:6": [[6, "Por tanto, de la manera que habéis recibido al Señor Jesucristo, andad en él;"]], "Daniel 4:34": [[34, "Mas al fin del tiempo yo Nabucodonosor alcé mis ojos al cielo, y mi razón me fue devuelta; y bendije al Altísimo, y alabé y glorifiqué al que vive para siempre, cuyo dominio es sempiterno, y su reino por todas las edades."]], "Efesios 2:8-10": [[8, "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios;"], [9, "no por obras, para que nadie se gloríe."], [10, "Porque somos hechura suya, creados en Cristo Jesús para buenas obras, las cuales Dios preparó de antemano para que anduviésemos en ellas."]], "Ezequiel 34:16": [[16, "Yo buscaré la perdida, y haré volver al redil la descarriada; vendaré la perniquebrada, y fortaleceré la débil; mas a la engordada y a la fuerte destruiré; las apacentaré con justicia."]], "Ezequiel 34:6": [[6, "Anduvieron perdidas mis ovejas por todos los montes, y en todo collado alto; y en toda la faz de la tierra fueron esparcidas mis ovejas, y no hubo quien las buscase, ni quien preguntase por ellas."]], "Hebreos 2:14": [[14, "Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por medio de la muerte al que tenía el imperio de la muerte, esto es, al diablo,"]], "Hechos 13:12": [[12, "Entonces el procónsul, viendo lo que había sucedido, creyó, maravillado de la doctrina del Señor."]], "Hechos 16:14": [[14, "Entonces una mujer llamada Lidia, vendedora de púrpura, de la ciudad de Tiatira, que adoraba a Dios, estaba oyendo; y el Señor abrió el corazón de ella para que estuviese atenta a lo que Pablo decía."]], "Hechos 16:33": [[33, "Y él, tomándolos en aquella misma hora de la noche, les lavó las heridas; y en seguida se bautizó él con todos los suyos."]], "Hechos 16:34": [[34, "Y llevándolos a su casa, les puso la mesa; y se regocijó con toda su casa de haber creído a Dios."]], "Hechos 17:21": [[21, "(Porque todos los atenienses y los extranjeros residentes allí, en ninguna otra cosa se interesaban sino en decir o en oír algo nuevo.)"]], "Hechos 1:6": [[6, "Entonces los que se habían reunido le preguntaron, diciendo: Señor, ¿restaurarás el reino a Israel en este tiempo?"]], "Hechos 25:22": [[22, "Entonces Agripa dijo a Festo: Yo también quisiera oír a ese hombre. Y él le dijo: Mañana le oirás."]], "Hechos 8:36": [[36, "Y yendo por el camino, llegaron a cierta agua, y dijo el eunuco: Aquí hay agua; ¿qué impide que yo sea bautizado?"]], "Hechos 9:6": [[6, "Él, temblando y temeroso, dijo: Señor, ¿qué quieres que yo haga? Y el Señor le dijo: Levántate y entra en la ciudad, y se te dirá lo que debes hacer."]], "Isaías 11:10": [[10, "Acontecerá en aquel tiempo que la raíz de Isaí, la cual estará puesta por pendón a los pueblos, será buscada por las gentes; y su habitación será gloriosa."]], "Isaías 53:6": [[6, "Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino; mas Jehová cargó en él el pecado de todos nosotros."]], "Jeremías 50:17": [[17, "Rebaño descarriado es Israel; leones lo dispersaron; el rey de Asiria lo devoró primero, Nabucodonosor rey de Babilonia lo deshuesó después."]], "Jeremías 50:6": [[6, "Ovejas perdidas fueron mi pueblo; sus pastores las hicieron errar, por los montes las descarriaron; anduvieron de monte en collado, y se olvidaron de sus rediles."]], "Jonás 1:3": [[3, "Y Jonás se levantó para huir de la presencia de Jehová a Tarsis, y descendió a Jope, y halló una nave que partía para Tarsis; y pagando su pasaje, entró en ella para irse con ellos a Tarsis, lejos de la presencia de Jehová."]], "Juan 10:10": [[10, "El ladrón no viene sino para hurtar y matar y destruir; yo he venido para que tengan vida, y para que la tengan en abundancia."]], "Juan 10:27-29": [[27, "Mis ovejas oyen mi voz, y yo las conozco, y me siguen,"], [28, "y yo les doy vida eterna; y no perecerán jamás, ni nadie las arrebatará de mi mano."], [29, "Mi Padre que me las dio, es mayor que todos, y nadie las puede arrebatar de la mano de mi Padre."]], "Juan 12:21": [[21, "Éstos, pues, se acercaron a Felipe, que era de Betsaida de Galilea, y le rogaron, diciendo: Señor, quisiéramos ver a Jesús."]], "Juan 12:27": [[27, "Ahora está turbada mi alma; ¿y qué diré? ¿Padre, sálvame de esta hora? Mas para esto he llegado a esta hora."]], "Juan 12:3": [[3, "Entonces María tomó una libra de perfume de nardo puro, de mucho precio, y ungió los pies de Jesús, y los enjugó con sus cabellos; y la casa se llenó del olor del perfume."]], "Juan 12:47": [[47, "Al que oye mis palabras, y no las guarda, yo no le juzgo; porque no he venido a juzgar al mundo, sino a salvar al mundo."]], "Juan 12:9": [[9, "Gran multitud de los judíos supieron entonces que él estaba allí, y vinieron, no solamente por causa de Jesús, sino también para ver a Lázaro, a quien había resucitado de los muertos."]], "Juan 13:20": [[20, "De cierto, de cierto os digo: El que recibe al que yo enviare, me recibe a mí; y el que me recibe a mí, recibe al que me envió."]], "Juan 18:37": [[37, "Le dijo entonces Pilato: ¿Luego, eres tú rey? Respondió Jesús: Tú dices que yo soy rey. Yo para esto he nacido, y para esto he venido al mundo, para dar testimonio a la verdad. Todo aquel que es de la verdad, oye mi voz."]], "Juan 1:12": [[12, "Mas a todos los que le recibieron, a los que creen en su nombre, les dio potestad de ser hechos hijos de Dios;"]], "Juan 1:38": [[38, "Y volviéndose Jesús, y viendo que le seguían, les dijo: ¿Qué buscáis? Ellos le dijeron: Rabí (que traducido es, Maestro), ¿dónde moras?"]], "Juan 1:43": [[43, "El siguiente día quiso Jesús ir a Galilea, y halló a Felipe, y le dijo: Sígueme."]], "Juan 21:21": [[21, "Cuando Pedro le vio, dijo a Jesús: Señor, ¿y qué de éste?"]], "Juan 2:3": [[3, "Y faltando el vino, la madre de Jesús le dijo: No tienen vino."]], "Juan 3:16": [[16, "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna."]], "Juan 3:16-17": [[16, "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna."], [17, "Porque no envió Dios a su Hijo al mundo para condenar al mundo, sino para que el mundo sea salvo por él."]], "Juan 3:17": [[17, "Porque no envió Dios a su Hijo al mundo para condenar al mundo, sino para que el mundo sea salvo por él."]], "Juan 3:33": [[33, "El que recibe su testimonio, éste atestigua que Dios es veraz."]], "Juan 4:30": [[30, "Entonces salieron de la ciudad, y vinieron a él."]], "Juan 4:41": [[41, "Y creyeron muchos más por la palabra de él,"]], "Juan 4:45": [[45, "Cuando vino a Galilea, los galileos le recibieron, habiendo visto todas las cosas que había hecho en Jerusalén, en la fiesta; porque también ellos habían ido a la fiesta."]], "Juan 4:47": [[47, "Éste, cuando oyó que Jesús había llegado de Judea a Galilea, vino a él y le rogó que descendiese y sanase a su hijo, que estaba a punto de morir."]], "Juan 5:14": [[14, "Después le halló Jesús en el templo, y le dijo: Mira, has sido sanado; no peques más, para que no te venga alguna cosa peor."]], "Juan 6:21": [[21, "Ellos entonces con gusto le recibieron en la barca, la cual llegó en seguida a la tierra adonde iban."]], "Juan 6:24": [[24, "Cuando vio, pues, la gente que Jesús no estaba allí, ni sus discípulos, entraron en las barcas y fueron a Capernaúm, buscando a Jesús."]], "Juan 6:39": [[39, "Y ésta es la voluntad del Padre, el que me envió: Que de todo lo que me diere, no pierda yo nada, sino que lo resucite en el día postrero."]], "Juan 8:1": [[1, "y Jesús se fue al monte de los Olivos."]], "Juan 8:10": [[10, "Enderezándose Jesús, y no viendo a nadie sino a la mujer, le dijo: Mujer, ¿dónde están los que te acusaban? ¿Ninguno te condenó?"]], "Juan 8:15": [[15, "Vosotros juzgáis según la carne; yo no juzgo a nadie."]], "Juan 8:30": [[30, "Hablando él estas cosas, muchos creyeron en él."]], "Juan 9:35": [[35, "Oyó Jesús que le habían expulsado; y hallándole, le dijo: ¿Crees tú en el Hijo de Dios?"]], "Juan 9:39": [[39, "Dijo Jesús: Para juicio he venido yo a este mundo; para que los que no ven, vean, y los que ven, sean cegados."]], "Jueces 17:3": [[3, "Y él devolvió los mil cien siclos de plata a su madre; y su madre dijo: En verdad he dedicado el dinero a Jehová por mi hijo, para hacer una imagen de talla y una de fundición; ahora, pues, yo te lo devuelvo."]], "Levítico 6:5": [[5, "o todo aquello sobre que hubiere jurado falsamente; lo restituirá por entero a aquel a quien pertenece, y añadirá a ello la quinta parte, en el día de su expiación."]], "Lucas 10:32": [[32, "Asimismo un levita, llegando cerca de aquel lugar, y viéndole, pasó de largo."]], "Lucas 10:38": [[38, "Aconteció que yendo de camino, entró en una aldea; y una mujer llamada Marta le recibió en su casa."]], "Lucas 11:37": [[37, "Luego que hubo hablado, le rogó un fariseo que comiese con él; y entrando Jesús en la casa, se sentó a la mesa."]], "Lucas 12:13": [[13, "Le dijo uno de la multitud: Maestro, di a mi hermano que parta conmigo la herencia."]], "Lucas 12:49": [[49, "Fuego vine a echar en la tierra; ¿y qué quiero, si ya se ha encendido?"]], "Lucas 14:1": [[1, "Aconteció un día de reposo, que habiendo entrado para comer en casa de un gobernante, que era fariseo, éstos le acechaban."]], "Lucas 15:1-7": [[1, "Se acercaban a Jesús todos los publicanos y pecadores para oírle,"], [2, "y los fariseos y los escribas murmuraban, diciendo: Éste a los pecadores recibe, y con ellos come."], [3, "Entonces él les refirió esta parábola, diciendo:"], [4, "¿Qué hombre de vosotros, teniendo cien ovejas, si pierde una de ellas, no deja las noventa y nueve en el desierto, y va tras la que se perdió, hasta encontrarla?"], [5, "Y cuando la encuentra, la pone sobre sus hombros gozoso;"], [6, "y al llegar a casa, reúne a sus amigos y vecinos, diciéndoles: Gozaos conmigo, porque he encontrado mi oveja que se había perdido."], [7, "Os digo que así habrá más gozo en el cielo por un pecador que se arrepiente, que por noventa y nueve justos que no necesitan de arrepentimiento."]], "Lucas 15:4": [[4, "¿Qué hombre de vosotros, teniendo cien ovejas, si pierde una de ellas, no deja las noventa y nueve en el desierto, y va tras la que se perdió, hasta encontrarla?"]], "Lucas 15:5": [[5, "Y cuando la encuentra, la pone sobre sus hombros gozoso;"]], "Lucas 18:24": [[24, "Al ver Jesús que se había entristecido mucho, dijo: ¡Cuán difícilmente entrarán en el reino de Dios los que tienen riquezas!"]], "Lucas 18:27": [[27, "Él les dijo: Lo que es imposible para los hombres, es posible para Dios."]], "Lucas 19:10": [[10, "Porque el Hijo del Hombre vino a buscar y a salvar lo que se había perdido."]], "Lucas 19:3": [[3, "procuraba ver quién era Jesús; pero no podía a causa de la multitud, pues era pequeño de estatura."]], "Lucas 19:4": [[4, "Y corriendo delante, subió a un árbol sicómoro para verle; porque había de pasar por allí."]], "Lucas 19:6": [[6, "Entonces él descendió aprisa, y le recibió gozoso."]], "Lucas 19:7": [[7, "Al ver esto, todos murmuraban, diciendo que había entrado a posar con un hombre pecador."]], "Lucas 19:8": [[8, "Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy a los pobres; y si en algo he defraudado a alguno, se lo devuelvo cuadruplicado."]], "Lucas 19:9": [[9, "Jesús le dijo: Hoy ha venido la salvación a esta casa; por cuanto él también es hijo de Abraham."]], "Lucas 20:26": [[26, "Y no pudieron sorprenderle en palabra alguna delante del pueblo, sino que maravillados de su respuesta, callaron."]], "Lucas 21:7": [[7, "Y le preguntaron, diciendo: Maestro, ¿cuándo será esto? ¿y qué señal habrá cuando estas cosas estén para suceder?"]], "Lucas 23:8": [[8, "Herodes, viendo a Jesús, se alegró mucho, porque hacía tiempo que deseaba verle; porque había oído muchas cosas acerca de él, y esperaba verle hacer alguna señal."]], "Lucas 24:29": [[29, "Mas ellos le obligaron a quedarse, diciendo: Quédate con nosotros, porque se hace tarde, y el día ya ha declinado. Entró, pues, a quedarse con ellos."]], "Lucas 2:45": [[45, "pero como no le hallaron, volvieron a Jerusalén buscándole."]], "Lucas 4:42": [[42, "Cuando ya era de día, salió y se fue a un lugar desierto; y la gente le buscaba, y llegando a donde estaba, le detenían para que no se fuera de ellos."]], "Lucas 4:43": [[43, "Pero él les dijo: Es necesario que también a otras ciudades anuncie el evangelio del reino de Dios; porque para esto he sido enviado."]], "Lucas 5:29": [[29, "Y Leví le hizo gran banquete en su casa; y había mucha compañía de publicanos y de otros que estaban a la mesa con ellos."]], "Lucas 5:31-32": [[31, "Respondiendo Jesús, les dijo: Los que están sanos no tienen necesidad de médico, sino los enfermos."], [32, "No he venido a llamar a justos, sino a pecadores al arrepentimiento."]], "Lucas 7:36": [[36, "Uno de los fariseos rogó a Jesús que comiese con él. Y habiendo entrado en casa del fariseo, se sentó a la mesa."]], "Lucas 7:39": [[39, "Cuando vio esto el fariseo que le había convidado, dijo para sí: Éste, si fuera profeta, conocería quién y qué clase de mujer es la que le toca, que es pecadora."]], "Lucas 8:35": [[35, "Y salieron a ver lo que había sucedido; y vinieron a Jesús, y hallaron al hombre de quien habían salido los demonios, sentado a los pies de Jesús, vestido, y en su cabal juicio; y tuvieron miedo."]], "Lucas 8:41": [[41, "Entonces vino un varón llamado Jairo, que era principal de la sinagoga, y postrándose a los pies de Jesús, le rogaba que entrase en su casa;"]], "Lucas 9:48": [[48, "y les dijo: Cualquiera que reciba a este niño en mi nombre, a mí me recibe; y cualquiera que me recibe a mí, recibe al que me envió; porque el que es más pequeño entre todos vosotros, ése es el más grande."]], "Lucas 9:9": [[9, "Y dijo Herodes: A Juan yo le hice decapitar; ¿quién, pues, es éste, de quien oigo tales cosas? Y procuraba verle."]], "Malaquías 3:1": [[1, "He aquí, yo envío mi mensajero, el cual preparará el camino delante de mí; y vendrá súbitamente a su templo el Señor a quien vosotros buscáis, y el ángel del pacto, a quien deseáis vosotros. He aquí viene, ha dicho Jehová de los ejércitos."]], "Marcos 13:3": [[3, "Y se sentó en el monte de los Olivos, frente al templo. Y Pedro, Jacobo, Juan y Andrés le preguntaron aparte:"]], "Marcos 14:3": [[3, "Pero estando él en Betania, en casa de Simón el leproso, y sentado a la mesa, vino una mujer con un vaso de alabastro de perfume de nardo puro de mucho precio; y quebrando el vaso de alabastro, se lo derramó sobre su cabeza."]], "Marcos 16:6": [[6, "Mas él les dijo: No os asustéis; buscáis a Jesús nazareno, el que fue crucificado; ha resucitado, no está aquí; mirad el lugar en donde le pusieron."]], "Marcos 1:37": [[37, "y hallándole, le dijeron: Todos te buscan."]], "Marcos 1:38": [[38, "Él les dijo: Vamos a los lugares vecinos, para que predique también allí; porque para esto he venido."]], "Marcos 2:15": [[15, "Aconteció que estando Jesús a la mesa en casa de él, muchos publicanos y pecadores estaban también a la mesa juntamente con Jesús y sus discípulos; porque había muchos que le habían seguido."]], "Marcos 2:17": [[17, "Al oír esto Jesús, les dijo: Los sanos no tienen necesidad de médico, sino los enfermos. No he venido a llamar a justos, sino a pecadores."]], "Marcos 2:2": [[2, "E inmediatamente se juntaron muchos, de manera que ya no cabían ni aun a la puerta; y les predicaba la palabra."]], "Marcos 3:32": [[32, "Y la gente que estaba sentada alrededor de él le dijo: Tu madre y tus hermanos están afuera, y te buscan."]], "Marcos 5:14": [[14, "Y los que apacentaban los cerdos huyeron, y dieron aviso en la ciudad y en los campos. Y salieron a ver qué era aquello que había sucedido."]], "Marcos 6:33": [[33, "Pero muchos los vieron ir, y le reconocieron; y muchos fueron allá a pie desde las ciudades, y llegaron antes que ellos, y se juntaron a él."]], "Marcos 6:34": [[34, "Y salió Jesús y vio una gran multitud, y tuvo compasión de ellos, porque eran como ovejas que no tenían pastor; y comenzó a enseñarles muchas cosas."]], "Marcos 6:55": [[55, "Y recorriendo toda la tierra de alrededor, comenzaron a traer de todas partes enfermos en lechos, a donde oían que estaba."]], "Marcos 9:25": [[25, "Y cuando Jesús vio que la multitud se agolpaba, reprendió al espíritu inmundo, diciéndole: Espíritu mudo y sordo, yo te mando, sal de él, y no entres más en él."]], "Marcos 9:37": [[37, "El que reciba en mi nombre a un niño como éste, me recibe a mí; y el que a mí me recibe, no me recibe a mí sino al que me envió."]], "Mateo 10:34": [[34, "No penséis que he venido para traer paz a la tierra; no he venido para traer paz, sino espada."]], "Mateo 10:40": [[40, "El que a vosotros recibe, a mí me recibe; y el que me recibe a mí, recibe al que me envió."]], "Mateo 10:6": [[6, "sino id antes a las ovejas perdidas de la casa de Israel."]], "Mateo 11:19": [[19, "Vino el Hijo del Hombre, que come y bebe, y dicen: He aquí un hombre comilón, y bebedor de vino, amigo de publicanos y de pecadores. Pero la sabiduría es justificada por sus hijos."]], "Mateo 12:11": [[11, "Él les dijo: ¿Qué hombre habrá de vosotros, que tenga una oveja, y si ésta cayere en un hoyo en día de reposo, no le eche mano, y la levante?"]], "Mateo 12:18": [[18, "He aquí mi siervo, a quien he escogido; Mi Amado, en quien se agrada mi alma; Pondré mi Espíritu sobre él, Y a los gentiles anunciará juicio."]], "Mateo 12:38": [[38, "Entonces respondieron algunos de los escribas y de los fariseos, diciendo: Maestro, deseamos ver de ti señal."]], "Mateo 15:24": [[24, "Él respondiendo, dijo: No soy enviado sino a las ovejas perdidas de la casa de Israel."]], "Mateo 16:4": [[4, "La generación mala y adúltera demanda señal; pero señal no le será dada, sino la señal del profeta Jonás. Y dejándolos, se fue."]], "Mateo 18:12": [[12, "¿Qué os parece? Si un hombre tiene cien ovejas, y se descarría una de ellas, ¿no deja las noventa y nueve y va por los montes a buscar la que se había descarriado?"]], "Mateo 18:5": [[5, "Y cualquiera que reciba en mi nombre a un niño como éste, a mí me recibe."]], "Mateo 20:28": [[28, "como el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos."]], "Mateo 24:3": [[3, "Y estando él sentado en el monte de los Olivos, los discípulos se le acercaron aparte, diciendo: Dinos, ¿cuándo serán estas cosas, y qué señal habrá de tu venida, y del fin del siglo?"]], "Mateo 26:58": [[58, "Mas Pedro le seguía de lejos hasta el patio del sumo sacerdote; y entrando, se sentó con los alguaciles, para ver el fin."]], "Mateo 26:6": [[6, "Y estando Jesús en Betania, en casa de Simón el leproso,"]], "Mateo 27:49": [[49, "Pero los otros decían: Deja, veamos si viene Elías a librarle."]], "Mateo 28:5": [[5, "Mas el ángel, respondiendo, dijo a las mujeres: No temáis vosotras; porque yo sé que buscáis a Jesús, el que fue crucificado."]], "Mateo 2:2": [[2, "diciendo: ¿Dónde está el rey de los judíos, que ha nacido? Porque su estrella hemos visto en el oriente, y venimos a adorarle."]], "Mateo 2:9": [[9, "Ellos, habiendo oído al rey, se fueron; y he aquí la estrella que habían visto en el oriente iba delante de ellos, hasta que llegando, se detuvo sobre donde estaba el niño."]], "Mateo 5:17": [[17, "No penséis que he venido para abrogar la ley o los profetas; no he venido para abrogar, sino para cumplir."]], "Mateo 9:13": [[13, "Id, pues, y aprended lo que significa: Misericordia quiero, y no sacrificio. Porque no he venido a llamar a justos, sino a pecadores, al arrepentimiento."]], "Nehemías 5:12": [[12, "Y dijeron: Lo devolveremos, y nada les demandaremos; haremos así como tú dices. Entonces convoqué a los sacerdotes, y les hice jurar que harían conforme a esto."]], "Romanos 10:9": [[9, "que si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo."]], "Romanos 13:11": [[11, "Y esto, conociendo el tiempo, que es ya hora de levantarnos del sueño; porque ahora está más cerca de nosotros nuestra salvación que cuando creímos."]], "Romanos 3:23": [[23, "por cuanto todos pecaron, y están destituidos de la gloria de Dios,"]], "Romanos 5:6-8": [[6, "Porque Cristo, cuando aún éramos débiles, a su tiempo murió por los impíos."], [7, "Ciertamente, apenas morirá alguno por un justo; con todo, pudiera ser que alguno osara morir por el bueno."], [8, "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros."]], "Romanos 5:8": [[8, "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros."]], "Salmos 116:13": [[13, "Tomaré la copa de la salvación, E invocaré el nombre de Jehová."]], "Salmos 119:176": [[176, "Yo anduve errante como oveja extraviada; busca a tu siervo, Porque no me he olvidado de tus mandamientos."]], "Zacarías 10:2": [[2, "Porque los terafines han dado vanos oráculos, y los adivinos han visto mentira, han hablado sueños vanos, y vano es su consuelo; por lo cual el pueblo vaga como ovejas, y sufre porque no tiene pastor."]], "Éxodo 19:21": [[21, "Y Jehová dijo a Moisés: Desciende, ordena al pueblo que no traspase los límites para ver a Jehová, porque caerá multitud de ellos."]], "Éxodo 22:1": [[1, "Cuando alguno hurtare buey u oveja, y lo degollare o vendiere, por aquel buey pagará cinco bueyes, y por aquella oveja cuatro ovejas."]]}, "chains": {"36": {"t": "Recibir a Cristo", "r": ["Salmos 116:13", "Jonás 1:3", "Mateo 10:40", "Mateo 18:5", "Marcos 2:2", "Marcos 9:37", "Lucas 8:41", "Lucas 9:48", "Lucas 19:6", "Juan 1:12", "Juan 3:33", "Juan 4:41", "Juan 4:45", "Juan 6:21", "Juan 8:30", "Juan 13:20", "Hechos 8:36", "Romanos 13:11", "Colosenses 2:6", "1 Timoteo 3:16"]}, "201": {"t": "Amigo de los pecadores", "r": ["Mateo 11:19", "Marcos 2:17", "Lucas 7:39", "Lucas 19:7", "Juan 8:10", "Romanos 5:8"]}, "456": {"t": "Buscar a Cristo", "r": ["Isaías 11:10", "Malaquías 3:1", "Mateo 2:2", "Mateo 2:9", "Mateo 28:5", "Marcos 1:37", "Marcos 3:32", "Marcos 6:33", "Marcos 6:55", "Marcos 16:6", "Lucas 2:45", "Lucas 4:42", "Lucas 19:3", "Juan 1:38", "Juan 4:30", "Juan 4:47", "Juan 6:24", "Juan 8:1", "Juan 12:21"]}, "929": {"t": "Conversión", "r": ["1 Samuel 10:9", "2 Reyes 5:17", "Daniel 4:34", "Lucas 19:9", "Hechos 9:6", "Hechos 13:12", "Hechos 16:14", "Hechos 16:33", "Hechos 16:34", "1 Tesalonicenses 1:9"]}, "968": {"t": "La misión de Cristo", "r": ["Mateo 5:17", "Mateo 9:13", "Mateo 10:34", "Mateo 12:18", "Mateo 20:28", "Marcos 1:38", "Marcos 2:17", "Lucas 4:43", "Lucas 12:13", "Lucas 12:49", "Lucas 15:4", "Lucas 19:10", "Lucas 20:26", "Juan 3:17", "Juan 6:39", "Juan 8:15", "Juan 9:39", "Juan 10:10", "Juan 12:27", "Juan 12:47", "Juan 18:37", "Hebreos 2:14", "1 Juan 3:5", "1 Juan 3:8", "1 Juan 4:14"]}, "988": {"t": "Ovejas perdidas", "r": ["Salmos 119:176", "Isaías 53:6", "Jeremías 50:6", "Jeremías 50:17", "Ezequiel 34:6", "Ezequiel 34:16", "Zacarías 10:2", "Mateo 10:6", "Mateo 12:11", "Mateo 15:24", "Mateo 18:12", "Marcos 6:34", "Lucas 15:5", "Lucas 19:10", "2 Corintios 4:3", "1 Pedro 2:25"]}, "1009": {"t": "Curiosidad", "r": ["Éxodo 19:21", "1 Samuel 6:19", "Mateo 12:38", "Mateo 16:4", "Mateo 24:3", "Mateo 26:58", "Mateo 27:49", "Marcos 5:14", "Marcos 9:25", "Marcos 13:3", "Lucas 8:35", "Lucas 9:9", "Lucas 10:32", "Lucas 19:4", "Lucas 21:7", "Lucas 23:8", "Juan 12:9", "Juan 21:21", "Hechos 1:6", "Hechos 17:21", "Hechos 25:22"]}, "3322": {"t": "Restitución", "r": ["Jueces 17:3", "1 Reyes 20:34", "2 Reyes 8:6", "Nehemías 5:12", "Lucas 19:8"]}, "3449": {"t": "El Salvador buscador", "r": ["Mateo 18:12", "Lucas 15:5", "Lucas 19:10", "Juan 1:43", "Juan 5:14", "Juan 9:35"]}, "4060": {"t": "Cristo como invitado", "r": ["Mateo 11:19", "Mateo 26:6", "Marcos 2:15", "Marcos 14:3", "Lucas 5:29", "Lucas 7:36", "Lucas 10:38", "Lucas 11:37", "Lucas 14:1", "Lucas 19:8", "Lucas 24:29", "Juan 2:3", "Juan 12:3"]}}, "file": "Shalom-Mensaje-Zaqueo.html"}</script>
+<script>
+var D = JSON.parse(document.getElementById('data').textContent);
+var KEY = 'apuntes:' + document.title;
+function store(k,v){ try{ if(v===undefined){ return localStorage.getItem(KEY+':'+k); } localStorage.setItem(KEY+':'+k,v); }catch(e){ return null; } }
+function toast(t){ var el=document.getElementById('toast'); el.textContent=t; el.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(function(){el.style.display='none';},2200); }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+/* ---------- tema y letra ---------- */
+function toggleTheme(){
+  var r=document.documentElement;
+  var dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? "light" : "dark"; store('theme', r.dataset.theme);
+}
+function fontStep(d){
+  var cur = parseFloat(store('fs')||'16'); cur = Math.max(13, Math.min(24, cur + d*1.5));
+  document.documentElement.style.setProperty('--fs', cur+'px'); store('fs', String(cur));
+}
+(function(){ var t=store('theme'); if(t) document.documentElement.dataset.theme=t; var f=store('fs'); if(f) document.documentElement.style.setProperty('--fs', f+'px'); })();
+
+/* ---------- ventana emergente (glosario, citas, cadenas) ---------- */
+var pop = document.getElementById('pop');
+function openPop(anchor, html){
+  pop.innerHTML = '<button class="x" aria-label="Cerrar" onclick="closePop()">×</button>' + html;
+  pop.classList.add('on');
+  var r = anchor.getBoundingClientRect(), w = pop.offsetWidth;
+  var left = Math.min(Math.max(12, r.left + window.scrollX), window.scrollX + document.documentElement.clientWidth - w - 12);
+  var top = r.bottom + window.scrollY + 8;
+  if (r.bottom + pop.offsetHeight + 16 > window.innerHeight && r.top > pop.offsetHeight + 16) top = r.top + window.scrollY - pop.offsetHeight - 8;
+  pop.style.left = left+'px'; pop.style.top = top+'px';
+}
+function closePop(){ pop.classList.remove('on'); }
+function verseHtml(ref){
+  var v = D.verses[ref];
+  if(!v) return '<p>No encontré este pasaje en tu RVR1960.</p>';
+  return v.map(function(x){ return '<sup>'+x[0]+'</sup>'+esc(x[1]); }).join(' ');
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest('.g'), vr = e.target.closest('.vref'), ch = e.target.closest('.chain');
+  if (g){ var t = D.glos[g.dataset.g]; if(t) openPop(g, '<h4>'+esc(t.t)+'</h4><div>'+t.d+'</div><div class="src">Fuente: '+esc(t.s)+'</div>'); e.stopPropagation(); return; }
+  if (vr){ openPop(vr, '<h4>'+esc(vr.dataset.ref)+'</h4><div style="font-family:Fraunces,Georgia,serif">'+verseHtml(vr.dataset.ref)+'</div><div class="src">RVR1960</div>'); e.stopPropagation(); return; }
+  if (ch){ var c = D.chains[ch.dataset.chain]; if(!c) return;
+    var items = c.r.map(function(ref){ var v=D.verses[ref]; return '<div><b>'+esc(ref)+'</b> '+(v? esc(v.map(function(x){return x[1];}).join(' ')) : '')+'</div>'; }).join('');
+    openPop(ch, '<h4>Cadena '+esc(ch.dataset.chain)+' · '+esc(c.t)+'</h4><div class="small">'+c.r.length+' eslabones, en orden bíblico</div><div class="list">'+items+'</div><div class="src">Thompson + RVR1960</div>'); e.stopPropagation(); return; }
+  if (!e.target.closest('.pop')) closePop();
+});
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closePop(); });
+
+/* ---------- glosario ---------- */
+(function(){
+  var keys = Object.keys(D.glos).filter(function(k){return k!=='subrayado';}).sort(function(a,b){ return D.glos[a].t.localeCompare(D.glos[b].t,'es'); });
+  document.getElementById('glos').innerHTML = keys.map(function(k){ var t=D.glos[k]; return '<dt>'+esc(t.t)+'</dt><dd>'+t.d+' <span class="src">('+esc(t.s)+')</span></dd>'; }).join('');
+})();
+
+/* ---------- lectura en voz alta ---------- */
+var A = { q:[], i:0, on:false, playing:false, token:0, voice:null, rate:1, errs:0 };
+var SEL = 'h1, .sub, h2, .q, p, li, .key, .me, .study, .warn, .verse .r, .chip, tr, dt, dd';
+function readable(root){
+  var all = Array.prototype.slice.call(root.querySelectorAll(SEL));
+  return all.filter(function(el){
+    if (el.closest('details, .noprint, .player, .pop, nav, .bar, #rep, #plan, #ver')) return false;
+    if (el.matches('tr') && el.querySelector('th')) return false;
+    var p = el.parentElement.closest(SEL); return !p || !root.contains(p);
+  });
+}
+var ABBR = {'Gn':'Génesis','Éx':'Éxodo','Ex':'Éxodo','Lv':'Levítico','Nm':'Números','Dt':'Deuteronomio','Jos':'Josué','Jue':'Jueces','1 S':'1 Samuel','2 S':'2 Samuel','1 R':'1 Reyes','2 R':'2 Reyes','Sal':'Salmos','Pr':'Proverbios','Is':'Isaías','Jer':'Jeremías','Ez':'Ezequiel','Dn':'Daniel','Mal':'Malaquías','Mt':'Mateo','Mr':'Marcos','Lc':'Lucas','Jn':'Juan','Hch':'Hechos','Ro':'Romanos','1 Co':'1 Corintios','2 Co':'2 Corintios','Gá':'Gálatas','Ef':'Efesios','Fil':'Filipenses','Col':'Colosenses','Cl':'Colosenses','1 Ts':'1 Tesalonicenses','2 Ts':'2 Tesalonicenses','1 Ti':'1 Timoteo','2 Ti':'2 Timoteo','Tit':'Tito','He':'Hebreos','Stg':'Santiago','1 P':'1 Pedro','2 P':'2 Pedro','1 Jn':'1 Juan','Ap':'Apocalipsis'};
+var ABBR_RE = new RegExp('(^|[\\s(;,])(' + Object.keys(ABBR).sort(function(a,b){return b.length-a.length;}).map(function(k){return k.replace(/ /g,'\\s');}).join('|') + ')\\.?\\s(?=\\d)', 'g');
+function speakText(el){
+  var c = el.cloneNode(true);
+  c.querySelectorAll('details, .chains, .say, sup, .src').forEach(function(n){ n.remove(); });
+  c.querySelectorAll('.vref').forEach(function(n){ n.textContent = n.dataset.ref; });
+  c.querySelectorAll('button.chain').forEach(function(n){ n.textContent = n.textContent.split('·').pop().trim(); });
+  c.querySelectorAll('td, th, small, li, dt, dd, br').forEach(function(n){ var last=(n.textContent||'').trim().slice(-1); n.append(/[.!?;:…»”)]/.test(last) ? ' ' : '. '); });
+  var t = c.textContent.replace(/\s+/g,' ').replace(/:c\b/g,'').replace(/[🔊💾📋⏮⏭⏸⏹▶✨•]/g,'').replace(/→/g,', ').replace(/\bXD\b/g,'equis de');
+  t = t.replace(ABBR_RE, function(m, pre, ab){ return pre + ABBR[ab.replace(/\s+/g,' ')] + ' '; })
+       .replace(/\bcp\.\s/g,'compárese ').replace(/\bvv\.\s/g,'versículos ').replace(/\bv\.\s/g,'versículo ').replace(/\bLit\.\s/g,'Literalmente ')
+       .replace(/\b([123])\s(Samuel|Reyes|Crónicas)\b/g,function(m,n,b){ return ['Primero','Segundo','Tercero'][n-1]+' de '+b; })
+       .replace(/\b([123])\s(Corintios|Tesalonicenses|Timoteo|Pedro|Juan)\b/g,function(m,n,b){ return ['Primera','Segunda','Tercera'][n-1]+' de '+b; })
+       .replace(/(\d+):(\d+)-(\d+)/g,'$1, versículos $2 al $3').replace(/(\d+):(\d+)/g,'$1, versículo $2');
+  return t.replace(/\s+([.,;])/g,'$1').replace(/\.\s*\./g,'.').trim();
+}
+function chunks(t){
+  var out=[], parts=t.match(/[^.!?;…]+[.!?;…»”)]*\s*/g)||[t], cur='';
+  parts.forEach(function(p){
+    if(p.length>240){ (p.match(/[^,]+,?\s*/g)||[p]).forEach(function(q){ if((cur+q).length>220 && cur){ out.push(cur.trim()); cur=q; } else cur+=q; }); return; }
+    if((cur+p).length>220 && cur){ out.push(cur.trim()); cur=p; } else cur+=p;
+  });
+  if(cur.trim()) out.push(cur.trim()); return out;
+}
+function buildQueue(from){
+  var els = readable(document.querySelector('.wrap')), q=[];
+  els.forEach(function(el){ var t=speakText(el); if(t) chunks(t).forEach(function(c){ q.push({el:el,t:c}); }); });
+  A.q=q; A.i=0;
+  if(from){ for(var k=0;k<q.length;k++){ if(from.contains(q[k].el)){ A.i=k; break; } } }
+}
+function voices(){
+  if(!('speechSynthesis' in window)) return [];
+  return speechSynthesis.getVoices().filter(function(v){ return v.name && v.lang && /^es/i.test(v.lang) && !/undefined/i.test(v.name); })
+    .sort(function(a,b){ function s(v){ return (/natural/i.test(v.name)?0:10) + (/es-PE/i.test(v.lang)?0:/es-(MX|US|419|CO|AR|CL)/i.test(v.lang)?1:2); } return s(a)-s(b); });
+}
+function fillVoices(){
+  var sel=document.getElementById('pVoice'), vs=voices(), saved=store('voice');
+  sel.innerHTML = vs.map(function(v,i){ return '<option value="'+i+'">'+esc(v.name.replace(/^Microsoft\s+/,'').replace(/\s*Online \(Natural\)/,' (Natural)'))+' · '+v.lang+'</option>'; }).join('') || '<option>Sin voces en español</option>';
+  var idx = Math.max(0, vs.findIndex(function(v){ return v.name===saved; }));
+  sel.value = String(idx); A.voice = vs[idx] || null;
+}
+if('speechSynthesis' in window){ fillVoices(); speechSynthesis.onvoiceschanged = fillVoices; }
+function hl(el){ document.querySelectorAll('.reading').forEach(function(n){n.classList.remove('reading');}); if(el){ el.classList.add('reading'); el.scrollIntoView({block:'center',behavior:'smooth'}); } }
+function speakNext(){
+  if(!A.playing) return;
+  if(A.i>=A.q.length){ stopAll(); toast('Fin de la lectura'); return; }
+  var it=A.q[A.i], u=new SpeechSynthesisUtterance(it.t), my=++A.token;
+  u.lang = A.voice ? A.voice.lang : 'es-PE'; if(A.voice) u.voice=A.voice; u.rate=A.rate;
+  u.onend = function(){ if(my!==A.token) return; A.errs=0; A.i++; speakNext(); };
+  u.onerror = function(ev){ if(my!==A.token || ev.error==='interrupted' || ev.error==='canceled') return;
+    if(++A.errs>=3){ stopAll(); toast('No se pudo usar la voz. Prueba otra voz o abre el archivo en Edge o Chrome.'); return; }
+    A.i++; speakNext(); };
+  hl(it.el);
+  var h = it.el.closest('section'); h = h && h.querySelector('h2');
+  document.getElementById('pNow').textContent = (h? h.textContent.replace('🔊','').trim()+' — ' : '') + it.t;
+  speechSynthesis.speak(u);
+}
+function startFrom(el){
+  if(!('speechSynthesis' in window)){ toast('Tu navegador no tiene lectura en voz alta'); return; }
+  if(!voices().length){ toast('No encontré voces en español; se usará la voz por defecto'); }
+  speechSynthesis.cancel(); A.token++; buildQueue(el); A.playing=true;
+  document.getElementById('player').classList.add('on'); document.getElementById('pPlay').textContent='⏸'; speakNext();
+}
+function pauseResume(){
+  if(A.playing){ A.playing=false; A.token++; speechSynthesis.cancel(); document.getElementById('pPlay').textContent='▶'; }
+  else { A.playing=true; document.getElementById('pPlay').textContent='⏸'; speakNext(); }
+}
+function jump(d){ A.token++; speechSynthesis.cancel(); var cur=A.q[A.i]&&A.q[A.i].el;
+  if(d>0){ while(A.i<A.q.length && A.q[A.i].el===cur) A.i++; } else { while(A.i>0 && A.q[A.i-1].el===cur) A.i--; if(A.i>0){ var prev=A.q[A.i-1].el; A.i--; while(A.i>0 && A.q[A.i-1].el===prev) A.i--; } }
+  if(A.playing) speakNext(); else hl(A.q[A.i]&&A.q[A.i].el); }
+function stopAll(){ A.playing=false; A.token++; if('speechSynthesis' in window) speechSynthesis.cancel(); hl(null); document.getElementById('player').classList.remove('on'); }
+document.getElementById('playAll').onclick=function(){ startFrom(null); };
+document.getElementById('pPlay').onclick=pauseResume;
+document.getElementById('pStop').onclick=stopAll;
+document.getElementById('pNext').onclick=function(){ jump(1); };
+document.getElementById('pPrev').onclick=function(){ jump(-1); };
+document.getElementById('pRate').onchange=function(){ A.rate=parseFloat(this.value); store('rate',this.value); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+document.getElementById('pVoice').onchange=function(){ var v=voices()[+this.value]; A.voice=v||null; if(v) store('voice',v.name); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+(function(){ var r=store('rate'); if(r){ A.rate=parseFloat(r); document.getElementById('pRate').value=r; } })();
+document.querySelectorAll('h2 .say').forEach(function(b){ b.title='Escuchar esta sección'; b.onclick=function(){ startFrom(b.closest('section')); }; });
+
+/* ---------- memorizar ---------- */
+var MEM = D.mem.split(' '), memLevel=0, memOrder=MEM.map(function(_,i){return i;}).sort(function(a,b){ return ((a*7919)%MEM.length)-((b*7919)%MEM.length); });
+function memRender(){
+  var hide = Math.round(MEM.length * memLevel/5), hidden = {};
+  memOrder.slice(0,hide).forEach(function(i){ hidden[i]=1; });
+  document.getElementById('mem').innerHTML = MEM.map(function(w,i){ return '<span class="w'+(hidden[i]?' h':'')+'">'+esc(w)+'</span>'; }).join(' ');
+}
+function memStep(d){ memLevel = d===0 ? 0 : Math.max(0, Math.min(5, memLevel+d)); memRender(); }
+document.getElementById('mem').addEventListener('click', function(e){ var w=e.target.closest('.w.h'); if(w) w.classList.remove('h'); });
+memRender();
+
+/* ---------- autoevaluación ---------- */
+(function(){
+  var box=document.getElementById('quiz'), ok=0, done=0;
+  box.innerHTML = D.quiz.map(function(q,qi){
+    return '<div class="qq">'+(qi+1)+'. '+esc(q.p)+'</div>' + q.o.map(function(o,oi){ return '<button class="opt" data-q="'+qi+'" data-o="'+oi+'">'+esc(o)+'</button>'; }).join('') + '<p class="exp" id="exp'+qi+'" hidden></p>';
+  }).join('');
+  box.addEventListener('click', function(e){
+    var b=e.target.closest('.opt'); if(!b) return; var qi=+b.dataset.q, q=D.quiz[qi];
+    if(box.querySelector('.opt[data-q="'+qi+'"].ok, .opt[data-q="'+qi+'"].bad')) return;
+    var right = +b.dataset.o===q.a; b.classList.add(right?'ok':'bad');
+    if(!right) box.querySelector('.opt[data-q="'+qi+'"][data-o="'+q.a+'"]').classList.add('ok');
+    var ex=document.getElementById('exp'+qi); ex.hidden=false; ex.textContent=(right?'¡Bien! ':'Casi. ')+q.e;
+    done++; if(right) ok++; if(done===D.quiz.length) document.getElementById('score').textContent='Resultado: '+ok+' de '+done+'.';
+  });
+})();
+
+/* ---------- notas personales ---------- */
+document.querySelectorAll('[data-save]').forEach(function(el){
+  var k='f:'+el.dataset.save, v=store(k);
+  if(el.type==='checkbox'){ if(v!==null) el.checked = v==='1'; el.onchange=function(){ store(k, el.checked?'1':'0'); }; }
+  else { if(v!==null && !el.value) el.value=v; el.oninput=function(){ store(k, el.value); }; }
+});
+function saveCopy(){
+  stopAll(); closePop();
+  document.querySelectorAll('textarea').forEach(function(t){ t.textContent=t.value; });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(c){ if(c.checked) c.setAttribute('checked',''); else c.removeAttribute('checked'); });
+  var html='<!doctype html>\n'+document.documentElement.outerHTML;
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  a.download=(D.file||'apuntes').replace(/\.html$/,'')+'-con-mis-notas.html'; document.body.appendChild(a); a.click(); a.remove();
+  toast('Copia descargada');
+}
+function copySummary(){
+  var t=D.summary, n=document.querySelector('textarea[data-save="notas"]').value.trim(); if(n) t+='\n\n📝 Mis reflexiones:\n'+n;
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Resumen copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Resumen copiado'); }, fallback); } else fallback();
+}
+/* ---------- complemento Shalom / rebaño ---------- */
+function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+function download(name, text, type){ var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([text],{type:type||'application/json'})); a.download=name; document.body.appendChild(a); a.click(); a.remove(); }
+function copyText(t, ok){
+  function fb(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast(ok||'Copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast(ok||'Copiado'); }, fb); } else fb();
+}
+function hoy(){ try{ return new Date().toLocaleDateString('es-PE',{weekday:'short',day:'numeric',month:'short'}); }catch(e){ return new Date().toDateString(); } }
+function armed(btn, label, fn){ /* confirmar con un segundo toque, sin ventanas del navegador */
+  if(btn.classList.contains('arm')){ btn.classList.remove('arm'); btn.textContent=btn.dataset.l; fn(); return; }
+  btn.dataset.l=btn.textContent; btn.textContent=label; btn.classList.add('arm');
+  setTimeout(function(){ if(btn.classList.contains('arm')){ btn.classList.remove('arm'); btn.textContent=btn.dataset.l; } }, 3000);
+}
+
+/* ---------- hoja rápida para imprimir ---------- */
+function printHoja(){ stopAll(); closePop(); document.body.classList.add('only-hoja'); setTimeout(function(){ window.print(); }, 50); }
+window.addEventListener('afterprint', function(){ document.body.classList.remove('only-hoja'); });
+
+/* ---------- cronómetro por partes ---------- */
+var TM = { p: D.timer||[], i:0, part:0, tot:0, run:false, last:0, iv:null };
+function fmt(ms){ var s=Math.floor(ms/1000); return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); }
+function tmRender(){
+  var el=document.getElementById('timer'); if(!el || !TM.p.length) return;
+  var p=TM.p[TM.i], lim=p.m*60000, totLim=TM.p.reduce(function(a,x){ return a+x.m; },0)*60000;
+  document.getElementById('tmNow').textContent=(TM.i+1)+'/'+TM.p.length+' · '+p.t+' · '+p.m+' min';
+  document.getElementById('tmPart').textContent=fmt(TM.part);
+  document.getElementById('tmTot').textContent='total '+fmt(TM.tot)+' de '+fmt(totLim);
+  document.getElementById('tmBar').style.width=Math.min(100, TM.part/lim*100)+'%';
+  el.classList.toggle('over', TM.part>lim);
+  document.getElementById('tmPlay').textContent = TM.run ? '⏸' : '▶';
+}
+function tmTick(){ var n=Date.now(); if(TM.run){ var d=n-TM.last; TM.part+=d; TM.tot+=d; } TM.last=n; tmRender(); }
+function tmToggle(){
+  var el=document.getElementById('timer'); if(!TM.p.length){ toast('Este archivo no tiene partes con tiempo'); return; }
+  var on=!el.classList.contains('on'); el.classList.toggle('on', on);
+  if(on && !TM.iv){ TM.last=Date.now(); TM.iv=setInterval(tmTick, 500); }
+  tmRender();
+}
+function tmPlay(){ TM.run=!TM.run; TM.last=Date.now(); tmRender(); }
+function tmGo(d){
+  var j=Math.max(0, Math.min(TM.p.length-1, TM.i+d));
+  if(j===TM.i){ if(d>0){ TM.run=false; toast('Era la última parte'); } tmRender(); return; }
+  TM.i=j; TM.part=0;
+  var s=TM.p[j].s && document.getElementById(TM.p[j].s); if(s) s.scrollIntoView({behavior:'smooth', block:'start'});
+  tmRender();
+}
+function tmReset(){ TM.i=0; TM.part=0; TM.tot=0; TM.run=false; tmRender(); }
+
+/* ---------- seguimiento de personas ---------- */
+var TK = D.track || null, TKrows = [];
+function tkKey(){ return 'iglesia:'+TK.key; }
+function tkLoad(){
+  var v=lsGet(tkKey());
+  if(v){ try{ var a=JSON.parse(v); if(Array.isArray(a)) return a; }catch(e){} }
+  return (TK.seed||[]).map(function(x){ return Object.assign({}, x); });
+}
+function tkSave(){ lsSet(tkKey(), JSON.stringify(TKrows)); tkStat(); }
+function tkFaltas(r){ var m=(r.h||'').match(/0+$/); return m ? m[0].length : 0; }
+function tkCols(){ return { checks: TK.cols.filter(function(c){ return c.type==='check'; }), others: TK.cols.filter(function(c){ return c.type!=='check' && c.k!=='n'; }) }; }
+function tkRender(){
+  var box=document.getElementById('trk'); if(!box || !TK) return;
+  var C=tkCols();
+  box.innerHTML = TKrows.map(function(r,i){
+    var h='<div class="p'+(r[TK.done||'ok']?' done':'')+'" data-i="'+i+'">';
+    h+='<input type="text" data-k="n" placeholder="Nombre" aria-label="Nombre" value="'+esc(r.n||'')+'">';
+    var fa=tkFaltas(r);
+    h+='<div class="cks">'+(fa>=2?'<span class="falta" title="Reuniones seguidas sin venir">faltó '+fa+' seguidas</span>':'')+C.checks.map(function(c){ return '<label class="ck"><input type="checkbox" data-k="'+c.k+'"'+(r[c.k]?' checked':'')+'> '+esc(c.t)+'</label>'; }).join('')+'</div>';
+    h+='<button class="del" data-del="'+i+'" title="Quitar de la lista">×</button><div class="row2">';
+    h+=C.others.map(function(c){
+      var v=r[c.k]||'';
+      if(c.type==='select'){
+        var opts=[''].concat(c.o); if(v && opts.indexOf(v)<0) opts.push(v);
+        return '<label><span>'+esc(c.t)+'</span><select data-k="'+c.k+'">'+opts.map(function(o){ return '<option value="'+esc(o)+'"'+(o===v?' selected':'')+'>'+(o?esc(o):'—')+'</option>'; }).join('')+'</select></label>';
+      }
+      return '<label><span>'+esc(c.t)+'</span><input type="text" data-k="'+c.k+'" placeholder="'+esc(c.ph||'')+'" value="'+esc(v)+'"></label>';
+    }).join('');
+    return h+'</div></div>';
+  }).join('') || '<p class="small">Todavía no hay nadie en la lista. Toca «+ Persona».</p>';
+  tkStat();
+}
+function tkStat(){
+  var s=document.getElementById('trkStat'); if(!s || !TK) return;
+  var n=TKrows.filter(function(r){ return (r.n||'').trim(); }).length;
+  var pend=TKrows.filter(function(r){ return r[TK.step||'paso'] && !r[TK.done||'ok']; }).length;
+  var t = TK.count ? 'Vinieron '+TKrows.filter(function(r){ return r[TK.count]; }).length+' de '+n : n+' persona'+(n===1?'':'s');
+  var fa=TKrows.filter(function(r){ return (r.n||'').trim() && tkFaltas(r)>=2; }).length;
+  s.textContent = t + ' · ' + pend + ' seguimiento' + (pend===1?'':'s') + ' pendiente' + (pend===1?'':'s') + (fa ? ' · ' + fa + ' con 2 o más faltas seguidas' : '');
+}
+function tkAdd(){ TKrows.push({}); tkSave(); tkRender(); var l=document.querySelectorAll('#trk input[data-k="n"]'); if(l.length) l[l.length-1].focus(); }
+function tkNew(btn){
+  if(!TK.nuevo){ return; }
+  armed(btn, '¿Seguro? Toca otra vez', function(){
+    TKrows.forEach(function(r){
+      if(TK.nuevo.historial && (r.n||'').trim()) r.h = ((r.h||'') + (r[TK.nuevo.historial] ? '1' : '0')).slice(-12);
+      (TK.nuevo.limpiar||[]).forEach(function(k){ delete r[k]; });
+      if(r[TK.done||'ok']) (TK.nuevo.siHecho||[]).forEach(function(k){ delete r[k]; });
+    });
+    tkSave(); tkRender(); toast('Lista lista para la nueva reunión');
+  });
+}
+function tkExport(){
+  var name='seguimiento-'+TK.key.replace(/[^\w-]+/g,'-')+'-'+new Date().toISOString().slice(0,10)+'.json';
+  download(name, JSON.stringify({tipo:'seguimiento-iglesia', key:TK.key, actualizado:new Date().toISOString(), personas:TKrows}, null, 2));
+  toast('Lista exportada: guárdala en tu carpeta de la iglesia');
+}
+function tkImport(inp){
+  var f=inp.files && inp.files[0]; if(!f) return;
+  var rd=new FileReader();
+  rd.onload=function(){
+    try{
+      var j=JSON.parse(rd.result), a=Array.isArray(j)?j:(j.personas||[]), add=0, upd=0;
+      a.forEach(function(x){
+        if(!x || !(x.n||'').trim()) return;
+        var m=TKrows.filter(function(r){ return (r.n||'').trim().toLowerCase()===x.n.trim().toLowerCase(); })[0];
+        if(m){ Object.assign(m, x); upd++; } else { TKrows.push(Object.assign({}, x)); add++; }
+      });
+      tkSave(); tkRender(); toast('Importé '+add+' nuevas y actualicé '+upd);
+    }catch(e){ toast('Ese archivo no es una lista válida'); }
+    inp.value='';
+  };
+  rd.readAsText(f);
+}
+function tkReport(){
+  var rows=TKrows.filter(function(r){ return (r.n||'').trim(); }), L=[];
+  var head=(TK.titulo||'Seguimiento')+' · '+(TK.fecha||hoy())+(TK.tema?' · '+TK.tema:'');
+  L.push(head);
+  if(TK.count){
+    var si=rows.filter(function(r){ return r[TK.count]; }), no=rows.filter(function(r){ return !r[TK.count]; });
+    L.push('✅ Vinieron ('+si.length+' de '+rows.length+'): '+(si.map(function(r){ return r.n.trim(); }).join(', ')||'—'));
+    if(no.length) L.push('❌ No vinieron: '+no.map(function(r){ return r.n.trim(); }).join(', '));
+    var pv=TK.primera ? rows.filter(function(r){ return r[TK.primera]; }) : [];
+    if(pv.length) L.push('🆕 Primera vez: '+pv.map(function(r){ return r.n.trim(); }).join(', '));
+    var fl=rows.filter(function(r){ return tkFaltas(r)>=2; });
+    if(fl.length) L.push('⚠️ Faltaron 2 o más reuniones seguidas: '+fl.map(function(r){ return r.n.trim()+' ('+tkFaltas(r)+')'; }).join(', '));
+  } else {
+    L.push('Respondieron: '+rows.length);
+  }
+  var pet=rows.filter(function(r){ return (r[TK.pet||'pet']||'').trim(); });
+  if(pet.length){ L.push(''); L.push('🙏 Peticiones:'); pet.forEach(function(r){ L.push('• '+r.n.trim()+': '+r[TK.pet||'pet'].trim()); }); }
+  var seg=rows.filter(function(r){ return r[TK.step||'paso'] || (TK.resp && r[TK.resp]); });
+  if(seg.length){ L.push(''); L.push('➡️ Seguimiento:');
+    seg.forEach(function(r){
+      var t='• '+r.n.trim();
+      if(TK.resp && r[TK.resp]) t+=' ('+r[TK.resp]+')';
+      if(r[TK.step||'paso']) t+=': '+r[TK.step||'paso'];
+      if((r.quien||'').trim()) t+=' — '+r.quien.trim();
+      t+= r[TK.done||'ok'] ? ' ✅' : ' ⏳';
+      L.push(t);
+    });
+  }
+  copyText(L.join('\n'), 'Reporte copiado');
+}
+if(TK){
+  TKrows = tkLoad();
+  var tbox=document.getElementById('trk');
+  if(tbox){
+    var tkEdit = function(e){
+      var el=e.target, p=el.closest('.p'); if(!p || !el.dataset.k) return;
+      var r=TKrows[+p.dataset.i]; r[el.dataset.k] = el.type==='checkbox' ? el.checked : el.value;
+      if(el.dataset.k===(TK.done||'ok')) p.classList.toggle('done', el.checked);
+      if(TK.primera && TK.count && el.dataset.k===TK.primera && el.checked){ r[TK.count]=true; var v=p.querySelector('input[data-k="'+TK.count+'"]'); if(v) v.checked=true; }
+      tkSave();
+    };
+    tbox.addEventListener('input', tkEdit);
+    tbox.addEventListener('change', tkEdit);
+    tbox.addEventListener('click', function(e){
+      var b=e.target.closest('[data-del]'); if(!b) return;
+      armed(b, '¿Quitar?', function(){ TKrows.splice(+b.dataset.del, 1); tkSave(); tkRender(); });
+    });
+  }
+  tkRender();
+  /* la copia «con mis notas» también lleva la lista */
+  var _saveCopy = saveCopy;
+  saveCopy = function(){ D.track.seed = TKrows; document.getElementById('data').textContent = JSON.stringify(D).replace(/<\//g,'<\\/'); _saveCopy(); };
+}
+/* el audio también lee subtítulos, guiones y oraciones */
+SEL += ', h3, .guion, .prayer, .card-resp';
+/* en el rebaño, el resumen para el grupo no lleva las notas privadas del líder */
+if (D.noNotesInSummary) { copySummary = function(){ copyText(D.summary, 'Guía copiada para el grupo'); }; }
+
+</script></body></html>

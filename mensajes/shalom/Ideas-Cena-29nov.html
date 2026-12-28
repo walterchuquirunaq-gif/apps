@@ -1,0 +1,1309 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cena del Señor · Ideas para el 29 de noviembre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef0e8;--card:#f8f9f4;--ink:#1b2421;--muted:#5d6a64;--line:#cfd5c8;
+  --accent:#0e5a5f;--accent-soft:#d6e6e2;--verse:#0e5a5f;--verse-soft:#f8f9f4;
+  --me:#6b5600;--me-soft:#fbf0b4;--warn:#b8402b;--warn-soft:#fbeeea;
+  --study:#2d4f8f;--study-soft:#dde6f4;--hl:#ffe66b;--hl-ink:#1b2421;
+  --fs:18px;
+  --f-head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+    --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+    --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+    --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+  --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+  --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+  --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.72 var(--f-body);-webkit-font-smoothing:antialiased}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:700px;margin:0 auto;padding:64px 18px 120px}
+header{padding:48px 0 24px;margin-bottom:6px}
+.kicker{font:500 .85rem var(--f-head);color:var(--muted);margin:0 0 .6rem}
+h1{font:700 clamp(2.1rem,6.2vw,3.4rem)/1.04 var(--f-head);letter-spacing:-.02em;margin:0 0 .5rem}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--hl) 62% 92%,transparent 92%) no-repeat;background-size:100% 100%}
+.sub{color:var(--muted);font-size:1.05rem;margin:0}
+h2{font:700 1.65rem/1.14 var(--f-head);letter-spacing:-.01em;margin:0 0 1rem;display:flex;gap:.7rem;align-items:baseline}
+h2 .n{font:700 .95rem var(--f-head);color:var(--accent);min-width:1.4rem}
+h2 .say{margin-left:auto}
+section{padding:44px 0 8px;border-top:1px solid var(--line);scroll-margin-top:56px}
+p{margin:.6rem 0}
+ul,ol{padding-left:1.2rem;margin:.4rem 0 .8rem}
+li{margin:.3rem 0}
+a{color:var(--study)}
+.q{font-weight:600}
+.key{border-left:6px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:1.1rem 0;font:600 1.15rem/1.45 var(--f-head)}
+.me{margin:1.1rem 0;padding:.75rem 1rem;background:var(--me-soft);border-radius:3px 12px 12px 3px}
+.me b.tag{font:700 .8rem var(--f-head);color:var(--me)}
+.warn{margin:1.1rem 0;padding:.8rem 1rem;border:2px dashed var(--warn);border-radius:12px;font-size:.95rem}
+.warn b.tag{font:700 .8rem var(--f-head);color:var(--warn)}
+.study{margin:1.1rem 0;padding:.8rem 1rem;background:var(--study-soft);border-radius:3px 12px 12px 3px;font-size:.95rem}
+.study b.tag{font:700 .8rem var(--f-head);color:var(--study)}
+.verse{margin:1.4rem 0;padding:1.1rem 1.2rem 1.1rem 1.4rem;background:var(--verse-soft);border-radius:2px 14px 14px 2px;border-left:6px solid var(--verse);box-shadow:0 1px 0 var(--line)}
+.verse .r{font:700 .85rem var(--f-head);color:var(--verse);margin-bottom:.3rem}
+.verse p{margin:.1rem 0;font-size:1.1rem;line-height:1.7}
+.verse sup{font:700 .65rem var(--f-head);color:var(--verse);margin-right:.2rem}
+.hl{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/100% 70%;color:var(--hl-ink);padding:0 .05em}
+details{margin-top:6px;font-size:.92rem}
+summary{cursor:pointer;color:var(--verse);font:600 .85rem var(--f-head)}
+details p{font-family:var(--f-body)!important;font-size:.92rem!important;color:var(--muted)}
+.chains{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chain{border:1.5px solid var(--study);color:var(--study);background:transparent;border-radius:999px;padding:1px 10px;font:600 .78rem var(--f-head);cursor:pointer}
+.chain:hover{background:var(--study);color:var(--card)}
+.vref{color:var(--verse);font-weight:600;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit;font-weight:600}
+.g{border-bottom:2px dotted var(--study);cursor:help}
+.small{font-size:.85rem;color:var(--muted)}
+.draw{color:var(--muted);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.chip{background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-weight:500}
+.chip small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.pp{border-left:5px solid var(--c,var(--accent));padding:.1rem 0 .1rem .9rem;margin:.9rem 0}
+.pp>b:first-child{font:700 .85rem var(--f-head);color:var(--c,var(--accent));display:block}
+.pp ul{margin:.3rem 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font:500 .8rem var(--f-head);color:var(--muted);margin-top:18px}
+.legend span::before{content:"";display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.4rem;vertical-align:-1px}
+.l1::before{background:var(--accent)}.l2::before{background:var(--hl)}.l3::before{background:var(--warn)}.l4::before{background:var(--verse)}.l5::before{background:var(--study)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+nav.toc a{font:500 .8rem var(--f-head);text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+button{font:inherit;color:inherit}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font:600 .8rem var(--f-head)}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.say{background:none;border:1px solid var(--line);border-radius:999px;font:600 .72rem var(--f-head);padding:2px 9px;cursor:pointer;color:var(--muted)}
+.say:hover{color:var(--accent);border-color:var(--accent)}
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px;justify-content:flex-end;padding:10px 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .t{margin-right:auto;font:600 .85rem var(--f-head);color:var(--muted);align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:9px max(14px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.player .pfill{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.player .pfill svg{width:32px;height:38px;overflow:visible}
+.player .pfill .pct{font:600 .8rem var(--f-head);font-variant-numeric:tabular-nums;min-width:2.9em;color:var(--muted)}
+.player .pfill.completo svg{filter:drop-shadow(0 0 6px var(--hl))}
+.player .gota{opacity:0}
+.player .pfill.completo .gota{animation:gota 1.6s ease-in infinite}
+.player .pfill.completo .gota:nth-of-type(2){animation-delay:.8s}
+@keyframes gota{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+.player .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.player .pinfo{flex:1 1 220px;min-width:0}
+.player .now{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player input[type=range]{width:100%;accent-color:var(--accent);margin:4px 0 0}
+.player select{font:inherit;font-size:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 6px;max-width:200px}
+.player .btn.pri{width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:1rem}
+/* pestaña para plegar la barra de lectura */
+.player .ptab{order:-1;margin-left:auto;font:600 .75rem var(--f-head);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;color:var(--muted)}
+.player .ptab:hover{color:var(--accent);border-color:var(--accent)}
+.player.min{left:auto;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));flex-wrap:nowrap;gap:8px;padding:5px 8px 5px 12px;border:1px solid var(--line);border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.player.min>*:not(.pfill):not(.ptab){display:none}
+.player.min .pfill svg{width:20px;height:24px}
+.player.min .ptab{order:0;margin-left:0}
+body.pmin{padding-bottom:70px}
+@media (max-width:620px){.player{gap:4px 10px}.player .pinfo{order:3;flex-basis:100%}.player select{max-width:100px}#pVoice{display:none}.player .btn{padding:4px 9px}}
+code{overflow-wrap:anywhere}
+.reading{outline:3px solid var(--hl);outline-offset:3px;border-radius:8px;background-color:var(--hl)!important;color:var(--hl-ink)!important}
+.pop{position:absolute;z-index:40;max-width:min(420px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:12px 14px;font-size:.92rem;display:none}
+.pop.on{display:block}
+.pop h4{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pop .src{font-size:.75rem;color:var(--muted);margin-top:6px}
+.pop .list{max-height:50vh;overflow:auto;margin-top:6px}
+.pop .list div{padding:6px 0;border-bottom:1px solid var(--line)}
+.pop .list b{color:var(--verse)}
+.pop .x{float:right;background:none;border:0;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+dl.glos{margin:0}
+dl.glos dt{font-weight:700;margin-top:10px}
+dl.glos dd{margin:2px 0 0 0}
+dl.glos .src{font-size:.75rem;color:var(--muted)}
+.mem{font-size:1.1rem;line-height:1.9;background:var(--card);border-left:6px solid var(--verse);border-radius:2px 12px 12px 2px;padding:12px 14px}
+.mem .w{transition:.15s}
+.mem .w.h{color:transparent;background:var(--line);border-radius:4px;cursor:pointer}
+.quiz .qq{margin:14px 0 6px;font-weight:600}
+.quiz .opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
+.quiz .opt.ok{border-color:var(--verse);background:var(--accent-soft)}
+.quiz .opt.bad{border-color:var(--warn);background:var(--warn-soft)}
+.quiz .exp{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+.plan .d{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.plan .d b{min-width:84px;font-family:var(--f-head)}
+textarea{width:100%;min-height:120px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.toast{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font:600 .85rem var(--f-head);z-index:50;display:none}
+/* — capa de movimiento (todo en el propio archivo, sin internet) — */
+.prog{position:fixed;inset:0 0 auto 0;height:4px;z-index:60;pointer-events:none}
+.prog i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+body{padding-bottom:132px}
+.rail{display:none;position:fixed;z-index:25}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:block;text-decoration:none;color:var(--muted);font:500 .82rem/1.3 var(--f-head)}
+.rail a::before{content:"";display:inline-block;box-sizing:border-box;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.25s}
+.rail a.seen::before{border-color:var(--accent);background:var(--accent)}
+.rail a.now{color:var(--ink);font-weight:700}
+.rail a.now::before{transform:scale(1.35);box-shadow:0 0 0 4px var(--accent-soft)}
+/* paisaje que cambia: en la columna izquierda (pantallas anchas) o en una franja bajo la barra */
+.escena{position:relative;overflow:hidden;background:#cfd5c8}
+.escena svg{display:block;width:100%;height:100%}
+.escena .pie{position:absolute;left:10px;bottom:8px;right:10px;font:600 .72rem var(--f-head);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.65)}
+.escena stop{transition:stop-color 1.4s ease}
+.escena .an{transition:fill 1.4s ease,opacity 1.4s ease,transform 1.8s ease}
+.strip{position:fixed;top:var(--barh,50px);left:0;right:0;height:108px;z-index:15;border-bottom:1px solid var(--line)}
+.strip .escena{height:100%}
+body.sin-escena .strip{display:none}
+body:not(.sin-escena) .wrap{padding-top:176px}
+body:not(.sin-escena) section{scroll-margin-top:170px}
+@media (min-width:1240px){
+  .strip{display:none}
+  body:not(.sin-escena) .wrap{padding-top:64px}
+  body:not(.sin-escena) section{scroll-margin-top:56px}
+  .rail{display:block;top:78px;left:calc(50% - 350px - 230px);width:200px;max-height:calc(100vh - 170px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+  .rail .escena{width:200px;height:230px;border-radius:12px;margin-bottom:14px}
+  body.sin-escena .rail .escena{display:none}
+  .rail ol{position:relative;padding-left:30px}
+  .rail ol::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;background:var(--line)}
+  .rail .line{position:absolute;left:4px;top:8px;width:2px;background:var(--accent);height:0;transition:height .35s ease}
+  .rail a{position:relative;padding:.38rem 0}
+  .rail a::before{position:absolute;left:-30px;top:.62rem}
+}
+/* pausa para respirar */
+.pausa{margin:1.6rem 0;padding:26px 20px;border-radius:14px;background:#1b2240;color:#e7eaf6;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.pausa .circulo{width:84px;height:84px;will-change:transform;border-radius:50%;background:radial-gradient(circle,#f6d98e 0%,#c9a24c 55%,rgba(201,162,76,.15) 70%);transform:scale(.75)}
+.pausa h3{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pausa p{margin:0 0 10px;font-size:.95rem;color:#c5cbe4}
+.pausa .btn{background:#2b3563;color:#fff;border-color:#4a5590}
+.pausa .estado{font:600 .85rem var(--f-head);margin-left:10px;color:#f6d98e}
+@media (prefers-reduced-motion:no-preference){
+  .js h1 em{background-size:0% 100%;animation:draw 1.2s .3s cubic-bezier(.3,.7,.2,1) forwards}
+  @keyframes draw{to{background-size:100% 100%}}
+  .js h2{clip-path:inset(0 100% 0 0);transition:clip-path .7s cubic-bezier(.2,.7,.2,1)}
+  .js section.in h2{clip-path:inset(0 0 0 0)}
+  .js .pp{opacity:0;transform:translateX(-10px);transition:.45s ease}
+  .js .pp.in{opacity:1;transform:none}
+  .js .hl{background-size:0% 70%;transition:background-size 1.1s cubic-bezier(.3,.7,.2,1) .25s}
+  .js .verse.in .hl{background-size:100% 70%}
+}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .js .hl,.js .verse.in .hl{transition:none;background-size:0% 70%;animation:sweep linear both;animation-timeline:view();animation-range:entry 35% cover 52%}
+    @keyframes sweep{to{background-size:100% 70%}}
+    .js .verse p{animation:wake linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+    @keyframes wake{from{opacity:.35}to{opacity:1}}
+    .prog i{transform:scaleX(0);animation:fill linear both;animation-timeline:scroll(root)}
+    @keyframes fill{to{transform:scaleX(1)}}
+  }
+}
+@keyframes rain{from{transform:translate(0,-18px)}to{transform:translate(-8px,10px)}}
+@keyframes flash{0%,100%{opacity:0}4%{opacity:.95}8%{opacity:0}11%{opacity:.7}14%{opacity:0}}
+@keyframes drift{from{transform:translateX(-12px)}to{transform:translateX(12px)}}
+.escena .rain{animation:rain .55s linear infinite}.escena .flash{animation:flash 3.4s linear infinite}.escena .drift{animation:drift 16s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){.escena .flash{animation:none}}
+@media (prefers-reduced-motion:reduce){.escena stop,.escena .an{transition:none}.player .pfill.completo .gota{animation:none}}
+@media (max-width:560px){.bar .t{display:none}}
+/* portátiles (pantalla ancha pero baja): paisaje y renglones del riel más compactos para que quepan más secciones */
+@media (min-width:1240px) and (max-height:900px){ .rail .escena{height:150px} .rail a{padding:.22rem 0} .rail a::before{top:.46rem} }
+@media print{.bar,.player,.pop,nav.toc,.say,.noprint,.toast,.rail,.prog,.strip,.pausa{display:none!important}body{background:#fff;color:#000;padding-bottom:0}.wrap,body:not(.sin-escena) .wrap{padding-top:0}section{break-inside:avoid;border-top:0}.js h2,.js .pp{clip-path:none;opacity:1;transform:none}.js .hl{background-size:100% 70%;animation:none}.js .verse p{animation:none;opacity:1}.mem .w.h{color:inherit;background:none}}
+pre.prompt{white-space:pre-wrap;font-family:ui-monospace,Consolas,monospace;font-size:.86em;line-height:1.5;background:var(--card,rgba(127,127,127,.08));border:1px solid rgba(127,127,127,.3);border-radius:10px;padding:14px;max-height:420px;overflow:auto}
+.badge{display:inline-block;font-size:.78em;font-weight:700;padding:2px 10px;border-radius:99px;margin:2px 4px 2px 0}.b-ok{background:#d7f0dd;color:#14532d}.b-dud{background:#fde9b8;color:#5c3d00}.b-no{background:#f9d4d4;color:#7a1414}.src{font-size:.8em;opacity:.8}
+.idea-pick{display:inline-block;font-size:.8em;font-weight:700;padding:2px 10px;border-radius:99px;background:#e9b949;color:#3a2a00;}
+</style><meta name="robots" content="noindex">
+</head><body>
+<div class="bar">
+  <span class="t">Cena del Señor · Ideas para el 29 nov</span>
+  <button class="btn pri" id="playAll" title="Escuchar todo">🔊 Escuchar</button>
+  <button class="btn" onclick="fontStep(-1)" title="Letra más pequeña">A−</button>
+  <button class="btn" onclick="fontStep(1)" title="Letra más grande">A+</button>
+  <button class="btn" onclick="toggleTheme()" title="Modo claro / oscuro">☀︎/☾</button>
+</div>
+<div class="wrap">
+<header>
+  <div class="kicker">Cena del Señor · domingo 29 de noviembre · para preparar el mensaje</div>
+  <h1>Un mensaje que mire a <em>Dios</em></h1>
+  <div class="sub">Ideas para adorar a Dios por quién es y por lo que nos da, y para que el que se siente lejos sepa que ese Dios lo ama y lo acerca. El gancho empieza en otra escena y termina en Jesús, el pan y la copa.</div>
+  <div class="legend"><span class="l1">Idea</span><span class="l2">Lo que pediste</span><span class="l4">Versículo</span><span class="l5">Estudio</span><span class="l3">Cuidado</span></div>
+  <p class="small noprint">Toca las palabras <span class="g" data-g="subrayado">subrayadas</span> para ver qué significan, y las citas en azul para leerlas en RVR1960.</p>
+</header>
+<nav class="toc">
+  <a href="#s1">El reto</a><a href="#s2">Historias reales ✅</a><a href="#s3">1 · Brazo de oro ⭐</a><a href="#s4">2 · Primero en bajar</a><a href="#s5">3 · En lugar de otro</a><a href="#s6">4 · Debajo del tren</a><a href="#s7">5 · Puerta sin manija</a><a href="#s8">6 · Casa de pan</a><a href="#s9">7 · Molido</a><a href="#s10">8 · Uno más</a><a href="#s11">9 · La foto</a><a href="#s12">10 · Para pecadores</a><a href="#s13">Ideas anteriores</a><a href="#s14">1 · El Cordero digno</a><a href="#s15">2 · Yo soy</a><a href="#s16">3 · El Santo que se acercó</a><a href="#s17">4 · Por Él y para Él</a><a href="#s18">5 · Dios proveerá</a><a href="#s19">6 · La mesa del rey</a><a href="#s20">7 · Comía con pecadores</a><a href="#s21">Tu formato</a><a href="#s22">Prompt para otra IA</a><a href="#s23">Otra IA, revisada</a><a href="#s24">Mi recomendación ⭐</a><a href="#ap">Decidir</a>
+</nav>
+
+<section id="s0"><h2>En una frase <button class="say">🔊</button></h2>
+  <div class="key">Adoramos a Dios por quién es y por lo que nos da, y el que se siente lejos descubre que ese Dios lo ama y lo acerca a su mesa. El gancho empieza en otra escena y llega al Cordero, al pan y a la copa.</div>
+</section>
+
+<section id="s1"><h2><span class="n">1</span> El reto de esta semana <button class="say">🔊</button></h2>
+  <div class="me">La cena es adoración: a Jesús por su sacrificio y para reconocerlo como Dios. Mis mensajes anteriores («olor agradable», el leproso que volvió a agradecer) siempre terminaban hablando de nosotros. Ahora quiero hablar de Dios: por lo que es y por lo que nos da. Como la cena es cada semana, el gancho tiene que empezar por otro lado y después llegar a Jesús.</div>
+  <div class="me"><b>Ajuste (26 nov):</b> ninguna idea me convenció. Quiero historias o datos curiosos de la vida real, al nivel de «olor fragante», el leproso o la gallina que murió tapando a sus pollitos, y después la Biblia.</div>
+  <div class="me"><b>Ajuste (24 nov):</b> no tiene que ser solo Dios. Que sea para adorarle a Él, pero integrando a nosotros: que Dios nos ama, sobre todo a los que sienten que Dios está aparte y ellos muy lejos.</div>
+  <p>Por eso cada idea tiene ahora tres pasos: <b>quién es Dios</b> → <b>qué hace por nosotros, también por el que se siente lejos</b> → <b>Jesús, el pan y la copa</b>.</p>
+  <p>Pasajes que ya usaste en tus mensajes de la cena (están en <b>D:\Iglesia\Shalom</b>). Mejor no repetirlos como texto principal:</p>
+  <div class="grid">
+    <div class="chip">El Padre que corrió<small>Lc 15 · Ef 2:8-9 · Ro 8:32</small></div>
+    <div class="chip">La sanación<small>Lc 5:12-13</small></div>
+    <div class="chip">¡Él venció!<small>Fil 2:6-8 · 1 Co 11:24 · Jn 6:51</small></div>
+    <div class="chip">Con el poder del amor<small>Mt 26:39 · Ro 5:8</small></div>
+    <div class="chip">Olor fragante<small>Ef 5:2 · Gn 8:20-21</small></div>
+    <div class="chip">En su memoria<small>Lc 22:14-16</small></div>
+  </div>
+</section>
+
+
+<section id="s2"><h2><span class="n">2</span> Historias reales para la cena (nuevas) <button class="say">🔊</button></h2>
+  <p>Busqué historias y datos que se usan en reflexiones de la cena y <b>comprobé cada una</b> en noticias y fuentes serias. Cada historia tiene una etiqueta:</p>
+  <p><span class="badge b-ok">✅ Real, comprobada</span><span class="badge b-dud">⚠️ Se cuenta, sin fuente firme</span><span class="badge b-no">❌ Leyenda o ficción</span></p>
+  <div class="key">Mis 3 favoritas: <b>1 · El hombre del brazo de oro</b> (para la copa), <b>2 · El primero en bajar</b> (para el pan) y <b>3 · Murió en lugar de otro</b>. Si tengo que escoger una: la 1.</div>
+  <div class="warn"><b class="tag">Ojo con dos historias muy usadas</b><br><b>La gallina (o el pájaro) que murió tapando a sus pollitos</b> se cuenta como «salió en National Geographic, tras un incendio en Yellowstone». National Geographic y el parque Yellowstone dicen que nunca pasó: es una historia inventada. Si la vuelves a usar, preséntala como parábola («imaginen…»), no como hecho.<br><b>El pelícano que alimenta a sus crías con su sangre</b> es una leyenda antigua: los pelícanos no hacen eso. Sirve solo como símbolo antiguo, no como dato.</div>
+</section>
+
+<section id="s3"><h2><span class="n">3</span> Historia 1 · El hombre del brazo de oro <button class="say">🔊</button></h2>
+  <p><span class="badge b-ok">✅ Real, comprobada</span><span class="idea-pick">⭐ Mi favorita</span></p>
+  <p class="src">Fuentes: BBC Mundo, AP y Cruz Roja Australiana (2018 y 2025).</p>
+  <p><b>Cómo contarla.</b> En 1951, un chico australiano de 14 años, James Harrison, entró a una operación grande: le sacaron un pulmón. Perdió tanta sangre que sobrevivió gracias a la sangre de personas que nunca conoció. Su papá le dijo: «Estás vivo porque otros donaron sangre». James le tenía pánico a las agujas, pero prometió que a los 18 años donaría. Y cumplió: más de 1 100 veces en 60 años. Los médicos descubrieron que su sangre tenía un anticuerpo rarísimo, y con él hicieron una inyección que protege a los bebés de una enfermedad que antes mataba a uno de cada dos bebés que la tenían. Se calcula que su sangre ayudó a salvar a unos 2,4 millones de bebés, entre ellos a su propio nieto. Lo llamaron «el hombre del brazo de oro». Murió en 2025, a los 88 años.</p>
+  <p><b>El giro.</b> La sangre de un solo hombre salvó a millones que nunca le vieron la cara. Pero James dio su plasma y siguió viviendo. Jesús dio su sangre y su vida, y lo que salvó no fue el cuerpo de unos bebés, sino a muchos para siempre.</p>
+  <div class="verse"><div class="r">Mateo 26:28 · RVR1960</div><p><sup>28</sup>porque esto es mi sangre del nuevo pacto, <span class="hl">que por muchos es derramada para remisión de los pecados</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>28</sup>porque esto es mi sangre, la cual confirma el pacto entre Dios y su pueblo. Es derramada como sacrificio para perdonar los pecados de muchos.</p></details></div>
+  <div class="verse"><div class="r">Romanos 5:19 · RVR1960</div><p><sup>19</sup>Porque así como por la desobediencia de un hombre los muchos fueron constituidos pecadores, así también <span class="hl">por la obediencia de uno, los muchos serán constituidos justos</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>19</sup>Por uno solo que desobedeció a Dios, muchos pasaron a ser pecadores; pero por uno solo que obedeció a Dios, muchos serán declarados justos.</p></details></div>
+  <p><b>Paso a la cena (la copa).</b> «Cuando tomes la copa, piensa: esta sangre me salvó aunque nunca le vi el rostro. Y no salvó a una multitud sin nombre: me salvó a mí».</p>
+  <p><b>Para la ofrenda.</b> James donaba porque primero había recibido. Nosotros también damos porque primero recibimos.</p>
+  <div class="verse"><div class="r">1 Juan 4:19 · RVR1960</div><p><sup>19</sup>Nosotros le amamos a él, <span class="hl">porque él nos amó primero</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>19</sup>Nos amamos unos a otros, porque él nos amó primero.</p></details></div>
+  <div class="warn"><b class="tag">Cuidado</b><br>Lo de los 2,4 millones es un cálculo de la Cruz Roja australiana: di «se calcula». Y marca la diferencia: James no murió por donar. Justo esa diferencia es la que muestra lo grande de Jesús.</div>
+</section>
+
+<section id="s4"><h2><span class="n">4</span> Historia 2 · El primero en bajar y el último en salir <button class="say">🔊</button></h2>
+  <p><span class="badge b-ok">✅ Real, comprobada</span></p>
+  <p class="src">Fuentes: Codelco, Cooperativa y CNN Chile.</p>
+  <p><b>Cómo contarla.</b> En 2010, en Atacama (Chile), 33 mineros quedaron atrapados a 622 metros bajo tierra durante 69 días. El día del rescate bajaron en una cápsula angosta, la «Fénix». El primero en bajar fue un rescatista, Manuel González: 17 minutos hacia el fondo de la mina. Allá abajo ayudó a subir a los mineros uno por uno. Cuando subió el último minero, él todavía se quedó: <b>fue el primero en bajar y el último en salir</b>. Cuando le preguntaron, solo pidió que nunca más hubiera una mina San José.</p>
+  <p><b>El giro.</b> Eso hizo Jesús: bajó hasta donde estábamos, y no se va a ir sin los suyos.</p>
+  <div class="verse"><div class="r">Juan 6:38-39 · RVR1960</div><p><sup>38</sup>Porque he descendido del cielo, no para hacer mi voluntad, sino la voluntad del que me envió. <sup>39</sup>Y ésta es la voluntad del Padre, el que me envió: Que de todo lo que me diere, <span class="hl">no pierda yo nada</span>, sino que lo resucite en el día postrero.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>38</sup>Pues he descendido del cielo para hacer la voluntad de Dios, quien me envió, no para hacer mi propia voluntad. <sup>39</sup>Y la voluntad de Dios es que yo no pierda ni a uno solo de todos los que él me dio, sino que los resucite, en el día final.</p></details></div>
+  <p><b>Para el que se siente lejos.</b> Seiscientos metros de roca no impidieron que el rescatista llegara. Tampoco tu distancia le impide a Jesús llegar a ti.</p>
+  <p><b>Paso a la cena (el pan).</b> En ese mismo capítulo, Jesús dice que Él es el pan que bajó del cielo (Jn 6:51). Y en la cena: «Esto es mi cuerpo, que por vosotros es dado».</p>
+  <div class="verse"><div class="r">Lucas 22:19 · RVR1960</div><p><sup>19</sup>Y tomó el pan y dio gracias, y lo partió y les dio, diciendo: <span class="hl">Esto es mi cuerpo, que por vosotros es dado</span>; haced esto en memoria de mí.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>19</sup>Tomó un poco de pan y dio gracias a Dios por él. Luego lo partió en trozos, lo dio a sus discípulos y dijo: Esto es mi cuerpo, el cual es entregado por ustedes. Hagan esto en memoria de mí.</p></details></div>
+  <p><b>Para la ofrenda.</b> Ningún minero pagó su rescate. Damos porque nos rescataron gratis.</p>
+  <div class="warn"><b class="tag">Cuidado</b><br>Bajaron seis rescatistas, y Manuel fue el primero y el último. Dilo así para no exagerar. Jn 6:51 ya lo usaste en enero, pero aquí solo va de paso.</div>
+</section>
+
+<section id="s5"><h2><span class="n">5</span> Historia 3 · Murió en lugar de otro <button class="say">🔊</button></h2>
+  <p><span class="badge b-ok">✅ Real, comprobada</span></p>
+  <p class="src">Fuentes: Museo de Auschwitz y Wikipedia.</p>
+  <p><b>Cómo contarla.</b> En 1941, en el campo de concentración de Auschwitz, se escapó un prisionero. Como castigo, los guardias escogieron a diez hombres para dejarlos morir de hambre. Uno de ellos, Franciszek Gajowniczek, gritó: «¡Mi esposa, mis hijos!». Entonces otro prisionero, Maximiliano Kolbe, dio un paso al frente y pidió morir en su lugar. Lo aceptaron, y Kolbe murió en esa celda. Franciszek sobrevivió a la guerra, vivió hasta los 93 años y pasó el resto de su vida contando lo que alguien había hecho por él.</p>
+  <p><b>El giro.</b> Kolbe murió por un hombre inocente. La Biblia dice que eso ya es rarísimo, pero que Cristo hizo más: murió por nosotros cuando éramos culpables.</p>
+  <div class="verse"><div class="r">Romanos 5:7-8 · RVR1960</div><p><sup>7</sup>Ciertamente, apenas morirá alguno por un justo; con todo, pudiera ser que alguno osara morir por el bueno. <sup>8</sup>Mas Dios muestra su amor para con nosotros, en que <span class="hl">siendo aún pecadores, Cristo murió por nosotros</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>7</sup>Ahora bien, casi nadie se ofrecería a morir por una persona honrada, aunque tal vez alguien podría estar dispuesto a dar su vida por una persona extraordinariamente buena; <sup>8</sup>pero Dios mostró el gran amor que nos tiene al enviar a Cristo a morir por nosotros cuando todavía éramos pecadores.</p></details></div>
+  <div class="verse"><div class="r">1 Pedro 3:18 · RVR1960</div><p><sup>18</sup>Porque también Cristo padeció una sola vez por los pecados, <span class="hl">el justo por los injustos, para llevarnos a Dios</span>, siendo a la verdad muerto en la carne, pero vivificado en espíritu;</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>18</sup>Cristo sufrió por nuestros pecados una sola vez y para siempre. Él nunca pecó, en cambio, murió por los pecadores para llevarlos a salvo con Dios. Sufrió la muerte física, pero volvió a la vida en el Espíritu.</p></details></div>
+  <p><b>Paso a la cena.</b> Franciszek contó la historia toda su vida. Eso hacemos cada domingo:</p>
+  <div class="verse"><div class="r">1 Corintios 11:26 · RVR1960</div><p><sup>26</sup>Así, pues, todas las veces que comiereis este pan, y bebiereis esta copa, <span class="hl">la muerte del Señor anunciáis hasta que él venga</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>26</sup>Pues, cada vez que coman este pan y beban de esta copa, anuncian la muerte del Señor hasta que él vuelva.</p></details></div>
+  <div class="warn"><b class="tag">Cuidado</b><br>Kolbe era sacerdote católico. Puedes decir solo «un prisionero llamado Maximiliano Kolbe». Romanos 5:8 lo usaste en enero de 2025; aquí la fuerza está en el v. 7.</div>
+</section>
+
+<section id="s6"><h2><span class="n">6</span> Historia 4 · Debajo del tren <button class="say">🔊</button></h2>
+  <p><span class="badge b-ok">✅ Real, comprobada</span></p>
+  <p class="src">Fuentes: The New York Times, CBS y Carnegie Hero Fund.</p>
+  <p><b>Cómo contarla.</b> 2 de enero de 2007, metro de Nueva York. Un joven, Cameron, tuvo un ataque y cayó a las vías justo cuando venía el tren. Wesley Autrey, obrero de construcción, estaba en el andén con sus dos hijas. Saltó, no le dio tiempo de subirlo, lo empujó al canal entre los rieles y se echó encima, cubriéndolo con su cuerpo. Los vagones pasaron sobre ellos con centímetros de sobra. Los dos vivieron. Él dijo: «No hice nada espectacular; solo vi a alguien que necesitaba ayuda».</p>
+  <p><b>El giro.</b> Wesley cubrió al joven con su cuerpo, y el tren pasó sobre los dos. Jesús también nos cubrió, pero el castigo no pasó de largo: cayó sobre Él.</p>
+  <div class="verse"><div class="r">Isaías 53:5 · RVR1960</div><p><sup>5</sup>Mas él herido fue por nuestras rebeliones, molido por nuestros pecados; <span class="hl">el castigo de nuestra paz fue sobre él</span>, y por su llaga fuimos nosotros curados.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>5</sup>Pero él fue traspasado por nuestras rebeliones y aplastado por nuestros pecados. Fue golpeado para que nosotros estuvieramos en paz, fue azotado para que pudiéramos ser sanados.</p></details></div>
+  <p><b>Paso a la cena (el pan).</b> «Esto es mi cuerpo, que por vosotros es dado» (Lc 22:19).</p>
+  <div class="me">Es la versión real de la idea de la gallina: alguien que cubre a otro con su propio cuerpo.</div>
+</section>
+
+<section id="s7"><h2><span class="n">7</span> Historia 5 · Una puerta sin manija <button class="say">🔊</button></h2>
+  <p><span class="badge b-ok">✅ Real, comprobada</span></p>
+  <p class="src">Fuentes: Keble College (Oxford) y Catedral de San Pablo (Londres).</p>
+  <p><b>Cómo contarla.</b> En 1853, el pintor William Holman Hunt pintó «La luz del mundo»: Jesús, de noche, con una lámpara, toca una puerta. La puerta está llena de hierba, con clavos oxidados, como si nadie la abriera hace años. Cuando la gente la miró de cerca, notó algo: <b>la puerta no tiene manija por fuera</b>. Hunt la pintó así a propósito: esa puerta se abre desde adentro.</p>
+  <p><b>El giro.</b> Lo que Jesús quiere al tocar no es inspeccionar la casa: quiere cenar contigo.</p>
+  <div class="verse"><div class="r">Apocalipsis 3:20 · RVR1960</div><p><sup>20</sup>He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y <span class="hl">cenaré con él, y él conmigo</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>20</sup>¡Mira! Yo estoy a la puerta y llamo. Si oyes mi voz y abres la puerta, yo entraré y cenaremos juntos como amigos.</p></details></div>
+  <p><b>Para el que se siente lejos.</b> No eres tú quien tiene que ir a buscarlo: Él ya está tocando.</p>
+  <p><b>Paso a la cena.</b> La cena es eso: Jesús sentado a la mesa con los suyos.</p>
+  <div class="warn"><b class="tag">Cuidado</b><br>Ese versículo se dirigió a una iglesia, la de Laodicea (<button class="vref" data-ref="Apocalipsis 3:14">Ap 3:14</button>). Úsalo como invitación a abrirle la puerta, también a los creyentes, sin decir que es solo para los que no conocen a Jesús.</div>
+</section>
+
+<section id="s8"><h2><span class="n">8</span> Historia 6 · Nació en la «casa de pan» <button class="say">🔊</button></h2>
+  <p><span class="badge b-ok">✅ Dato real</span></p>
+  <p><b>Cómo contarla.</b> ¿Sabían qué significa «Belén»? En hebreo, <i>Bet-léjem</i>: «casa de pan». Jesús nació en la casa de pan, y lo acostaron en un pesebre, que es donde comen los animales.</p>
+  <div class="verse"><div class="r">Lucas 2:7 · RVR1960</div><p><sup>7</sup>Y dio a luz a su hijo primogénito, y lo envolvió en pañales, y <span class="hl">lo acostó en un pesebre</span>, porque no había lugar para ellos en el mesón.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>7</sup>María dio a luz a su primer hijo, un varón. Lo envolvió en tiras de tela y lo acostó en un pesebre, porque no había alojamiento disponible para ellos.</p></details></div>
+  <p><b>El giro.</b> Años después, Él mismo lo dijo:</p>
+  <div class="verse"><div class="r">Juan 6:35 · RVR1960</div><p><sup>35</sup>Jesús les dijo: <span class="hl">Yo soy el pan de vida</span>; el que a mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>35</sup>Jesús les respondió: —Yo soy el pan de vida. El que viene a mí nunca volverá a tener hambre; el que cree en mí no tendrá sed jamás.</p></details></div>
+  <p><b>Paso a la cena (el pan).</b> El que nació en la casa de pan nos dejó un pan para recordarlo.</p>
+  <div class="warn"><b class="tag">Cuidado</b><br>El significado del nombre es real. Decir que Dios lo eligió «a propósito» por eso es una lectura devocional: preséntalo como «miren qué curioso», no como profecía.</div>
+</section>
+
+<section id="s9"><h2><span class="n">9</span> Historia 7 · Molido, pisado y prensado <button class="say">🔊</button></h2>
+  <p><span class="badge b-ok">✅ Datos reales</span></p>
+  <p><b>Cómo contarla.</b> Lo que hoy tenemos en la mano pasó por mucho. El pan es trigo que fue molido. El jugo de la copa es uva que fue pisada y prensada. Y esa noche, después de la cena, Jesús fue a orar a Getsemaní, un nombre que significa «prensa de aceite»: el lugar donde se aplastaban las aceitunas.</p>
+  <div class="verse"><div class="r">Lucas 22:44 · RVR1960</div><p><sup>44</sup>Y estando en agonía, oraba más intensamente; y <span class="hl">era su sudor como grandes gotas de sangre</span> que caían hasta la tierra.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>44</sup>Oró con más fervor, y estaba en tal agonía de espíritu que su sudor caía a tierra como grandes gotas de sangre.</p></details></div>
+  <div class="verse"><div class="r">Isaías 53:5 · RVR1960</div><p><sup>5</sup>Mas él herido fue por nuestras rebeliones, <span class="hl">molido por nuestros pecados</span>; el castigo de nuestra paz fue sobre él, y por su llaga fuimos nosotros curados.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>5</sup>Pero él fue traspasado por nuestras rebeliones y aplastado por nuestros pecados. Fue golpeado para que nosotros estuvieramos en paz, fue azotado para que pudiéramos ser sanados.</p></details></div>
+  <p><b>Paso a la cena.</b> Él fue molido para que nosotros tuviéramos pan, y aplastado para que tuviéramos vida.</p>
+  <div class="verse"><div class="r">Juan 12:24 · RVR1960</div><p><sup>24</sup>De cierto, de cierto os digo, que si el grano de trigo no cae en la tierra y muere, queda solo; pero <span class="hl">si muere, lleva mucho fruto</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>24</sup>Les digo la verdad, el grano de trigo, a menos que sea sembrado en la tierra y muera, queda solo. Sin embargo, su muerte producirá muchos granos nuevos, una abundante cosecha de nuevas vidas.</p></details></div>
+  <div class="warn"><b class="tag">Cuidado</b><br>Circula que «la aceituna se prensaba tres veces, como las tres oraciones de Jesús». No lo uses como dato: no está comprobado.</div>
+</section>
+
+<section id="s10"><h2><span class="n">10</span> Historia 8 · «Uno más» <button class="say">🔊</button></h2>
+  <p><span class="badge b-ok">✅ Real</span><span class="badge b-dud">⚠️ La frase «uno más» se le atribuye</span></p>
+  <p class="src">Fuentes: Museo Nacional de la Segunda Guerra Mundial (EE. UU.) y NPR.</p>
+  <p><b>Cómo contarla.</b> Desmond Doss fue enfermero del ejército en la Segunda Guerra Mundial y no quiso cargar un arma. En mayo de 1945, en Okinawa, su tropa tuvo que retirarse de un risco y muchos heridos quedaron arriba. Él se quedó solo y, durante horas, bajó con una cuerda a unos 75 heridos, uno por uno. Recibió la Medalla de Honor. Se cuenta que oraba: «Señor, ayúdame a sacar uno más».</p>
+  <div class="verse"><div class="r">Lucas 19:10 · RVR1960</div><p><sup>10</sup>Porque el Hijo del Hombre <span class="hl">vino a buscar y a salvar lo que se había perdido</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>10</sup>Pues el Hijo del Hombre vino a buscar y a salvar a los que están perdidos.</p></details></div>
+  <p><b>Paso a la cena.</b> Jesús no salva en montón: salva uno por uno. Por eso cada uno recibe el pan en su propia mano.</p>
+</section>
+
+<section id="s11"><h2><span class="n">11</span> Historia 9 · La foto guardada <button class="say">🔊</button></h2>
+  <p><span class="badge b-ok">✅ Real (lo cuenta el autor en su libro)</span></p>
+  <p class="src">Fuente: Alister McGrath, en su libro <i>Doubting</i>.</p>
+  <p><b>Cómo contarla.</b> El teólogo Alister McGrath cuenta que su tía nunca se casó. Cuando murió, la familia encontró entre sus cosas una foto gastada de un joven que la había amado cuando ella era muchacha; esa historia terminó en tragedia. Ella guardó esa foto toda su vida. En su vejez, cuando se sentía olvidada, la foto le recordaba que alguna vez alguien la amó de verdad.</p>
+  <p><b>El giro.</b> El pan y la copa son como esa foto: cuando dudamos de que Dios nos ama, nos recuerdan que algo demasiado bueno para ser cierto sí pasó.</p>
+  <div class="verse"><div class="r">Juan 13:1 · RVR1960</div><p><sup>1</sup>Antes de la fiesta de la pascua, sabiendo Jesús que su hora había llegado para que pasase de este mundo al Padre, como había amado a los suyos que estaban en el mundo, <span class="hl">los amó hasta el fin</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>1</sup>Antes de la celebración de la Pascua, Jesús sabía que había llegado su momento para dejar este mundo y regresar a su Padre. Había amado a sus discípulos durante el ministerio que realizó en la tierra y ahora los amó hasta el final.</p></details></div>
+  <div class="verse"><div class="r">Lucas 22:19 · RVR1960</div><p><sup>19</sup>Y tomó el pan y dio gracias, y lo partió y les dio, diciendo: Esto es mi cuerpo, que por vosotros es dado; <span class="hl">haced esto en memoria de mí</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>19</sup>Tomó un poco de pan y dio gracias a Dios por él. Luego lo partió en trozos, lo dio a sus discípulos y dijo: Esto es mi cuerpo, el cual es entregado por ustedes. Hagan esto en memoria de mí.</p></details></div>
+  <p><b>Para el que se siente lejos.</b> Habla directo a quien siente que Dios está aparte: aquí está la prueba de que te amó.</p>
+</section>
+
+<section id="s12"><h2><span class="n">12</span> Historia 10 · «Tómalo, es para pecadores» <button class="say">🔊</button></h2>
+  <p><span class="badge b-dud">⚠️ Se cuenta, sin fuente firme</span></p>
+  <p><b>Cómo contarla.</b> Se cuenta que en una iglesia de Escocia, durante la cena, una joven dejó pasar el pan porque se sentía indigna, y se puso a llorar. Un anciano maestro de hebreo, John Duncan, le dijo en voz baja: «Tómalo, muchacha, tómalo. Es para pecadores».</p>
+  <div class="verse"><div class="r">1 Timoteo 1:15 · RVR1960</div><p><sup>15</sup>Palabra fiel y digna de ser recibida por todos: que <span class="hl">Cristo Jesús vino al mundo para salvar a los pecadores</span>, de los cuales yo soy el primero.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>15</sup>La siguiente declaración es digna de confianza, y todos deberían aceptarla: Cristo Jesús vino al mundo para salvar a los pecadores, de los cuales yo soy el peor de todos.</p></details></div>
+  <div class="warn"><b class="tag">Cuidado</b><br>No encontré la fuente original: preséntala como «se cuenta que…». Y como en tu iglesia participan los bautizados, la idea es «la mesa es para pecadores perdonados, no para perfectos», no «cualquiera puede tomarla».</div>
+</section>
+
+<section id="s13"><h2><span class="n">13</span> Las ideas anteriores (con pasajes) <button class="say">🔊</button></h2>
+  <p>Siguen aquí abajo por si te sirven, pero ya no son las que recomiendo.</p>
+</section>
+
+<section id="s14"><h2><span class="n">14</span> Idea 1 · El Cordero digno <button class="say">🔊</button></h2>
+  <p><span class="idea-pick">⭐ La mejor para pura adoración</span></p>
+  <p><b>Gancho.</b> Juan está en el cielo, ve un libro sellado y nadie es digno de abrirlo. Juan llora mucho. Le anuncian a un <b>León</b>… y cuando mira, ve a un <b>Cordero</b>.</p>
+  <div class="verse"><div class="r">Apocalipsis 5:4-6 · RVR1960</div><p><sup>4</sup>Y lloraba yo mucho, porque no se había hallado a ninguno digno de abrir el libro, ni de leerlo, ni de mirarlo. <sup>5</sup>Y uno de los ancianos me dijo: No llores. He aquí que el <span class="g" data-g="leon">León de la tribu de Judá</span>, <span class="g" data-g="raiz">la raíz de David</span>, ha vencido para abrir el libro y desatar sus siete sellos. <sup>6</sup>Y miré, y vi que en medio del trono y de los cuatro seres vivientes, y en medio de los ancianos, estaba en pie <span class="hl">un Cordero como <span class="g" data-g="inmolado">inmolado</span></span>, que tenía siete cuernos, y siete ojos, los cuales son los siete espíritus de Dios enviados por toda la tierra.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>4</sup>Entonces comencé a llorar amargamente porque no se encontraba a nadie digno de abrir el rollo y leerlo; <sup>5</sup>pero uno de los veinticuatro ancianos me dijo: ¡Deja de llorar! Mira, el León de la tribu de Judá, el heredero del trono de David, ha ganado la victoria. Él es digno de abrir el rollo y sus siete sellos. <sup>6</sup>Entonces vi a un Cordero que parecía que había sido sacrificado, pero que ahora estaba de pie entre el trono y los cuatro seres vivientes y en medio de los veinticuatro ancianos. Tenía siete cuernos y siete ojos, que representan los siete aspectos del Espíritu de Dios el cual es enviado a todas las partes de la tierra.</p></details></div>
+  <p><b>Qué muestra de Dios.</b> Todo el cielo se postra y canta. Nadie habla de lo que ellos hicieron: solo de quién es Él y de lo que hizo.</p>
+  <div class="verse"><div class="r">Apocalipsis 5:9 · RVR1960</div><p><sup>9</sup>y cantaban un nuevo cántico, diciendo: Digno eres de tomar el libro y de abrir sus sellos; <span class="hl">porque tú fuiste inmolado, y con tu sangre nos has <span class="g" data-g="redimido">redimido</span> para Dios</span>, de todo linaje y lengua y pueblo y nación;</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>9</sup>Y cantaban un nuevo canto con las siguientes palabras: Tú eres digno de tomar el rollo y de romper los sellos y abrirlo. Pues tú fuiste sacrificado y tu sangre pagó el rescate para Dios de gente de todo pueblo, tribu, lengua y nación.</p></details></div>
+  <div class="study"><b class="tag">MacArthur (Ap 5:6)</b><br>Juan escucha «león» y al mirar ve un «corderillo». Lo relaciona con el cordero de la Pascua (<button class="vref" data-ref="Éxodo 12:3-6">Éx 12:3-6</button>) y con <button class="vref" data-ref="Juan 1:29">Jn 1:29</button>. «Como inmolado» quiere decir que se le ven las marcas de la muerte, pero está de pie y vivo.</div>
+  <p><b>Y nosotros.</b> Juan lloraba porque nadie era digno, y nosotros tampoco lo somos. Pero el único Digno nos compró «para Dios», sin dejar fuera a nadie por su origen, y nos dio un lugar delante de Él. El que se siente lejos también está incluido en ese «de todo linaje y lengua y pueblo y nación».</p>
+  <div class="verse"><div class="r">Apocalipsis 5:10 · RVR1960</div><p><sup>10</sup>y <span class="hl">nos has hecho para nuestro Dios reyes y sacerdotes</span>, y reinaremos sobre la tierra.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>10</sup>Y la has transformado en un reino de sacerdotes para nuestro Dios. Y reinarán sobre la tierra.</p></details></div>
+  <p><b>Paso a la cena.</b> Lo que hacemos con el pan y la copa es lo mismo que pasa ante ese trono: adorar al Cordero que dio su sangre y que hoy vive.</p>
+  <p><b>Para la ofrenda.</b> El cielo dice que el Cordero es digno de recibir «las riquezas… la honra, la gloria». Ofrendamos porque Él es digno, no para pagarle.</p>
+  <div class="verse"><div class="r">Apocalipsis 5:12 · RVR1960</div><p><sup>12</sup>que decían a gran voz: <span class="hl">El Cordero que fue inmolado es digno</span> de tomar el poder, las riquezas, la sabiduría, la fortaleza, la honra, la gloria y la alabanza.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>12</sup>Ellos cantaban en un potente coro: Digno es el Cordero que fue sacrificado, de recibir el poder y las riquezas y la sabiduría y la fuerza y el honor y la gloria y la bendición.</p></details></div>
+</section>
+
+<section id="s15"><h2><span class="n">15</span> Idea 2 · «Yo soy» <button class="say">🔊</button></h2>
+  <p><b>Gancho.</b> En la zarza que ardía, Dios le dice a Moisés su nombre.</p>
+  <div class="verse"><div class="r">Éxodo 3:14 · RVR1960</div><p><sup>14</sup>Y respondió Dios a Moisés: <span class="hl">YO SOY EL QUE SOY</span>. Y dijo: Así dirás a los hijos de Israel: YO SOY me envió a vosotros.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>14</sup>—Yo Soy el que Soy. Dile esto al pueblo de Israel: «Yo Soy me ha enviado a ustedes».</p></details></div>
+  <p><b>Giro.</b> La misma noche de la última cena, en el huerto, vienen a arrestar a Jesús. Él responde con esas mismas palabras, y los soldados caen al suelo.</p>
+  <div class="verse"><div class="r">Juan 18:4-6 · RVR1960</div><p><sup>4</sup>Pero Jesús, sabiendo todas las cosas que le habían de sobrevenir, se adelantó y les dijo: ¿A quién buscáis? <sup>5</sup>Le respondieron: A Jesús nazareno. Jesús les dijo: Yo soy. Y estaba también con ellos Judas, el que le entregaba. <sup>6</sup>Cuando les dijo: Yo soy, <span class="hl">retrocedieron, y cayeron a tierra</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>4</sup>Jesús ya sabía todo lo que le iba a suceder, así que salió al encuentro de ellos. — ¿A quién buscan? —les preguntó. <sup>5</sup>—A Jesús de Nazaret —contestaron. —Yo Soy —dijo Jesús.(Judas, el que lo traicionó, estaba con ellos). <sup>6</sup>Cuando Jesús dijo Yo Soy, ¡todos retrocedieron y cayeron al suelo!</p></details></div>
+  <div class="study"><b class="tag">MacArthur (Jn 18:4-8)</b><br>Jesús ya había usado «Yo soy» para decir que era Dios (<button class="vref" data-ref="Juan 8:58">Jn 8:58</button>). Al decirlo en el huerto, los soldados retroceden y caen: es una muestra de su poder.</div>
+  <p><b>Qué muestra de Dios.</b> Jesús es Dios, y nadie le quitó la vida: Él la entregó.</p>
+  <div class="verse"><div class="r">Juan 18:11 · RVR1960</div><p><sup>11</sup>Jesús entonces dijo a Pedro: Mete tu espada en la vaina; <span class="hl">la copa que el Padre me ha dado, ¿no la he de beber?</span></p><details><summary>Ver en NTV</summary><p class="ntv"><sup>11</sup>Pero Jesús le dijo a Pedro: Mete tu espada en la vaina. ¿Acaso no voy a beber de la copa de sufrimiento que me ha dado el Padre?</p></details></div>
+  <p><b>Y nosotros.</b> El mismo que hizo caer a los soldados se entregó para que los suyos se fueran libres: «si me buscáis a mí, dejad ir a éstos». No perdió a ninguno.</p>
+  <div class="verse"><div class="r">Juan 18:8-9 · RVR1960</div><p><sup>8</sup>Respondió Jesús: Os he dicho que yo soy; pues si me buscáis a mí, dejad ir a éstos; <sup>9</sup>para que se cumpliese aquello que había dicho: <span class="hl">De los que me diste, no perdí ninguno</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>8</sup>—Ya les dije que Yo Soy —dijo Jesús—, ya que soy la persona a quien buscan, dejen que los demás se vayan. <sup>9</sup>Lo hizo para que se cumplieran sus propias palabras: No perdí ni a uno solo de los que me diste.</p></details></div>
+  <p><b>Paso a la cena.</b> La copa que Él bebió por nosotros es la que hoy recordamos con la copa de la cena.</p>
+</section>
+
+<section id="s16"><h2><span class="n">16</span> Idea 3 · El Santo que se acercó <button class="say">🔊</button></h2>
+  <p><span class="idea-pick">⭐ Mi recomendación final (ya escrita en Word)</span></p>
+  <p><b>Gancho.</b> Isaías ve el trono, a los <span class="g" data-g="serafines">serafines</span> que se tapan la cara y oye su canto.</p>
+  <div class="verse"><div class="r">Isaías 6:1-3 · RVR1960</div><p><sup>1</sup>En el año que murió el rey Uzías vi yo al Señor sentado sobre un trono alto y sublime, y sus faldas llenaban el templo. <sup>2</sup>Por encima de él había serafines; cada uno tenía seis alas; con dos cubrían sus rostros, con dos cubrían sus pies, y con dos volaban. <sup>3</sup>Y el uno al otro daba voces, diciendo: <span class="hl">Santo, santo, santo, <span class="g" data-g="ejercitos">Jehová de los ejércitos</span></span>; toda la tierra está llena de su gloria.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>1</sup>El año en que murió el rey Uzías, vi al Señor sentado en un majestuoso trono, y el borde de su manto llenaba el templo. <sup>2</sup>Lo asistían poderosos serafines, cada uno tenía seis alas. Con dos alas se cubrían el rostro, con dos se cubrían los pies y con dos volaban. <sup>3</sup>Se decían unos a otros: ¡Santo, santo, santo es el SEÑOR de los Ejércitos Celestiales! ¡Toda la tierra está llena de su gloria!</p></details></div>
+  <p><b>Giro.</b> Juan dice que esa gloria era la de Jesús. El que estaba en ese trono es el mismo que partió el pan con sus discípulos.</p>
+  <div class="verse"><div class="r">Juan 12:41 · RVR1960</div><p><sup>41</sup>Isaías dijo esto <span class="hl">cuando vio su gloria, y habló acerca de él</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>41</sup>Isaías se refería a Jesús cuando dijo esas palabras, porque vio el futuro y habló de la gloria del Mesías.</p></details></div>
+  <div class="study"><b class="tag">MacArthur (Jn 12:41)</b><br>Es una referencia a Isaías 6:1. Juan relaciona directamente a Jesús con el Dios (Jehová) del Antiguo Testamento.</div>
+  <p><b>Y nosotros.</b> Ante ese Dios, Isaías se sintió lejos y perdido. Es lo que siente mucha gente: «Dios está allá arriba y yo muy lejos».</p>
+  <div class="verse"><div class="r">Isaías 6:5 · RVR1960</div><p><sup>5</sup>Entonces dije: <span class="hl">¡Ay de mí! que soy muerto</span>; porque siendo hombre inmundo de labios, y habitando en medio de pueblo que tiene labios inmundos, han visto mis ojos al Rey, Jehová de los ejércitos.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>5</sup>Entonces dije: ¡Todo se ha acabado para mí! Estoy condenado, porque soy un pecador. Tengo labios impuros, y vivo en medio de un pueblo de labios impuros; sin embargo, he visto al Rey, el SEÑOR de los Ejércitos Celestiales.</p></details></div>
+  <p>Pero el mismo Isaías escribió después que el Santo vive en lo alto <i>y también</i> con el quebrantado:</p>
+  <div class="verse"><div class="r">Isaías 57:15 · RVR1960</div><p><sup>15</sup>Porque así dijo el Alto y Sublime, el que habita la eternidad, y cuyo nombre es el Santo: Yo habito en la altura y la santidad, <span class="hl">y con el <span class="g" data-g="quebrantado">quebrantado</span> y humilde de espíritu</span>, para hacer vivir el espíritu de los humildes, y para vivificar el corazón de los quebrantados.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>15</sup>El Alto y Majestuoso que vive en la eternidad, el Santo, dice: Yo vivo en el lugar alto y santo con los de espíritu arrepentido y humilde. Restauro el espíritu destrozado del humilde y reavivo el valor de los que tienen un corazón arrepentido.</p></details></div>
+  <p><b>Paso a la cena.</b> Cuando Jesús murió, el <span class="g" data-g="velo">velo</span> del templo, la cortina que separaba a la gente de la presencia de Dios, se rasgó de arriba abajo (<button class="vref" data-ref="Mateo 27:51">Mt 27:51</button>). Hebreos dice que ese camino se abrió por su carne y por su sangre: el pan y la copa.</p>
+  <div class="verse"><div class="r">Hebreos 10:19-20 · RVR1960</div><p><sup>19</sup>Así que, hermanos, teniendo libertad para entrar en el Lugar Santísimo por la sangre de Jesucristo, <sup>20</sup><span class="hl">por el camino nuevo y vivo que él nos abrió</span> a través del velo, esto es, de su carne,</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>19</sup>Así que, amados hermanos, podemos entrar con valentía en el Lugar Santísimo del cielo por causa de la sangre de Jesús. <sup>20</sup>Por su muerte, Jesús abrió un nuevo camino —un camino que da vida— a través de la cortina al Lugar Santísimo.</p></details></div>
+  <div class="study"><b class="tag">MacArthur (Mt 27:51 · He 10:20)</b><br>Que se rasgara «de arriba abajo» muestra que ningún hombre lo rompió: lo hizo Dios. El velo era el símbolo de la separación entre los hombres y la presencia de Dios, y se rasgó cuando la carne de Jesús fue destrozada en la cruz.</div>
+  <div class="warn"><b class="tag">Cuidado</b><br>No digas que el carbón del altar (<button class="vref" data-ref="Isaías 6:6-7">Is 6:6-7</button>) «es» la cruz. MacArthur aclara que esa limpieza fue para preparar a Isaías para servir, no para salvarlo. Puedes usarlo como comparación, pero avisa que es una comparación tuya.</div>
+</section>
+
+<section id="s17"><h2><span class="n">17</span> Idea 4 · Por Él y para Él <button class="say">🔊</button></h2>
+  <p><b>Gancho.</b> Mirar la creación: los cerros de Cajamarca de noche, las estrellas. Todo eso lo hizo Él y lo sostiene.</p>
+  <div class="verse"><div class="r">Colosenses 1:16-17 · RVR1960</div><p><sup>16</sup>Porque en él fueron creadas todas las cosas, las que hay en los cielos y las que hay en la tierra, visibles e invisibles; sean tronos, sean dominios, sean principados, sean potestades; <span class="hl">todo fue creado por medio de él y para él</span>. <sup>17</sup>Y él es antes de todas las cosas, y todas las cosas en él <span class="g" data-g="subsisten">subsisten</span>;</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>16</sup>porque, por medio de él, Dios creó todo lo que existe en los lugares celestiales y en la tierra. Hizo las cosas que podemos ver y las que no podemos ver, tales como tronos, reinos, gobernantes y autoridades del mundo invisible. Todo fue creado por medio de él y para él. <sup>17</sup>Él ya existía antes de todas las cosas y mantiene unida toda la creación.</p></details></div>
+  <p><b>Giro.</b> El mismo que sostiene el universo hizo la paz con su sangre. Las manos que hicieron las estrellas fueron clavadas.</p>
+  <div class="verse"><div class="r">Colosenses 1:20 · RVR1960</div><p><sup>20</sup>y por medio de él <span class="g" data-g="reconciliar">reconciliar</span> consigo todas las cosas, así las que están en la tierra como las que están en los cielos, <span class="hl">haciendo la paz mediante la sangre de su cruz</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>20</sup>y por medio de él, Dios reconcilió consigo todas las cosas. Hizo la paz con todo lo que existe en el cielo y en la tierra, por medio de la sangre de Cristo en la cruz.</p></details></div>
+  <div class="study"><b class="tag">MacArthur (Col 1:17)</b><br>«Subsisten» quiere decir, literalmente, «mantener juntas»: Cristo sostiene el universo (compara <button class="vref" data-ref="Hebreos 1:3">He 1:3</button>, que en el mismo versículo habla de la purificación de nuestros pecados).</div>
+  <p><b>Y nosotros.</b> El versículo siguiente nos incluye: los que estábamos lejos, hasta enemigos, fuimos reconciliados en su cuerpo, por su muerte.</p>
+  <div class="verse"><div class="r">Colosenses 1:21-22 · RVR1960</div><p><sup>21</sup>Y a vosotros también, que erais en otro tiempo extraños y enemigos en vuestra mente, haciendo malas obras, <span class="hl">ahora os ha reconciliado</span> <sup>22</sup>en su cuerpo de carne, por medio de la muerte, para presentaros santos y sin mancha e irreprensibles delante de él;</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>21</sup>Eso los incluye a ustedes, que antes estaban lejos de Dios. Eran sus enemigos, estaban separados de él por sus malos pensamientos y acciones; <sup>22</sup>pero ahora él los reconcilió consigo mediante la muerte de Cristo en su cuerpo físico. Como resultado, los ha trasladado a su propia presencia, y ahora ustedes son santos, libres de culpa y pueden presentarse delante de él sin ninguna falta.</p></details></div>
+  <p><b>Para la ofrenda.</b> Si todo es «para Él», ofrendar es devolverle lo que ya es suyo.</p>
+</section>
+
+<section id="s18"><h2><span class="n">18</span> Idea 5 · «Dios se proveerá» <button class="say">🔊</button></h2>
+  <p><b>Gancho.</b> Abraham e Isaac suben al monte. Isaac pregunta por el cordero.</p>
+  <div class="verse"><div class="r">Génesis 22:7-8 · RVR1960</div><p><sup>7</sup>Entonces habló Isaac a Abraham su padre, y dijo: Padre mío. Y él respondió: Heme aquí, mi hijo. Y él dijo: He aquí el fuego y la leña; mas ¿dónde está el cordero para el <span class="g" data-g="holocausto">holocausto</span>? <sup>8</sup>Y respondió Abraham: <span class="hl">Dios se proveerá de cordero para el holocausto</span>, hijo mío. E iban juntos.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>7</sup>Isaac se dio vuelta y le dijo a Abraham: —¿Padre? —Sí, hijo mío —contestó Abraham. —Tenemos el fuego y la leña —dijo el muchacho—, ¿pero dónde está el cordero para la ofrenda quemada? <sup>8</sup>—Dios proveerá un cordero para la ofrenda quemada, hijo mío —contestó Abraham. Así que ambos siguieron caminando juntos.</p></details></div>
+  <p><b>Y nosotros.</b> El carnero murió «en lugar de su hijo». Isaac bajó vivo del monte porque otro ocupó su lugar.</p>
+  <div class="verse"><div class="r">Génesis 22:13 · RVR1960</div><p><sup>13</sup>Entonces alzó Abraham sus ojos y miró, y he aquí a sus espaldas un carnero trabado en un zarzal por sus cuernos; y fue Abraham y tomó el carnero, y lo ofreció en holocausto <span class="hl">en lugar de su hijo</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>13</sup>Entonces Abraham levantó los ojos y vio un carnero que estaba enredado por los cuernos en un matorral. Así que tomó el carnero y lo sacrificó como ofrenda quemada en lugar de su hijo.</p></details></div>
+  <p><b>Giro.</b> Siglos después, Juan el Bautista señala a Jesús: ese es el Cordero que Dios proveyó.</p>
+  <div class="verse"><div class="r">Juan 1:29 · RVR1960</div><p><sup>29</sup>El siguiente día vio Juan a Jesús que venía a él, y dijo: <span class="hl">He aquí el Cordero de Dios</span>, que quita el pecado del mundo.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>29</sup>Al día siguiente, Juan vio que Jesús se le acercaba y dijo: ¡Miren! ¡El cordero de Dios, que quita el pecado del mundo!</p></details></div>
+  <div class="warn"><b class="tag">Ojo</b><br>Se parece a <button class="vref" data-ref="Romanos 8:32">Ro 8:32</button>, que usaste en la ofrenda del 4 de noviembre. Además, la idea de que «Dios provee» puede volver a poner el centro en nosotros. Si la usas, que el centro sea el Cordero que ocupó nuestro lugar, no las cosas que recibimos.</div>
+</section>
+
+<section id="s19"><h2><span class="n">19</span> Idea 6 · Un lugar en la mesa del rey <button class="say">🔊</button></h2>
+  <p><span class="idea-pick">Nueva · la más tierna para el que se siente lejos</span></p>
+  <p><b>Gancho.</b> El rey David pregunta si queda alguien de la familia de Saúl, su antiguo enemigo, para hacerle bien. Queda uno: Mefi-boset, hijo de Jonatán, lisiado de los pies, que vive lejos, en <span class="g" data-g="lodebar">Lodebar</span>. Llega asustado: por algo el rey lo primero que le dice es «No tengas temor» (v. 7).</p>
+  <div class="verse"><div class="r">2 Samuel 9:3 · RVR1960</div><p><sup>3</sup>El rey le dijo: ¿No ha quedado nadie de la casa de Saúl, <span class="hl">a quien haga yo misericordia de Dios</span>? Y Siba respondió al rey: Aún ha quedado un hijo de Jonatán, <span class="g" data-g="lisiado">lisiado</span> de los pies.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>3</sup>Enseguida el rey le preguntó: —¿Hay alguien de la familia de Saúl que todavía viva? De ser así, quisiera mostrarle la bondad de Dios. Siba le contestó: —Sí, uno de los hijos de Jonatán sigue con vida. Está lisiado de ambos pies.</p></details></div>
+  <p><b>Quién es Dios.</b> David habla de hacerle «misericordia de Dios»: una bondad que no se gana. Mefi-boset llega con miedo y el rey le dice:</p>
+  <div class="verse"><div class="r">2 Samuel 9:7-8 · RVR1960</div><p><sup>7</sup>Y le dijo David: No tengas temor, porque yo a la verdad haré contigo misericordia por amor de Jonatán tu padre, y te devolveré todas las tierras de Saúl tu padre; y <span class="hl">tú comerás siempre a mi mesa</span>. <sup>8</sup>Y él inclinándose, dijo: ¿Quién es tu siervo, para que mires a un <span class="g" data-g="perromuerto">perro muerto</span> como yo?</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>7</sup>—¡No tengas miedo! —le dijo David—, mi intención es mostrarte mi bondad por lo que le prometí a tu padre Jonatán. Te daré todas las propiedades que pertenecían a tu abuelo Saúl, y comerás aquí conmigo, a la mesa del rey. <sup>8</sup>Mefiboset se inclinó respetuosamente y exclamó: —¿Quién es su siervo para que le muestre tal bondad a un perro muerto como yo?</p></details></div>
+  <div class="study"><b class="tag">MacArthur (2 S 9:8)</b><br>Un «perro muerto» era algo despreciable e inútil. Mefi-boset sabía que no merecía la bondad de David y que no tenía cómo devolverla: el ofrecimiento fue una muestra extraordinaria de gracia, por el pacto que David tenía con Jonatán.</div>
+  <p><b>Y nosotros.</b> Así se siente el que cree que Dios está lejos: «¿quién soy yo para que Dios me mire?». La Biblia nos dice lo mismo que el rey a Mefi-boset: estabas lejos, pero ahora te acercaron.</p>
+  <div class="verse"><div class="r">Efesios 2:13 · RVR1960</div><p><sup>13</sup>Pero ahora en Cristo Jesús, <span class="hl">vosotros que en otro tiempo estabais lejos, habéis sido hechos cercanos por la sangre de Cristo</span>.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>13</sup>pero ahora han sido unidos a Cristo Jesús. Antes estaban muy lejos de Dios, pero ahora fueron acercados por medio de la sangre de Cristo.</p></details></div>
+  <div class="study"><b class="tag">MacArthur (Ef 2:13)</b><br>«Lejos» era la palabra que se usaba para los que estaban separados por completo del Dios verdadero. «Hechos cercanos» es la unión íntima con Dios que recibe todo el que confía solo en Cristo.</div>
+  <p><b>Paso a la cena.</b> Mefi-boset siguió lisiado de los dos pies (<button class="vref" data-ref="2 Samuel 9:13">2 S 9:13</button>), pero comía siempre a la mesa del rey. No lo sentaron allí sus méritos. Hoy la mesa está servida, y el lugar nos lo ganó la sangre de Cristo, no lo que hicimos.</p>
+  <p><b>Para la ofrenda.</b> Mefi-boset no tenía con qué pagarle al rey. Nosotros tampoco: ofrendamos agradecidos, no para pagar nuestro lugar en la mesa.</p>
+  <div class="warn"><b class="tag">Cuidado</b><br>Es una <b>comparación</b>, no una profecía: David no es Dios, y 2 Samuel 9 no habla de Jesús. Dilo así: «esta historia nos ayuda a entender…». Lo que sí enseña la Biblia directamente es Efesios 2:13. Y la invitación a participar de los símbolos sigue siendo para los bautizados: a los que no lo están, invítalos a acercarse a Jesús y a hablar contigo o con los pastores.</div>
+</section>
+
+<section id="s20"><h2><span class="n">20</span> Idea 7 · Jesús comía con los que nadie quería <button class="say">🔊</button></h2>
+  <p><b>Gancho.</b> En la casa de Mateo, un cobrador de impuestos, la mesa se llena de <span class="g" data-g="publicanos">publicanos</span> y pecadores. Los fariseos se escandalizan: «¿Por qué come vuestro Maestro con ellos?».</p>
+  <div class="verse"><div class="r">Mateo 9:10-13 · RVR1960</div><p><sup>10</sup>Y aconteció que estando él sentado a la mesa en la casa, he aquí que muchos publicanos y pecadores, que habían venido, se sentaron juntamente a la mesa con Jesús y sus discípulos. <sup>11</sup>Cuando vieron esto los fariseos, dijeron a los discípulos: ¿Por qué come vuestro Maestro con los publicanos y pecadores? <sup>12</sup>Al oír esto Jesús, les dijo: Los sanos no tienen necesidad de médico, sino los enfermos. <sup>13</sup>Id, pues, y aprended lo que significa: Misericordia quiero, y no sacrificio. Porque <span class="hl">no he venido a llamar a justos, sino a pecadores</span>, al arrepentimiento.</p><details><summary>Ver en NTV</summary><p class="ntv"><sup>10</sup>Más tarde, Mateo invitó a Jesús y a sus discípulos a una cena en su casa, junto con muchos cobradores de impuestos y otros pecadores de mala fama. <sup>11</sup>Cuando los fariseos vieron esto, preguntaron a los discípulos: ¿Por qué su maestro come con semejante escoria?. <sup>12</sup>Cuando Jesús los oyó, les dijo: La gente sana no necesita médico, los enfermos sí. <sup>13</sup>Luego añadió: Ahora vayan y aprendan el significado de la siguiente Escritura: «Quiero que tengan compasión, no que ofrezcan sacrificios». Pues no he venido a llamar a los que se creen justos, sino a los que saben que son pecadores.</p></details></div>
+  <p><b>Quién es Dios.</b> Jesús es el médico que busca a los enfermos. Su santidad no lo aleja de los pecadores: lo lleva a sentarse con ellos.</p>
+  <p><b>Y nosotros.</b> Si alguien siente que no tiene lugar en la mesa de Dios, Jesús se sentaba justo con esas personas.</p>
+  <p><b>Paso a la cena.</b> La última cena también fue en una mesa, y ahí Jesús entregó el pan y la copa a los que lo iban a dejar solo esa misma noche.</p>
+  <div class="warn"><b class="tag">Ojo</b><br>Se parece a la idea del hijo pródigo (Lc 15:1-2 empieza con la misma queja de los fariseos), que usaste el 4 de noviembre. Sirve más como apoyo de la idea 6 que como mensaje aparte.</div>
+</section>
+
+<section id="s21" data-escena="casa"><h2><span class="n">21</span> Cómo se arma el mensaje (tu formato) <button class="say">🔊</button></h2>
+  <p>Es el orden de tu mensaje del 4 de noviembre («Como un Padre»):</p>
+  <div class="grid">
+    <div class="chip">1 · Saludos<small>bienvenida corta</small></div>
+    <div class="chip">2 · Lectura y reflexión<small>gancho → pasaje → Jesús</small></div>
+    <div class="chip">3 · Invitación<small>a los bautizados · ujieres reparten</small></div>
+    <div class="chip">4 · Después de la repartición<small>idea final + versículo</small></div>
+    <div class="chip">5 · Oración<small>bendecir el pan y la copa</small></div>
+    <div class="chip">6 · Ofrenda<small>sale del mismo pasaje</small></div>
+    <div class="chip">7 · Oración de la ofrenda<small>ujieres pasan las urnas</small></div>
+  </div>
+  <p>Ese mensaje tenía unas 1 000 palabras. Con cualquiera de las ideas, lo central va en el punto 2. Ahí el gancho tiene que llegar a Jesús antes de la invitación.</p>
+</section>
+
+<section id="s22"><h2><span class="n">22</span> Prompt para pedirle ideas a otra IA <button class="say">🔊</button></h2>
+  <p>Ya está actualizado con el nuevo enfoque (Dios y nosotros). Cópialo tal cual. Después compara lo que te dé con estas cinco ideas, y revisa los pasajes en tu Biblia antes de usarlos.</p>
+  <p class="noprint"><button class="btn pri" type="button" onclick="copyPrompt()">📋 Copiar el prompt</button></p>
+  <pre class="prompt" id="prompt">Soy laico (no soy teólogo) en una iglesia evangélica de Perú. Este domingo me toca dar el mensaje de la Cena del Señor, que celebramos todas las semanas. Dura unos 7 a 8 minutos (unas 1 000 palabras) y se lo doy a toda la congregación: niños, jóvenes, adultos y ancianos.
+
+EL PROPÓSITO
+La cena es un momento de ADORACIÓN. Quiero adorar a Dios por quién es Él (su santidad, su grandeza, que Jesús es Dios) y por lo que nos da. Pero también quiero integrar a las personas: que Dios nos ama, sobre todo a quienes sienten que Dios está aparte y que ellos están muy lejos de Él. No quiero un mensaje moralista de «tenemos que cambiar»: que el que se siente lejos descubra que Dios se acercó a él.
+
+EL RETO
+Como la cena es cada semana, la gente ya está acostumbrada a oír «Jesús murió por nosotros». Sí lo voy a mencionar, pero quiero que el gancho y el momento de adoración empiecen POR OTRO LADO: un pasaje, una escena o una imagen que no parezca de la cena, y que después lleve a Jesús, a la cruz y al pan y la copa.
+
+PASAJES QUE YA USÉ (evítalos o no los pongas como texto principal):
+Filipenses 2:6-8, Romanos 5:8, Romanos 8:32, Efesios 5:2, Efesios 2:8-9, Lucas 5:12-13 (el leproso), Lucas 15 (el hijo pródigo), Mateo 26:39, Lucas 22:14-16, 1 Corintios 11:24, Juan 6:51. También usé la imagen del «olor fragante» de los sacrificios.
+
+LO QUE TE PIDO
+Dame de 6 a 8 ideas distintas. Para cada una:
+1. Título corto.
+2. Pasaje principal (Reina-Valera 1960) y 1 o 2 pasajes de apoyo.
+3. El gancho: cómo empezar, en 2 o 3 líneas.
+4. Qué muestra de Dios (su carácter o lo que nos da) y cómo alcanza al que se siente lejos de Él.
+5. Cómo pasa a Jesús y a la cena (pan y copa) sin forzarlo.
+6. Una idea para el momento de la ofrenda que salga del mismo pasaje.
+7. Cuidado: dónde se podría tergiversar el texto o forzar una relación que la Biblia no hace.
+
+Al final dime cuál recomiendas y por qué.
+
+REGLAS
+- Fidelidad bíblica ante todo. No inventes citas, versículos ni datos históricos. Si una relación entre textos es una interpretación tuya o una comparación (y no lo que el texto enseña), dilo claramente.
+- Si no estás seguro de algo, avísame.
+- Lenguaje sencillo, sin tecnicismos teológicos, en español latinoamericano.
+- Evita historias o anécdotas que no se puedan comprobar, o márcalas como ilustración.</pre>
+</section>
+
+<section id="s23"><h2><span class="n">23</span> Las ideas de la otra IA, revisadas <button class="say">🔊</button></h2>
+  <p>Revisé cada pasaje en tu RVR1960 y con MacArthur. En verde lo que está firme, en rojo lo que hay que corregir.</p>
+
+  <p class="q">1 · El banquete de la victoria (Is 25:6-9)</p>
+  <div class="study"><b class="tag">Firme</b><br>Dios «destruirá a la muerte para siempre; y enjugará… toda lágrima» (<button class="vref" data-ref="Isaías 25:8">Is 25:8</button>). MacArthur: Pablo ve cumplida esa promesa en la resurrección (<button class="vref" data-ref="1 Corintios 15:54">1 Co 15:54</button>). Jesús unió la copa con ese día: «no beberé más de este fruto de la vid, hasta aquel día…» (<button class="vref" data-ref="Mateo 26:29">Mt 26:29</button>).</div>
+  <div class="warn"><b class="tag">Cuidado</b><br>Lo del «rey que vuelve de una guerra imposible» no está en Isaías 25: es una ilustración inventada. Además, tu mensaje de noviembre «¡En su memoria y hasta su regreso!» ya fue por este lado. <b>Sirve mejor como cierre que como centro.</b></div>
+
+  <p class="q">2 · La roca herida (Éx 17:1-7 · 1 Co 10:4)</p>
+  <div class="study"><b class="tag">Firme</b><br>«La roca era Cristo» (<button class="vref" data-ref="1 Corintios 10:4">1 Co 10:4</button>), y Dios dice: «yo estaré delante de ti allí sobre la peña» (<button class="vref" data-ref="Éxodo 17:6">Éx 17:6</button>).</div>
+  <div class="warn"><b class="tag">Errores</b><br>La vara era la de Moisés («tu vara con que golpeaste el río», <button class="vref" data-ref="Éxodo 17:5">Éx 17:5</button>). Tampoco se habla de la «indignación» de Dios: el texto dice que el pueblo tentó a Jehová (v. 7). Decir que «el golpe a la roca es la cruz» es una comparación; ni Pablo ni MacArthur lo dicen así. <b>Es la más arriesgada.</b></div>
+
+  <p class="q">3 · El Cordero y el rollo (Ap 5)</p>
+  <div class="study"><b class="tag">Firme</b><br>Coincide con la idea 1 de este HTML: las dos IA la recomendamos. <button class="vref" data-ref="Hebreos 9:12">He 9:12</button> está bien citado («por su propia sangre… eterna redención»).</div>
+  <div class="warn"><b class="tag">Errores</b><br>Los ancianos que echan sus coronas están en <button class="vref" data-ref="Apocalipsis 4:10-11">Ap 4:10-11</button>, no en el capítulo 5. Y el incienso de <button class="vref" data-ref="Apocalipsis 5:8">Ap 5:8</button> «son las oraciones de los santos», no las ofrendas: no digas que la ofrenda es «nuestro incienso». Lo del «destino del universo» en el rollo es interpretación; MacArthur solo explica que el rollo era como un contrato o título sellado.</div>
+
+  <p class="q">4 · El nuevo pacto (Jer 31:31-34 · Lc 22:20)</p>
+  <div class="study"><b class="tag">Firme</b><br>Es de las más sólidas: Jesús dijo de la copa «Esta copa es el nuevo pacto en mi sangre» (<button class="vref" data-ref="Lucas 22:20">Lc 22:20</button>). Y el centro puede ser una decisión de Dios: «perdonaré la maldad de ellos, y no me acordaré más de su pecado» (<button class="vref" data-ref="Jeremías 31:34">Jer 31:34</button>).</div>
+  <div class="warn"><b class="tag">Error</b><br>Lo del «corazón nuevo» y la «cirugía» está en <button class="vref" data-ref="Ezequiel 36:26">Ez 36:26</button>, no en Jeremías 31; Jeremías dice «escribiré [mi ley] en su corazón». Además, si el centro es «nuestro corazón cambiado», el mensaje vuelve a hablar de nosotros.</div>
+
+  <p class="q">5 · La puerta con sangre (Éx 12 · 1 Co 5:7)</p>
+  <div class="study"><b class="tag">Firme</b><br>«Nuestra pascua, que es Cristo, ya fue sacrificada por nosotros» (<button class="vref" data-ref="1 Corintios 5:7">1 Co 5:7</button>). MacArthur relaciona el Cordero de Ap 5:6 con este cordero de la Pascua, así que encaja bien con la idea 1.</div>
+  <div class="warn"><b class="tag">Errores</b><br>No era «el ángel»: en <button class="vref" data-ref="Éxodo 12:12-13">Éx 12:12-13</button> es Jehová quien pasa («veré la sangre y pasaré de vosotros»). La idea de ofrenda («sacar nuestro cordero») es forzada.</div>
+
+  <p class="q">6 · La vid (Jn 15:1-5)</p>
+  <div class="warn"><b class="tag">Error</b><br>El gancho mezcla los papeles: en <button class="vref" data-ref="Juan 15:1">Jn 15:1</button> el Padre es el labrador y Jesús es la vid. El agricultor no se vuelve savia. Además, el tema del fruto lleva otra vez a «nosotros». <b>Es la más débil para esta cena.</b> Dato útil de MacArthur: «Yo soy la vid» es el último de los siete «Yo soy» de Juan, y eso refuerza tu idea 2.</div>
+</section>
+
+<section id="s24" data-escena="casa"><h2><span class="n">24</span> Mi recomendación final: «De arriba abajo» <button class="say">🔊</button></h2>
+  <div class="me">Esto es opinión mía (de Claude), después de comparar todas las ideas con los mismos criterios. Ya está escrito en Word, con tu formato: «Cena 29 de noviembre de 2026 29112026.docx».</div>
+  <p><b>El mensaje:</b> Isaías ve al Santo y dice «¡Ay de mí!» → Juan 12:41: esa gloria era la de Jesús → el velo que separaba a la gente de Dios → se rasga «de arriba abajo» cuando Jesús muere → Hebreos 10:19-22: el camino se abrió por su carne y su sangre, el pan y la copa → «acerquémonos».</p>
+  <p><b>Por qué esta y no otra:</b></p>
+  <div class="grid">
+    <div class="chip">Adora a Dios<small>santo, santo, santo · y reconoce a Jesús como Dios (Jn 12:41)</small></div>
+    <div class="chip">Incluye al que está lejos<small>el velo era la «separación» (Éx 26:33): es lo que siente quien cree que Dios está aparte</small></div>
+    <div class="chip">Dios toma la iniciativa<small>se rasgó de arriba abajo: no es «vuelve tú», es «Dios abrió»</small></div>
+    <div class="chip">Pan y copa en el texto<small>He 10:19-20 habla de su carne y de su sangre: la Biblia hace la conexión</small></div>
+    <div class="chip">Sin comparaciones forzadas<small>cada paso lo une la misma Biblia, no lo inventamos</small></div>
+    <div class="chip">Nuevo para tu iglesia<small>ningún pasaje lo usaste antes en la cena</small></div>
+  </div>
+  <p><b>Por qué no las otras como centro:</b> Mefi-boset (idea 6) es muy linda, pero es una comparación y repite la historia del 4 de noviembre (alguien lejos y sin méritos recibido a la mesa). Apocalipsis 5 adora mucho, pero le habla menos al que se siente lejos. «Yo soy» y la Pascua son firmes, pero no tocan tanto la distancia. Las de la otra IA tenían errores de citas (sección 11).</p>
+  <p><b>Ofrenda:</b> en el templo nadie se acercaba sin sacrificio; Jesús fue «una sola ofrenda» (He 10:14). No damos para pagar la entrada: damos «sacrificio de alabanza» y para «hacer bien» (He 13:15-16).</p>
+</section>
+
+<section id="ap"><h2>Para decidir <button class="say">🔊</button></h2>
+  <ul>
+    <li class="q">¿Qué escena te mueve más a ti a adorar? Esa suele ser la que mejor se transmite.</li>
+    <li class="q">¿Tu gancho llega a Jesús antes de la invitación a participar?</li>
+    <li class="q">¿El mensaje adora a Dios y, a la vez, el que se siente lejos sale sabiendo que Dios lo ama?</li>
+    <li class="q">¿Evité el tono de regaño («tienen que cambiar») y dejé el de invitación?</li>
+  </ul>
+  <p><label><input type="checkbox" data-save="c1"> Elegí la idea (o la combinación)</label><br>
+  <label><input type="checkbox" data-save="c2"> Pedí ideas a otra IA y las comparé</label><br>
+  <label><input type="checkbox" data-save="c3"> Escribí el gancho</label><br>
+  <label><input type="checkbox" data-save="c4"> Revisé los pasajes en mi Biblia</label><br>
+  <label><input type="checkbox" data-save="c5"> Armé la parte de la ofrenda</label></p>
+  <p><b>Mis ideas y apuntes</b></p>
+  <textarea data-save="notas" rows="7" placeholder="Escribe aquí lo que te gustó, lo que te dio la otra IA, tu gancho…"></textarea>
+  <p class="noprint"><button class="btn pri" onclick="saveCopy()">💾 Descargar copia con mis notas</button> <button class="btn" onclick="copySummary()">💬 Copiar resumen para WhatsApp</button></p>
+</section>
+
+<section id="rep" class="noprint"><h2>Repaso <button class="say">🔊</button></h2>
+  <p><b>Para memorizar</b> (Ap 5:12)</p>
+  <div class="mem" id="mem"></div>
+  <p><button class="btn" onclick="memStep(1)">Ocultar más</button> <button class="btn" onclick="memStep(-1)">Mostrar más</button> <button class="btn" onclick="memStep(0)">Empezar de nuevo</button></p>
+  <p><b>Autoevaluación</b></p>
+  <div class="quiz" id="quiz"></div><p class="small" id="score"></p>
+</section>
+
+<section id="plan"><h2>Lectura de 5 días <button class="say">🔊</button></h2>
+  <div class="plan">
+    <div class="d"><b>Día 1</b><span><button class="vref" data-ref="Apocalipsis 5:1-14">Ap 5:1-14</button></span></div>
+    <div class="d"><b>Día 2</b><span><button class="vref" data-ref="Juan 18:1-11">Jn 18:1-11</button></span></div>
+    <div class="d"><b>Día 3</b><span><button class="vref" data-ref="Isaías 6:1-8">Is 6:1-8</button></span></div>
+    <div class="d"><b>Día 4</b><span><button class="vref" data-ref="Colosenses 1:15-23">Col 1:15-23</button></span></div>
+    <div class="d"><b>Día 5</b><span><button class="vref" data-ref="Génesis 22:1-14">Gn 22:1-14</button></span></div>
+  </div>
+</section>
+
+<section id="glo"><h2>Glosario <button class="say">🔊</button></h2><dl class="glos" id="glos"></dl></section>
+
+<section id="ver"><h2>Notas de verificación <button class="say">🔊</button></h2>
+  <ul class="small">
+    <li>Todos los versículos se sacaron de tu <b>rvr1960.json</b> y se comprobaron con un script; la NTV sale de tu <b>ntv_nueva_traduccion_viviente.json</b>.</li>
+    <li>Fuente de estudio: solo <b>MacArthur</b> (macarthur_completo.json). Las ideas, los ganchos, los pasos a la cena y las ideas de ofrenda son <b>propuestas de Claude</b>, no de un comentarista.</li>
+    <li>Los pasajes que ya usaste salen de tus mensajes de la cena guardados en D:\Iglesia\Shalom (de enero 2025 a noviembre 2026).</li>
+    <li>El prompt es el mismo que te di en el chat, con un error de tipeo corregido («seamos»).</li>
+    <li>Las ideas de la otra IA se revisaron con tu RVR1960 y MacArthur; las correcciones se marcan en rojo.</li>
+    <li>Historias reales (26 nov): James Harrison (BBC Mundo, AP, Cruz Roja Australiana), mina San José y Manuel González (Codelco, Cooperativa, CNN Chile), Maximiliano Kolbe (Museo de Auschwitz), Wesley Autrey (NYT, CBS, Carnegie Hero Fund), «La luz del mundo» de Holman Hunt (Keble College, Catedral de San Pablo), Getsemaní = «prensa de aceite» (Encyclopedia of the Bible), Desmond Doss (National WWII Museum, NPR), Alister McGrath (<i>Doubting</i>, vía Christianity Today). Sin fuente original: John Duncan. Ficción: la gallina/pájaro de Yellowstone (TruthOrFiction, con declaraciones de National Geographic y del parque). Leyenda: el pelícano.</li>
+    <li>El audio usa las voces de tu navegador; en Edge suenan mejor las voces «Natural».</li>
+  </ul>
+</section>
+</div>
+<div class="player" id="player" role="region" aria-label="Lectura en voz alta">
+  <div class="row">
+    <button class="btn" id="pPrev" title="Anterior">⏮</button>
+    <button class="btn pri" id="pPlay" title="Reproducir / pausar">⏸</button>
+    <button class="btn" id="pNext" title="Siguiente">⏭</button>
+    <button class="btn" id="pStop" title="Detener">⏹</button>
+    <select id="pRate" title="Velocidad"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select>
+    <select id="pVoice" title="Voz"></select>
+  </div>
+  <div class="now" id="pNow"></div>
+</div>
+<div class="pop" id="pop" role="dialog"></div>
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="data">{"verses": {"1 Corintios 10:4": [[4, "y todos bebieron la misma bebida espiritual; porque bebían de la roca espiritual que los seguía, y la roca era Cristo."]], "1 Corintios 15:54": [[54, "Y cuando esto corruptible se haya vestido de incorrupción, y esto mortal se haya vestido de inmortalidad, entonces se cumplirá la palabra que está escrita: Sorbida es la muerte en victoria."]], "1 Corintios 5:7": [[7, "Limpiaos, pues, de la vieja levadura, para que seáis nueva masa, sin levadura como sois; porque nuestra pascua, que es Cristo, ya fue sacrificada por nosotros."]], "2 Samuel 9:13": [[13, "Y moraba Mefi-boset en Jerusalén, porque comía siempre a la mesa del rey; y estaba lisiado de ambos pies."]], "Apocalipsis 3:14": [[14, "Y escribe al ángel de la iglesia en Laodicea: He aquí el Amén, el testigo fiel y verdadero, el principio de la creación de Dios, dice esto:"]], "Apocalipsis 4:10-11": [[10, "los veinticuatro ancianos se postran delante del que está sentado en el trono, y adoran al que vive por los siglos de los siglos, y echan sus coronas delante del trono, diciendo:"], [11, "Señor, digno eres de recibir la gloria y la honra y el poder; porque tú creaste todas las cosas, y por tu voluntad existen y fueron creadas."]], "Apocalipsis 5:1-14": [[1, "Y vi en la mano derecha del que estaba sentado en el trono un libro escrito por dentro y por fuera, sellado con siete sellos."], [2, "Y vi a un ángel fuerte que pregonaba a gran voz: ¿Quién es digno de abrir el libro y desatar sus sellos?"], [3, "Y ninguno, ni en el cielo ni en la tierra ni debajo de la tierra, podía abrir el libro, ni aun mirarlo."], [4, "Y lloraba yo mucho, porque no se había hallado a ninguno digno de abrir el libro, ni de leerlo, ni de mirarlo."], [5, "Y uno de los ancianos me dijo: No llores. He aquí que el León de la tribu de Judá, la raíz de David, ha vencido para abrir el libro y desatar sus siete sellos."], [6, "Y miré, y vi que en medio del trono y de los cuatro seres vivientes, y en medio de los ancianos, estaba en pie un Cordero como inmolado, que tenía siete cuernos, y siete ojos, los cuales son los siete espíritus de Dios enviados por toda la tierra."], [7, "Y vino, y tomó el libro de la mano derecha del que estaba sentado en el trono."], [8, "Y cuando hubo tomado el libro, los cuatro seres vivientes y los veinticuatro ancianos se postraron delante del Cordero; todos tenían arpas, y copas de oro llenas de incienso, que son las oraciones de los santos;"], [9, "y cantaban un nuevo cántico, diciendo: Digno eres de tomar el libro y de abrir sus sellos; porque tú fuiste inmolado, y con tu sangre nos has redimido para Dios, de todo linaje y lengua y pueblo y nación;"], [10, "y nos has hecho para nuestro Dios reyes y sacerdotes, y reinaremos sobre la tierra."], [11, "Y miré, y oí la voz de muchos ángeles alrededor del trono, y de los seres vivientes, y de los ancianos; y su número era millones de millones,"], [12, "que decían a gran voz: El Cordero que fue inmolado es digno de tomar el poder, las riquezas, la sabiduría, la fortaleza, la honra, la gloria y la alabanza."], [13, "Y a todo lo creado que está en el cielo, y sobre la tierra, y debajo de la tierra, y en el mar, y a todas las cosas que en ellos hay, oí decir: Al que está sentado en el trono, y al Cordero, sea la alabanza, la honra, la gloria y el poder, por los siglos de los siglos."], [14, "Los cuatro seres vivientes decían: Amén; y los veinticuatro ancianos se postraron sobre sus rostros y adoraron al que vive por los siglos de los siglos."]], "Apocalipsis 5:8": [[8, "Y cuando hubo tomado el libro, los cuatro seres vivientes y los veinticuatro ancianos se postraron delante del Cordero; todos tenían arpas, y copas de oro llenas de incienso, que son las oraciones de los santos;"]], "Colosenses 1:15-23": [[15, "Él es la imagen del Dios invisible, el primogénito de toda creación."], [16, "Porque en él fueron creadas todas las cosas, las que hay en los cielos y las que hay en la tierra, visibles e invisibles; sean tronos, sean dominios, sean principados, sean potestades; todo fue creado por medio de él y para él."], [17, "Y él es antes de todas las cosas, y todas las cosas en él subsisten;"], [18, "y él es la cabeza del cuerpo que es la iglesia, él que es el principio, el primogénito de entre los muertos, para que en todo tenga la preeminencia;"], [19, "por cuanto agradó al Padre que en él habitase toda plenitud,"], [20, "y por medio de él reconciliar consigo todas las cosas, así las que están en la tierra como las que están en los cielos, haciendo la paz mediante la sangre de su cruz."], [21, "Y a vosotros también, que erais en otro tiempo extraños y enemigos en vuestra mente, haciendo malas obras, ahora os ha reconciliado"], [22, "en su cuerpo de carne, por medio de la muerte, para presentaros santos y sin mancha e irreprensibles delante de él;"], [23, "si en verdad permanecéis fundados y firmes en la fe, y sin moveros de la esperanza del evangelio que habéis oído, el cual se predica en toda la creación que está debajo del cielo; del cual yo Pablo fui hecho ministro."]], "Ezequiel 36:26": [[26, "Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros; y quitaré de vuestra carne el corazón de piedra, y os daré un corazón de carne."]], "Génesis 22:1-14": [[1, "Aconteció después de estas cosas, que probó Dios a Abraham, y le dijo: Abraham. Y él respondió: Heme aquí."], [2, "Y dijo: Toma ahora tu hijo, tu único, Isaac, a quien amas, y vete a tierra de Moriah, y ofrécelo allí en holocausto sobre uno de los montes que yo te diré."], [3, "Y Abraham se levantó muy de mañana, y enalbardó su asno, y tomó consigo dos siervos suyos, y a Isaac su hijo; y cortó leña para el holocausto, y se levantó, y fue al lugar que Dios le dijo."], [4, "Al tercer día alzó Abraham sus ojos, y vio el lugar de lejos."], [5, "Entonces dijo Abraham a sus siervos: Esperad aquí con el asno, y yo y el muchacho iremos hasta allí y adoraremos, y volveremos a vosotros."], [6, "Y tomó Abraham la leña del holocausto, y la puso sobre Isaac su hijo, y él tomó en su mano el fuego y el cuchillo; y fueron ambos juntos."], [7, "Entonces habló Isaac a Abraham su padre, y dijo: Padre mío. Y él respondió: Heme aquí, mi hijo. Y él dijo: He aquí el fuego y la leña; mas ¿dónde está el cordero para el holocausto?"], [8, "Y respondió Abraham: Dios se proveerá de cordero para el holocausto, hijo mío. E iban juntos."], [9, "Y cuando llegaron al lugar que Dios le había dicho, edificó allí Abraham un altar, y compuso la leña, y ató a Isaac su hijo, y lo puso en el altar sobre la leña."], [10, "Y extendió Abraham su mano y tomó el cuchillo para degollar a su hijo."], [11, "Entonces el ángel de Jehová le dio voces desde el cielo, y dijo: Abraham, Abraham. Y él respondió: Heme aquí."], [12, "Y dijo: No extiendas tu mano sobre el muchacho, ni le hagas nada; porque ya conozco que temes a Dios, por cuanto no me rehusaste tu hijo, tu único."], [13, "Entonces alzó Abraham sus ojos y miró, y he aquí a sus espaldas un carnero trabado en un zarzal por sus cuernos; y fue Abraham y tomó el carnero, y lo ofreció en holocausto en lugar de su hijo."], [14, "Y llamó Abraham el nombre de aquel lugar, Jehová proveerá. Por tanto se dice hoy: En el monte de Jehová será provisto."]], "Hebreos 1:3": [[3, "el cual, siendo el resplandor de su gloria, y la imagen misma de su sustancia, y quien sustenta todas las cosas con la palabra de su poder, habiendo efectuado la purificación de nuestros pecados por medio de sí mismo, se sentó a la diestra de la Majestad en las alturas,"]], "Hebreos 9:12": [[12, "y no por sangre de machos cabríos ni de becerros, sino por su propia sangre, entró una vez para siempre en el Lugar Santísimo, habiendo obtenido eterna redención."]], "Isaías 25:8": [[8, "Destruirá a la muerte para siempre; y enjugará Jehová el Señor toda lágrima de todos los rostros; y quitará la afrenta de su pueblo de toda la tierra; porque Jehová lo ha dicho."]], "Isaías 6:1-8": [[1, "En el año que murió el rey Uzías vi yo al Señor sentado sobre un trono alto y sublime, y sus faldas llenaban el templo."], [2, "Por encima de él había serafines; cada uno tenía seis alas; con dos cubrían sus rostros, con dos cubrían sus pies, y con dos volaban."], [3, "Y el uno al otro daba voces, diciendo: Santo, santo, santo, Jehová de los ejércitos; toda la tierra está llena de su gloria."], [4, "Y los quiciales de las puertas se estremecieron con la voz del que clamaba, y la casa se llenó de humo."], [5, "Entonces dije: ¡Ay de mí! que soy muerto; porque siendo hombre inmundo de labios, y habitando en medio de pueblo que tiene labios inmundos, han visto mis ojos al Rey, Jehová de los ejércitos."], [6, "Y voló hacia mí uno de los serafines, teniendo en su mano un carbón encendido, tomado del altar con unas tenazas;"], [7, "y tocando con él sobre mi boca, dijo: He aquí que esto tocó tus labios, y es quitada tu culpa, y limpio tu pecado."], [8, "Después oí la voz del Señor, que decía: ¿A quién enviaré, y quién irá por nosotros? Entonces respondí yo: Heme aquí, envíame a mí."]], "Isaías 6:6-7": [[6, "Y voló hacia mí uno de los serafines, teniendo en su mano un carbón encendido, tomado del altar con unas tenazas;"], [7, "y tocando con él sobre mi boca, dijo: He aquí que esto tocó tus labios, y es quitada tu culpa, y limpio tu pecado."]], "Jeremías 31:34": [[34, "Y no enseñará más ninguno a su prójimo, ni ninguno a su hermano, diciendo: Conoce a Jehová; porque todos me conocerán, desde el más pequeño de ellos hasta el más grande, dice Jehová; porque perdonaré la maldad de ellos, y no me acordaré más de su pecado."]], "Juan 15:1": [[1, "Yo soy la vid verdadera, y mi Padre es el labrador."]], "Juan 18:1-11": [[1, "Habiendo dicho Jesús estas cosas, salió con sus discípulos al otro lado del torrente de Cedrón, donde había un huerto, en el cual entró con sus discípulos."], [2, "Y también Judas, el que le entregaba, conocía aquel lugar, porque muchas veces Jesús se había reunido allí con sus discípulos."], [3, "Judas, pues, tomando una compañía de soldados, y alguaciles de los principales sacerdotes y de los fariseos, fue allí con linternas y antorchas, y con armas."], [4, "Pero Jesús, sabiendo todas las cosas que le habían de sobrevenir, se adelantó y les dijo: ¿A quién buscáis?"], [5, "Le respondieron: A Jesús nazareno. Jesús les dijo: Yo soy. Y estaba también con ellos Judas, el que le entregaba."], [6, "Cuando les dijo: Yo soy, retrocedieron, y cayeron a tierra."], [7, "Volvió, pues, a preguntarles: ¿A quién buscáis? Y ellos dijeron: A Jesús nazareno."], [8, "Respondió Jesús: Os he dicho que yo soy; pues si me buscáis a mí, dejad ir a éstos;"], [9, "para que se cumpliese aquello que había dicho: De los que me diste, no perdí ninguno."], [10, "Entonces Simón Pedro, que tenía una espada, la desenvainó, e hirió al siervo del sumo sacerdote, y le cortó la oreja derecha. Y el siervo se llamaba Malco."], [11, "Jesús entonces dijo a Pedro: Mete tu espada en la vaina; la copa que el Padre me ha dado, ¿no la he de beber?"]], "Juan 1:29": [[29, "El siguiente día vio Juan a Jesús que venía a él, y dijo: He aquí el Cordero de Dios, que quita el pecado del mundo."]], "Juan 8:58": [[58, "Jesús les dijo: De cierto, de cierto os digo: Antes que Abraham fuese, yo soy."]], "Lucas 22:20": [[20, "De igual manera, después que hubo cenado, tomó la copa, diciendo: Esta copa es el nuevo pacto en mi sangre, que por vosotros se derrama."]], "Mateo 26:29": [[29, "Y os digo que desde ahora no beberé más de este fruto de la vid, hasta aquel día en que lo beba nuevo con vosotros en el reino de mi Padre."]], "Mateo 27:51": [[51, "Y he aquí, el velo del templo se rasgó en dos, de arriba abajo; y la tierra tembló, y las rocas se partieron;"]], "Romanos 8:32": [[32, "El que no escatimó ni a su propio Hijo, sino que lo entregó por todos nosotros, ¿cómo no nos dará también con él todas las cosas?"]], "Éxodo 12:12-13": [[12, "Pues yo pasaré aquella noche por la tierra de Egipto, y heriré a todo primogénito en la tierra de Egipto, así de los hombres como de las bestias; y ejecutaré mis juicios en todos los dioses de Egipto. Yo Jehová."], [13, "Y la sangre os será por señal en las casas donde vosotros estéis; y veré la sangre y pasaré de vosotros, y no habrá en vosotros plaga de mortandad cuando hiera la tierra de Egipto."]], "Éxodo 12:3-6": [[3, "Hablad a toda la congregación de Israel, diciendo: En el diez de este mes tómese cada uno un cordero según las familias de los padres, un cordero por familia."], [4, "Mas si la familia fuere tan pequeña que no baste para comer el cordero, entonces él y su vecino inmediato a su casa tomarán uno según el número de las personas; conforme al comer de cada hombre, haréis la cuenta sobre el cordero."], [5, "El animal será sin defecto, macho de un año; lo tomaréis de las ovejas o de las cabras."], [6, "Y lo guardaréis hasta el día catorce de este mes, y lo inmolará toda la congregación del pueblo de Israel entre las dos tardes."]], "Éxodo 17:5": [[5, "Y Jehová dijo a Moisés: Pasa delante del pueblo, y toma contigo de los ancianos de Israel; y toma también en tu mano tu vara con que golpeaste el río, y ve."]], "Éxodo 17:6": [[6, "He aquí que yo estaré delante de ti allí sobre la peña en Horeb; y golpearás la peña, y saldrán de ella aguas, y beberá el pueblo. Y Moisés lo hizo así en presencia de los ancianos de Israel."]]}, "chains": {}, "glos": {"subrayado": {"t": "subrayado", "d": "Así se marcan las palabras que tienen explicación.", "s": "Explicación de Claude"}, "inmolado": {"t": "inmolado", "d": "Sacrificado, muerto como ofrenda. «Como inmolado»: se le ven las marcas de su muerte, pero está de pie y con vida.", "s": "MacArthur (Ap 5:6)"}, "leon": {"t": "León de la tribu de Judá", "d": "Uno de los títulos más antiguos del Mesías (Gn 49:8-12); habla de su fuerza.", "s": "MacArthur (Ap 5:5)"}, "raiz": {"t": "la raíz de David", "d": "Título del Mesías: anuncia que vendría de la familia de David (Is 11:1-10).", "s": "MacArthur (Ap 5:5)"}, "redimido": {"t": "redimido", "d": "Comprado, rescatado pagando un precio. Aquí el precio fue la sangre del Cordero.", "s": "Explicación de Claude"}, "serafines": {"t": "serafines", "d": "Seres celestiales que están ante el trono de Dios y lo adoran. Solo se mencionan con ese nombre en Isaías 6.", "s": "Explicación de Claude"}, "ejercitos": {"t": "Jehová de los ejércitos", "d": "Nombre de Dios que muestra que Él gobierna sobre todos los ejércitos del cielo y de la tierra.", "s": "Explicación de Claude"}, "subsisten": {"t": "subsisten", "d": "Literalmente «se mantienen juntas»: Cristo sostiene el universo y lo mantiene en orden.", "s": "MacArthur (Col 1:17)"}, "reconciliar": {"t": "reconciliar", "d": "Volver a poner en paz una relación rota. Dios restaura la relación del pecador con Él por medio de Jesucristo.", "s": "MacArthur (Col 1:20)"}, "holocausto": {"t": "holocausto", "d": "Ofrenda que se quemaba entera sobre el altar.", "s": "Explicación de Claude"}, "quebrantado": {"t": "quebrantado", "d": "Con el corazón roto o humillado; alguien que ya no confía en sí mismo.", "s": "Explicación de Claude"}, "velo": {"t": "velo del templo", "d": "La cortina que bloqueaba la entrada al Lugar Santísimo; símbolo de la separación entre los hombres y la presencia de Dios. Se rasgó de arriba abajo cuando murió Jesús.", "s": "MacArthur (Mt 27:51; He 10:20)"}, "lodebar": {"t": "Lodebar", "d": "Ciudad de Galaad, al este del Jordán, unos 16 km al sur del Mar de Galilea: lejos de Jerusalén, donde vivía el rey.", "s": "MacArthur (2 S 9:4)"}, "lisiado": {"t": "lisiado", "d": "Con una lesión que no le dejaba caminar bien. Mefi-boset quedó así desde niño (2 S 4:4).", "s": "Explicación de Claude"}, "perromuerto": {"t": "perro muerto", "d": "Algo despreciable e inútil. Mefi-boset se veía así porque no merecía la bondad del rey ni tenía cómo devolverla.", "s": "MacArthur (2 S 9:8)"}, "publicanos": {"t": "publicanos", "d": "Cobradores de impuestos para Roma; la gente los veía como traidores y pecadores.", "s": "Explicación de Claude"}}, "quiz": [{"p": "Cuando le anunciaron al León de la tribu de Judá, ¿qué vio Juan?", "o": ["Un león de pie junto al trono", "Un Cordero como inmolado, en pie", "Un anciano con el libro de siete sellos", "Un ángel fuerte que pregonaba"], "a": 1, "e": "Ap 5:6: «estaba en pie un Cordero como inmolado». El ángel fuerte y el libro sellado aparecen antes, en los vv. 1-2."}, {"p": "¿Qué pasó en el huerto cuando Jesús dijo «Yo soy»?", "o": ["Los soldados lo ataron enseguida", "Los discípulos cayeron de rodillas", "Retrocedieron y cayeron a tierra", "Pedro le cortó la oreja a Judas"], "a": 2, "e": "Jn 18:6. Pedro sí sacó la espada, pero hirió a Malco, el siervo del sumo sacerdote (v. 10)."}, {"p": "Según Juan 12:41, ¿de quién era la gloria que vio Isaías?", "o": ["La gloria de Jesús", "La gloria del rey Uzías", "La gloria de los serafines", "La gloria del templo"], "a": 0, "e": "Juan dice que Isaías «vio su gloria, y habló acerca de él», es decir, de Jesús."}, {"p": "Según MacArthur, ¿para qué fue la limpieza con el carbón de Isaías 6:7?", "o": ["Para salvar a Isaías de su pecado", "Para que Isaías viera el trono", "Para prepararlo a servir al Señor", "Para quitar la lepra de Uzías"], "a": 2, "e": "MacArthur: es purificación para el servicio especial al Señor, no salvación. Por eso no hay que decir que el carbón «es» la cruz."}, {"p": "Según 2 Samuel 9, ¿qué le prometió David a Mefi-boset?", "o": ["Un puesto en su ejército real", "Que comería siempre a su mesa", "Una casa nueva en Lodebar", "Que sanaría sus dos pies"], "a": 1, "e": "2 S 9:7: «tú comerás siempre a mi mesa». Y siguió lisiado de ambos pies (v. 13): el lugar en la mesa no dependía de que estuviera sano."}, {"p": "Según Efesios 2:13, ¿cómo fueron hechos cercanos los que estaban lejos?", "o": ["Por la sangre de Cristo", "Por guardar la ley de Moisés", "Por sus buenas obras", "Por ir al templo cada año"], "a": 0, "e": "«Habéis sido hechos cercanos por la sangre de Cristo» (Ef 2:13)."}, {"p": "Según Colosenses 1:20, ¿por medio de qué se hizo la paz?", "o": ["Del bautismo en el Jordán", "De la ley dada en el Sinaí", "Del perdón entre hermanos", "De la sangre de su cruz"], "a": 3, "e": "«Haciendo la paz mediante la sangre de su cruz» (Col 1:20)."}], "mem": "que decían a gran voz: El Cordero que fue inmolado es digno de tomar el poder, las riquezas, la sabiduría, la fortaleza, la honra, la gloria y la alabanza.", "summary": "✝️ Cena del Señor · 29 nov · ideas\n\n🎯 Historias reales (comprobadas):\n⭐ El hombre del brazo de oro → la copa (Mt 26:28)\n• El primero en bajar y el último en salir → el pan (Jn 6:38-39)\n• Murió en lugar de otro (Ro 5:7-8)\n• Debajo del tren (Is 53:5)\n• Una puerta sin manija (Ap 3:20)\n• Casa de pan (Lc 2:7; Jn 6:35)\n\n⚠️ La gallina de Yellowstone es una historia inventada.", "file": "Ideas-Cena-29nov.html", "icono": "copa"}</script>
+<script>
+var D = JSON.parse(document.getElementById('data').textContent);
+var KEY = 'apuntes:' + document.title;
+function store(k,v){ try{ if(v===undefined){ return localStorage.getItem(KEY+':'+k); } localStorage.setItem(KEY+':'+k,v); }catch(e){ return null; } }
+function toast(t){ var el=document.getElementById('toast'); el.textContent=t; el.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(function(){el.style.display='none';},2200); }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+/* ---------- tema y letra ---------- */
+function toggleTheme(){
+  var r=document.documentElement;
+  var dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? "light" : "dark"; store('theme', r.dataset.theme);
+}
+function fontStep(d){
+  var cur = parseFloat(store('fs')||'18'); cur = Math.max(13, Math.min(24, cur + d*1.5));
+  document.documentElement.style.setProperty('--fs', cur+'px'); store('fs', String(cur));
+}
+(function(){ var t=store('theme'); if(t) document.documentElement.dataset.theme=t; var f=store('fs'); if(f) document.documentElement.style.setProperty('--fs', f+'px'); })();
+
+/* ---------- ventana emergente (glosario, citas, cadenas) ---------- */
+var pop = document.getElementById('pop');
+function openPop(anchor, html){
+  pop.innerHTML = '<button class="x" aria-label="Cerrar" onclick="closePop()">×</button>' + html;
+  pop.classList.add('on');
+  var r = anchor.getBoundingClientRect(), w = pop.offsetWidth;
+  var left = Math.min(Math.max(12, r.left + window.scrollX), window.scrollX + document.documentElement.clientWidth - w - 12);
+  var top = r.bottom + window.scrollY + 8;
+  if (r.bottom + pop.offsetHeight + 16 > window.innerHeight && r.top > pop.offsetHeight + 16) top = r.top + window.scrollY - pop.offsetHeight - 8;
+  pop.style.left = left+'px'; pop.style.top = top+'px';
+}
+function closePop(){ pop.classList.remove('on'); }
+function verseHtml(ref){
+  var v = D.verses[ref];
+  if(!v) return '<p>No encontré este pasaje en tu RVR1960.</p>';
+  return v.map(function(x){ return '<sup>'+x[0]+'</sup>'+esc(x[1]); }).join(' ');
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest('.g'), vr = e.target.closest('.vref'), ch = e.target.closest('.chain');
+  if (g){ var t = D.glos[g.dataset.g]; if(t) openPop(g, '<h4>'+esc(t.t)+'</h4><div>'+t.d+'</div><div class="src">Fuente: '+esc(t.s)+'</div>'); e.stopPropagation(); return; }
+  if (vr){ openPop(vr, '<h4>'+esc(vr.dataset.ref)+'</h4><div style="font-family:var(--f-body)">'+verseHtml(vr.dataset.ref)+'</div><div class="src">RVR1960</div>'); e.stopPropagation(); return; }
+  if (ch){ var c = D.chains[ch.dataset.chain]; if(!c) return;
+    var items = c.r.map(function(ref){ var v=D.verses[ref]; return '<div><b>'+esc(ref)+'</b> '+(v? esc(v.map(function(x){return x[1];}).join(' ')) : '')+'</div>'; }).join('');
+    openPop(ch, '<h4>Cadena '+esc(ch.dataset.chain)+' · '+esc(c.t)+'</h4><div class="small">'+c.r.length+' eslabones, en orden bíblico</div><div class="list">'+items+'</div><div class="src">Thompson + RVR1960</div>'); e.stopPropagation(); return; }
+  if (!e.target.closest('.pop')) closePop();
+});
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closePop(); });
+
+/* ---------- glosario ---------- */
+(function(){
+  var keys = Object.keys(D.glos).filter(function(k){return k!=='subrayado';}).sort(function(a,b){ return D.glos[a].t.localeCompare(D.glos[b].t,'es'); });
+  document.getElementById('glos').innerHTML = keys.map(function(k){ var t=D.glos[k]; return '<dt>'+esc(t.t)+'</dt><dd>'+t.d+' <span class="src">('+esc(t.s)+')</span></dd>'; }).join('');
+})();
+
+/* ---------- lectura en voz alta ---------- */
+var A = { q:[], i:0, on:false, playing:false, token:0, voice:null, rate:1, errs:0 };
+var SEL = 'h1, .sub, h2, .q, p, li, .key, .me, .study, .warn, .verse .r, .chip, tr, dt, dd';
+function readable(root){
+  var all = Array.prototype.slice.call(root.querySelectorAll(SEL));
+  return all.filter(function(el){
+    if (el.closest('details, .noprint, .player, .pop, nav, .bar, #rep, #plan, #ver')) return false;
+    if (el.matches('tr') && el.querySelector('th')) return false;
+    var p = el.parentElement.closest(SEL); return !p || !root.contains(p);
+  });
+}
+var ABBR = {'Gn':'Génesis','Éx':'Éxodo','Ex':'Éxodo','Lv':'Levítico','Nm':'Números','Dt':'Deuteronomio','Jos':'Josué','Jue':'Jueces','1 S':'1 Samuel','2 S':'2 Samuel','1 R':'1 Reyes','2 R':'2 Reyes','Sal':'Salmos','Pr':'Proverbios','Is':'Isaías','Jer':'Jeremías','Ez':'Ezequiel','Dn':'Daniel','Mal':'Malaquías','Mt':'Mateo','Mr':'Marcos','Lc':'Lucas','Jn':'Juan','Hch':'Hechos','Ro':'Romanos','1 Co':'1 Corintios','2 Co':'2 Corintios','Gá':'Gálatas','Ef':'Efesios','Fil':'Filipenses','Col':'Colosenses','Cl':'Colosenses','1 Ts':'1 Tesalonicenses','2 Ts':'2 Tesalonicenses','1 Ti':'1 Timoteo','2 Ti':'2 Timoteo','Tit':'Tito','He':'Hebreos','Stg':'Santiago','1 P':'1 Pedro','2 P':'2 Pedro','1 Jn':'1 Juan','Ap':'Apocalipsis'};
+var ABBR_RE = new RegExp('(^|[\\s(;,])(' + Object.keys(ABBR).sort(function(a,b){return b.length-a.length;}).map(function(k){return k.replace(/ /g,'\\s');}).join('|') + ')\\.?\\s(?=\\d)', 'g');
+function speakText(el){
+  var c = el.cloneNode(true);
+  c.querySelectorAll('details, .chains, .say, sup, .src').forEach(function(n){ n.remove(); });
+  c.querySelectorAll('.vref').forEach(function(n){ n.textContent = n.dataset.ref; });
+  c.querySelectorAll('button.chain').forEach(function(n){ n.textContent = n.textContent.split('·').pop().trim(); });
+  c.querySelectorAll('td, th, small, li, dt, dd, br').forEach(function(n){ var last=(n.textContent||'').trim().slice(-1); n.append(/[.!?;:…»”)]/.test(last) ? ' ' : '. '); });
+  var t = c.textContent.replace(/\s+/g,' ').replace(/:c\b/g,'').replace(/[🔊💾📋⏮⏭⏸⏹▶✨•]/g,'').replace(/→/g,', ').replace(/\bXD\b/g,'equis de');
+  t = t.replace(ABBR_RE, function(m, pre, ab){ return pre + ABBR[ab.replace(/\s+/g,' ')] + ' '; })
+       .replace(/\bcp\.\s/g,'compárese ').replace(/\bvv\.\s/g,'versículos ').replace(/\bv\.\s/g,'versículo ').replace(/\bLit\.\s/g,'Literalmente ')
+       .replace(/\b([123])\s(Samuel|Reyes|Crónicas)\b/g,function(m,n,b){ return ['Primero','Segundo','Tercero'][n-1]+' de '+b; })
+       .replace(/\b([123])\s(Corintios|Tesalonicenses|Timoteo|Pedro|Juan)\b/g,function(m,n,b){ return ['Primera','Segunda','Tercera'][n-1]+' de '+b; })
+       .replace(/(\d+):(\d+)-(\d+)/g,'$1, versículos $2 al $3').replace(/(\d+):(\d+)/g,'$1, versículo $2');
+  return t.replace(/\s+([.,;])/g,'$1').replace(/\.\s*\./g,'.').trim();
+}
+function chunks(t){
+  var out=[], parts=t.match(/[^.!?;…]+[.!?;…»”)]*\s*/g)||[t], cur='';
+  parts.forEach(function(p){
+    if(p.length>240){ (p.match(/[^,]+,?\s*/g)||[p]).forEach(function(q){ if((cur+q).length>220 && cur){ out.push(cur.trim()); cur=q; } else cur+=q; }); return; }
+    if((cur+p).length>220 && cur){ out.push(cur.trim()); cur=p; } else cur+=p;
+  });
+  if(cur.trim()) out.push(cur.trim()); return out;
+}
+function buildQueue(from){
+  var els = readable(document.querySelector('.wrap')), q=[];
+  els.forEach(function(el){ var t=speakText(el); if(t) chunks(t).forEach(function(c){ q.push({el:el,t:c}); }); });
+  A.q=q; A.i=0;
+  if(from){ for(var k=0;k<q.length;k++){ if(from.contains(q[k].el)){ A.i=k; break; } } }
+}
+function voices(){
+  if(!('speechSynthesis' in window)) return [];
+  return speechSynthesis.getVoices().filter(function(v){ return v.name && v.lang && /^es/i.test(v.lang) && !/undefined/i.test(v.name); })
+    .sort(function(a,b){ function s(v){ return (/natural/i.test(v.name)?0:10) + (/es-PE/i.test(v.lang)?0:/es-(MX|US|419|CO|AR|CL)/i.test(v.lang)?1:2); } return s(a)-s(b); });
+}
+function fillVoices(){
+  var sel=document.getElementById('pVoice'), vs=voices(), saved=store('voice');
+  sel.innerHTML = vs.map(function(v,i){ return '<option value="'+i+'">'+esc(v.name.replace(/^Microsoft\s+/,'').replace(/\s*Online \(Natural\)/,' (Natural)'))+' · '+v.lang+'</option>'; }).join('') || '<option>Sin voces en español</option>';
+  var idx = Math.max(0, vs.findIndex(function(v){ return v.name===saved; }));
+  sel.value = String(idx); A.voice = vs[idx] || null;
+}
+if('speechSynthesis' in window){ fillVoices(); speechSynthesis.onvoiceschanged = fillVoices; }
+function hl(el){ document.querySelectorAll('.reading').forEach(function(n){n.classList.remove('reading');}); if(el){ el.classList.add('reading'); el.scrollIntoView({block:'center',behavior:'smooth'}); } }
+function speakNext(){
+  if(!A.playing) return;
+  if(A.i>=A.q.length){ stopAll(); toast('Fin de la lectura'); return; }
+  var it=A.q[A.i], u=new SpeechSynthesisUtterance(it.t), my=++A.token;
+  u.lang = A.voice ? A.voice.lang : 'es-PE'; if(A.voice) u.voice=A.voice; u.rate=A.rate;
+  u.onend = function(){ if(my!==A.token) return; A.errs=0; A.i++; speakNext(); };
+  u.onerror = function(ev){ if(my!==A.token || ev.error==='interrupted' || ev.error==='canceled') return;
+    if(++A.errs>=3){ stopAll(); toast('No se pudo usar la voz. Prueba otra voz o abre el archivo en Edge o Chrome.'); return; }
+    A.i++; speakNext(); };
+  hl(it.el);
+  var h = it.el.closest('section'); h = h && h.querySelector('h2');
+  document.getElementById('pNow').textContent = (h? h.textContent.replace('🔊','').trim()+' — ' : '') + it.t;
+  speechSynthesis.speak(u);
+}
+function visibleEl(){
+  var els = readable(document.querySelector('.wrap')), mid = innerHeight/2, best = null, bd = 1e9;
+  els.forEach(function(e){ var r = e.getBoundingClientRect(); if(r.bottom < 120 || r.top > innerHeight) return; var d = Math.abs((r.top + r.bottom)/2 - mid); if(d < bd){ bd = d; best = e; } });
+  return best;
+}
+function startFrom(el){
+  if(!('speechSynthesis' in window)){ toast('Tu navegador no tiene lectura en voz alta'); return; }
+  if(!voices().length){ toast('No encontré voces en español; se usará la voz por defecto'); }
+  speechSynthesis.cancel(); A.token++; buildQueue(el); A.playing=true;
+  document.getElementById('player').classList.add('on'); document.getElementById('pPlay').textContent='⏸'; speakNext();
+}
+function pauseResume(){
+  if(!A.q.length){ startFrom(visibleEl()); return; }
+  if(A.playing){ A.playing=false; A.token++; speechSynthesis.cancel(); document.getElementById('pPlay').textContent='▶'; }
+  else { A.playing=true; document.getElementById('pPlay').textContent='⏸'; speakNext(); }
+}
+function jump(d){ A.token++; speechSynthesis.cancel(); var cur=A.q[A.i]&&A.q[A.i].el;
+  if(d>0){ while(A.i<A.q.length && A.q[A.i].el===cur) A.i++; } else { while(A.i>0 && A.q[A.i-1].el===cur) A.i--; if(A.i>0){ var prev=A.q[A.i-1].el; A.i--; while(A.i>0 && A.q[A.i-1].el===prev) A.i--; } }
+  if(A.playing) speakNext(); else hl(A.q[A.i]&&A.q[A.i].el); }
+function stopAll(){ A.playing=false; A.token++; if('speechSynthesis' in window) speechSynthesis.cancel(); hl(null); document.getElementById('pPlay').textContent='▶'; }
+document.getElementById('playAll').onclick=function(){ startFrom(visibleEl()); };
+document.getElementById('pPlay').onclick=pauseResume;
+document.getElementById('pStop').onclick=stopAll;
+document.getElementById('pNext').onclick=function(){ jump(1); };
+document.getElementById('pPrev').onclick=function(){ jump(-1); };
+document.getElementById('pRate').onchange=function(){ A.rate=parseFloat(this.value); store('rate',this.value); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+document.getElementById('pVoice').onchange=function(){ var v=voices()[+this.value]; A.voice=v||null; if(v) store('voice',v.name); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+(function(){ var r=store('rate'); if(r){ A.rate=parseFloat(r); document.getElementById('pRate').value=r; } })();
+document.querySelectorAll('h2 .say').forEach(function(b){ b.title='Escuchar esta sección'; b.onclick=function(){ var sc=b.closest('section'); buildQueue(sc); if(!A.q.some(function(x){ return sc.contains(x.el); })){ toast('Esta sección no tiene texto para leer'); return; } startFrom(sc); }; });
+
+/* ---------- memorizar ---------- */
+var MEM = D.mem.split(' '), memLevel=0, memOrder=MEM.map(function(_,i){return i;}).sort(function(a,b){ return ((a*7919)%MEM.length)-((b*7919)%MEM.length); });
+function memRender(){
+  var hide = Math.round(MEM.length * memLevel/5), hidden = {};
+  memOrder.slice(0,hide).forEach(function(i){ hidden[i]=1; });
+  document.getElementById('mem').innerHTML = MEM.map(function(w,i){ return '<span class="w'+(hidden[i]?' h':'')+'">'+esc(w)+'</span>'; }).join(' ');
+}
+function memStep(d){ memLevel = d===0 ? 0 : Math.max(0, Math.min(5, memLevel+d)); memRender(); }
+document.getElementById('mem').addEventListener('click', function(e){ var w=e.target.closest('.w.h'); if(w) w.classList.remove('h'); });
+memRender();
+
+/* ---------- autoevaluación ---------- */
+(function(){
+  var box=document.getElementById('quiz'), ok=0, done=0;
+  box.innerHTML = D.quiz.map(function(q,qi){
+    return '<div class="qq">'+(qi+1)+'. '+esc(q.p)+'</div>' + q.o.map(function(o,oi){ return '<button class="opt" data-q="'+qi+'" data-o="'+oi+'">'+esc(o)+'</button>'; }).join('') + '<p class="exp" id="exp'+qi+'" hidden></p>';
+  }).join('');
+  box.addEventListener('click', function(e){
+    var b=e.target.closest('.opt'); if(!b) return; var qi=+b.dataset.q, q=D.quiz[qi];
+    if(box.querySelector('.opt[data-q="'+qi+'"].ok, .opt[data-q="'+qi+'"].bad')) return;
+    var right = +b.dataset.o===q.a; b.classList.add(right?'ok':'bad');
+    if(!right) box.querySelector('.opt[data-q="'+qi+'"][data-o="'+q.a+'"]').classList.add('ok');
+    var ex=document.getElementById('exp'+qi); ex.hidden=false; ex.textContent=(right?'¡Bien! ':'Casi. ')+q.e;
+    done++; if(right) ok++; if(done===D.quiz.length) document.getElementById('score').textContent='Resultado: '+ok+' de '+done+'.';
+  });
+})();
+
+/* ---------- notas personales ---------- */
+document.querySelectorAll('[data-save]').forEach(function(el){
+  var k='f:'+el.dataset.save, v=store(k);
+  if(el.type==='checkbox'){ if(v!==null) el.checked = v==='1'; el.onchange=function(){ store(k, el.checked?'1':'0'); }; }
+  else { if(v!==null) el.value=v; el.oninput=function(){ store(k, el.value); }; }
+});
+function saveCopy(){
+  stopAll(); closePop();
+  document.querySelectorAll('textarea').forEach(function(t){ t.textContent=t.value; });
+  document.querySelectorAll('input[data-save]:not([type=checkbox])').forEach(function(i){ i.setAttribute('value',i.value); });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(c){ if(c.checked) c.setAttribute('checked',''); else c.removeAttribute('checked'); });
+  var cl=document.documentElement.cloneNode(true); [].forEach.call(cl.querySelectorAll('.strip,.rail'), function(e){ e.remove(); }); /* el paisaje y el riel se vuelven a crear al abrir la copia */
+  var html='<!doctype html>\n'+cl.outerHTML;
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  a.download=(D.file||'apuntes').replace(/\.html$/,'')+'-con-mis-notas.html'; document.body.appendChild(a); a.click(); a.remove();
+  toast('Copia descargada');
+}
+function copySummary(){
+  var t=D.summary, n=document.querySelector('textarea[data-save="notas"]').value.trim(); if(n) t+='\n\n📝 Mis reflexiones:\n'+n;
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Resumen copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Resumen copiado'); }, fallback); } else fallback();
+}
+
+/* ---------- copiar todo para mi reflexión (mensaje del domingo) ---------- */
+function buildTodo(){
+  function val(sel){ var e = document.querySelector(sel); return e ? (e.value || '').trim() : ''; }
+  var L = [], h1 = document.querySelector('h1'), kk = document.querySelector('.kicker');
+  L.push('📖 ' + (h1 ? h1.textContent.trim() : document.title) + (kk ? ' — ' + kk.textContent.trim() : ''));
+  var pas = val('[data-save="pasaje"]'), tem = val('[data-save="tema"]');
+  if(pas) L.push('Pasaje: ' + pas); if(tem) L.push('Tema: ' + tem); L.push('');
+  [].forEach.call(document.querySelectorAll('.wrap section[id]'), function(s){
+    if(!/^s\d+$/.test(s.id)) return;
+    var c = s.cloneNode(true);
+    [].forEach.call(c.querySelectorAll('.study, .warn, .chains, .pausa, nav, .who, details, .say, .n, textarea'), function(n){ n.remove(); });
+    var h = c.querySelector('h2'); L.push('■ ' + (h ? h.textContent.trim() : '')); if(h) h.remove();
+    [].forEach.call(c.querySelectorAll('.verse'), function(v){
+      var rr = v.querySelector('.r'), pp = v.querySelector('p'); if(!rr || !pp){ v.remove(); return; }
+      var r = rr.textContent.replace(/·.*$/, '').trim();
+      [].forEach.call(pp.querySelectorAll('sup'), function(n){ n.textContent = ' (' + n.textContent + ') '; });
+      var x = document.createElement('p'); x.textContent = '📖 ' + r + ': ' + pp.textContent.replace(/\s+/g, ' ').trim(); v.replaceWith(x);
+    });
+    [].forEach.call(c.querySelectorAll('p, li, .key, .me, .chip'), function(e){
+      if(e.parentElement.closest('p, li, .key, .me, .chip')) return;
+      var t = e.textContent.replace(/\s+/g, ' ').trim(); if(!t) return;
+      L.push((e.matches('li, .chip') ? '• ' : '') + t);
+    });
+    L.push('');
+  });
+  var n = val('textarea[data-save="notas"]');
+  if(n){ L.push('📝 Mis reflexiones:'); L.push(n); L.push(''); }
+  var acc = [].filter.call(document.querySelectorAll('#ap input[type=checkbox]'), function(c){ return c.checked; })
+    .map(function(c){ return '✔ ' + c.parentElement.textContent.trim(); });
+  if(acc.length){ L.push('Acciones:'); L = L.concat(acc); }
+  return L.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+function copyTodo(){
+  var t = buildTodo();
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Copiado todo: pégalo en tu reflexión'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Copiado todo: pégalo en tu reflexión'); }, fallback); } else fallback();
+}
+
+/* ---------- capa visual: progreso, paisaje, ícono que se llena, riel y pausa ---------- */
+(function(){
+  var R = document.documentElement; R.classList.add('js');
+  if(!document.querySelector('link[href*="Bricolage"]')){ var fl = document.createElement('link'); fl.rel = 'stylesheet'; fl.href = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap'; document.head.appendChild(fl); }
+  var NS = 'http://www.w3.org/2000/svg';
+  function $(id){ return document.getElementById(id); }
+  /* si es una «copia con mis notas», quita los controles que la capa ya había puesto */
+  (function(){ var pi = document.querySelector('.pinfo'), pn = $('pNow'), pp = $('player'); if(pi && pn && pp) pp.appendChild(pn);
+    ['.prog','.strip','.rail','.pfill','.ptab','.pinfo','#bPais'].forEach(function(q){ [].forEach.call(document.querySelectorAll(q), function(e){ e.remove(); }); }); })();
+  var bar = document.querySelector('.bar'); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px');
+
+  /* barra de progreso */
+  var prog = document.createElement('div'); prog.className = 'prog'; prog.setAttribute('aria-hidden','true'); prog.innerHTML = '<i></i>';
+  document.body.insertBefore(prog, document.body.firstChild); var pf = prog.firstChild;
+
+  /* ---- ícono del reproductor (D.icono: copa, cruz, vela o libro) ---- */
+  var ICO = {
+    copa:{d:'M6 6H34C34 20 28 26 20 27C12 26 6 20 6 6Z', top:6, bot:27, extra:'<path d="M20 27V39M12 42H28" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle class="gota" cx="5" cy="9" r="1.8" fill="var(--hl)"/><circle class="gota" cx="35" cy="9" r="1.8" fill="var(--hl)"/>'},
+    cruz:{d:'M17 3H23V15H35V21H23V45H17V21H5V15H17Z', top:3, bot:45, extra:''},
+    vela:{d:'M13 19H27V43H13Z', top:19, bot:43, extra:'<path d="M20 4C24 10 25 13 20 16C15 13 16 10 20 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 43H30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'},
+    libro:{d:'M4 10C12 8 17 9 20 12C23 9 28 8 36 10V38C28 36 23 37 20 40C17 37 12 36 4 38Z', top:8, bot:40, extra:'<path d="M20 12V40" stroke="currentColor" stroke-width="1.5" fill="none"/>'}
+  };
+  var ic = ICO[(D && D.icono) || 'libro'] || ICO.libro;
+  var pl = $('player'); pl.classList.add('on');
+  var fillBox = document.createElement('div'); fillBox.className = 'pfill'; fillBox.title = 'Tu avance en la lectura';
+  fillBox.innerHTML = '<svg viewBox="0 0 40 48" aria-hidden="true"><defs><clipPath id="pClip"><path d="'+ic.d+'"/></clipPath></defs><rect id="pFillR" x="0" y="'+ic.bot+'" width="40" height="0" fill="var(--hl)" clip-path="url(#pClip)"/><path d="'+ic.d+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'+ic.extra+'</svg><span class="pct" id="pPct">0%</span>';
+  pl.insertBefore(fillBox, pl.firstChild);
+  var tab = document.createElement('button'); tab.type = 'button'; tab.className = 'ptab';
+  function setMin(m){ pl.classList.toggle('min', m); document.body.classList.toggle('pmin', m); tab.textContent = m ? '\u25B4 Mostrar' : '\u25BE Ocultar'; tab.title = m ? 'Mostrar la barra de lectura' : 'Ocultar la barra de lectura para ver más texto'; tab.setAttribute('aria-expanded', m ? 'false' : 'true'); store('pmin', m ? '1' : '0'); }
+  tab.onclick = function(){ setMin(!pl.classList.contains('min')); };
+  pl.insertBefore(tab, pl.firstChild); setMin(store('pmin') === '1');
+  var info = document.createElement('div'); info.className = 'pinfo';
+  var now = $('pNow'); pl.appendChild(info); info.appendChild(now);
+  var rng = document.createElement('input'); rng.type = 'range'; rng.id = 'pRange'; rng.min = 0; rng.value = 0; rng.setAttribute('aria-label','Posición en el mensaje'); info.appendChild(rng);
+  $('pPlay').textContent = '▶'; $('pStop').title = 'Detener';
+
+  /* ---- paisaje ---- */
+  /* ---- paisajes por tipo de guía (D.paisaje): mirador, tormenta y arbol; sin D.paisaje sale el camino a casa de siempre ---- */
+  (function(){
+var clamp=function(x,a,b){a=a===undefined?0:a;b=b===undefined?1:b;return Math.max(a,Math.min(b,x));};
+var lerp=function(a,b,t){return a+(b-a)*t;};
+var sm=function(a,b,x){var t=clamp((x-a)/(b-a));return t*t*(3-2*t);};
+var hex=function(h){return [1,3,5].map(function(i){return parseInt(h.slice(i,i+2),16);});};
+var mix=function(c1,c2,t){var a=hex(c1),b=hex(c2);return '#'+a.map(function(v,i){return Math.round(lerp(v,b[i],t)).toString(16).padStart(2,'0');}).join('');};
+var f=function(n){return (+n).toFixed(1);};
+var UID=0;
+/* curva suave que pasa por los puntos (Catmull-Rom a Bézier) */
+function smoothC(p){var d='';for(var i=0;i<p.length-1;i++){var p0=p[Math.max(0,i-1)],p1=p[i],p2=p[i+1],p3=p[Math.min(p.length-1,i+2)];
+  d+='C'+f(p1[0]+(p2[0]-p0[0])/6)+' '+f(p1[1]+(p2[1]-p0[1])/6)+' '+f(p2[0]-(p3[0]-p1[0])/6)+' '+f(p2[1]-(p3[1]-p1[1])/6)+' '+f(p2[0])+' '+f(p2[1]);}return d;}
+function smoothD(p){return 'M'+f(p[0][0])+' '+f(p[0][1])+smoothC(p);}
+var TRAV='<g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle id="@lampara" cx="13" cy="5" r="2" fill="#FFD36B"/></g>';
+function ptAt(path,p){var L=path.getTotalLength();return path.getPointAtLength(clamp(p)*L);}
+function LT(u,W,H){return '<defs><radialGradient id="'+u+'ltg" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#FFD66B" stop-opacity=".62"/><stop offset=".55" stop-color="#FFD98A" stop-opacity=".2"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs><rect id="'+u+'lt" width="'+W+'" height="'+H+'" fill="url(#'+u+'ltg)" opacity="0"/>';}
+function glowDefs(u){return '<radialGradient id="'+u+'oro"><stop offset="0" stop-color="#FFE39A" stop-opacity=".95"/><stop offset=".45" stop-color="#FFD36B" stop-opacity=".42"/><stop offset="1" stop-color="#FFD36B" stop-opacity="0"/></radialGradient>';}
+function starsV(n,W,H,seed){var s='';for(var k=0;k<n;k++){s+='<circle cx="'+((k*73+seed)%W)+'" cy="'+((k*151+11)%H)+'" r="'+f((k%3)*.45+.5)+'"/>';}return s;}
+
+/* ============================= EL MIRADOR (Visión) ============================= */
+function rnd(i,seed){var v=Math.sin(i*12.9898+seed*78.233)*43758.5453;return v-Math.floor(v);}
+function ciudad(x0,x1,base,hmin,hmax,u,seed){var s='',w='',x=x0,i=0;
+ while(x<x1){var r=rnd(i,seed),bw=5+Math.round(rnd(i+50,seed)*8),bh=hmin+r*(hmax-hmin);
+  if(i%6===3)bh=Math.min(hmax*1.35,bh*1.5);
+  s+='<rect x="'+f(x)+'" y="'+f(base-bh)+'" width="'+bw+'" height="'+f(bh+6)+'"/>';
+  if(i%6===3)s+='<rect x="'+f(x+bw/2-.5)+'" y="'+f(base-bh-7)+'" width="1" height="8"/>';
+  for(var wy=base-bh+4;wy<base-3;wy+=4.6){for(var wx=x+1.6;wx<x+bw-2;wx+=3.2){if(rnd(wx*3+wy,seed)<.34)w+='<rect x="'+f(wx)+'" y="'+f(wy)+'" width="1.5" height="1.9"/>';}}
+  x+=bw+(rnd(i+90,seed)<.4?0:1.6);i++;}
+ return {b:s,w:w};}
+var ORO_PIE=function(p,a,b,c,d){return p<.25?a:p<.6?b:p<.95?c:d;};
+function miradorV(u){
+ var c=ciudad(10,292,262,12,52,u,3);
+ var pts=[[60,402],[150,376],[100,344],[176,314],[132,286],[190,258],[158,230],[212,208],[206,184],[238,162],[246,144]];
+ var d=smoothD(pts);
+ var html='<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="El mirador: la neblina se levanta y se ve lejos"><defs>'+
+ '<linearGradient id="'+u+'cielo" x1="0" y1="0" x2="0" y2="1"><stop id="'+u+'c1" offset="0" stop-color="#99A2AD"/><stop id="'+u+'c2" offset="1" stop-color="#C8CBCF"/></linearGradient>'+
+ '<linearGradient id="'+u+'fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9EBEE" stop-opacity="0"/><stop offset=".5" stop-color="#E9EBEE" stop-opacity=".96"/><stop offset="1" stop-color="#E9EBEE" stop-opacity="0"/></linearGradient>'+
+ '<radialGradient id="'+u+'sol"><stop offset="0" stop-color="#FFF1C2" stop-opacity=".95"/><stop offset=".5" stop-color="#F8D57E" stop-opacity=".4"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient>'+glowDefs(u)+'</defs>'+
+ '<rect width="300" height="400" fill="url(#'+u+'cielo)"/><circle id="'+u+'sg" cx="120" cy="222" r="95" fill="url(#'+u+'sol)" opacity="0"/>'+
+ '<path id="'+u+'mt" d="M0 206L36 172L70 192L112 148L156 190L196 160L238 192L300 166L300 268L0 268Z" fill="#8C98A6"/>'+
+ '<g id="'+u+'ci" fill="#56668A">'+c.b+'</g><g id="'+u+'ve" fill="#FFD98A" opacity="0">'+c.w+'</g>'+
+ '<rect id="'+u+'f3" x="0" y="222" width="300" height="86" fill="url(#'+u+'fog)"/><rect id="'+u+'f2" x="0" y="146" width="300" height="92" fill="url(#'+u+'fog)"/>'+
+ '<path d="M0 272C60 252 130 266 200 254S280 246 300 252L300 400L0 400Z" fill="#6F8F78"/>'+
+ '<rect id="'+u+'f1" x="0" y="52" width="300" height="104" fill="url(#'+u+'fog)"/>'+
+ '<path d="M0 400L0 322C50 314 96 296 124 262S170 200 198 178S226 152 240 142L300 140L300 400Z" fill="#4F7557"/>'+
+ '<path d="M0 400L0 332C46 326 92 308 120 276S164 214 192 192S220 170 238 158L300 158L300 400Z" fill="#456B50" opacity=".55"/>'+
+ '<path id="'+u+'senda" d="'+d+'" fill="none" stroke="#EADFC4" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="2 7" opacity=".92"/>'+
+ '<g id="'+u+'mira" transform="translate(246 144)"><rect x="-17" y="-2" width="36" height="5" fill="#6B5A4A"/><path d="M-15 -10V-2M-6 -10V-2M3 -10V-2M12 -10V-2M18 -10V-2M-15 -10H18" stroke="#8A7867" stroke-width="1.6" fill="none"/><path d="M18 -2V-26" stroke="#6B5A4A" stroke-width="2"/><circle id="'+u+'lamp" cx="18" cy="-28" r="3.4" fill="#FFD36B" opacity=".25"/></g>'+
+ '<circle id="'+u+'oro" cx="246" cy="120" r="175" fill="url(#'+u+'oro)" opacity="0" style="mix-blend-mode:screen"/>'+
+ '<g id="'+u+'via">'+TRAV.replace('@lampara',u+'lam')+'</g></svg><div class="pie" id="'+u+'pie"></div>';
+ return {html:html,set:function(R,p){var q=function(i){return R.querySelector('#'+u+i);},cl=sm(.08,.9,p),go=sm(.9,1,p);
+  q('c1').style.stopColor=mix('#99A2AD','#6FA8DC',cl);q('c2').style.stopColor=mix('#C8CBCF','#F6D9B1',cl);
+  q('sg').setAttribute('opacity',f(.9*cl));q('mt').style.fill=mix('#8C98A6','#8FA8A0',cl);q('ci').style.fill=mix('#7A869C','#4C5C86',cl);q('ve').setAttribute('opacity',f(sm(.35,.9,p)));
+  q('f1').setAttribute('opacity',f(1-sm(.04,.40,p)));q('f2').setAttribute('opacity',f(1-sm(.28,.68,p)));q('f3').setAttribute('opacity',f(1-sm(.52,.9,p)));
+  q('lamp').setAttribute('opacity',f(.25+.75*go));q('oro').setAttribute('opacity',f(go));q('mira').setAttribute('opacity',f(1-.94*(1-sm(.04,.40,p))));
+  var pt=ptAt(q('senda'),p);q('via').setAttribute('transform','translate('+f(pt.x)+' '+f(pt.y)+') scale('+(1.55-.8*p).toFixed(3)+')');
+  q('pie').textContent=ORO_PIE(p,'Subiendo entre la neblina','La neblina se levanta','Se ve la ciudad','Se ve lejos');}};
+}
+function miradorH(u,W){
+ var pts=[[12,100],[W*.17,97],[W*.3,91],[W*.44,82],[W*.58,73],[W*.71,64],[W*.83,55],[W-46,47]];
+ var d=smoothD(pts), hill='M0 108L0 103L'+f(pts[0][0])+' '+f(pts[0][1]+2)+smoothC(pts.map(function(q){return [q[0],q[1]+2];}))+'L'+W+' 46L'+W+' 108Z';
+ var c=ciudad(W*.42,W-10,80,6,24,u,5),m='M0 92',n=Math.max(4,Math.round(W/70)),sx=W/n,hh=[30,16,34,14,28,20];
+ for(var k=0;k<n;k++){m+='L'+f(k*sx+sx/2)+' '+(hh[k%6]+16)+'L'+f((k+1)*sx)+' 70';}m+='L'+W+' 92L0 92Z';
+ var html='<svg viewBox="0 0 '+W+' 108" preserveAspectRatio="xMidYMid slice" role="img" aria-label="El mirador (horizontal)"><defs>'+
+ '<linearGradient id="'+u+'cielo" x1="0" y1="0" x2="0" y2="1"><stop id="'+u+'c1" offset="0" stop-color="#99A2AD"/><stop id="'+u+'c2" offset="1" stop-color="#C8CBCF"/></linearGradient>'+
+ '<linearGradient id="'+u+'fg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1" y2="0"><stop id="'+u+'g1" offset="0" stop-color="#E9EBEE" stop-opacity="0"/><stop id="'+u+'g2" offset="1" stop-color="#E9EBEE" stop-opacity=".96"/></linearGradient>'+
+ '<linearGradient id="'+u+'fh" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1" y2="0"><stop id="'+u+'h1" offset="0" stop-color="#E9EBEE" stop-opacity="0"/><stop id="'+u+'h2" offset="1" stop-color="#E9EBEE" stop-opacity=".9"/></linearGradient>'+
+ glowDefs(u)+'</defs><rect width="'+W+'" height="108" fill="url(#'+u+'cielo)"/>'+
+ '<path id="'+u+'mt" d="'+m+'" fill="#8C98A6"/><g id="'+u+'ci" fill="#56668A">'+c.b+'</g><g id="'+u+'ve" fill="#FFD98A" opacity="0">'+c.w+'</g>'+
+ '<path d="M0 84C'+f(W*.3)+' 72 '+f(W*.6)+' 82 '+W+' 68L'+W+' 108L0 108Z" fill="#6F8F78"/>'+
+ '<rect id="'+u+'fa" x="0" y="14" width="'+W+'" height="62" fill="url(#'+u+'fg)"/>'+
+ '<path d="'+hill+'" fill="#4F7557"/><path id="'+u+'senda" d="'+d+'" fill="none" stroke="#EADFC4" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="2 6" opacity=".92"/>'+
+ '<rect id="'+u+'fb" x="0" y="30" width="'+W+'" height="70" fill="url(#'+u+'fh)"/>'+
+ '<g id="'+u+'mira" transform="translate('+f(W-46)+' 47) scale(.8)"><rect x="-17" y="-2" width="36" height="5" fill="#6B5A4A"/><path d="M-15 -10V-2M-6 -10V-2M3 -10V-2M12 -10V-2M18 -10V-2M-15 -10H18" stroke="#8A7867" stroke-width="1.6" fill="none"/><path d="M18 -2V-24" stroke="#6B5A4A" stroke-width="2"/><circle id="'+u+'lamp" cx="18" cy="-26" r="3.4" fill="#FFD36B" opacity=".25"/></g>'+
+ '<circle id="'+u+'oro" cx="'+f(W-34)+'" cy="26" r="70" fill="url(#'+u+'oro)" opacity="0" style="mix-blend-mode:screen"/>'+
+ '<g id="'+u+'via">'+TRAV.replace('@lampara',u+'lam')+'</g></svg><div class="pie" id="'+u+'pie"></div>';
+ return {html:html,set:function(R,p){var q=function(i){return R.querySelector('#'+u+i);},cl=sm(.08,.9,p),go=sm(.9,1,p),edge=-50+p*(W+130);
+  q('c1').style.stopColor=mix('#99A2AD','#6FA8DC',cl);q('c2').style.stopColor=mix('#C8CBCF','#F6D9B1',cl);q('mt').style.fill=mix('#8C98A6','#8FA8A0',cl);q('ci').style.fill=mix('#7A869C','#4C5C86',cl);q('ve').setAttribute('opacity',f(sm(.35,.9,p)));
+  ['fg','fh'].forEach(function(id,i){var g=q(id);g.setAttribute('x1',f(edge-(i?70:110)));g.setAttribute('x2',f(edge+(i?60:40)));});
+  q('lamp').setAttribute('opacity',f(.25+.75*go));q('oro').setAttribute('opacity',f(go));q('mira').setAttribute('opacity',f(1-.94*clamp((W-46-(edge-70))/130)));
+  var pt=ptAt(q('senda'),p);q('via').setAttribute('transform','translate('+f(pt.x)+' '+f(pt.y)+') scale(.8)');
+  q('pie').textContent=ORO_PIE(p,'Subiendo entre la neblina','La neblina se despeja','Se ve la ciudad','Se ve lejos');}};
+}
+
+/* ============================= LA TORMENTA (Shalom) ============================= */
+function nube(cx,cy,s,col,col2){return '<g transform="translate('+cx+' '+cy+') scale('+s+')"><path d="M-46 14C-60 14-62-8-42-8-40-26-12-32-2-18 8-34 40-28 42-8 62-10 64 14 48 14Z" fill="'+col+'"/><path d="M-30 6C-18 -4 0 -2 6 4 18-6 34 -2 40 8" fill="none" stroke="'+col2+'" stroke-width="2.4" stroke-linecap="round" opacity=".6"/></g>';}
+var BOTE='<g><path d="M-22 0L22 0L16 10L-16 10Z" fill="#7A4E3A" stroke="#fff" stroke-width=".9" stroke-linejoin="round"/><path d="M0 0V-34" stroke="#6b4a2f" stroke-width="1.8" stroke-linecap="round"/><path d="M1.5 -33L19 -5L1.5 -5Z" fill="#F4EBD8" stroke="#fff" stroke-width=".7" stroke-linejoin="round"/><path d="M-1.5 -28L-14 -5L-1.5 -5Z" fill="#E2D6BC" stroke="#fff" stroke-width=".7" stroke-linejoin="round"/><circle id="@lamb" cx="0" cy="-36" r="2.6" fill="#FFD36B"/></g>';
+var FARO='<g transform="translate(@x @y)"><path d="M-34 24L-18 2L18 -2L40 12L40 26Z" fill="#2A3144"/><path d="M-6 0L-4 -46H4L6 0Z" fill="#E8E4DA"/><path d="M-5.4 -14L5.4 -14L5.6 -22L-5.2 -22ZM-4.6 -34L4.4 -34L4.6 -40L-4.4 -40Z" fill="#B34A3C"/><rect x="-6" y="-54" width="12" height="8" rx="1" fill="#2c2f3a"/><rect id="@vid" x="-4.4" y="-52.4" width="8.8" height="5" fill="#FFD36B" opacity=".2"/><path d="M-8 -54L0 -62L8 -54Z" fill="#2c2f3a"/></g>';
+/* el mar se calcula cuadro a cuadro: las olas avanzan hacia la izquierda (como si la barca fuera hacia la derecha) y la barca sube y baja con ellas */
+function yOla(x,l,A,T,amp){var a=amp?amp(x,A*l.af):A*l.af;return l.y0+a*Math.sin(x*l.k1+l.ph+T*l.s)+a*.45*Math.sin(x*l.k2+l.ph*1.7+T*l.s*1.7);}
+function trazoOla(W,l,A,T,amp,bottom){var d='M-8 '+bottom,ln='',x,y;for(x=-8;x<=W+8;x+=6){y=yOla(x,l,A,T,amp);d+='L'+f(x)+' '+f(y);ln+=(ln?'L':'M')+f(x)+' '+f(y);}return {fill:d+'L'+(W+8)+' '+bottom+'Z',line:ln};}
+function tormentaV(u){
+ var stars=starsV(60,300,230,13),rain='';for(var k=0;k<46;k++){rain+='<path d="M'+((k*47+9)%330-15)+' '+((k*83)%250)+'l-5 14"/>';}
+ var LV=[{y0:258,af:.7,k1:.045,k2:.11,ph:1.2,s:1.1},{y0:290,af:.85,k1:.05,k2:.13,ph:2.4,s:1.7},{y0:352,af:1,k1:.04,k2:.1,ph:.4,s:2.4}],cur=0,T=0,html;
+ html='<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="La tormenta se calma: aparecen las estrellas y el faro se enciende"><defs>'+
+ '<linearGradient id="'+u+'cielo" x1="0" y1="0" x2="0" y2="1"><stop id="'+u+'c1" offset="0" stop-color="#1B2036"/><stop id="'+u+'c2" offset="1" stop-color="#3B4462"/></linearGradient>'+
+ '<linearGradient id="'+u+'haz" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFE39A" stop-opacity=".75"/><stop offset="1" stop-color="#FFE39A" stop-opacity="0"/></linearGradient>'+glowDefs(u)+'</defs>'+
+ '<rect width="300" height="400" fill="url(#'+u+'cielo)"/>'+
+ '<g id="'+u+'est" fill="#fff" opacity="0">'+stars+'</g>'+
+ '<g id="'+u+'nc"><g id="'+u+'nl">'+nube(40,56,1.7,'#262C44','#4A5272')+nube(84,112,1.5,'#2D3450','#505880')+nube(30,168,1.3,'#323A58','#566088')+'</g>'+
+ '<g id="'+u+'nr">'+nube(262,60,1.7,'#262C44','#4A5272')+nube(214,120,1.5,'#2D3450','#505880')+nube(272,176,1.3,'#323A58','#566088')+'</g>'+
+ '<g id="'+u+'nm">'+nube(150,40,2.2,'#20263C','#444C6C')+nube(150,104,2,'#2A304A','#4C5476')+nube(146,160,1.8,'#303856','#566088')+'</g></g>'+
+ '<g id="'+u+'ll" stroke="#B9C4E0" stroke-width="1" opacity=".55"><g class="rain" id="'+u+'rain">'+rain+'</g></g>'+
+ '<path id="'+u+'ray" class="flash" d="M196 70L172 132L190 132L164 196L208 118L188 118Z" fill="#FFF3B0" opacity="0"/>'+
+ '<ellipse id="'+u+'hz" cx="150" cy="262" rx="190" ry="46" fill="url(#'+u+'oro)" opacity="0" style="mix-blend-mode:screen"/>'+
+ '<path id="'+u+'o1" d="" fill="#222E4C"/><path id="'+u+'s1" d="" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1.2" stroke-linecap="round"/>'+
+ FARO.replace('@x','252').replace('@y','262').replace('@vid',u+'vid')+
+ '<path id="'+u+'haz2" d="M258 206L84 150L84 252Z" fill="url(#'+u+'haz)" opacity="0"/><circle id="'+u+'fg" cx="254" cy="208" r="46" fill="url(#'+u+'oro)" opacity="0" style="mix-blend-mode:screen"/>'+
+ '<path id="'+u+'o2" d="" fill="#1C2742"/><path id="'+u+'s2" d="" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.4" stroke-linecap="round"/>'+
+ '<g id="'+u+'bt" transform="translate(150 330) scale(1.7)">'+BOTE.replace('@lamb',u+'lamb')+'</g>'+
+ '<path id="'+u+'o3" d="" fill="#161F38"/><path id="'+u+'s3" d="" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.6" stroke-linecap="round"/></svg><div class="pie" id="'+u+'pie"></div>';
+ function mar(R){var q=function(i){return R.querySelector('#'+u+i);},w=sm(0,.85,cur),A=lerp(26,6,w),i,tz;
+  for(i=0;i<3;i++){tz=trazoOla(300,LV[i],A,T,null,400);q('o'+(i+1)).setAttribute('d',tz.fill);q('s'+(i+1)).setAttribute('d',tz.line);}
+  var dy=yOla(150,LV[1],A,T)-LV[1].y0,sl=(yOla(158,LV[1],A,T)-yOla(142,LV[1],A,T))/16;
+  q('bt').setAttribute('transform','translate(150 '+f(lerp(332,322,w)+dy*.9)+') rotate('+f(clamp(Math.atan(sl)*57.3*.5,-18,18))+') scale(1.7)');}
+ return {html:html,set:function(R,p){cur=p;var q=function(i){return R.querySelector('#'+u+i);},cm=sm(.05,.85,p),w=sm(0,.85,p),op=sm(.15,.8,p),go=sm(.9,1,p),lamp=sm(.8,.95,p);
+  q('c1').style.stopColor=mix('#1B2036','#0D1738',cm);q('c2').style.stopColor=mix('#3B4462','#3D5F96',cm);
+  q('est').setAttribute('opacity',f(sm(.3,.8,p)));
+  q('nl').setAttribute('transform','translate('+f(-op*170)+' 0)');q('nr').setAttribute('transform','translate('+f(op*170)+' 0)');
+  q('nm').setAttribute('opacity',f(1-sm(.08,.5,p)));q('nc').setAttribute('opacity',f(1-.8*sm(.6,1,p)));
+  q('ll').setAttribute('opacity',f(.55*(1-sm(.02,.45,p))));q('ray').style.display=p<.3?'':'none';
+  q('o1').style.fill=mix('#222E4C','#2F5B8C',w);q('o2').style.fill=mix('#1C2742','#274F7F',w);q('o3').style.fill=mix('#161F38','#1F4472',w);
+  q('vid').setAttribute('opacity',f(.2+.8*lamp));q('haz2').setAttribute('opacity',f(lamp));q('fg').setAttribute('opacity',f(lamp));q('hz').setAttribute('opacity',f(.85*go));q('lamb').setAttribute('fill',mix('#8C7A4A','#FFD36B',lamp));
+  q('pie').textContent=p<.2?'Tormenta':p<.55?'La tormenta se abre':p<.85?'Calma y estrellas':'El faro está encendido';mar(R);},
+  tick:function(R,t){T=t;mar(R);}};
+}
+function tormentaH(u,W){
+ var rain='',st='',k;for(k=0;k<Math.round(W/14);k++){rain+='<path d="M'+((k*29+7)%W)+' '+((k*37)%60)+'l-3 8"/>';}for(k=0;k<26;k++){st+='<circle cx="'+f(8+((k*83+11)%(W-16)))+'" cy="'+((k*37+9)%48)+'" r="'+f((k%3)*.35+.45)+'"/>';}
+ var cl='';for(k=0;k<Math.round(W/38);k++){cl+=nube(10+k*38,14+((k*17)%22),.95+((k*5)%4)*.12,k%2?'#2A3048':'#232940','#4A5272');}
+ var LH=[{y0:78,af:.8,k1:.09,k2:.21,ph:1.2,s:1.3},{y0:88,af:1,k1:.09,k2:.21,ph:2.4,s:1.9},{y0:98,af:1.05,k1:.09,k2:.21,ph:.4,s:2.6}],cur=0,T=0,front=0;
+ var html='<svg viewBox="0 0 '+W+' 108" preserveAspectRatio="xMidYMid slice" role="img" aria-label="La tormenta (horizontal): la barquita navega hacia la calma y el faro"><defs>'+
+ '<linearGradient id="'+u+'cielo" x1="0" y1="0" x2="0" y2="1"><stop id="'+u+'c1" offset="0" stop-color="#1B2036"/><stop id="'+u+'c2" offset="1" stop-color="#3B4462"/></linearGradient>'+
+ '<linearGradient id="'+u+'haz" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFE39A" stop-opacity=".75"/><stop offset="1" stop-color="#FFE39A" stop-opacity="0"/></linearGradient>'+glowDefs(u)+'</defs>'+
+ '<rect width="'+W+'" height="108" fill="url(#'+u+'cielo)"/><g id="'+u+'est" fill="#fff">'+st+'</g>'+
+ '<ellipse id="'+u+'hz" cx="'+f(W*.78)+'" cy="76" rx="'+f(W*.4)+'" ry="22" fill="url(#'+u+'oro)" opacity="0" style="mix-blend-mode:screen"/>'+
+ '<g id="'+u+'nc"><g id="'+u+'nb">'+cl+'</g></g><g stroke="#B9C4E0" stroke-width=".8" opacity=".5"><g id="'+u+'rainw"><g class="rain">'+rain+'</g></g></g>'+
+ '<path id="'+u+'ray" class="flash" d="M40 4L30 30L38 30L26 58L48 26L40 26Z" fill="#FFF3B0" opacity="0"/>'+
+ '<path id="'+u+'o1" d="" fill="#222E4C"/><path id="'+u+'s1" d="" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1" stroke-linecap="round"/>'+FARO.replace('@x',f(W-36)).replace('@y','78').replace('@vid',u+'vid').replace(/translate\(([\d.]+) 78\)/,'translate($1 78) scale(.62)')+
+ '<path id="'+u+'haz2" d="M'+f(W-36)+' 30L'+f(W*.4)+' 14L'+f(W*.4)+' 60Z" fill="url(#'+u+'haz)" opacity="0"/><circle id="'+u+'fg" cx="'+f(W-36)+'" cy="32" r="30" fill="url(#'+u+'oro)" opacity="0" style="mix-blend-mode:screen"/>'+
+ '<path id="'+u+'o2" d="" fill="#1C2742"/><path id="'+u+'s2" d="" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.1" stroke-linecap="round"/>'+
+ '<g id="'+u+'bt" transform="translate(40 84) scale(.9)">'+BOTE.replace('@lamb',u+'lamb')+'</g>'+
+ '<path id="'+u+'o3" d="" fill="#161F38"/><path id="'+u+'s3" d="" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.3" stroke-linecap="round"/></svg><div class="pie" id="'+u+'pie"></div>';
+ function mar(R){var q=function(i){return R.querySelector('#'+u+i);},A=lerp(6,2.2,sm(0,.9,cur)),amp=function(x,a){return lerp(a,a*.28,sm(front-30,front+30,x));},i,tz;
+  for(i=0;i<3;i++){tz=trazoOla(W,LH[i],A,T,amp,108);q('o'+(i+1)).setAttribute('d',tz.fill);q('s'+(i+1)).setAttribute('d',tz.line);}
+  var bx=lerp(.1,.68,cur)*W,dy=yOla(bx,LH[1],A,T,amp)-LH[1].y0,sl=(yOla(bx+6,LH[1],A,T,amp)-yOla(bx-6,LH[1],A,T,amp))/12;
+  q('bt').setAttribute('transform','translate('+f(bx)+' '+f(83+dy*.9)+') rotate('+f(clamp(Math.atan(sl)*57.3*.5,-16,16))+') scale(.9)');}
+ return {html:html,set:function(R,p){cur=p;var q=function(i){return R.querySelector('#'+u+i);},cm=sm(.05,.85,p),go=sm(.9,1,p),lamp=sm(.8,.95,p);front=W*(.75-.95*p);
+  q('c1').style.stopColor=mix('#1B2036','#0D1738',cm*.8+.1);q('c2').style.stopColor=mix('#3B4462','#3D5F96',cm);
+  q('nb').setAttribute('transform','translate('+f(-p*W*.95)+' 0)');q('nc').setAttribute('opacity',f(1-.5*sm(.7,1,p)));
+  q('rainw').setAttribute('transform','translate('+f(-p*W*.95)+' 0)');q('ray').style.display=p<.3?'':'none';
+  Array.prototype.forEach.call(q('est').children,function(s){s.setAttribute('opacity',f(clamp((parseFloat(s.getAttribute('cx'))-front-14)/40)*.95));});
+  q('o1').style.fill=mix('#222E4C','#2F5B8C',sm(.1,.9,p));q('o2').style.fill=mix('#1C2742','#274F7F',sm(.1,.9,p));q('o3').style.fill=mix('#161F38','#1F4472',sm(.1,.9,p));
+  q('vid').setAttribute('opacity',f(.2+.8*lamp));q('haz2').setAttribute('opacity',f(lamp));q('fg').setAttribute('opacity',f(lamp));q('hz').setAttribute('opacity',f(.9*go));q('lamb').setAttribute('fill',mix('#8C7A4A','#FFD36B',lamp));
+  q('pie').textContent=p<.2?'Tormenta':p<.55?'Dejando la tormenta atrás':p<.85?'Calma y estrellas':'El faro está encendido';mar(R);},
+  tick:function(R,t){T=t;mar(R);}};
+}
+
+/* ============================= EL ÁRBOL (Madurez) ============================= */
+function hoja(x,y,r,rot,col){return '<ellipse cx="'+f(x)+'" cy="'+f(y)+'" rx="'+f(r)+'" ry="'+f(r*.5)+'" transform="rotate('+rot+' '+f(x)+' '+f(y)+')" fill="'+col+'"/>';}
+/* copa con volumen: capas de manchas de oscuro a claro, la luz viene de arriba a la izquierda */
+function copaBonita(cx,cy,rx,ry,seed){var s='',CAP=[{c:'#3B7449',n:24,dx:.03,dy:.12,r:.42},{c:'#4A8754',n:18,dx:0,dy:.02,r:.37},{c:'#5E9E5B',n:13,dx:-.07,dy:-.1,r:.31},{c:'#78B466',n:8,dx:-.14,dy:-.2,r:.25},{c:'#93C97A',n:4,dx:-.2,dy:-.3,r:.18}];
+ CAP.forEach(function(L,li){for(var i=0;i<L.n;i++){var a=rnd(i+li*31,seed)*6.283,rr=Math.sqrt(rnd(i+li*31+7,seed))*(1-.1*li),x=cx+Math.cos(a)*rx*rr+L.dx*rx,y=cy+Math.sin(a)*ry*rr+L.dy*ry,r=ry*L.r*(.78+.5*rnd(i+li*9+3,seed));
+  s+='<circle cx="'+f(x)+'" cy="'+f(y)+'" r="'+f(r)+'" fill="'+L.c+'"/>';}});
+ for(var k=0;k<4;k++){s+='<circle cx="'+f(cx+(rnd(k+200,seed)-.6)*rx*1.2)+'" cy="'+f(cy+(rnd(k+240,seed)-.6)*ry*1.2)+'" r="1.5" fill="#D2F0B4" opacity=".45"/>';}
+ return s;}
+function troncoBonito(h,w){return '<path d="M'+f(-w*1.35)+' 3C'+f(-w*.9)+' -6 '+f(-w*.85)+' '+f(-h*.22)+' '+f(-w*.8)+' '+f(-h*.4)+'C'+f(-w*.7)+' '+f(-h*.62)+' '+f(-w*.45)+' '+f(-h*.84)+' '+f(-w*.38)+' '+f(-h)+'L'+f(w*.38)+' '+f(-h)+'C'+f(w*.45)+' '+f(-h*.84)+' '+f(w*.7)+' '+f(-h*.62)+' '+f(w*.8)+' '+f(-h*.4)+'C'+f(w*.85)+' '+f(-h*.22)+' '+f(w*.9)+' -6 '+f(w*1.4)+' 3C'+f(w*.7)+' 6 '+f(-w*.7)+' 6 '+f(-w*1.35)+' 3Z" fill="#7A5638"/>'+
+ '<path d="M'+f(-w*.3)+' 0C'+f(-w*.2)+' '+f(-h*.4)+' '+f(-w*.1)+' '+f(-h*.8)+' 0 '+f(-h*.98)+'" stroke="#A78359" stroke-width="'+f(w*.2)+'" fill="none" opacity=".55" stroke-linecap="round"/>'+
+ '<path d="M'+f(w*.45)+' '+f(-h*.1)+'C'+f(w*.5)+' '+f(-h*.4)+' '+f(w*.35)+' '+f(-h*.7)+' '+f(w*.25)+' '+f(-h*.95)+'" stroke="#5A3E27" stroke-width="'+f(w*.25)+'" fill="none" opacity=".35" stroke-linecap="round"/>';}
+function nubeBlanca(cx,cy,s,id){return '<g class="drift" id="'+id+'"><g transform="translate('+cx+' '+cy+') scale('+s+')" fill="#fff" opacity=".78"><ellipse cx="0" cy="0" rx="26" ry="8"/><ellipse cx="-12" cy="-6" rx="14" ry="9"/><ellipse cx="8" cy="-9" rx="16" ry="11"/></g></g>';}
+function cordillera(W,base,peaks,col,id,nieve){var d='M0 '+base,k,n=peaks.length,sx=W/(n-1),sn='';
+ d+='L0 '+f(base-peaks[0][1]);for(k=0;k<n;k++){var x=k*sx,top=peaks[k][1];d+='L'+f(x)+' '+f(base-top);if(k<n-1){d+='L'+f(x+sx*.5)+' '+f(base-peaks[k][0]);}
+  if(nieve&&top>nieve){sn+='<path d="M'+f(x-top*.22)+' '+f(base-top+top*.2)+'L'+f(x)+' '+f(base-top)+'L'+f(x+top*.22)+' '+f(base-top+top*.2)+'L'+f(x+top*.08)+' '+f(base-top+top*.14)+'L'+f(x)+' '+f(base-top+top*.22)+'L'+f(x-top*.09)+' '+f(base-top+top*.14)+'Z" fill="#fff" opacity=".85"/>';}}
+ return '<path'+(id?' id="'+id+'"':'')+' d="'+d+'L'+W+' '+base+'Z"/>'+sn;}
+function arbolV(u){
+ var G=252,raices='<g id="'+u+'ra" fill="none" stroke="#7A5638" stroke-linecap="round">'+
+  [['M150 '+G+'C146 276 130 290 112 306S88 336 80 358',3.6],['M150 '+G+'C152 280 166 296 184 312S214 336 222 356',3.6],['M148 '+G+'C148 290 142 316 146 340S150 362 148 372',3],['M130 296C118 300 104 304 92 302',1.8],['M170 300C182 304 196 304 206 300',1.8],['M146 326C136 332 124 334 116 342',1.6],['M200 332C210 340 218 340 226 346',1.4]].map(function(r){return '<path class="rt" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" stroke-width="'+r[1]+'" d="'+r[0]+'"/>';}).join('')+'</g>';
+ var FR=[[-32,-110],[22,-124],[42,-100],[-46,-96],[4,-88],[-12,-146],[-56,-122],[54,-122]],frutos='';
+ FR.forEach(function(q){frutos+='<g class="fr" data-x="'+q[0]+'" data-y="'+q[1]+'"><circle r="5.6" fill="#E2793C" stroke="#fff" stroke-width=".7"/><circle cx="-1.8" cy="-2" r="1.6" fill="#fff" opacity=".55"/><path d="M0 -5.4C1 -8 3 -8.6 4 -8" stroke="#4E7A3A" stroke-width="1.2" fill="none"/></g>';});
+ var html='<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="El árbol que madura: de semilla a árbol con fruto"><defs>'+
+ '<linearGradient id="'+u+'cielo" x1="0" y1="0" x2="0" y2="1"><stop id="'+u+'c1" offset="0" stop-color="#BFE0F0"/><stop id="'+u+'c2" offset="1" stop-color="#F2F0D6"/></linearGradient>'+
+ '<linearGradient id="'+u+'suelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6A4A"/><stop offset="1" stop-color="#5B4331"/></linearGradient>'+glowDefs(u)+'</defs>'+
+ '<rect width="300" height="400" fill="url(#'+u+'cielo)"/>'+
+ '<circle id="'+u+'sol" cx="236" cy="70" r="26" fill="#FFF1B8" opacity=".92"/>'+nubeBlanca(70,84,1,u+'n1')+nubeBlanca(196,128,.8,u+'n2')+nubeBlanca(262,40,.6,u+'n3')+
+ '<g id="'+u+'m1" fill="#B6C9D8">'+cordillera(300,252,[[40,52],[60,92],[46,66],[70,100],[50,60],[40,48]],'','',70)+'</g>'+
+ '<g id="'+u+'m2" fill="#98B6A6">'+cordillera(300,252,[[20,34],[30,50],[22,40],[34,56],[24,38],[18,30]],'','',0)+'</g>'+
+ '<path id="'+u+'m3" d="M0 238C50 224 100 238 150 232S250 222 300 234L300 252L0 252Z" fill="#7FA487"/>'+
+ '<g id="'+u+'pi" fill="#4F7F5A"><path d="M22 240l5-14l5 14zM32 241l4-11l4 11zM262 238l5-15l5 15zM274 240l4-11l4 11z"/></g>'+
+ '<rect x="0" y="'+G+'" width="300" height="148" fill="url(#'+u+'suelo)"/><path d="M0 '+G+'C60 '+(G-6)+' 120 '+(G+2)+' 180 '+(G-3)+'S270 '+(G+1)+' 300 '+(G-2)+'L300 '+(G+8)+'L0 '+(G+8)+'Z" fill="#6E9A62"/>'+
+ '<g fill="#6B5238" opacity=".8"><ellipse cx="60" cy="330" rx="9" ry="5"/><ellipse cx="236" cy="318" rx="11" ry="6"/><ellipse cx="200" cy="372" rx="8" ry="4"/></g>'+raices+
+ '<g id="'+u+'sem"><ellipse cx="150" cy="'+(G-3)+'" rx="6.5" ry="4.2" fill="#6B4A2D" stroke="#fff" stroke-width=".8"/></g>'+
+ '<g id="'+u+'bro" transform="translate(150 '+G+')"><g class="gr"><path d="M0 0C-1 -14 1 -26 0 -34" stroke="#5E9A5A" stroke-width="3" fill="none" stroke-linecap="round"/>'+hoja(-9,-30,10,-24,'#7CBF6E')+hoja(9,-36,10,22,'#8ED07C')+'</g></g>'+
+ '<g id="'+u+'jov" transform="translate(150 '+G+')"><g class="gr"><path d="M0 0C-3 -24 3 -48 -1 -76" stroke="#7A5638" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-1 -50C-12 -58 -20 -66 -26 -76M0 -60C10 -68 18 -76 24 -88" stroke="#7A5638" stroke-width="2.6" fill="none" stroke-linecap="round"/>'+copaBonita(-1,-92,30,24,9)+'</g></g>'+
+ '<g id="'+u+'arb" transform="translate(150 '+G+')"><g class="gr"><ellipse cx="0" cy="4" rx="46" ry="6" fill="#2F4A2F" opacity=".25"/>'+troncoBonito(98,10)+
+ '<path d="M-5 -66C-20 -76 -36 -84 -50 -102M5 -74C20 -86 36 -94 52 -112M0 -94C-3 -104 -6 -114 -14 -126M2 -90C6 -102 10 -112 20 -124" stroke="#7A5638" stroke-width="5" fill="none" stroke-linecap="round"/>'+
+ '<g id="'+u+'cop">'+copaBonita(0,-120,72,54,4)+'</g><g id="'+u+'frs">'+frutos+'</g></g></g>'+
+ '<circle id="'+u+'oro" cx="150" cy="150" r="150" fill="url(#'+u+'oro)" opacity="0" style="mix-blend-mode:screen"/></svg><div class="pie" id="'+u+'pie"></div>';
+ return {html:html,set:function(R,p){var q=function(i){return R.querySelector('#'+u+i);},go=sm(.9,1,p),o=sm(.3,1,p);
+  q('c1').style.stopColor=o<.5?mix('#BFE0F0','#F0E6C0',o*2):mix('#F0E6C0','#E9CC8E',o*2-1);q('c2').style.stopColor=o<.5?mix('#F2F0D6','#F6EBC6',o*2):mix('#F6EBC6','#F6DDAA',o*2-1);
+  q('m1').style.fill=mix('#B6C9D8','#D9CBA6',o);q('m2').style.fill=mix('#98B6A6','#BDB27C',o);q('m3').style.fill=mix('#7FA487','#A99D62',o);q('pi').style.fill=mix('#4F7F5A','#7E7A48',o);
+  q('sem').setAttribute('opacity',f(1-sm(.1,.2,p)));
+  var br=q('bro'),jv=q('jov'),ar=q('arb');
+  br.setAttribute('opacity',f(sm(.08,.2,p)*(1-sm(.34,.44,p))));br.firstChild.setAttribute('transform','scale('+f(lerp(.25,1,sm(.08,.34,p)))+')');
+  jv.setAttribute('opacity',f(sm(.32,.44,p)*(1-sm(.58,.68,p))));jv.firstChild.setAttribute('transform','scale('+f(lerp(.35,1,sm(.32,.58,p)))+')');
+  ar.setAttribute('opacity',f(sm(.56,.68,p)));ar.firstChild.setAttribute('transform','scale('+f(lerp(.28,1,sm(.56,1,p)))+')');
+  Array.prototype.forEach.call(q('frs').children,function(c,i){var a=sm(.78+i*.025,.88+i*.025,p);c.setAttribute('opacity',f(a));c.setAttribute('transform','translate('+c.getAttribute('data-x')+' '+c.getAttribute('data-y')+') scale('+f(Math.max(.01,a))+')');});
+  Array.prototype.forEach.call(q('ra').querySelectorAll('.rt'),function(r,i){r.setAttribute('stroke-dashoffset',f(1-sm(.5+i*.06,.82+i*.03,p)));});
+  q('oro').setAttribute('opacity',f(go));
+  q('pie').textContent=p<.12?'Semilla':p<.34?'Brote':p<.6?'Árbol joven':p<.9?'Echando raíces y fruto':'Árbol con fruto';}};
+}
+function arbolH(u,W){
+ var G=76,xs=[W*.14,W*.36,W*.58,W*.83],n=Math.max(5,Math.round(W/60));
+ var pk1=[],pk2=[],k;for(k=0;k<n;k++){pk1.push([14+((k*7)%10),30+((k*13)%18)]);pk2.push([8+((k*5)%6),14+((k*11)%10)]);}
+ var FRH=[[-20,-62],[14,-70],[26,-50],[-30,-46],[2,-44],[-8,-94],[-38,-72],[36,-70]],frs=FRH.map(function(q){return '<g class="fr" data-x="'+q[0]+'" data-y="'+q[1]+'"><circle r="3.4" fill="#E2793C" stroke="#fff" stroke-width=".6"/><circle cx="-1" cy="-1.1" r=".9" fill="#fff" opacity=".55"/></g>';}).join('');
+ var html='<svg viewBox="0 0 '+W+' 108" preserveAspectRatio="xMidYMid slice" role="img" aria-label="El árbol (horizontal): línea de tiempo de semilla a árbol con fruto"><defs>'+
+ '<linearGradient id="'+u+'cielo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#BFE0F0"/><stop offset=".55" stop-color="#E4EBC9"/><stop offset="1" stop-color="#EBCB8E"/></linearGradient>'+
+ '<linearGradient id="'+u+'suelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A6A4A"/><stop offset="1" stop-color="#5B4331"/></linearGradient>'+glowDefs(u)+'</defs>'+
+ '<rect width="'+W+'" height="108" fill="url(#'+u+'cielo)"/>'+nubeBlanca(f(W*.2),16,.6,u+'n1')+nubeBlanca(f(W*.62),12,.5,u+'n2')+
+ '<g fill="#AFC3D3" opacity=".95">'+cordillera(W,G,pk1,'','',24)+'</g><g fill="#93B1A0">'+cordillera(W,G,pk2,'','',0)+'</g>'+
+ '<path d="M0 '+(G-6)+'C'+f(W*.25)+' '+(G-14)+' '+f(W*.5)+' '+(G-4)+' '+f(W*.75)+' '+(G-12)+'S'+f(W*.95)+' '+(G-8)+' '+W+' '+(G-10)+'L'+W+' '+G+'L0 '+G+'Z" fill="#7FA487"/>'+
+ '<rect x="0" y="'+G+'" width="'+W+'" height="'+(108-G)+'" fill="url(#'+u+'suelo)"/><path d="M0 '+G+'L'+W+' '+G+'L'+W+' '+(G+3)+'L0 '+(G+3)+'Z" fill="#6E9A62"/>'+
+ '<path d="M10 '+(G-3)+'L'+(W-10)+' '+(G-3)+'" stroke="#fff" stroke-opacity=".6" stroke-width="1.4" stroke-dasharray="2 6" stroke-linecap="round"/>'+
+ '<g id="'+u+'e0" transform="translate('+f(xs[0])+' '+G+')"><ellipse cx="0" cy="-2" rx="5" ry="3.4" fill="#6B4A2D" stroke="#fff" stroke-width=".7"/><path d="M0 4C-2 10 1 14 0 18" stroke="#7A5638" stroke-width="1.4" fill="none" stroke-linecap="round" class="rt" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></g>'+
+ '<g id="'+u+'e1" transform="translate('+f(xs[1])+' '+G+')"><g class="gr"><path d="M0 0C-1 -9 1 -16 0 -22" stroke="#5E9A5A" stroke-width="2.4" fill="none" stroke-linecap="round"/>'+hoja(-6,-19,6.4,-24,'#7CBF6E')+hoja(6,-23,6.4,22,'#8ED07C')+'</g><path d="M0 0C-1 8 -5 12 -8 18M0 0C1 8 4 13 7 17" stroke="#7A5638" stroke-width="1.2" fill="none" stroke-linecap="round" class="rt" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></g>'+
+ '<g id="'+u+'e2" transform="translate('+f(xs[2])+' '+G+')"><g class="gr"><path d="M0 0C-2 -14 2 -26 0 -38" stroke="#7A5638" stroke-width="3.2" fill="none" stroke-linecap="round"/>'+copaBonita(0,-46,20,16,9)+'</g><path d="M0 0C-3 8 -9 12 -13 18M0 0C3 8 9 13 13 19M0 0C0 9 0 14 1 20" stroke="#7A5638" stroke-width="1.5" fill="none" stroke-linecap="round" class="rt" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></g>'+
+ '<g id="'+u+'e3" transform="translate('+f(xs[3])+' '+G+')"><g class="gr"><ellipse cx="0" cy="2" rx="40" ry="4" fill="#2F4A2F" opacity=".25"/>'+troncoBonito(96,8)+
+ '<path d="M-3 -34C-14 -44 -24 -52 -32 -66M3 -42C14 -52 24 -60 34 -74" stroke="#7A5638" stroke-width="4" fill="none" stroke-linecap="round"/>'+copaBonita(0,-88,40,30,4)+'<g id="'+u+'frs">'+frs+'</g></g>'+
+ '<path d="M0 0C-5 8 -14 14 -22 22M0 0C5 9 14 15 24 22M0 0C0 10 -1 16 0 26" stroke="#7A5638" stroke-width="2" fill="none" stroke-linecap="round" class="rt" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></g>'+
+ '<circle id="'+u+'oro" cx="'+f(xs[3])+'" cy="44" r="62" fill="url(#'+u+'oro)" opacity="0" style="mix-blend-mode:screen"/></svg><div class="pie" id="'+u+'pie"></div>';
+ var T=[0,.25,.5,.75];
+ return {html:html,set:function(R,p){var q=function(i){return R.querySelector('#'+u+i);},go=sm(.9,1,p);
+  [0,1,2,3].forEach(function(i){var g=q('e'+i),a=sm(T[i]-.02,T[i]+.12,p),sc=lerp(.2,1,sm(T[i],T[i]+.2,p));g.setAttribute('opacity',f(.2+.8*a));
+   var gr=g.querySelector('.gr');if(gr)gr.setAttribute('transform','scale('+f(i===3?lerp(.22,.5,sm(.75,1,p)):sc)+')');
+   Array.prototype.forEach.call(g.querySelectorAll('.rt'),function(r){r.setAttribute('stroke-dashoffset',f(1-sm(T[i]+.04,T[i]+.2,p)));});});
+  Array.prototype.forEach.call(q('frs').children,function(c,i){var a=sm(.8+i*.02,.9+i*.02,p);c.setAttribute('opacity',f(a));c.setAttribute('transform','translate('+c.getAttribute('data-x')+' '+c.getAttribute('data-y')+') scale('+f(Math.max(.01,a))+')');});
+  q('oro').setAttribute('opacity',f(go));
+  q('pie').textContent=p<.2?'Semilla':p<.45?'Brote':p<.7?'Árbol joven':p<.9?'Echando raíces':'Árbol con fruto';}};
+}
+  var ESCENAS = {mirador:{v:miradorV,h:miradorH},tormenta:{v:tormentaV,h:tormentaH},arbol:{v:arbolV,h:arbolH}};
+  window.ESCENAS_NUEVAS = {crear:function(tema,orient,uid,W){ var T = ESCENAS[tema]; if(!T) return null;
+    var b = orient === 'v' ? T.v(uid) : T.h(uid,W), m = /viewBox="0 0 (\d+(?:\.\d+)?) (\d+)"/.exec(b.html), html = b.html.replace('</svg>', LT(uid,m[1],m[2]) + '</svg>');
+    if(orient === 'h') html = html.replace('<div class="pie" id="', '<div class="pie" style="top:6px;bottom:auto" id="');
+    return {html:html, tick:b.tick, set:function(R,p){ b.set(R,p); var e = R.querySelector('#' + uid + 'lt'); if(e) e.setAttribute('opacity', (.85*sm(.9,1,p)).toFixed(2)); }}; }};
+  })();
+  var ESC = {
+    amanecer:{s1:'#F0C29A',s2:'#F8E8CB',sol:205,luna:0,est:0,som:0,ven:.25,m:'#A5B4A8',h1:'#86A585',h2:'#628A67',pie:'Amanecer'},
+    dia:{s1:'#86BEE3',s2:'#DCEFF7',sol:72,luna:0,est:0,som:0,ven:.1,m:'#9FB4B0',h1:'#7FA67A',h2:'#5B8A5E',pie:'Mediodía'},
+    tarde:{s1:'#E6AE72',s2:'#F7DEB4',sol:150,luna:0,est:0,som:0,ven:.35,m:'#A69A8A',h1:'#879A6E',h2:'#62784F',pie:'Atardecer'},
+    noche:{s1:'#0F1430',s2:'#2E3460',sol:330,luna:1,est:1,som:.42,ven:.95,m:'#2B3448',h1:'#22332B',h2:'#192720',pie:'Noche'},
+    casa:{s1:'#F2B076',s2:'#FCE8C4',sol:118,luna:0,est:0,som:0,ven:1,m:'#B3A99C',h1:'#8FAE7F',h2:'#66915F',pie:'En casa'}
+  };
+  var esc = document.createElement('div'); esc.className = 'escena';
+  var stars = ''; for(var k=0;k<46;k++){ stars += '<circle cx="'+((k*73+17)%300)+'" cy="'+((k*151+11)%185)+'" r="'+((k%3)*.45+.5)+'"/>'; }
+  esc.innerHTML = '<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Paisaje que cambia mientras lees: amanece, anochece y llegas a casa">'+
+    '<defs><linearGradient id="eCielo" x1="0" y1="0" x2="0" y2="1"><stop id="eC1" offset="0" stop-color="#F2C9A0"/><stop id="eC2" offset="1" stop-color="#F7E7C8"/></linearGradient>'+
+    '<radialGradient id="eSol"><stop offset="0" stop-color="#FFF4C9"/><stop offset=".4" stop-color="#F8D57E"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient>'+
+    '<radialGradient id="eLuz"><stop offset="0" stop-color="#FFD98A" stop-opacity=".9"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs>'+
+    '<rect width="300" height="400" fill="url(#eCielo)"/>'+
+    '<g id="eEst" class="an" opacity="0" fill="#fff">'+stars+'</g>'+
+    '<g id="eSol" class="an" style="transform:translate(215px,250px)"><circle r="50" fill="url(#eSol)"/><circle r="17" fill="#FBE3A0"/></g>'+
+    '<g id="eLuna" class="an" opacity="0"><path transform="translate(70 92)" d="M0-14A14 14 0 1 0 14 0A11 11 0 1 1 0-14Z" fill="#F4F1D8"/></g>'+
+    '<path id="eMt" class="an" d="M0 215L40 172L78 198L122 140L166 188L208 150L252 192L300 160L300 270L0 270Z" fill="#9DB0A6"/>'+
+    '<path id="eH1" class="an" d="M0 252C60 218 120 232 170 224S262 206 300 216L300 400L0 400Z" fill="#7FA07F"/>'+
+    '<g transform="translate(228 186)"><path d="M0 14L13 3L26 14V30H0Z" fill="#ECE4D6"/><path d="M-3 15L13 1L29 15" fill="none" stroke="#7A4E3A" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="21" width="5" height="9" fill="#7A4E3A"/><rect id="eV1" class="an" x="3" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/><rect id="eV2" class="an" x="18" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/></g>'+
+    '<path id="eH2" class="an" d="M0 322C70 296 150 344 212 326S280 300 300 308L300 400L0 400Z" fill="#5E8463"/>'+
+    '<path id="eSenda" d="M60 400C90 382 180 388 190 352S128 306 172 284S236 254 241 218" fill="none" stroke="#EADFC4" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 7" opacity=".9"/>'+
+    '<g fill="#4E7553" opacity=".9"><path d="M160 392l3-10l3 10zM168 394l2-8l3 8z"/><path d="M250 372l3-10l3 10zM258 374l2-8l3 8z"/><path d="M14 330l3-9l3 9z"/></g>'+
+    '<rect id="eSom" class="an" width="300" height="400" fill="#070B1C" opacity="0"/>'+
+    '<g id="eViajero"><g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="5" r="2" fill="#FFD36B"/></g></g></svg><div class="pie" id="ePie"></div>';
+  var PAIS = (D && D.paisaje && window.ESCENAS_NUEVAS) ? D.paisaje : 'camino', TV = null, TH = null, tcount = 0;
+  if(PAIS !== 'camino'){ TV = window.ESCENAS_NUEVAS.crear(PAIS, 'v', 'tv' + (++tcount) + '-'); if(TV){ esc.innerHTML = TV.html; } else { PAIS = 'camino'; } }
+  /* el mar (solo paisaje «tormenta») se redibuja a ~30 cuadros por segundo; se detiene si el equipo va lento, si la pestaña está oculta o si el paisaje está oculto */
+  var seaLast = 0, seaFrames = 0, seaSum = 0, seaOn = true;
+  function seaLoop(ts){ requestAnimationFrame(seaLoop);
+    if(!seaOn || document.hidden || ts - seaLast < 32) return;
+    var dt = ts - seaLast; seaLast = ts;
+    if(dt < 500){ seaSum += dt; seaFrames++; if(seaFrames === 90 && seaSum/seaFrames > 62){ seaOn = false; return; } }
+    if(TV && TV.tick && esc.getClientRects().length) TV.tick(esc, ts/1000);
+    if(TH && TH.tick && escH.getClientRects().length) TH.tick(escH, ts/1000); }
+  if(PAIS === 'tormenta') requestAnimationFrame(seaLoop);
+  var strip = document.createElement('div'); strip.className = 'strip';
+  var rail = document.createElement('nav'); rail.className = 'rail'; rail.setAttribute('aria-label','Secciones');
+  rail.innerHTML = '<ol><span class="line"></span></ol>';
+  document.body.appendChild(strip); document.body.appendChild(rail);
+  var ol = rail.querySelector('ol'), line = rail.querySelector('.line');
+  /* franja horizontal (celular y tablet vertical): la casita queda a la derecha y el viajero camina de izquierda a derecha */
+  var escH = document.createElement('div'); escH.className = 'escena';
+  function buildH(W){
+    if(PAIS !== 'camino'){ TH = window.ESCENAS_NUEVAS.crear(PAIS, 'h', 'th' + (++tcount) + '-', W); escH._w = W; escH.innerHTML = TH.html; return; }
+    var k, st = '', mt = 'M0 78', hs = [46,30,52,26,48,34,54,28], n = Math.max(4, Math.round(W/62)), sx = W/n, f = function(x){ return x.toFixed(1); };
+    for(k=0;k<30;k++){ st += '<circle cx="'+((k*73+17)%W)+'" cy="'+((k*37+9)%58)+'" r="'+((k%3)*.4+.5)+'"/>'; }
+    for(k=0;k<n;k++){ mt += 'L'+f(k*sx+sx/2)+' '+(hs[k%8]+14)+'L'+f((k+1)*sx)+' 78'; }
+    mt += 'L'+W+' 78L0 78Z';
+    var hill1 = 'M0 80C'+f(W*.2)+' 66 '+f(W*.4)+' 82 '+f(W*.62)+' 72S'+f(W*.9)+' 66 '+W+' 74L'+W+' 108L0 108Z';
+    var hill2 = 'M0 96C'+f(W*.25)+' 84 '+f(W*.5)+' 100 '+f(W*.75)+' 90S'+f(W*.95)+' 90 '+W+' 92L'+W+' 108L0 108Z';
+    var senda = 'M28 98C'+f(W*.25)+' 78 '+f(W*.4)+' 104 '+f(W*.55)+' 91S'+f(W*.8)+' 92 '+(W-49)+' 82';
+    escH._w = W;
+    escH.innerHTML = '<svg viewBox="0 0 '+W+' 108" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Paisaje que cambia mientras lees: el viajero camina hacia su casa">'+
+      '<defs><linearGradient id="hCielo" x1="0" y1="0" x2="0" y2="1"><stop id="hC1" offset="0" stop-color="#F2C9A0"/><stop id="hC2" offset="1" stop-color="#F7E7C8"/></linearGradient>'+
+      '<radialGradient id="hSolG"><stop offset="0" stop-color="#FFF4C9"/><stop offset=".4" stop-color="#F8D57E"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient></defs>'+
+      '<rect width="'+W+'" height="108" fill="url(#hCielo)"/>'+
+      '<g id="hEst" class="an" opacity="0" fill="#fff">'+st+'</g>'+
+      '<g id="hSol" class="an" style="transform:translate('+Math.round(W*.34)+'px,40px)"><circle r="30" fill="url(#hSolG)"/><circle r="11" fill="#FBE3A0"/></g>'+
+      '<g id="hLuna" class="an" opacity="0"><path transform="translate('+Math.round(W*.2)+' 24)" d="M0-10A10 10 0 1 0 10 0A8 8 0 1 1 0-10Z" fill="#F4F1D8"/></g>'+
+      '<path id="hMt" class="an" d="'+mt+'" fill="#9DB0A6"/>'+
+      '<path id="hH1" class="an" d="'+hill1+'" fill="#7FA07F"/>'+
+      '<g transform="translate('+(W-62)+' 50)"><path d="M0 14L13 3L26 14V30H0Z" fill="#ECE4D6"/><path d="M-3 15L13 1L29 15" fill="none" stroke="#7A4E3A" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="21" width="5" height="9" fill="#7A4E3A"/><rect id="hV1" class="an" x="3" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/><rect id="hV2" class="an" x="18" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/></g>'+
+      '<path id="hH2" class="an" d="'+hill2+'" fill="#5E8463"/>'+
+      '<path id="hSenda" d="'+senda+'" fill="none" stroke="#EADFC4" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 6" opacity=".9"/>'+
+      '<rect id="hSom" class="an" width="'+W+'" height="108" fill="#070B1C" opacity="0"/>'+
+      '<g id="hViajero"><g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="5" r="2" fill="#FFD36B"/></g></g></svg><div class="pie" id="hPie" style="top:6px;bottom:auto"></div>';
+  }
+  function place(){
+    if(esc.parentNode !== rail){ rail.insertBefore(esc, rail.firstChild); }
+    if(escH.parentNode !== strip){ strip.insertBefore(escH, strip.firstChild); }
+    var W = Math.round(strip.clientWidth);
+    if(W > 0 && W !== escH._w){ buildH(W); applyEsc(escActual); moverViajero(lastP); }
+  }
+  place();
+  var sinEsc = store('sinesc') === '1'; if(sinEsc) document.body.classList.add('sin-escena');
+  if(bar){ var bp = document.createElement('button'); bp.className = 'btn'; bp.id = 'bPais'; bp.type = 'button'; bp.textContent = 'Paisaje'; bp.title = 'Mostrar u ocultar el paisaje';
+    bp.onclick = function(){ document.body.classList.toggle('sin-escena'); store('sinesc', document.body.classList.contains('sin-escena') ? '1' : '0'); R.style.setProperty('--barh', bar.offsetHeight + 'px'); place(); };
+    bar.insertBefore(bp, bar.querySelector('button[onclick^="fontStep(-1)"]') || null); R.style.setProperty('--barh', bar.offsetHeight + 'px'); }
+  var escActual = null, lastP = 0, svgSenda = $('eSenda'), viaj = $('eViajero');
+  function setEsc(n){ if(!ESC[n] || n === escActual) return; escActual = n; applyEsc(n); }
+  function applyEsc(n){
+    if(PAIS !== 'camino') return;
+    var e = ESC[n]; if(!e) return;
+    $('eC1').style.stopColor = e.s1; $('eC2').style.stopColor = e.s2;
+    $('eSol').style.transform = 'translate(215px,' + e.sol + 'px)';
+    $('eEst').style.opacity = e.est; $('eLuna').style.opacity = e.luna; $('eSom').style.opacity = e.som;
+    $('eV1').style.opacity = e.ven; $('eV2').style.opacity = e.ven;
+    $('eMt').style.fill = e.m; $('eH1').style.fill = e.h1; $('eH2').style.fill = e.h2;
+    if($('hC1')){
+      $('hC1').style.stopColor = e.s1; $('hC2').style.stopColor = e.s2;
+      $('hSol').style.transform = 'translate(' + Math.round(escH._w*.34) + 'px,' + Math.round(e.sol*.27) + 'px)';
+      $('hEst').style.opacity = e.est; $('hLuna').style.opacity = e.luna; $('hSom').style.opacity = e.som;
+      $('hV1').style.opacity = e.ven; $('hV2').style.opacity = e.ven;
+      $('hMt').style.fill = e.m; $('hH1').style.fill = e.h1; $('hH2').style.fill = e.h2;
+    }
+  }
+  function moverViajero(p){
+    p = Math.max(0, Math.min(1, p || 0)); lastP = p;
+    if(PAIS !== 'camino'){ if(TV && esc.getClientRects().length) TV.set(esc, p); if(TH && escH.getClientRects().length) TH.set(escH, p); return; }
+    if(rail.getClientRects().length){ var pt = svgSenda.getPointAtLength(p*svgSenda.getTotalLength()), s = 1.7 - .9*p;
+      viaj.setAttribute('transform', 'translate('+pt.x.toFixed(1)+' '+pt.y.toFixed(1)+') scale('+s.toFixed(3)+')'); }
+    var hs = $('hSenda'); if(hs && strip.getClientRects().length){ var q = hs.getPointAtLength(p*hs.getTotalLength());
+      $('hViajero').setAttribute('transform', 'translate('+q.x.toFixed(1)+' '+q.y.toFixed(1)+') scale(.95)'); }
+  }
+
+  /* ---- riel de secciones ---- */
+  var secs = [], links = [], sig = '';
+  function label(s){ var h = s.querySelector('h2'); if(!h) return ''; var c = h.cloneNode(true);
+    [].forEach.call(c.querySelectorAll('.n,.say,.min,button'), function(n){ n.remove(); }); return c.textContent.trim(); }
+  function build(){
+    var all = [].filter.call(document.querySelectorAll('.wrap section[id]'), function(s){ return s.offsetParent !== null && label(s); });
+    var s2 = all.map(function(s){ return s.id; }).join('|'); if(s2 === sig) return; sig = s2; secs = all;
+    [].slice.call(ol.querySelectorAll('a')).forEach(function(a){ a.remove(); }); links = [];
+    secs.forEach(function(s){ var a = document.createElement('a'); a.href = '#' + s.id; a.textContent = label(s); a.title = a.textContent; ol.appendChild(a); links.push(a); });
+  }
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.12}) : null;
+  function watch(){ [].forEach.call(document.querySelectorAll('.wrap section, .verse, .pp'), function(n){ if(io && !n._w){ n._w = 1; io.observe(n); } else if(!io){ n.classList.add('in'); } }); }
+  function escAuto(c){
+    var cont = secs.filter(function(s){ return /^s\d+$/.test(s.id); }), s = secs[c], k = cont.indexOf(s);
+    if(k < 0) return 'casa'; var f = cont.length > 1 ? k/(cont.length-1) : 0;
+    return f < .12 ? 'amanecer' : f < .4 ? 'dia' : f < .65 ? 'tarde' : f < .88 ? 'noche' : 'casa';
+  }
+
+  /* ---- lista de lo que se puede escuchar (para la barra de posición) ---- */
+  var RD = [];
+  function refreshRD(){ RD = readable(document.querySelector('.wrap')); rng.max = Math.max(0, RD.length - 1); }
+  rng.addEventListener('input', function(){ var el = RD[+rng.value]; if(!el) return; if(A.playing){ startFrom(el); } else { el.scrollIntoView({block:'center'}); } });
+
+  function upd(){
+    build(); watch(); if(!secs.length) return;
+    if(!RD.length) refreshRD();
+    var y = innerHeight*.4, c = 0;
+    secs.forEach(function(s,i){ if(s.getBoundingClientRect().top < y){ c = i; links[i].classList.add('seen'); } });
+    links.forEach(function(a,i){ a.classList.toggle('now', i === c); });
+    var an = links[c]; /* si el riel se desplaza (muchas secciones), la sección actual siempre queda a la vista */
+    if(an && rail.getClientRects().length && rail.scrollHeight > rail.clientHeight){ var ar = an.getBoundingClientRect(), rr = rail.getBoundingClientRect();
+      if(ar.top < rr.top + 24 || ar.bottom > rr.bottom - 24) rail.scrollTop += (ar.top + ar.bottom)/2 - (rr.top + rr.bottom)/2; }
+    var h = R, p = h.scrollTop / ((h.scrollHeight - innerHeight) || 1); p = Math.max(0, Math.min(1, p));
+    pf.style.setProperty('--p', p);
+    if(PAIS === 'camino'){ var nm = secs[c].dataset.escena || escAuto(c); setEsc(nm);
+      $('ePie').textContent = ESC[nm].pie; if($('hPie')) $('hPie').textContent = ESC[nm].pie; }
+    moverViajero(p);
+    if(innerWidth >= 1240){ line.style.height = (links[c].offsetTop + 14) + 'px'; }
+    var alto = (ic.bot - ic.top) * p, fr = $('pFillR'); fr.setAttribute('y', (ic.bot - alto).toFixed(2)); fr.setAttribute('height', alto.toFixed(2));
+    $('pPct').textContent = Math.round(p*100) + '%'; fillBox.classList.toggle('completo', p > .97);
+    var mid = innerHeight/2, bi = 0, bd = 1e9;
+    if(A.playing && A.q[A.i]){ var ix = RD.indexOf(A.q[A.i].el); if(ix >= 0) bi = ix; }
+    else { RD.forEach(function(e,i){ var r = e.getBoundingClientRect(), d = Math.abs((r.top+r.bottom)/2 - mid); if(d < bd){ bd = d; bi = i; } });
+      now.textContent = 'Toca ▶ para escuchar desde aquí · ' + links[c].textContent; }
+    rng.value = bi;
+  }
+  addEventListener('resize', function(){ place(); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px'); upd(); });
+  addEventListener('scroll', upd, {passive:true});
+  document.addEventListener('click', function(){ setTimeout(function(){ refreshRD(); upd(); }, 60); });
+  addEventListener('load', function(){ refreshRD(); upd(); }); refreshRD(); upd();
+
+  /* ---- pausa para respirar (opcional: <div class="pausa">…</div>) ---- */
+  [].forEach.call(document.querySelectorAll('.pausa'), function(box){
+    var btn = box.querySelector('button'), est = box.querySelector('.estado'), busy = false, tot = parseInt(box.dataset.seg || '30', 10);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      if(busy) return; busy = true; if(typeof stopAll === 'function') stopAll(); btn.disabled = true; box.classList.add('activa'); var s = tot, rj, circ = box.querySelector('.circulo'), an = null;
+      if(circ && circ.animate){ an = circ.animate([{transform:'scale(.6)'},{transform:'scale(1.4)',offset:.5},{transform:'scale(.6)'}], {duration:8000, iterations:Infinity, easing:'ease-in-out'}); }
+      function tic(){ var fase = Math.floor((tot - s)/4) % 2 === 0 ? 'Inhala' : 'Exhala'; est.textContent = fase + ' · ' + s + ' s';
+        if(s <= 0){ clearInterval(rj); if(an){ an.cancel(); } box.classList.remove('activa'); est.textContent = box.dataset.fin || 'Listo.'; btn.disabled = false; busy = false; return; } s--; }
+      tic(); rj = setInterval(tic, 1000);
+    });
+  });
+})();
+function copyPrompt(){var t=document.getElementById('prompt').textContent;function ok(){toast('Prompt copiado');}
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fb);}else{fb();}
+ function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok();}catch(e){toast('No se pudo copiar: selecciónalo a mano');}a.remove();}}
+</script></body></html>

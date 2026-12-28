@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repaso del fin de semana</title>
+<style>
+:root{--bg:#faf7f0;--card:#ffffff;--text:#2a2622;--muted:#7a7165;--accent:#8a5a2b;--accent2:#c9a15c;--verse:#f3ead7;--border:#e6dccb;--tag:#2f6f5e}
+body.dark{--bg:#15130f;--card:#1f1c17;--text:#ece5d8;--muted:#a69d8e;--accent:#d9a860;--accent2:#8a5a2b;--verse:#2a251c;--border:#34301f;--tag:#6cc3a8}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:17px}
+header{padding:28px 18px 14px;text-align:center}
+header h1{margin:0;font-size:1.7rem;color:var(--accent)}
+header p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+.bar{position:sticky;top:0;z-index:10;background:var(--bg);padding:10px 14px;border-bottom:1px solid var(--border)}
+.bar-row{display:flex;gap:8px;max-width:820px;margin:0 auto}
+#q{flex:1;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:1rem}
+button{cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:10px;padding:8px 12px;font-size:.95rem}
+nav{display:flex;gap:6px;overflow-x:auto;max-width:820px;margin:8px auto 0;padding-bottom:4px}
+nav a{white-space:nowrap;text-decoration:none;color:var(--accent);border:1px solid var(--border);background:var(--card);padding:5px 12px;border-radius:20px;font-size:.85rem}
+main{max-width:820px;margin:0 auto;padding:12px 14px 60px}
+section{margin-top:30px}
+section>h2{font-size:1.35rem;color:var(--accent);border-bottom:2px solid var(--accent2);padding-bottom:6px;margin-bottom:4px}
+.when{color:var(--muted);font-size:.85rem;margin:0 0 12px}
+.item{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin:12px 0}
+.item h3{margin:0 0 8px;font-size:1.05rem}
+.verse{background:var(--verse);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:8px;margin:8px 0;font-style:italic}
+.verse b{font-style:normal;color:var(--accent);display:block;margin-bottom:2px;font-size:.9rem}
+.tag{display:inline-block;font-size:.68rem;font-family:system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--tag);border:1px solid var(--tag);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+.note{border:1px dashed var(--accent2);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:.93rem;color:var(--muted)}
+.key{font-weight:bold;color:var(--accent)}
+
+.deep{margin-top:12px;border:1px solid var(--tag);border-radius:10px;padding:8px 14px 6px;font-size:.92rem;background:transparent}
+.deep-h{font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--tag);font-weight:600}
+.deep ul{margin:4px 0}
+.tag.dato{color:var(--accent);margin-left:0;margin-right:4px}
+.deep .tag{margin-left:0;margin-right:4px}
+.final{background:linear-gradient(160deg,var(--verse),var(--card));border:2px solid var(--accent2);border-radius:14px;padding:18px 18px 12px;margin:14px 0}
+.final .big{font-size:1.15rem;line-height:1.7;font-style:italic}
+.final .big b{display:block;font-style:normal;color:var(--accent);font-size:.9rem;margin-bottom:4px}
+.map{display:grid;gap:10px;margin:10px 0}
+.map .item{margin:0}
+.arc{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.arc span{border:1px solid var(--accent2);border-radius:20px;padding:3px 11px;font-size:.85rem;background:var(--card)}
+.hide{display:none}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+</style>
+<meta name="robots" content="noindex">
+</head>
+<body>
+<header>
+<h1>📖 Repaso del fin de semana</h1>
+<p>Sábado 3 y domingo 4 de octubre de 2026 · Reina-Valera 1960 · con notas de la Biblia de Referencia Thompson</p>
+</header>
+
+<div class="bar">
+<div class="bar-row">
+<input id="q" type="search" placeholder="Buscar (ej: ira, Proverbios, armadura…)">
+<button id="theme">🌙</button>
+</div>
+<nav>
+<a href="#sab">Sábado mañana</a>
+<a href="#shalom">Shalom</a>
+<a href="#vision">Visión</a>
+<a href="#dev">Devocional dom.</a>
+<a href="#pred">Predicación</a>
+<a href="#conex">Conexiones</a>
+<a href="#apli">Aplicación</a>
+<a href="#concl">⭐ Conclusión</a>
+</nav>
+</div>
+
+<main>
+
+<section id="sab">
+<h2>1 · Reunión del sábado temprano</h2>
+<p class="when">Sábado 3/10 · mañana · versículos compartidos</p>
+
+<div class="item"><h3>Proverbios 25:28</h3>
+<div class="verse"><b>Proverbios 25:28</b>Como ciudad derribada y sin muro es el hombre cuyo espíritu no tiene rienda.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Este versículo está en la cadena temática <b>«Enojo»</b> (n.º 1980), junto con Proverbios 29:22 y otros pasajes sobre la furia sin freno. Pasajes paralelos que marca: 2 Crónicas 32:5 y Nehemías 1:3.</li><li><span class="tag dato">Dato</span> En la antigüedad el muro era lo que defendía a una ciudad. Nehemías 1:3 lo describe como «gran mal y afrenta» cuando el muro estaba derribado, y Ezequías «edificó todos los muros caídos» para resistir (2 Cr 32:5). Sin dominio propio uno queda expuesto a cualquier ataque, de afuera y de adentro.</li><li><span class="tag dato">Dato</span> Va de la mano con <i>«El hombre iracundo levanta contiendas, Y el furioso muchas veces peca.»</i> (Proverbios 29:22) y con <i>«Por esto, mis amados hermanos, todo hombre sea pronto para oír, tardo para hablar, tardo para airarse; porque la ira del hombre no obra la justicia de Dios.»</i> (Santiago 1:19-20).</li></ul></div></div>
+
+<div class="item"><h3>2 Corintios 8:14-15</h3>
+<div class="verse"><b>2 Corintios 8:14-15</b>14 sino para que en este tiempo, con igualdad, la abundancia vuestra supla la escasez de ellos, para que también la abundancia de ellos supla la necesidad vuestra, para que haya igualdad, 15 como está escrito: El que recogió mucho, no tuvo más, y el que poco, no tuvo menos.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Thompson marca como paralelo <b>Éxodo 16:18</b> (el maná): <i>«y lo medían por gomer, y no sobró al que había recogido mucho, ni faltó al que había recogido poco; cada uno recogió conforme a lo que había de comer.»</i> (Éxodo 16:18) Cadenas: <b>«Maná»</b>, <b>«Providencia»</b> y <b>«La regla de oro»</b>.</li><li><span class="tag dato">Dato</span> El contexto (2 Co 8–9) es la colecta de las iglesias para los creyentes necesitados de Jerusalén. Pablo usa la imagen del maná: Dios provee lo suficiente, y la «igualdad» no es quitarle a uno, sino compartir para que a nadie le sobre ni le falte.</li></ul></div></div>
+
+<div class="item"><h3>Proverbios 30:8-9</h3>
+<div class="verse"><b>Proverbios 30:8-9</b>8 Vanidad y palabra mentirosa aparta de mí; no me des pobreza ni riquezas; manténme del pan necesario; 9 no sea que me sacie, y te niegue, y diga: ¿Quién es Jehová? O que siendo pobre, hurte, y blasfeme el nombre de mi Dios.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cuatro cadenas confluyen aquí: <b>«Oración»</b>, <b>«Pobreza»</b> (sigue a Isaías 3:7), <b>«Riquezas»</b> e <b>«Irreverencia»</b> (sigue a Jeremías 5:12: <i>«Negaron a Jehová, y dijeron: Él no es»</i>).</li><li><span class="tag dato">Dato</span> Es la oración de <b>Agur, hijo de Jaqué</b> (Pr 30:1), una de las pocas oraciones dentro de Proverbios. Pide dos cosas: que lo aparten de la mentira, y que no le den ni pobreza ni riqueza. Ve dos peligros: la abundancia que lleva a olvidar a Dios («¿Quién es Jehová?») y la escasez extrema que empuja a hurtar.</li></ul></div></div>
+
+<div class="item"><h3>Proverbios 31:8</h3>
+<div class="verse"><b>Proverbios 31:8</b>Abre tu boca por el mudo en el juicio de todos los desvalidos.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadena <b>«Sensibilidad humana»</b> (n.º 3532).</li><li><span class="tag dato">Dato</span> Son palabras del <b>rey Lemuel</b>, que le enseñó su madre (Pr 31:1). El v. 9 completa la idea: <i>«Abre tu boca, juzga con justicia, Y defiende la causa del pobre y del menesteroso. Mujer virtuosa, ¿quién la hallará?»</i> (Proverbios 31:9)</li></ul></div></div>
+
+<div class="item"><h3>Eclesiastés 6:12</h3>
+<div class="verse"><b>Eclesiastés 6:12</b>Porque ¿quién sabe cuál es el bien del hombre en la vida, todos los días de la vida de su vanidad, los cuales él pasa como sombra? Porque ¿quién enseñará al hombre qué será después de él debajo del sol?</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadenas: <b>«El futuro, oculto»</b> (sigue a Ec 8:7: <i>«y el cuándo haya de ser, ¿quién se lo enseñará?»</i> (Eclesiastés 8:7)), <b>«La vida breve»</b> (sigue a Isaías 38:12) y <b>«Requisitos divinos»</b>.</li><li><span class="tag dato">Dato</span> La «sombra» es una imagen de brevedad que también aparece en <i>«El hombre es semejante a la vanidad; Sus días son como la sombra que pasa.»</i> (Salmos 144:4)</li><li><span class="tag dato">Dato</span> <b>Ojo con esta pregunta:</b> «¿quién sabe cuál es el bien del hombre en la vida?». El Predicador la deja abierta aquí, y el libro la responde al final, en 12:13 (ver la conclusión).</li></ul></div></div>
+
+<div class="item"><h3>Eclesiastés 9:10</h3>
+<div class="verse"><b>Eclesiastés 9:10</b>Todo lo que te viniere a la mano para hacer, hazlo según tus fuerzas; porque en el Seol, adonde vas, no hay obra, ni trabajo, ni ciencia, ni sabiduría.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadenas: <b>«Seol»</b> (sigue a Oseas 13:14), <b>«Celo»</b> (sigue a Romanos 12:11), <b>«Diligencia»</b>, <b>«Trabajo»</b> (sigue a Efesios 4:28) y <b>«Muerte»</b> (sigue a Ec 11:8). Paralelo: <b>Juan 9:4</b>: <i>«Me es necesario hacer las obras del que me envió, entre tanto que el día dura; la noche viene, cuando nadie puede trabajar.»</i> (Juan 9:4)</li><li><span class="tag dato">Dato</span> <b>Seol</b> (heb. <i>Sheol</i>) es la morada de los muertos. El Predicador razona desde lo que se ve «debajo del sol» (expresión que se repite unas 28 veces en el libro en esta versión). La luz completa sobre la muerte llega con Cristo: en la misma cadena «Seol» aparece 1 Corintios 15:55.</li></ul></div></div>
+
+<div class="item"><h3>2 Corintios 10:17-18</h3>
+<div class="verse"><b>2 Corintios 10:17-18</b>Mas el que se gloría, gloríese en el Señor; porque no es aprobado el que se alaba a sí mismo, sino aquel a quien Dios alaba.</div>
+<div class="note">Nota: el texto que pegaste corresponde al v. 18. El v. 17 dice: «Mas el que se gloría, gloríese en el Señor». <span class="tag">agregado</span></div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadenas: <b>«Gloriarse en Dios»</b> (v. 17), <b>«Aprobación divina»</b>, <b>«Justicia propia»</b> y <b>«Autoexaltación»</b> (v. 18).</li><li><span class="tag dato">Dato</span> Pablo está citando a Jeremías (también lo hace en 1 Co 1:31): <i>«Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio y justicia en la tierra; porque estas cosas quiero, dice Jehová.»</i> (Jeremías 9:24) Lo que vale es que Dios nos apruebe, no que nos aplaudan o que nosotros mismos nos aplaudamos.</li></ul></div></div>
+
+<div class="item"><h3>Eclesiastés 12:1 · «No dejes a Dios para después»</h3>
+<div class="verse"><b>Eclesiastés 12:1</b>Acuérdate de tu Creador en los días de tu juventud, antes que vengan los días malos, y lleguen los años de los cuales digas: No tengo en ellos contentamiento;</div>
+<ul>
+<li>Buscar a Dios <span class="key">ahora</span> que hay fuerzas, tiempo, mente clara y ganas.</li>
+<li>Los «días malos» se entienden como la vejez: enfermedad y cansancio.</li>
+<li>Conecta con Eclesiastés 9:10: hacer todo con las fuerzas que tenemos hoy.</li>
+</ul><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadena <b>«Uso del tiempo»</b> (n.º 677), que conecta: Eclesiastés 12:1 → 1 Corintios 7:29 → 7:31 → Colosenses 4:5. También cadenas <b>«El Creador»</b> y <b>«Cansancio de la vida»</b>.</li><li><span class="tag dato">Dato</span> Los vv. 2-7 describen la vejez con imágenes poéticas (muchos intérpretes ven en el almendro florecido el cabello blanco, y en los «guardas de la casa» las manos o brazos que tiemblan). Termina en el v. 7: <i>«y el polvo vuelva a la tierra, como era, y el espíritu vuelva a Dios que lo dio.»</i> (Eclesiastés 12:7)</li><li><span class="tag dato">Dato</span> Textos hermanos sobre el tiempo: <i>«Enséñanos de tal modo a contar nuestros días, Que traigamos al corazón sabiduría.»</i> (Salmos 90:12) · <i>«Andad sabiamente para con los de afuera, redimiendo el tiempo.»</i> (Colosenses 4:5)</li></ul></div></div>
+
+<div class="item"><h3>Ideas que se compartieron</h3>
+<ul>
+<li>Esforzarte cada día de tu vida; parte de ese esfuerzo es buscar a Dios, lo más importante, por encima de alimentarte físicamente (alimento espiritual primero).</li>
+<li>El diablo vino a hacer todo lo malo; si aprendo a vivir en Cristo, no dependo de modas ni circunstancias, sino de lo único eterno: Jesucristo.</li>
+<li>Seremos llamados a rendir cuentas: como estudiante, como joven, de todo.</li>
+<li><span class="key">Dios quiere que lo busquemos alegres, no tristes.</span></li>
+</ul></div>
+</section>
+
+<section id="shalom">
+<h2>2 · Mensaje de la tarde · Grupo de jóvenes Shalom</h2>
+<p class="when">Sábado 3/10 · tarde · tema: dejar que Dios empiece la buena obra</p>
+
+<div class="item"><h3>La ilustración del concreto</h3>
+<p>El concreto, cuando se inventó, estaba lleno de fallas y errores, pero se fue perfeccionando hasta llegar a buen fin. Pregunta clave: <span class="key">¿he permitido que Dios empiece esta buena obra en mí?</span> Muchas cosas malas empiezan porque no dejamos que Dios comience esa obra. La vida es un proceso que debe ser guiado por Dios para que sea útil.</p></div>
+
+<div class="item"><h3>Romanos 10:9 · la clave</h3>
+<div class="verse"><b>Romanos 10:9 <span class="tag">agregado</span></b>que si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.</div>
+<ul>
+<li>Pablo escribe a judíos orgullosos de corazón, que se sentían salvos; algunos sí deseaban creer en Dios.</li>
+<li>¿Quieres un buen final? Tienes que entrar en Su voluntad, y no siempre es fácil.</li>
+<li>El proceso empieza al hablarlo y reconocerlo como tu Señor y Salvador.</li>
+</ul>
+<div class="note">Revisar: anotaste «Romanos 9, 10 y 12». Es probable que se refiriera a los capítulos 9 al 11, donde Pablo habla de Israel.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadenas: <b>«Confesar a Cristo»</b> (sigue a Filipenses 2:11), <b>«Cristo el Señor»</b>, <b>«Fe»</b> (sigue a 2 Timoteo 3:15) y <b>«Resurrección»</b> (sigue a 1 Corintios 15:4).</li><li><span class="tag dato">Dato</span> Sobre tu duda de «Romanos 9, 10 y 12»: el contexto inmediato es Israel. Pablo abre el cap. 10 con <i>«Hermanos, ciertamente el anhelo de mi corazón, y mi oración a Dios por Israel, es para salvación.»</i> (Romanos 10:1) Por eso encaja mejor Romanos 9–11.</li><li><span class="tag dato">Dato</span> El v. 10 completa el orden: <i>«Porque con el corazón se cree para justicia, pero con la boca se confiesa para salvación.»</i> (Romanos 10:10) «Jesús es el Señor» era la confesión básica de los primeros cristianos (ver Fil 2:11).</li></ul></div></div>
+
+<div class="item"><h3>Las consecuencias del pecado</h3>
+<ul>
+<li>Consecuencia final: si muero sin ser salvo, voy al infierno.</li>
+<li>Consecuencias directas: ejemplo del alcoholismo en Cajamarca.</li>
+<li>La mentira: «el pan de cada día», la salida más fácil. ¿Te importa mentir? Sus frutos: desconfianza, vergüenza, soledad, tristeza, enojo, frustración.</li>
+<li>Un cristiano procura no practicar ningún pecado.</li>
+</ul></div>
+
+<div class="item"><h3>Juan 16:33 · confiar porque Él ya venció</h3>
+<div class="verse"><b>Juan 16:33 <span class="tag">agregado</span></b>Estas cosas os he hablado para que en mí tengáis paz. En el mundo tendréis aflicción; pero confiad, yo he vencido al mundo.</div>
+<ul>
+<li>Cada uno tiene derecho a sentirse frustrado o molesto por lo vivido, pero puede confiar en Aquel que ya venció esas emociones.</li>
+<li>Cuando sientas que diste todo, que los demás no son buenos, que mereces otro lugar: el Dios en quien confías ya venció al mundo.</li>
+<li>El fin de tu mundo y del mío llega cuando Él llegue, y Él estará contigo hasta ese día.</li>
+<li>Si me resisto, las cosas saldrán mal; mientras más pronto acepto que Su voluntad es buena, más pronto veo frutos.</li>
+</ul><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadenas: <b>«Cristo victorioso»</b> (sigue a 1 Corintios 15:24), <b>«Tribulación»</b> (sigue a Hechos 14:22), <b>«Paz»</b> (sigue a Filipenses 4:7), <b>«Alegría»</b> y <b>«Cristo nos consuela»</b>.</li><li><span class="tag dato">Dato</span> Las cadenas arman el hilo: aflicción real → <i>«exhortándoles a que permaneciesen en la fe, y diciéndoles: Es necesario que a través de muchas tribulaciones entremos en el reino de Dios.»</i> (Hechos 14:22) → paz que guarda el corazón → <i>«Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús.»</i> (Filipenses 4:7)</li></ul></div></div>
+
+<div class="item"><h3>Proverbios 24:16 · levantarse una y otra vez</h3>
+<div class="verse"><b>Proverbios 24:16 <span class="tag">agregado</span></b>Porque siete veces cae el justo, y vuelve a levantarse; mas los impíos caerán en el mal.</div>
+<ul>
+<li>Si caigo, Dios me levanta.</li>
+<li>Dios no quiere que nos llenemos de las malas consecuencias del pecado. A veces puede permitir pruebas o usar nuestras acciones para que lo busquemos.</li>
+</ul><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag dato">Dato</span> En la RVR1960 la frase empieza al final del v. 15 («…porque siete veces cae el justo») y sigue en el v. 16. Thompson no tiene nota en este versículo.</li><li><span class="tag dato">Dato</span> En el hebreo, «siete» suele expresar plenitud («muchas veces»), más que una cuenta exacta. La diferencia no es que el justo nunca caiga, sino que se levanta, y el impío «caerá en el mal».</li><li><span class="tag dato">Dato</span> Compáralo con <i>«Porque si cayeren, el uno levantará a su compañero; pero ¡ay del solo! que cuando cayere, no habrá segundo que lo levante.»</i> (Eclesiastés 4:10)</li></ul></div></div>
+</section>
+
+<section id="vision">
+<h2>3 · Mensaje de la noche · Grupo Visión</h2>
+<p class="when">Sábado 3/10 · noche</p>
+<div class="note">No hubo mensaje en Visión (fue una confusión al anotar). Puedes dejar esta sección vacía o usarla para otra cosa.</div>
+</section>
+
+<section id="dev">
+<h2>4 · Devocional del domingo</h2>
+<p class="when">Domingo 4/10 · mañana temprano</p>
+
+<div class="item"><h3>Proverbios 21:2</h3>
+<div class="verse"><b>Proverbios 21:2</b>Todo camino del hombre es recto en su propia opinión; pero Jehová pesa los corazones.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadenas: <b>«El corazón escudriñado»</b> (n.º 886) y <b>«Justicia propia»</b> (sigue a Proverbios 30:12).</li><li><span class="tag dato">Dato</span> Casi gemelo de <i>«Todos los caminos del hombre son limpios en su propia opinión; Pero Jehová pesa los espíritus.»</i> (Proverbios 16:2) (cambia «corazones» por «espíritus»).</li><li><span class="tag dato">Dato</span> Este «Dios pesa los corazones» anticipa Eclesiastés 12:14: «toda cosa encubierta» saldrá a la luz.</li></ul></div></div>
+
+<div class="item"><h3>Eclesiastés 4:12 · el cordón de tres dobleces</h3>
+<div class="verse"><b>Eclesiastés 4:12 <span class="tag">agregado</span></b>Y si alguno prevaleciere contra uno, dos le resistirán; y cordón de tres dobleces no se rompe pronto.</div>
+<ul>
+<li>La tercera cuerda es la que me ayuda a mantenerme fuerte.</li>
+<li>Sirve para evaluar mis amistades y tener sabiduría al escoger mis relaciones (creyentes o no).</li>
+<li>Si Dios es la tercera cuerda, no se rompe: Él es todopoderoso.</li>
+</ul><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadena <b>«Unidad»</b> (n.º 3881).</li><li><span class="tag dato">Dato</span> El contexto es <i>«Mejores son dos que uno; porque tienen mejor paga de su trabajo. Porque si cayeren, el uno levantará a su compañero; pero ¡ay del solo! que cuando cayere, no habrá segundo que lo levante.»</i> (Eclesiastés 4:9-10)</li></ul></div></div>
+
+<div class="item"><h3>¿Excusas para desobedecer?</h3>
+<ul>
+<li>No hay justificación para que un creyente desobedezca lo que Dios enseña y pide.</li>
+<li>Si fallamos: pedir perdón a Dios y continuar en Su favor.</li>
+</ul></div>
+
+<div class="item"><h3>La batalla diaria y la armadura</h3>
+<p>Cada día hay una lucha con el diablo: una fuerza espiritual que quiere desanimarnos y engañarnos, y que vino a matar y destruir. Dios nos dio una armadura, y es la única que nos lleva a la meta. <span class="key">Dios y su provisión es lo único que me ayuda a seguir.</span></p>
+<p>Tarea: estudiar la armadura del creyente (<b>Efesios 6:10-18</b>).</p><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Efesios 6:11 está en las cadenas <b>«Artimañas de Satanás»</b>, <b>«Armadura espiritual»</b> (solo 6:11 y 6:13) y <b>«Resistir al diablo»</b> (sigue a Santiago 4:7: <i>«Someteos, pues, a Dios; resistid al diablo, y huirá de vosotros. Acercaos a Dios, y él se acercará a vosotros.»</i> (Santiago 4:7)). Efesios 6:12 está en <b>«Conflicto espiritual»</b>, <b>«Oscuridad espiritual»</b>, <b>«El poder de Satanás»</b> y <b>«Espíritus inmundos»</b>.</li><li><span class="tag dato">Dato</span> Para tu tarea (Ef 6:10-18), las piezas: <b>cinto de la verdad</b>, <b>coraza de justicia</b>, <b>calzado del evangelio de la paz</b> (vv. 14-15), <b>escudo de la fe</b>, <b>yelmo de la salvación</b>, <b>espada del Espíritu = la palabra de Dios</b> (vv. 16-17) y, para sostenerlo todo, la <b>oración</b> (v. 18).</li><li><span class="tag dato">Dato</span> Pablo escribe esto encadenado: <i>«por el cual soy embajador en cadenas; que con denuedo hable de él, como debo hablar.»</i> (Efesios 6:20)</li></ul></div></div>
+
+<div class="item"><h3>2 Corintios 10 · juzgar, analizar, corregir</h3>
+<ul>
+<li>Juzgar para <b>condenar</b> solo le compete a Dios.</li>
+<li>Sí podemos analizar y corregir, a creyentes y no creyentes, con base en la Biblia y no en nuestra opinión.</li>
+<li>Nuestro deber es mostrar a Dios con la vida; quizá Dios quiere usarme para que otros lo conozcan.</li>
+<li>Así el no creyente no se pierde y el creyente es ayudado. Por eso la vida del creyente gira en torno a la Biblia, a Dios, y todo con amor.</li>
+</ul><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag dato">Dato</span> Las armas que menciona Pablo: <i>«porque las armas de nuestra milicia no son carnales, sino poderosas en Dios para la destrucción de fortalezas, derribando argumentos y toda altivez que se levanta contra el conocimiento de Dios, y llevando cautivo todo pensamiento a la obediencia a Cristo,»</i> (2 Corintios 10:4-5)</li><li><span class="tag dato">Dato</span> Esto aterriza lo del devocional: la corrección es con la Biblia, no con opinión ni con la carne.</li></ul></div></div>
+
+<div class="item"><h3>Enlace con la predicación</h3>
+<p>Jesús habla de palabras tan ofensivas que dejan heridas en el alma. Esto prepara el tema de Mateo 5:22.</p></div>
+</section>
+
+<section id="pred">
+<h2>5 · Predicación del domingo · Hno. Godo</h2>
+<p class="when">Domingo 4/10 · Sermón del Monte, Mateo 5:17-48 · foco: 5:21-26</p>
+
+<div class="item"><h3>Contexto</h3>
+<ul>
+<li>Seguimos el estudio de Mateo 5: Sermón del Monte, después de las Bienaventuranzas.</li>
+<li>Mateo 5:17-48 trata de la ley y su cumplimiento. ¿Por qué Jesús tocó la ley?</li>
+<li>El pasaje de hoy: <b>5:21-26</b>. Es como un «chequeo de salud» espiritual.</li>
+<li>Cada domingo venimos a oír la palabra y a ponerla en práctica; si venimos preparados, nos olvidamos de lo de afuera.</li>
+</ul>
+<div class="verse"><b>Mateo 5:17 <span class="tag">agregado</span></b>No penséis que he venido para abrogar la ley o los profetas; no he venido para abrogar, sino para cumplir.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Mateo 5:17 está en las cadenas <b>«La misión de Cristo»</b> (sigue a Mateo 20:28), <b>«Guardar la ley»</b> y <b>«Cumplimiento»</b>.</li><li><span class="tag dato">Dato</span> Lo que Jesús exige enseguida: <i>«Porque os digo que si vuestra justicia no fuere mayor que la de los escribas y fariseos, no entraréis en el reino de los cielos.»</i> (Mateo 5:20)</li></ul></div></div>
+
+<div class="item"><h3>Fariseos y la ley reglamentada</h3>
+<ul>
+<li>Los fariseos y maestros de la ley lo reglamentaron todo, hicieron un libro entero y lo cumplían a su manera; ellos mismos hacían trampa.</li>
+<li>Ejemplo contrastante: el hombre rico que no pudo obedecer a Jesús por no vender sus cosas, versus la viuda pobre que dio todo a Dios. Faltaba al mandamiento de poner a Dios primero.</li>
+<li>La interpretación correcta de la ley está <b>en el corazón</b>, no en lo externo. Por dentro los fariseos estaban malogrados.</li>
+<li>Jesús purifica de dentro hacia afuera. ¿Qué hay por dentro, aunque por fuera parezca que no tenemos pecado?</li>
+<li>Jesús resume: ama a Dios y ama a tu prójimo. «Por sus frutos los conoceréis.»</li>
+</ul></div>
+
+<div class="item"><h3>El patrón «oísteis… pero yo os digo»</h3>
+<ul>
+<li>Mt 5:21-22 · «Oísteis que fue dicho… pero yo os digo»</li>
+<li>Mt 5:33-34 · «Además habéis oído… pero yo os digo»</li>
+<li>Mt 5:38-39 · «Oísteis… pero yo os digo»</li>
+</ul><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag dato">Dato</span> Son <b>seis</b> contrastes en Mateo 5: vv. 21-26 (homicidio e ira), 27-30 (adulterio y codicia), 31-32 (divorcio), 33-37 (juramentos), 38-42 (venganza) y 43-48 (amor a los enemigos).</li><li><span class="tag dato">Dato</span> Mismo patrón del corazón que en el v. 22: <i>«Oísteis que fue dicho: No cometerás adulterio. Pero yo os digo que cualquiera que mira a una mujer para codiciarla, ya adulteró con ella en su corazón.»</i> (Mateo 5:27-28)</li><li><span class="tag dato">Dato</span> La meta del bloque: <i>«Sed, pues, vosotros perfectos, como vuestro Padre que está en los cielos es perfecto.»</i> (Mateo 5:48) (te sirve para tu estudio pendiente de Mateo 5:27-48).</li></ul></div></div>
+
+<div class="item"><h3>Mateo 5:21-22 · la ira</h3>
+<div class="verse"><b>Mateo 5:21-22 <span class="tag">agregado</span></b>21 Oísteis que fue dicho a los antiguos: No matarás; y cualquiera que matare será culpable de juicio. 22 Pero yo os digo que cualquiera que se enoje contra su hermano, será culpable de juicio; y cualquiera que diga: Necio, a su hermano, será culpable ante el concilio; y cualquiera que le diga: Fatuo, quedará expuesto al infierno de fuego.</div>
+<ul>
+<li>Enojarse con el hermano es, en el corazón, el germen del homicidio.</li>
+<li>La ira empieza de poquito; luego se recuerda el pasado, se piensa en divorcio… y al final ya no se recuerda la ofensa sino el enojo, y se busca hacer daño.</li>
+<li><b>¿Y la ira de Dios?</b> Dios también se enoja, pero su ira es contra la maldad; la nuestra es contra una persona. (Cuidado con justificarnos diciendo «Dios también se enojó».)</li>
+</ul>
+<div class="verse"><b>Romanos 1:18 <span class="tag">agregado</span></b>Porque la ira de Dios se revela desde el cielo contra toda impiedad e injusticia de los hombres que detienen con injusticia la verdad.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Mateo 5:22 abre varias cadenas: <b>«Enojo»</b> (sigue a Colosenses 3:8), <b>«Infierno»</b> (sigue a Mateo 5:29), <b>«Sanedrín»</b> (sigue a Mateo 26:59), <b>«Insensatez»</b>, <b>«Maledicencia»</b>, <b>«Cualquiera»</b> (sigue a Juan 8:34) y <b>«El futuro de los impíos»</b>. Romanos 1:18 está en <b>«La ira de Dios»</b> (sigue a Romanos 2:8).</li><li><span class="tag dato">Dato</span> Textos para equilibrar el tema: <i>«Airaos, pero no pequéis; no se ponga el sol sobre vuestro enojo, ni deis lugar al diablo.»</i> (Efesios 4:26-27) · <i>«La blanda respuesta quita la ira; Mas la palabra áspera hace subir el furor.»</i> (Proverbios 15:1)</li><li><span class="tag dato">Dato</span> La ira de Dios y la nuestra no son iguales: la de Dios es justa y se dirige contra «toda impiedad e injusticia» (Ro 1:18); <i>«porque la ira del hombre no obra la justicia de Dios.»</i> (Santiago 1:20)</li></ul></div></div>
+
+<div class="item"><h3>«Necio» y «fatuo»: el peso de las palabras</h3>
+<ul>
+<li><b>Honor:</b> en esa cultura, el honor definía a la persona y a su familia. Insultar era condenar a la familia («el hijo del fatuo») y recuperar el honor era muy difícil.</li>
+<li><b>«Necio»:</b> la palabra se explicó como «raca», que equivale a «escupitajo»: «imbécil, sin cerebro». Era un tremendo insulto en una sociedad de honor.</li>
+<li><b>«Fatuo»:</b> pecador rebelde, condenado.</li>
+<li><b>Infierno (Gehena):</b> el basurero de Jerusalén, donde ardía todo el día para evitar contaminación. Ahí va todo lo condenado.</li>
+<li>Solo Dios condena, y por eso nadie puede decirle eso a otro.</li>
+</ul>
+<div class="note">Aclaración: en tus notas aparecían «hena/hejena» (= Gehena), «rac» (= raca) y «fstuo» (= fatuo); los corregí aquí.</div><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> «Concilio» es el <b>Sanedrín</b>, el tribunal supremo judío. Thompson enlaza Mateo 5:22 con su cadena (sigue a Mateo 26:59, donde ese mismo concilio juzga a Jesús).</li><li><span class="tag dato">Dato</span> <b>Gehena</b> viene de <i>Ge-Hinnom</i>, «valle del hijo de Hinom», junto a Jerusalén. Allí se ofrecieron niños a Moloc (2 R 23:10; Jer 7:31), y de ahí su carga como símbolo de juicio. Sobre la imagen del basurero que ardía siempre: es muy repetida, pero algunos estudiosos señalan que esa descripción aparece en fuentes tardías. Lo más seguro es el valle de Hinom y su historia.</li><li><span class="tag dato">Dato</span> Sobre «raca»: el predicador lo explicó como «escupitajo». Muchos comentaristas lo traducen como «vacío» o «cabeza hueca» (arameo). En ambos casos es un desprecio que borra la dignidad del otro. «Fatuo» (gr. <i>moré</i>) es «insensato, necio».</li></ul></div></div>
+
+<div class="item"><h3>Hoy: insultos que hieren</h3>
+<ul>
+<li>Hoy decir «¿qué te pasa, idiota?» parece pasajero o chiste, pero hay insultos que hacen mucho daño.</li>
+<li>En el matrimonio: el hombre necesita sobre todo respeto y la mujer amor. Decirle a un hombre «inservible, no sirves para nada» es hundirlo.</li>
+<li>Con los hijos: crecen inseguros si los dañamos creyendo que corregimos.</li>
+<li>Un cristiano no debería decir esas palabras en su casa. ¿Cuáles son las consecuencias?</li>
+</ul><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag dato">Dato</span> Las palabras también entran en la cuenta final: <i>«Mas yo os digo que de toda palabra ociosa que hablen los hombres, de ella darán cuenta en el día del juicio.»</i> (Mateo 12:36)</li><li><span class="tag dato">Dato</span> La alternativa práctica: <i>«La blanda respuesta quita la ira; Mas la palabra áspera hace subir el furor.»</i> (Proverbios 15:1)</li></ul></div></div>
+
+<div class="item"><h3>Mateo 5:23-26 · reconciliarse a tiempo</h3>
+<div class="verse"><b>Mateo 5:23-26 <span class="tag">agregado</span></b>23 Por tanto, si traes tu ofrenda al altar, y allí te acuerdas de que tu hermano tiene algo contra ti, 24 deja allí tu ofrenda delante del altar, y anda, reconcíliate primero con tu hermano, y entonces ven y presenta tu ofrenda. 25 Ponte de acuerdo con tu adversario pronto, entre tanto que estás con él en el camino, no sea que el adversario te entregue al juez, y el juez al alguacil, y seas echado en la cárcel. 26 De cierto te digo que no saldrás de allí, hasta que pagues el último cuadrante.</div>
+<ul>
+<li>Jesús quiere que <b>paremos en el camino de la vida</b> y miremos nuestro corazón.</li>
+<li>Maltrato a los demás y luego canto con todos como si nada: eso no sirve. Adoración, servicio y ofrenda no valen si el corazón está manchado (orgullo, rencor…).</li>
+<li>«El camino» es la vida entera, un peregrinaje; se acaba, y no queremos terminar discutiendo con nuestros seres queridos.</li>
+<li>Si el otro no quiere reconciliarse: pídele perdón y <b>perdónalo</b>, aunque no te escuche.</li>
+</ul><div class="deep"><div class="deep-h">📚 Para profundizar</div><ul><li><span class="tag">Thompson</span> Cadenas: <b>«Reconciliación»</b> (sigue a Mateo 18:15), <b>«Perdón»</b>, <b>«Amor a la paz»</b>, <b>«Prudencia»</b>, <b>«Preparación para las bendiciones»</b> y <b>«Dar»</b>.</li><li><span class="tag dato">Dato</span> El paso concreto, en Mt 18:15: <i>«Por tanto, si tu hermano peca contra ti, ve y repréndele estando tú y él solos; si te oyere, has ganado a tu hermano.»</i> (Mateo 18:15)</li><li><span class="tag dato">Dato</span> El «cuadrante» era la moneda romana de menor valor: la deuda se paga hasta el último centavo.</li></ul></div></div>
+
+<div class="item"><h3>Una vida pura, un camino distinto</h3>
+<ul>
+<li>Escogimos el camino más hermoso para vivir una vida diferente y pura.</li>
+<li>Pregunta al predicador: «¿es malo ir a una discoteca si no tomo?» Respuesta: ese no es territorio de Cristo; ni debería estar en tu mente la pregunta ni justificarla.</li>
+<li>Redes sociales: nos llenan y ya no pensamos; el teléfono nos ordena y lo seguimos. Consejo práctico: lleva tu Biblia <b>en físico</b>, para subrayar; es una de las mejores formas de entender a Dios.</li>
+</ul></div>
+
+<div class="item"><h3>Cierre: amémonos mientras hay tiempo</h3>
+<ul>
+<li>Como cristianos somos responsables de sacar esa actitud de nuestro corazón. Somos una familia: amémonos sin fingir.</li>
+<li>Da gracias a Dios por los que tienes. Cuando alguien se enferma gravemente lo quieres sano; en momentos críticos solo recordamos lo que hubo antes.</li>
+<li>La ley no se aplica solo a lo externo sino al corazón (vendrán más mensajes de Mateo 5).</li>
+<li><span class="key">No desperdiciemos el tiempo: no matemos ni físicamente, y menos con el corazón.</span></li>
+</ul></div>
+</section>
+
+<section id="conex">
+<h2>6 · Conexiones entre los mensajes <span class="tag">agregado</span></h2>
+<div class="item"><h3>Hilos que se repiten</h3>
+<ul>
+<li><b>El corazón:</b> Proverbios 21:2 (devocional) → Mateo 5:21-26 (predicación). Dios pesa el corazón; la ley verdadera se cumple de dentro hacia afuera.</li>
+<li><b>Juzgar y condenar:</b> 2 Corintios 10 (devocional) → «necio/fatuo» (predicación). Analizar y corregir sí; condenar le corresponde solo a Dios.</li>
+<li><b>Autocontrol:</b> Proverbios 25:28 (sábado) → ira en Mateo 5:22. Un espíritu sin rienda es una ciudad sin muros.</li>
+<li><b>Aprovechar el tiempo:</b> Eclesiastés 9:10 y 12:1 (sábado) → «la vida es un camino» y «no desperdiciemos el tiempo» (domingo).</li>
+<li><b>Levantarse:</b> Proverbios 24:16 y Juan 16:33 (Shalom) → perdonar y reconciliarse, empezar de nuevo.</li>
+<li><b>Dios como lo único firme:</b> la tercera cuerda (Ecl 4:12), la armadura y «lo único eterno» (sábado).</li>
+<li><b>Vivir con alegría:</b> «Dios quiere que lo busquemos alegres» ↔ «disfruta de tu vida y de los tuyos».</li>
+</ul></div>
+</section>
+
+<section id="apli">
+<h2>7 · Para reflexionar y aplicar <span class="tag">agregado</span></h2>
+<div class="item">
+<ul>
+<li>¿Hay alguien con quien tenga rencor o una ofensa sin resolver? ¿Qué paso concreto doy esta semana (pedir perdón, perdonar)?</li>
+<li>¿Qué palabras uso en casa o en el chat que podrían herir? ¿Cuándo fue la última vez que insulté «en broma»?</li>
+<li>¿Dejo que Dios empiece la buena obra en mí, o me resisto a Su voluntad?</li>
+<li>¿Quién es mi «tercera cuerda»? ¿Mis amistades me acercan a Dios?</li>
+<li>¿Cuánto tiempo del día dedico a las redes frente a la Biblia? ¿Puedo empezar a leer en físico y subrayar?</li>
+<li>Mi adoración y mi servicio, ¿salen de un corazón limpio?</li>
+<li>Estudio pendiente: Efesios 6:10-18 (armadura) y Mateo 5:27-48 (siguientes «pero yo os digo»).</li>
+</ul></div>
+</section>
+
+
+<section id="concl">
+<h2>8 · Conclusión: el fin de todo el discurso <span class="tag">agregado</span></h2>
+<p class="when">Lo más importante de la semana: terminar Eclesiastés en el devocional</p>
+
+<div class="final">
+<div class="big"><b>Eclesiastés 12:13-14</b>El fin de todo el discurso oído es éste: Teme a Dios, y guarda sus mandamientos; porque esto es el todo del hombre. Porque Dios traerá toda obra a juicio, juntamente con toda cosa encubierta, sea buena o sea mala.</div>
+</div>
+
+<div class="item"><h3>Por qué es el cierre más bonito</h3>
+<p>El libro empieza con «Vanidad de vanidades, dijo el Predicador…» y cierra con la misma frase en 12:8. En medio, el Predicador prueba todo «debajo del sol» (placer, trabajo, sabiduría, riqueza) y concluye que sin Dios todo es vanidad. Luego, en los últimos dos versículos, <span class="key">quita la pregunta de «¿qué sentido tiene?» y da la respuesta en dos verbos: temer y guardar.</span></p>
+<div class="arc"><span>1:2 «vanidad de vanidades»</span><span>→ 3:14 «teman los hombres»</span><span>→ 5:7 «teme a Dios»</span><span>→ 7:18 «a Dios teme»</span><span>→ 8:12 «a los que a Dios temen»</span><span>→ 12:13 «Teme a Dios»</span></div>
+<ul>
+<li>El «teme a Dios» no aparece de golpe en el final: recorre todo el libro (3:14, 5:7, 7:18, 8:12).</li>
+<li>Lo que aparecía como duda en 6:12 («¿quién sabe cuál es el bien del hombre?») se responde en 12:13.</li>
+<li>El v. 11 dice que las palabras de los sabios son «como clavos hincados, dadas por un <b>Pastor</b>»: la sabiduría del libro viene de Dios mismo.</li>
+</ul>
+<div class="deep"><div class="deep-h">📚 Para profundizar</div><ul>
+<li><span class="tag">Thompson</span> <b>Eclesiastés 12:13</b> está en cuatro cadenas: <b>«Temor de Dios»</b> (n.º 3331, 93 eslabones; en Eclesiastés: 3:14, 5:7, 7:18, 8:12 y 12:13; sigue a Isaías 8:13: <i>«A Jehová de los ejércitos, a él santificad; sea él vuestro temor, y él sea vuestro miedo.»</i> (Isaías 8:13)), <b>«Guardar los mandamientos»</b> (n.º 641), <b>«Religión verdadera»</b> (n.º 3298) y <b>«Requisitos divinos»</b>.</li>
+<li><span class="tag">Thompson</span> La cadena <b>«Religión verdadera»</b> sigue así: Eclesiastés 12:13 → Oseas 6:6 → Mateo 12:7 → Mateo 22:40 → Mateo 23:23. O sea, desemboca en la predicación del domingo: la ley de verdad es misericordia, justicia y amor desde el corazón. <i>«Porque misericordia quiero, y no sacrificio, y conocimiento de Dios más que holocaustos.»</i> (Oseas 6:6)</li>
+<li><span class="tag">Thompson</span> <b>Eclesiastés 12:14</b> está en <b>«Juzgados según sus obras»</b>, <b>«Dios como juez»</b> y <b>«Descubrimiento del pecado»</b> (sigue a Lucas 12:2: <i>«Porque nada hay encubierto, que no haya de descubrirse; ni oculto, que no haya de saberse.»</i> (Lucas 12:2)).</li>
+<li><span class="tag dato">Dato</span> En el hebreo de 12:13 no aparece la palabra «deber»: literalmente dice algo como «esto es todo el hombre». Muchas versiones añaden «el deber» para aclarar. La RVR1960 lo traduce: «esto es el todo del hombre». Lo único que de verdad define y completa a la persona es temer a Dios y obedecerle.</li>
+<li><span class="tag dato">Dato</span> Cuidado con no leer el v. 14 como amenaza suelta: Pablo dice que Dios juzgará «por Jesucristo los secretos de los hombres» (Ro 2:16) y que todos compareceremos ante «el tribunal de Cristo» (2 Co 5:10). Para el que está en Cristo, el juicio es motivo de vivir en serio, no de vivir con miedo.</li>
+</ul></div>
+</div>
+
+<div class="item"><h3>Cómo se conectan los cuatro mensajes con 12:13-14</h3>
+<div class="map">
+<div class="item"><b>Devocional del sábado</b> · «Acuérdate de tu Creador» (12:1), «hazlo según tus fuerzas» (9:10), «seremos llamados a rendir cuentas».<br><span class="key">→ Es el «teme a Dios» aplicado al tiempo:</span> hacerlo ahora, con alegría, antes de que lleguen los días malos.</div>
+<div class="item"><b>Shalom</b> · dejar que Dios empiece la buena obra; Romanos 10:9; Juan 16:33; Proverbios 24:16.<br><span class="key">→ Es el comienzo del temor de Dios:</span> confesar a Jesús como Señor. Y Él ya venció, así que si caigo, me levanto.</div>
+<div class="item"><b>Devocional del domingo</b> · «Dios pesa los corazones» (Pr 21:2), la tercera cuerda, la armadura, juzgar según la Biblia.<br><span class="key">→ Es el v. 14:</span> toda cosa encubierta saldrá a la luz. Y para guardar sus mandamientos necesito a Dios como tercera cuerda y su armadura, no mis fuerzas solas.</div>
+<div class="item"><b>Predicación (Mateo 5)</b> · la ira, las palabras, reconciliarse «mientras estás en el camino».<br><span class="key">→ Es el «guarda sus mandamientos»:</span> obediencia que nace del corazón y se ve en cómo trato a mi hermano.</div>
+</div>
+<div class="deep"><div class="deep-h">📚 Textos que unen guardar y amar</div><ul>
+<li><span class="tag dato">Dato</span> <i>«Jesús le dijo: Amarás al Señor tu Dios con todo tu corazón, y con toda tu alma, y con toda tu mente.»</i> (Mateo 22:37)</li>
+<li><span class="tag dato">Dato</span> <i>«Si me amáis, guardad mis mandamientos.»</i> (Juan 14:15) · <i>«Pues éste es el amor a Dios, que guardemos sus mandamientos; y sus mandamientos no son gravosos.»</i> (1 Juan 5:3)</li>
+<li><span class="tag dato">Dato</span> <i>«Mas yo os digo que de toda palabra ociosa que hablen los hombres, de ella darán cuenta en el día del juicio.»</i> (Mateo 12:36) (las palabras también se juzgan; ver 12:14)</li>
+</ul></div>
+</div>
+
+<div class="final">
+<h3 style="margin-top:0;color:var(--accent)">En una frase</h3>
+<p class="big" style="font-style:normal">Toda la vida «debajo del sol» se queda corta si Dios no es el centro. Por eso esta semana me deja una sola línea: <span class="key">temer a Dios, obedecerle de corazón y no dejarlo para después, porque un día todo saldrá a la luz.</span></p>
+<ul>
+<li><b>Hoy:</b> busco a Dios con las fuerzas y la alegría que tengo (Ec 12:1; 9:10).</li>
+<li><b>En mi corazón:</b> le pido que lo examine y lo limpie (Pr 21:2; Mt 5).</li>
+<li><b>Con mi hermano:</b> me reconcilio pronto y cuido mis palabras (Mt 5:22-26).</li>
+<li><b>Con Cristo:</b> confieso que es el Señor y confío en que Él ya venció (Ro 10:9; Jn 16:33).</li>
+</ul>
+</div>
+</section>
+
+</main>
+<footer>Los versículos citados salen de tu archivo RVR1960. «Thompson» = notas de cadenas temáticas de la Biblia de Referencia Thompson. «Dato» = contexto adicional (conviene contrastarlo con tus fuentes).</footer>
+
+<script>
+var body=document.body;
+document.getElementById('theme').onclick=function(){
+  body.classList.toggle('dark');
+  this.textContent=body.classList.contains('dark')?'☀️':'🌙';
+};
+var q=document.getElementById('q');
+q.addEventListener('input',function(){
+  var t=q.value.toLowerCase().trim();
+  document.querySelectorAll('.item').forEach(function(el){
+    el.classList.toggle('hide',t&&el.textContent.toLowerCase().indexOf(t)===-1);
+  });
+  document.querySelectorAll('section').forEach(function(s){
+    var any=s.querySelectorAll('.item:not(.hide)').length>0;
+    s.classList.toggle('hide',t&&!any);
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,858 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio · El Padre que corrió (Lucas 15)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>:root{
+  --bg:#eef0e8;--card:#f8f9f4;--ink:#1b2421;--muted:#5d6a64;--line:#cfd5c8;
+  --accent:#0e5a5f;--accent-soft:#d6e6e2;--verse:#0e5a5f;--verse-soft:#f8f9f4;
+  --me:#6b5600;--me-soft:#fbf0b4;--warn:#b8402b;--warn-soft:#fbeeea;
+  --study:#2d4f8f;--study-soft:#dde6f4;--hl:#ffe66b;--hl-ink:#1b2421;
+  --fs:18px;
+  --f-head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+    --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+    --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+    --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+  --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+  --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+  --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.72 var(--f-body);-webkit-font-smoothing:antialiased}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:700px;margin:0 auto;padding:64px 18px 120px}
+header{padding:48px 0 24px;margin-bottom:6px}
+.kicker{font:500 .85rem var(--f-head);color:var(--muted);margin:0 0 .6rem}
+h1{font:700 clamp(2.1rem,6.2vw,3.4rem)/1.04 var(--f-head);letter-spacing:-.02em;margin:0 0 .5rem}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--hl) 62% 92%,transparent 92%) no-repeat;background-size:100% 100%}
+.sub{color:var(--muted);font-size:1.05rem;margin:0}
+h2{font:700 1.65rem/1.14 var(--f-head);letter-spacing:-.01em;margin:0 0 1rem;display:flex;gap:.7rem;align-items:baseline}
+h2 .n{font:700 .95rem var(--f-head);color:var(--accent);min-width:1.4rem}
+h2 .say{margin-left:auto}
+section{padding:44px 0 8px;border-top:1px solid var(--line);scroll-margin-top:56px}
+p{margin:.6rem 0}
+ul,ol{padding-left:1.2rem;margin:.4rem 0 .8rem}
+li{margin:.3rem 0}
+a{color:var(--study)}
+.q{font-weight:600}
+.key{border-left:6px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:1.1rem 0;font:600 1.15rem/1.45 var(--f-head)}
+.me{margin:1.1rem 0;padding:.75rem 1rem;background:var(--me-soft);border-radius:3px 12px 12px 3px}
+.me b.tag{font:700 .8rem var(--f-head);color:var(--me)}
+.warn{margin:1.1rem 0;padding:.8rem 1rem;border:2px dashed var(--warn);border-radius:12px;font-size:.95rem}
+.warn b.tag{font:700 .8rem var(--f-head);color:var(--warn)}
+.study{margin:1.1rem 0;padding:.8rem 1rem;background:var(--study-soft);border-radius:3px 12px 12px 3px;font-size:.95rem}
+.study b.tag{font:700 .8rem var(--f-head);color:var(--study)}
+.verse{margin:1.4rem 0;padding:1.1rem 1.2rem 1.1rem 1.4rem;background:var(--verse-soft);border-radius:2px 14px 14px 2px;border-left:6px solid var(--verse);box-shadow:0 1px 0 var(--line)}
+.verse .r{font:700 .85rem var(--f-head);color:var(--verse);margin-bottom:.3rem}
+.verse p{margin:.1rem 0;font-size:1.1rem;line-height:1.7}
+.verse sup{font:700 .65rem var(--f-head);color:var(--verse);margin-right:.2rem}
+.hl{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/100% 70%;color:var(--hl-ink);padding:0 .05em}
+details{margin-top:6px;font-size:.92rem}
+summary{cursor:pointer;color:var(--verse);font:600 .85rem var(--f-head)}
+details p{font-family:var(--f-body)!important;font-size:.92rem!important;color:var(--muted)}
+.chains{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chain{border:1.5px solid var(--study);color:var(--study);background:transparent;border-radius:999px;padding:1px 10px;font:600 .78rem var(--f-head);cursor:pointer}
+.chain:hover{background:var(--study);color:var(--card)}
+.vref{color:var(--verse);font-weight:600;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit;font-weight:600}
+.g{border-bottom:2px dotted var(--study);cursor:help}
+.small{font-size:.85rem;color:var(--muted)}
+.draw{color:var(--muted);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.chip{background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-weight:500}
+.chip small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.pp{border-left:5px solid var(--c,var(--accent));padding:.1rem 0 .1rem .9rem;margin:.9rem 0}
+.pp>b:first-child{font:700 .85rem var(--f-head);color:var(--c,var(--accent));display:block}
+.pp ul{margin:.3rem 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font:500 .8rem var(--f-head);color:var(--muted);margin-top:18px}
+.legend span::before{content:"";display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.4rem;vertical-align:-1px}
+.l1::before{background:var(--accent)}.l2::before{background:var(--hl)}.l3::before{background:var(--warn)}.l4::before{background:var(--verse)}.l5::before{background:var(--study)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+nav.toc a{font:500 .8rem var(--f-head);text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+button{font:inherit;color:inherit}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font:600 .8rem var(--f-head)}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.say{background:none;border:1px solid var(--line);border-radius:999px;font:600 .72rem var(--f-head);padding:2px 9px;cursor:pointer;color:var(--muted)}
+.say:hover{color:var(--accent);border-color:var(--accent)}
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px;justify-content:flex-end;padding:10px 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .t{margin-right:auto;font:600 .85rem var(--f-head);color:var(--muted);align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:9px max(14px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.player .pfill{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.player .pfill svg{width:32px;height:38px;overflow:visible}
+.player .pfill .pct{font:600 .8rem var(--f-head);font-variant-numeric:tabular-nums;min-width:2.9em;color:var(--muted)}
+.player .pfill.completo svg{filter:drop-shadow(0 0 6px var(--hl))}
+.player .gota{opacity:0}
+.player .pfill.completo .gota{animation:gota 1.6s ease-in infinite}
+.player .pfill.completo .gota:nth-of-type(2){animation-delay:.8s}
+@keyframes gota{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+.player .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.player .pinfo{flex:1 1 220px;min-width:0}
+.player .now{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player input[type=range]{width:100%;accent-color:var(--accent);margin:4px 0 0}
+.player select{font:inherit;font-size:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 6px;max-width:200px}
+.player .btn.pri{width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:1rem}
+/* pestaña para plegar la barra de lectura */
+.player .ptab{order:-1;margin-left:auto;font:600 .75rem var(--f-head);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;color:var(--muted)}
+.player .ptab:hover{color:var(--accent);border-color:var(--accent)}
+.player.min{left:auto;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));flex-wrap:nowrap;gap:8px;padding:5px 8px 5px 12px;border:1px solid var(--line);border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.player.min>*:not(.pfill):not(.ptab){display:none}
+.player.min .pfill svg{width:20px;height:24px}
+.player.min .ptab{order:0;margin-left:0}
+body.pmin{padding-bottom:70px}
+@media (max-width:620px){.player{gap:4px 10px}.player .pinfo{order:3;flex-basis:100%}.player select{max-width:100px}#pVoice{display:none}.player .btn{padding:4px 9px}}
+code{overflow-wrap:anywhere}
+.reading{outline:3px solid var(--hl);outline-offset:3px;border-radius:8px;background-color:var(--hl)!important;color:var(--hl-ink)!important}
+.pop{position:absolute;z-index:40;max-width:min(420px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:12px 14px;font-size:.92rem;display:none}
+.pop.on{display:block}
+.pop h4{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pop .src{font-size:.75rem;color:var(--muted);margin-top:6px}
+.pop .list{max-height:50vh;overflow:auto;margin-top:6px}
+.pop .list div{padding:6px 0;border-bottom:1px solid var(--line)}
+.pop .list b{color:var(--verse)}
+.pop .x{float:right;background:none;border:0;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+dl.glos{margin:0}
+dl.glos dt{font-weight:700;margin-top:10px}
+dl.glos dd{margin:2px 0 0 0}
+dl.glos .src{font-size:.75rem;color:var(--muted)}
+.mem{font-size:1.1rem;line-height:1.9;background:var(--card);border-left:6px solid var(--verse);border-radius:2px 12px 12px 2px;padding:12px 14px}
+.mem .w{transition:.15s}
+.mem .w.h{color:transparent;background:var(--line);border-radius:4px;cursor:pointer}
+.quiz .qq{margin:14px 0 6px;font-weight:600}
+.quiz .opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
+.quiz .opt.ok{border-color:var(--verse);background:var(--accent-soft)}
+.quiz .opt.bad{border-color:var(--warn);background:var(--warn-soft)}
+.quiz .exp{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+.plan .d{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.plan .d b{min-width:84px;font-family:var(--f-head)}
+textarea{width:100%;min-height:120px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.toast{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font:600 .85rem var(--f-head);z-index:50;display:none}
+/* — capa de movimiento (todo en el propio archivo, sin internet) — */
+.prog{position:fixed;inset:0 0 auto 0;height:4px;z-index:60;pointer-events:none}
+.prog i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+body{padding-bottom:132px}
+.rail{display:none;position:fixed;z-index:25}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:block;text-decoration:none;color:var(--muted);font:500 .82rem/1.3 var(--f-head)}
+.rail a::before{content:"";display:inline-block;box-sizing:border-box;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.25s}
+.rail a.seen::before{border-color:var(--accent);background:var(--accent)}
+.rail a.now{color:var(--ink);font-weight:700}
+.rail a.now::before{transform:scale(1.35);box-shadow:0 0 0 4px var(--accent-soft)}
+/* paisaje que cambia: en la columna izquierda (pantallas anchas) o en una franja bajo la barra */
+.escena{position:relative;overflow:hidden;background:#cfd5c8}
+.escena svg{display:block;width:100%;height:100%}
+.escena .pie{position:absolute;left:10px;bottom:8px;right:10px;font:600 .72rem var(--f-head);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.65)}
+.escena stop{transition:stop-color 1.4s ease}
+.escena .an{transition:fill 1.4s ease,opacity 1.4s ease,transform 1.8s ease}
+.strip{position:fixed;top:var(--barh,50px);left:0;right:0;height:108px;z-index:15;border-bottom:1px solid var(--line)}
+.strip .escena{height:100%}
+body.sin-escena .strip{display:none}
+body:not(.sin-escena) .wrap{padding-top:176px}
+body:not(.sin-escena) section{scroll-margin-top:170px}
+@media (min-width:1240px){
+  .strip{display:none}
+  body:not(.sin-escena) .wrap{padding-top:64px}
+  body:not(.sin-escena) section{scroll-margin-top:56px}
+  .rail{display:block;top:78px;left:calc(50% - 350px - 230px);width:200px;max-height:calc(100vh - 220px);overflow:auto}
+  .rail .escena{width:200px;height:230px;border-radius:12px;margin-bottom:14px}
+  body.sin-escena .rail .escena{display:none}
+  .rail ol{position:relative;padding-left:30px}
+  .rail ol::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;background:var(--line)}
+  .rail .line{position:absolute;left:4px;top:8px;width:2px;background:var(--accent);height:0;transition:height .35s ease}
+  .rail a{position:relative;padding:.38rem 0}
+  .rail a::before{position:absolute;left:-30px;top:.62rem}
+}
+/* pausa para respirar */
+.pausa{margin:1.6rem 0;padding:26px 20px;border-radius:14px;background:#1b2240;color:#e7eaf6;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.pausa .circulo{width:84px;height:84px;will-change:transform;border-radius:50%;background:radial-gradient(circle,#f6d98e 0%,#c9a24c 55%,rgba(201,162,76,.15) 70%);transform:scale(.75)}
+.pausa h3{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pausa p{margin:0 0 10px;font-size:.95rem;color:#c5cbe4}
+.pausa .btn{background:#2b3563;color:#fff;border-color:#4a5590}
+.pausa .estado{font:600 .85rem var(--f-head);margin-left:10px;color:#f6d98e}
+@media (prefers-reduced-motion:no-preference){
+  .js h1 em{background-size:0% 100%;animation:draw 1.2s .3s cubic-bezier(.3,.7,.2,1) forwards}
+  @keyframes draw{to{background-size:100% 100%}}
+  .js h2{clip-path:inset(0 100% 0 0);transition:clip-path .7s cubic-bezier(.2,.7,.2,1)}
+  .js section.in h2{clip-path:inset(0 0 0 0)}
+  .js .pp{opacity:0;transform:translateX(-10px);transition:.45s ease}
+  .js .pp.in{opacity:1;transform:none}
+  .js .hl{background-size:0% 70%;transition:background-size 1.1s cubic-bezier(.3,.7,.2,1) .25s}
+  .js .verse.in .hl{background-size:100% 70%}
+}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .js .hl,.js .verse.in .hl{transition:none;background-size:0% 70%;animation:sweep linear both;animation-timeline:view();animation-range:entry 35% cover 52%}
+    @keyframes sweep{to{background-size:100% 70%}}
+    .js .verse p{animation:wake linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+    @keyframes wake{from{opacity:.35}to{opacity:1}}
+    .prog i{transform:scaleX(0);animation:fill linear both;animation-timeline:scroll(root)}
+    @keyframes fill{to{transform:scaleX(1)}}
+  }
+}
+@media (prefers-reduced-motion:reduce){.escena stop,.escena .an{transition:none}.player .pfill.completo .gota{animation:none}}
+@media (max-width:560px){.bar .t{display:none}}
+@media print{.bar,.player,.pop,nav.toc,.say,.noprint,.toast,.rail,.prog,.strip,.pausa{display:none!important}body{background:#fff;color:#000;padding-bottom:0}.wrap,body:not(.sin-escena) .wrap{padding-top:0}section{break-inside:avoid;border-top:0}.js h2,.js .pp{clip-path:none;opacity:1;transform:none}.js .hl{background-size:100% 70%;animation:none}.js .verse p{animation:none;opacity:1}.mem .w.h{color:inherit;background:none}}
+</style><meta name="robots" content="noindex">
+</head><body>
+<div class="bar">
+  <span class="t">Estudio · El Padre que corrió (Lucas 15)</span>
+  <button class="btn pri" id="playAll" title="Escuchar todo el mensaje">🔊 Escuchar</button>
+  <button class="btn" onclick="fontStep(-1)" title="Letra más pequeña">A−</button>
+  <button class="btn" onclick="fontStep(1)" title="Letra más grande">A+</button>
+  <button class="btn" onclick="toggleTheme()" title="Modo claro / oscuro">☀︎/☾</button>
+</div>
+
+<div class="wrap">
+<header>
+  <p class="kicker">Estudio personal · para el mensaje de la cena · 4 nov 2026</p>
+  <h1>El Padre que <em>corrió</em></h1>
+  <p class="sub">La parábola del hijo pródigo (Lucas 15), la cruz y la Cena del Señor: qué dice el texto, qué dicen otros textos y dónde hay que tener cuidado para no tergiversar.</p>
+  <div class="legend"><span class="l1">Idea del estudio</span><span class="l2">Tu idea</span><span class="l4">Versículo (RVR1960)</span><span class="l5">Estudio agregado (MacArthur, Thompson, Claude)</span><span class="l3">Para revisar</span></div>
+  <p class="small noprint">Toca las palabras con <span class="g" data-g="subrayado">subrayado punteado</span> para ver qué significan. Los versículos citados (<button class="vref" data-ref="Lucas 15:20">Lc 15:20</button>) se abren al tocarlos, y las cadenas azules abren los temas de Thompson.</p>
+</header>
+
+<nav class="toc">
+  <a href="#s0">En una frase</a><a href="#s1">1 · La mesa</a><a href="#s2">2 · La historia</a><a href="#s3">3 · Qué significa</a><a href="#s4">4 · El Padre que corre</a><a href="#s5">5 · La cruz</a><a href="#s6">6 · La cena</a><a href="#s7">7 · Cuidado</a><a href="#s8">8 · Para tu mensaje</a><a href="#ap">Aplicar</a><a href="#rep">Repaso</a><a href="#plan">Plan</a><a href="#glo">Glosario</a><a href="#ver">Verificación</a>
+</nav>
+
+<section id="s0">
+  <h2>En una frase <button class="say">🔊</button></h2>
+  <div class="key">Tu idea se sostiene: Dios no se quedó quieto y corrió hacia nosotros. Solo ten presente que la parábola nos muestra <em>el corazón</em> del Padre, y que son otros textos (Juan 3:16, Romanos 5:8, 1 Juan 4:9-10, 2 Corintios 5:19) los que nos dicen <em>el camino</em>: enviar a Jesús. Si lo presentas en esos dos pasos, no estás tergiversando nada.</div>
+  <div class="me"><b class="tag">TU IDEA</b> «Dios no se quedó quieto, corrió para que nos pueda dar el encuentro. Y corrió por medio de Jesús, envió a Jesús para que podamos ser salvos.»</div>
+  <div class="grid">
+    <div class="chip">✅ Sin problema<small>El padre de la parábola es Dios y corre hacia el hijo que vuelve. Dios es quien toma la iniciativa de buscar al perdido.</small></div>
+    <div class="chip">✅ Con otros textos<small>Esa iniciativa tuvo una forma concreta: Dios envió a su Hijo (Jn 3:16; 1 Jn 4:9-10; Gá 4:4).</small></div>
+    <div class="chip">⚠️ Con cuidado<small>La parábola no menciona la cruz ni la Cena. Esa unión la haces tú con otros textos, y conviene decirlo así.</small></div>
+  </div>
+</section>
+
+<section id="s1">
+  <h2><span class="n">1</span> La parábola nace en una mesa <button class="say">🔊</button></h2>
+  <p>Antes de la historia hay una escena. Gente que la sociedad despreciaba se acerca a Jesús, y los líderes religiosos se molestan. Fíjate en qué es exactamente lo que les molesta.</p>
+  <div class="verse"><div class="r">Lucas 15:1-3</div><p><sup>1</sup>Se acercaban a Jesús todos los <span class="g" data-g="publicanos">publicanos</span> y pecadores para oírle, <sup>2</sup>y los <span class="g" data-g="fariseos">fariseos</span> y los <span class="g" data-g="escribas">escribas</span> murmuraban, diciendo: <span class="hl">Éste a los pecadores recibe, y con ellos come</span>. <sup>3</sup>Entonces él les refirió esta <span class="g" data-g="parabola">parábola</span>, diciendo:</p></div>
+  <div class="key">La queja es, en realidad, una descripción de lo que Jesús hace: recibe a los pecadores y se sienta a comer con ellos. Guarda esa idea de la mesa, porque la vas a necesitar en la sección 6.</div>
+  <div class="study"><b class="tag">MACARTHUR · Lc 15:2</b> Dice de esa queja: «Esta frase es la clave para la trilogía de parábolas que viene a continuación». Y explica que esas quejas motivaron tres parábolas «que tenían el propósito de ilustrar el gozo de Dios por el arrepentimiento de los pecadores».</div>
+  <p>En Lucas 15 no hay una parábola sino tres seguidas, y conviene ponerlas lado a lado:</p>
+  <table>
+    <tr><th>Parábola</th><th>Qué se pierde</th><th>Quién actúa</th><th>Cómo termina</th></tr>
+    <tr><td>La oveja (Lc 15:4-7)</td><td>1 de 100</td><td>El pastor «va tras la que se perdió, hasta encontrarla» (v. 4)</td><td>«Gozaos conmigo» (v. 6)</td></tr>
+    <tr><td>La moneda (Lc 15:8-10)</td><td>1 de 10</td><td>La mujer enciende la lámpara, barre y «busca con diligencia hasta encontrarla» (v. 8)</td><td>«Gozaos conmigo» (v. 9)</td></tr>
+    <tr><td>El hijo (Lc 15:11-32)</td><td>1 de 2 hijos</td><td>El hijo vuelve (v. 17-20) y el padre lo ve y corre (v. 20)</td><td>«Comamos y hagamos fiesta» (v. 23)</td></tr>
+  </table>
+  <div class="study"><b class="tag">MACARTHUR · Lc 15:4-5</b> «Las primeras dos parábolas demuestran que Dios siempre toma la iniciativa para buscar a los pecadores». Añade que los rabinos enseñaban que Dios recibía a quien lo buscara con suficiente insistencia, pero que aquí «Dios es quien busca al pecador». Sobre el gozo: «es la característica más sobresaliente en estas tres parábolas (vv. 7, 10, 32)».</div>
+  <div class="warn"><b class="tag">UN MATIZ IMPORTANTE PARA TU MENSAJE</b> En la tercera parábola la escena cambia: el hijo se levanta y vuelve (v. 17-20), y el padre corre cuando lo ve. Si quieres hablar de un Dios que <em>sale a buscar</em>, las dos primeras parábolas y <button class="vref" data-ref="Lucas 19:10">Lc 19:10</button> lo dicen con más claridad que el versículo 20. El versículo 20 muestra otra cosa, igual de hermosa: un Dios que <em>espera, ve de lejos y no se queda quieto</em>. No son lo mismo, y puedes usar las dos.</div>
+  <div class="chains"><button class="chain" data-chain="3449">3449 · El Salvador buscador</button> <button class="chain" data-chain="968">968 · La misión de Cristo</button> <button class="chain" data-chain="201">201 · Amigo de los pecadores</button></div>
+</section>
+
+<section id="s2">
+  <h2><span class="n">2</span> La historia: del hijo que se va al padre que lo recibe <button class="say">🔊</button></h2>
+  <p>Esta es la parte del hijo menor. Léela despacio; el centro está en el versículo 20.</p>
+  <div class="verse"><div class="r">Lucas 15:11-24</div><p><sup>11</sup>También dijo: Un hombre tenía dos hijos; <sup>12</sup>y el menor de ellos dijo a su padre: Padre, dame la parte de los bienes que me corresponde; y les repartió los bienes. <sup>13</sup>No muchos días después, juntándolo todo el hijo menor, se fue lejos a una provincia apartada; y allí desperdició sus bienes viviendo perdidamente. <sup>14</sup>Y cuando todo lo hubo malgastado, vino una gran hambre en aquella provincia, y comenzó a faltarle. <sup>15</sup>Y fue y se arrimó a uno de los ciudadanos de aquella tierra, el cual le envió a su hacienda para que apacentase cerdos. <sup>16</sup>Y deseaba llenar su vientre de las <span class="g" data-g="algarrobas">algarrobas</span> que comían los cerdos, pero nadie le daba. <sup>17</sup>Y volviendo en sí, dijo: ¡Cuántos <span class="g" data-g="jornaleros">jornaleros</span> en casa de mi padre tienen abundancia de pan, y yo aquí perezco de hambre! <sup>18</sup>Me levantaré e iré a mi padre, y le diré: Padre, he pecado contra el cielo y contra ti. <sup>19</sup>Ya no soy digno de ser llamado tu hijo; hazme como a uno de tus jornaleros. <sup>20</sup>Y levantándose, vino a su padre. <span class="hl">Y cuando aún estaba lejos, lo vio su padre, y fue movido a misericordia, y corrió, y se echó sobre su cuello, y le besó</span>. <sup>21</sup>Y el hijo le dijo: Padre, he pecado contra el cielo y contra ti, y ya no soy digno de ser llamado tu hijo. <sup>22</sup>Pero el padre dijo a sus siervos: Sacad el mejor vestido, y vestidle; y poned un anillo en su mano, y calzado en sus pies. <sup>23</sup>Y traed el <span class="g" data-g="becerro">becerro gordo</span> y matadlo, y comamos y hagamos fiesta; <sup>24</sup>porque este mi hijo muerto era, y ha revivido; se había perdido, y es hallado. Y comenzaron a regocijarse.</p></div>
+  <details><summary>Ver en la NTV</summary><p><sup>11</sup>Para ilustrar mejor esa enseñanza, Jesús les contó la siguiente historia: Un hombre tenía dos hijos. <sup>12</sup>El hijo menor le dijo al padre: «Quiero la parte de mi herencia ahora, antes de que mueras». Entonces el padre accedió a dividir sus bienes entre sus dos hijos. <sup>13</sup>Pocos días después, el hijo menor empacó sus pertenencias y se mudó a una tierra distante, donde derrochó todo su dinero en una vida desenfrenada. <sup>14</sup>Al mismo tiempo que se le acabó el dinero, hubo una gran hambruna en todo el país, y él comenzó a morirse de hambre. <sup>15</sup>Convenció a un agricultor local de que lo contratara, y el hombre lo envió al campo para que diera de comer a sus cerdos. <sup>16</sup>El joven llegó a tener tanta hambre que hasta las algarrobas con las que alimentaba a los cerdos le parecían buenas para comer, pero nadie le dio nada. <sup>17</sup>Cuando finalmente entró en razón, se dijo a sí mismo: «En casa, hasta los jornaleros tienen comida de sobra, ¡y aquí estoy yo, muriéndome de hambre! <sup>18</sup>Volveré a la casa de mi padre y le diré: «Padre, he pecado contra el cielo y contra ti. <sup>19</sup>Ya no soy digno de que me llamen tu hijo. Te ruego que me contrates como jornalero»». <sup>20</sup>Entonces regresó a la casa de su padre, y cuando todavía estaba lejos, su padre lo vio llegar. Lleno de amor y de compasión, corrió hacia su hijo, lo abrazó y lo besó. <sup>21</sup>Su hijo le dijo: «Padre, he pecado contra el cielo y contra ti, y ya no soy digno de que me llamen tu hijo». <sup>22</sup>Sin embargo, su padre dijo a los sirvientes: «Rápido, traigan la mejor túnica que haya en la casa y vístanlo. Consigan un anillo para su dedo y sandalias para sus pies. <sup>23</sup>Maten el ternero que hemos engordado. Tenemos que celebrar con un banquete, <sup>24</sup>porque este hijo mío estaba muerto y ahora ha vuelto a la vida; estaba perdido y ahora ha sido encontrado». Entonces comenzó la fiesta.</p></details>
+  <div class="study"><b class="tag">MACARTHUR · lo que explica, versículo por versículo</b>
+    <ul>
+      <li><b>v. 12:</b> «Una petición escandalosa que equivale a desear la muerte de su padre», porque no tenía derecho a la herencia mientras el padre viviera. La NTV lo dice con todas sus letras: «antes de que mueras».</li>
+      <li><b>v. 15:</b> cuidar cerdos era «la peor clase de degradación imaginable para los judíos».</li>
+      <li><b>v. 16:</b> «nadie le daba». Para MacArthur «simboliza al pecador alejado de Dios que no puede salir de su situación por sus propios medios».</li>
+      <li><b>v. 17:</b> «volviendo en sí» significa que «recuperó la conciencia» y «pudo pensar con más claridad».</li>
+      <li><b>v. 18-19:</b> el hijo ensayó su discurso y calculó el costo de volver.</li>
+      <li><b>v. 21:</b> el hijo no alcanzó a terminar ese discurso, porque el padre lo interrumpió «para concederle el perdón total».</li>
+    </ul>
+  </div>
+  <div class="study"><b class="tag">OBSERVACIÓN MÍA, SALE DEL TEXTO</b> Compara el versículo 19 con el 21. En el 19 el hijo ensaya: «hazme como a uno de tus jornaleros». En el 21 dice todo lo anterior, pero esa última frase ya no aparece. El padre no lo dejó pedir lo que no iba a darle.</div>
+  <div class="warn"><b class="tag">SOBRE EL NOMBRE «HIJO PRÓDIGO»</b> «Pródigo» significa derrochador, y es un título que se puso después: el texto solo dice «Un hombre tenía dos hijos» (v. 11). MacArthur nota que esta parábola, a diferencia de casi todas, tiene más de una lección: el hijo menor, el padre y el hermano mayor. Por eso a veces se la llama de otras formas, como «el padre misericordioso». Eso último es explicación mía, no viene de tus archivos.</div>
+</section>
+
+<section id="s3">
+  <h2><span class="n">3</span> Qué significa: los tres personajes y los regalos <button class="say">🔊</button></h2>
+  <div class="grid">
+    <div class="chip">El hijo menor<small>El pecador que se aleja de Dios, se arruina y vuelve (MacArthur, Lc 15:12, 15:16 y 15:17).</small></div>
+    <div class="chip">El padre<small>Dios, «siempre dispuesto y gustoso para perdonar, con un anhelo constante por el regreso del pecador» (MacArthur, Lc 15:11-12).</small></div>
+    <div class="chip">El hermano mayor<small>Los fariseos y los religiosos que «permanecen cerca» pero no comparten el gozo del Padre (MacArthur, Lc 15:25).</small></div>
+  </div>
+  <div class="study"><b class="tag">MACARTHUR · el tema central</b> «El tema central, como en las otras dos parábolas en este capítulo, es el gozo de Dios y las celebraciones que se desbordan en el cielo cada vez que un pecador se arrepiente».</div>
+  <h3>Los regalos del padre (v. 22-23)</h3>
+  <table>
+    <tr><th>Lo que recibe</th><th>Qué significa según MacArthur</th></tr>
+    <tr><td>El mejor vestido</td><td>«Estaba reservado para el huésped de honor».</td></tr>
+    <tr><td>El anillo</td><td>«Un símbolo de autoridad».</td></tr>
+    <tr><td>El calzado</td><td>Los esclavos por lo general no lo usaban; «representa su restauración plena a la condición de hijo».</td></tr>
+    <tr><td>El <span class="g" data-g="becerro">becerro gordo</span></td><td>«Reservado única y exclusivamente para las ocasiones más especiales, como un sacrificio o una fiesta de gran celebración». Todo esto «simboliza la abundancia exuberante de las bendiciones de la salvación» (compara con Ef 1:3 y Ef 2:4-7).</td></tr>
+  </table>
+  <p>Fíjate en algo que sale del texto: el padre no le da una oportunidad de ganárselo. Manda ponerle el vestido, el anillo y el calzado, y prepara la fiesta, antes de que el hijo haga nada para merecerlo. Todo es regalo: «Sacad el mejor vestido, y vestidle» (v. 22).</p>
+  <div class="chains"><button class="chain" data-chain="34">34 · Aceptos a Dios</button></div>
+  <h3>El hermano mayor (v. 25-32)</h3>
+  <div class="verse"><div class="r">Lucas 15:25-32</div><p><sup>25</sup>Y su hijo mayor estaba en el campo; y cuando vino, y llegó cerca de la casa, oyó la música y las danzas; <sup>26</sup>y llamando a uno de los criados, le preguntó qué era aquello. <sup>27</sup>Él le dijo: Tu hermano ha venido; y tu padre ha hecho matar el becerro gordo, por haberle recibido bueno y sano. <sup>28</sup>Entonces se enojó, y no quería entrar. Salió por tanto su padre, y le rogaba que entrase. <sup>29</sup>Mas él, respondiendo, dijo al padre: He aquí, tantos años te sirvo, no habiéndote desobedecido jamás, y nunca me has dado ni un cabrito para gozarme con mis amigos. <sup>30</sup>Pero cuando vino este tu hijo, que ha consumido tus bienes con rameras, has hecho matar para él el becerro gordo. <sup>31</sup>Él entonces le dijo: <span class="hl">Hijo, tú siempre estás conmigo, y todas mis cosas son tuyas</span>. <sup>32</sup>Mas era necesario hacer fiesta y regocijarnos, porque este tu hermano era muerto, y ha revivido; se había perdido, y es hallado.</p></div>
+  <ul>
+    <li><b>Se enoja y no quiere entrar</b> (v. 28). MacArthur lo une con las quejas de escribas y fariseos del v. 2.</li>
+    <li><b>«Este tu hijo»</b> (v. 30). Para MacArthur es «una expresión de desprecio profundo»: ni siquiera dice «mi hermano». El padre lo corrige en el v. 32: «este tu hermano».</li>
+    <li><b>«Todas mis cosas son tuyas»</b> (v. 31). MacArthur: tenía acceso a todo, pero «nunca poseyeron en realidad los tesoros que solo pueden ser disfrutados por los pecadores arrepentidos».</li>
+    <li><b>La historia termina sin decirnos si entró.</b> El último versículo es la voz del padre (v. 32).</li>
+  </ul>
+</section>
+
+<section id="s4">
+  <h2><span class="n">4</span> El Padre que corre <button class="say">🔊</button></h2>
+  <p>Aquí está el corazón de tu mensaje. Mira cuántas cosas pasan en un solo versículo, y qué dicen de Dios:</p>
+  <ul>
+    <li><b>«Cuando aún estaba lejos, lo vio».</b> MacArthur: «Es evidente que el padre había esperado y anticipado el regreso de su hijo».</li>
+    <li><b>«Fue movido a misericordia».</b> La NTV dice «Lleno de amor y de compasión». La causa de la carrera es su compasión, no lo que el hijo merecía.</li>
+    <li><b>«Corrió».</b> Para MacArthur, este es «un atributo magnífico de Dios que lo distingue de todos los dioses falsos». Dice: «Él no es indiferente ni hostil, sino un Salvador por naturaleza que anhela ver a los pecadores arrepentirse y se regocija tan pronto lo hacen».</li>
+    <li><b>Lo abraza y lo besa antes de oír el discurso.</b> No hay interrogatorio ni condiciones. MacArthur: «Sin una sola palabra de amonestación por el pasado».</li>
+  </ul>
+  <div class="study"><b class="tag">MACARTHUR · Lc 15:20, la frase que sostiene tu idea</b> «Desde Génesis 3:8 hasta Apocalipsis 22:17, desde la caída hasta la consumación, Dios ha procurado salvar y seguirá salvando a los pecadores, con regocijo y celebración celestial cada vez que uno se arrepiente y es hecho hijo suyo».</div>
+  <h3>El Padre sale dos veces</h3>
+  <p>Mucha gente solo recuerda la primera carrera. Pero el padre sale otra vez, por el otro hijo:</p>
+  <div class="verse"><div class="r">Lucas 15:28</div><p><sup>28</sup>Entonces se enojó, y no quería entrar. <span class="hl">Salió por tanto su padre, y le rogaba que entrase</span>.</p></div>
+  <p>Aquí hay un detalle que conecta con la cruz: el padre <em>ruega</em>. Pablo usa la misma imagen al hablar de Dios: «como si Dios rogase por medio de nosotros; os rogamos en nombre de Cristo: Reconciliaos con Dios» (<button class="vref" data-ref="2 Corintios 5:20">2 Co 5:20</button>). MacArthur lo explica así: Dios llama y ruega a través de los creyentes que presentan el evangelio.</p>
+  <div class="warn"><b class="tag">UN DATO QUE NO ESTÁ EN TUS ARCHIVOS</b> La página de Grace to You (la organización de MacArthur) dice que correr era algo vergonzoso para un hombre importante de esa cultura, y cita a Kenneth Bailey: «running in public is too humiliating to attribute to a person who symbolizes God». Lo leí en esa página, pero no lo verifiqué en el libro de Bailey. Si lo usas en el mensaje, dilo como «algunos estudiosos explican que…» y no como un hecho seguro. Fuente: <a href="https://www.gty.org/library/blog/B210426/~" rel="noopener">gty.org</a>.</div>
+  <div class="chains"><button class="chain" data-chain="220">220 · El amor de Dios</button> <button class="chain" data-chain="2963">2963 · Dios como padre</button></div>
+</section>
+
+<section id="s5" data-escena="noche">
+  <h2><span class="n">5</span> Cómo corrió Dios: la cruz <button class="say">🔊</button></h2>
+  <div class="key">La parábola dice <em>que</em> Dios corre hacia nosotros. El resto de la Biblia dice <em>cómo</em>: enviando a su Hijo, que vino, vivió entre nosotros y murió por nosotros.</div>
+  <h3>Paso 1 · Dios envía</h3>
+  <div class="verse"><div class="r">Juan 3:16-17</div><p><sup>16</sup>Porque <span class="hl">de tal manera amó Dios al mundo</span>, que ha dado a su Hijo <span class="g" data-g="unigenito">unigénito</span>, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna. <sup>17</sup>Porque no envió Dios a su Hijo al mundo para condenar al mundo, sino para que el mundo sea salvo por él.</p></div>
+  <div class="verse"><div class="r">1 Juan 4:9-10</div><p><sup>9</sup>En esto se mostró el amor de Dios para con nosotros, en que <span class="hl">Dios envió a su Hijo unigénito al mundo</span>, para que vivamos por él. <sup>10</sup>En esto consiste el amor: no en que nosotros hayamos amado a Dios, sino en que él nos amó a nosotros, y envió a su Hijo en <span class="g" data-g="propiciacion">propiciación</span> por nuestros pecados.</p></div>
+  <div class="verse"><div class="r">Gálatas 4:4-5</div><p><sup>4</sup>Pero cuando vino el cumplimiento del tiempo, <span class="hl">Dios envió a su Hijo</span>, nacido de mujer y nacido bajo la ley, <sup>5</sup>para que redimiese a los que estaban bajo la ley, a fin de que recibiésemos la <span class="g" data-g="adopcion">adopción</span> de hijos.</p></div>
+  <div class="study"><b class="tag">MACARTHUR</b>
+    <ul>
+      <li><b>Jn 3:16:</b> «La misión del Hijo es motivada por el amor supremo de Dios hacia el “mundo” malvado y pecaminoso de seres humanos».</li>
+      <li><b>1 Jn 4:9:</b> el juicio del pecado en la cruz fue «el ejemplo supremo del amor de Dios».</li>
+      <li><b>Gá 4:4:</b> el hecho de que el Padre haya enviado a Jesús «demuestra su existencia previa y externa como el segundo miembro de la Trinidad».</li>
+    </ul>
+  </div>
+  <h3>Paso 2 · Dios mismo viene</h3>
+  <div class="verse"><div class="r">Juan 1:14</div><p><sup>14</sup><span class="hl">Y aquel Verbo fue hecho carne, y habitó entre nosotros</span> (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.</p></div>
+  <div class="verse"><div class="r">Filipenses 2:6-8</div><p><sup>6</sup>el cual, siendo en forma de Dios, no estimó el ser igual a Dios como cosa a que aferrarse, <sup>7</sup>sino que <span class="hl">se despojó a sí mismo</span>, tomando forma de siervo, hecho semejante a los hombres; <sup>8</sup>y estando en la condición de hombre, se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz.</p></div>
+  <div class="verse"><div class="r">2 Corintios 5:18-21</div><p><sup>18</sup>Y todo esto proviene de Dios, quien nos reconcilió consigo mismo por Cristo, y nos dio el ministerio de la <span class="g" data-g="reconciliacion">reconciliación</span>; <sup>19</sup>que <span class="hl">Dios estaba en Cristo reconciliando consigo al mundo</span>, no tomándoles en cuenta a los hombres sus pecados, y nos encargó a nosotros la palabra de la reconciliación. <sup>20</sup>Así que, somos <span class="g" data-g="embajadores">embajadores</span> en nombre de Cristo, <span class="hl">como si Dios rogase por medio de nosotros</span>; os rogamos en nombre de Cristo: Reconciliaos con Dios. <sup>21</sup>Al que no conoció pecado, por nosotros lo hizo pecado, para que nosotros fuésemos hechos justicia de Dios en él.</p></div>
+  <div class="study"><b class="tag">MACARTHUR</b> Sobre «habitó» (Jn 1:14): el significado literal es «montar un tabernáculo» o «vivir en una tienda», y recuerda el lugar donde Dios se reunía con su pueblo. Sobre 2 Co 5:19: Dios «usó a su Hijo, el único sacrificio aceptable y perfecto, como el medio para reconciliar a los pecadores con Él», y es Dios quien «inicia el cambio en la posición del pecador».</div>
+  <div class="study"><b class="tag">BASE DIRECTA PARA TU FRASE, EN PALABRAS DE PABLO</b> «Dios estaba en Cristo reconciliando consigo al mundo» (2 Co 5:19). Esta es la base más directa para decir que Dios corrió <em>por medio de Jesús</em>. Y el versículo 18 lo dice más claro aún: Dios «nos reconcilió consigo mismo por Cristo».</div>
+  <h3>Paso 3 · Dios paga el costo</h3>
+  <div class="verse"><div class="r">Romanos 5:6-11</div><p><sup>6</sup>Porque Cristo, cuando aún éramos débiles, a su tiempo murió por los <span class="g" data-g="impios">impíos</span>. <sup>7</sup>Ciertamente, apenas morirá alguno por un justo; con todo, pudiera ser que alguno osara morir por el bueno. <sup>8</sup>Mas Dios muestra su amor para con nosotros, en que <span class="hl">siendo aún pecadores, Cristo murió por nosotros</span>. <sup>9</sup>Pues mucho más, estando ya justificados en su sangre, por él seremos salvos de la ira. <sup>10</sup>Porque si siendo enemigos, fuimos <span class="g" data-g="reconciliados">reconciliados</span> con Dios por la muerte de su Hijo, mucho más, estando reconciliados, seremos salvos por su vida. <sup>11</sup>Y no sólo esto, sino que también nos gloriamos en Dios por el Señor nuestro Jesucristo, por quien hemos recibido ahora la reconciliación.</p></div>
+  <div class="study"><b class="tag">MACARTHUR · Ro 5:6</b> «El amor de Dios por los suyos es invariable porque no se basa en cuán dignos seamos de recibir amor, sino en la constancia de su propio carácter perfecto. El acto supremo de amor de Dios vino en el punto en que le éramos más indeseables». Y sobre «débiles»: significa literalmente «indefensos».</div>
+  <div class="study"><b class="tag">MACARTHUR · 2 Co 5:21</b> Dios «trató a Cristo como si Él fuera un pecador aunque no lo era, y permitió que muriera como sustituto para pagar el castigo por los pecados». En la cruz, aclara, Él «permaneció santo como siempre».</div>
+  <div class="chains"><button class="chain" data-chain="3001">3001 · El sacrificio de Cristo</button> <button class="chain" data-chain="2996">2996 · Substitución</button> <button class="chain" data-chain="3443">3443 · Perdón de pecados</button> <button class="chain" data-chain="1627">1627 · Salvación por gracia</button></div>
+  <div class="pausa" data-seg="30" data-fin="Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros.">
+    <div class="circulo" aria-hidden="true"></div>
+    <div><h3>Pausa</h3><p>Treinta segundos. Respira al ritmo del círculo y piensa: «siendo aún pecadores, Cristo murió por nosotros» (Ro 5:8).</p><button class="btn" type="button">Empezar pausa</button><span class="estado" aria-live="polite"></span></div>
+  </div>
+  <h3>Los ecos entre la parábola y la cruz</h3>
+  <p>Estas son las conexiones, con una columna que te dice qué tan firme es cada una. «Eco claro» quiere decir que la Biblia usa la misma palabra o la misma imagen en otro lugar. «Lectura» quiere decir que es una interpretación que se puede hacer, pero que el texto no afirma.</p>
+  <table>
+    <tr><th>En la parábola</th><th>En la cruz y el evangelio</th><th>Qué tan firme</th></tr>
+    <tr><td>«Cuando aún estaba lejos, lo vio» (Lc 15:20)</td><td>«Siendo aún pecadores, Cristo murió por nosotros» (Ro 5:8). También: «vosotros que en otro tiempo estabais lejos, habéis sido hechos cercanos por la sangre de Cristo» (Ef 2:13).</td><td>Eco claro: repite «aún» y «lejos».</td></tr>
+    <tr><td>«Este mi hijo muerto era, y ha revivido» (Lc 15:24)</td><td>«Aun estando nosotros muertos en pecados, nos dio vida juntamente con Cristo» (Ef 2:5).</td><td>Eco claro: mismo cuadro de muerte y vida.</td></tr>
+    <tr><td>«Se había perdido, y es hallado» (Lc 15:24)</td><td>«El Hijo del Hombre vino a buscar y a salvar lo que se había perdido» (Lc 19:10). MacArthur: «el tema principal en el Evangelio de Lucas».</td><td>Eco claro: mismo autor, mismas palabras.</td></tr>
+    <tr><td>El padre «le rogaba que entrase» (Lc 15:28)</td><td>«Como si Dios rogase por medio de nosotros» (2 Co 5:20).</td><td>Parecido de imagen.</td></tr>
+    <tr><td>Lo reciben como hijo (calzado, anillo, v. 22)</td><td>«A fin de que recibiésemos la adopción de hijos» (Gá 4:5).</td><td>Parecido de idea.</td></tr>
+    <tr><td>El mejor vestido (v. 22)</td><td>«Para que nosotros fuésemos hechos justicia de Dios en él» (2 Co 5:21).</td><td>Lectura habitual. El texto de Lucas no explica el vestido así; MacArthur lo ve como honor.</td></tr>
+    <tr><td>El becerro que se mata (v. 23)</td><td>Cristo como sacrificio.</td><td>Lectura. MacArthur lo explica como abundancia de las bendiciones, no como Cristo.</td></tr>
+  </table>
+  <div class="warn"><b class="tag">UNA LIMITACIÓN DE LA PARÁBOLA</b> En la historia el padre perdona sin que nadie pague nada a la vista. Esto no es un error, es lo que pasa con cualquier parábola: muestra una cara de la verdad. El costo del perdón lo explican otros textos: «estando ya justificados en su sangre» (Ro 5:9), «por nosotros lo hizo pecado» (2 Co 5:21). Si presentas la parábola como si lo explicara todo, el oyente puede entender un perdón barato.</div>
+</section>
+
+<section id="s6" data-escena="casa">
+  <h2><span class="n">6</span> La cena: la mesa de los reconciliados <button class="say">🔊</button></h2>
+  <h3>a) Todo empieza en una mesa</h3>
+  <p>Ya viste que la parábola nace porque Jesús «a los pecadores recibe, y con ellos come» (<button class="vref" data-ref="Lucas 15:2">Lc 15:2</button>). No es un caso aislado: en <button class="vref" data-ref="Mateo 9:10-13">Mt 9:10-13</button> muchos publicanos y pecadores «se sentaron juntamente a la mesa con Jesús y sus discípulos», y él responde: «no he venido a llamar a justos, sino a pecadores, al arrepentimiento».</p>
+  <h3>b) La mesa del padre</h3>
+  <p>La fiesta del versículo 23 («comamos y hagamos fiesta») es una mesa. Y justo antes de Lucas 15, Jesús habla de otra mesa:</p>
+  <div class="verse"><div class="r">Lucas 14:16-23</div><p><sup>16</sup>Entonces Jesús le dijo: <span class="hl">Un hombre hizo una gran cena, y convidó a muchos</span>. <sup>17</sup>Y a la hora de la cena envió a su siervo a decir a los convidados: Venid, que ya todo está preparado. <sup>18</sup>Y todos a una comenzaron a excusarse. El primero dijo: He comprado una hacienda, y necesito ir a verla; te ruego que me excuses. <sup>19</sup>Otro dijo: He comprado cinco yuntas de bueyes, y voy a probarlos; te ruego que me excuses. <sup>20</sup>Y otro dijo: Acabo de casarme, y por tanto no puedo ir. <sup>21</sup>Vuelto el siervo, hizo saber estas cosas a su señor. Entonces enojado el padre de familia, dijo a su siervo: Ve pronto por las plazas y las calles de la ciudad, y trae acá a los pobres, los mancos, los cojos y los ciegos. <sup>22</sup>Y dijo el siervo: Señor, se ha hecho como mandaste, y <span class="hl">aún hay lugar</span>. <sup>23</sup>Dijo el señor al siervo: Ve por los caminos y por los vallados, y fuérzalos a entrar, para que se llene mi casa.</p></div>
+  <div class="study"><b class="tag">MACARTHUR · Lc 14:22</b> Sobre «aún hay lugar»: «Dios está más dispuesto a salvar a los pecadores que los pecadores a ser salvados». Y sobre los invitados de los caminos (v. 21-23): son personas «a quienes los fariseos se inclinaban a considerar como impuros o indignos».</div>
+  <h3>c) La mesa de Jesús</h3>
+  <div class="verse"><div class="r">Lucas 22:14-20</div><p><sup>14</sup>Cuando era la hora, se sentó a la mesa, y con él los apóstoles. <sup>15</sup>Y les dijo: ¡Cuánto he deseado comer con vosotros esta <span class="g" data-g="pascua">pascua</span> antes que padezca! <sup>16</sup>Porque os digo que no la comeré más, hasta que se cumpla en el reino de Dios. <sup>17</sup>Y habiendo tomado la copa, dio gracias, y dijo: Tomad esto, y repartidlo entre vosotros; <sup>18</sup>porque os digo que no beberé más del fruto de la vid, hasta que el reino de Dios venga. <sup>19</sup>Y tomó el pan y dio gracias, y lo partió y les dio, diciendo: <span class="hl">Esto es mi cuerpo, que por vosotros es dado; haced esto en memoria de mí</span>. <sup>20</sup>De igual manera, después que hubo cenado, tomó la copa, diciendo: <span class="hl">Esta copa es el nuevo pacto en mi sangre, que por vosotros se derrama</span>.</p></div>
+  <div class="verse"><div class="r">1 Corintios 11:23-29</div><p><sup>23</sup>Porque yo recibí del Señor lo que también os he enseñado: Que el Señor Jesús, la noche que fue entregado, tomó pan; <sup>24</sup>y habiendo dado gracias, lo partió, y dijo: Tomad, comed; esto es mi cuerpo que por vosotros es partido; haced esto en memoria de mí. <sup>25</sup>Asimismo tomó también la copa, después de haber cenado, diciendo: Esta copa es el nuevo pacto en mi sangre; haced esto todas las veces que la bebiereis, en memoria de mí. <sup>26</sup>Así, pues, todas las veces que comiereis este pan, y bebiereis esta copa, <span class="hl">la muerte del Señor anunciáis hasta que él venga</span>. <sup>27</sup>De manera que cualquiera que comiere este pan o bebiere esta copa del Señor <span class="g" data-g="indignamente">indignamente</span>, será culpado del cuerpo y de la sangre del Señor. <sup>28</sup>Por tanto, pruébese cada uno a sí mismo, y coma así del pan, y beba de la copa. <sup>29</sup>Porque el que come y bebe indignamente, sin discernir el cuerpo del Señor, juicio come y bebe para sí.</p></div>
+  <div class="study"><b class="tag">MACARTHUR</b>
+    <ul>
+      <li><b>Lc 22:15, «Cuánto he deseado»:</b> «Él quería prepararlos para los próximos sucesos».</li>
+      <li><b>Lc 22:16, «se cumpla»:</b> la muerte de Cristo «sería el cumplimiento de la <span class="g" data-g="pascua">Pascua</span> como figura. La Pascua conmemoraba la liberación de Egipto y era un tipo profético del sacrificio de Cristo».</li>
+      <li><b>1 Co 11:25, «nuevo pacto en mi sangre»:</b> «El antiguo pacto se puso en práctica de forma reiterada mediante la sangre de animales […], pero el nuevo pacto fue ratificado una vez y para siempre por la muerte de Cristo».</li>
+      <li><b>1 Co 11:26:</b> en la comunión se presenta el evangelio, y los elementos «apuntan a su encarnación física, su muerte como sacrificio por el pecado, su resurrección y su reino venidero».</li>
+    </ul>
+  </div>
+  <div class="warn"><b class="tag">LECTURA DE MACARTHUR, NO DE TODAS LAS IGLESIAS</b> MacArthur entiende el pan y la copa como símbolos («representaba su cuerpo») y no como un milagro en el que el pan se convierte en cuerpo (nota de Lc 22:19). Otras tradiciones lo entienden distinto. Si en tu iglesia hay una enseñanza oficial sobre la Cena, ajústate a ella.</div>
+  <h3>d) Qué tienen en común las dos mesas, y qué no</h3>
+  <table>
+    <tr><th>La mesa del padre (Lc 15)</th><th>La mesa del Señor (Lc 22; 1 Co 11)</th></tr>
+    <tr><td>Se sientan los que no la merecen.</td><td>«Siendo aún pecadores, Cristo murió por nosotros» (Ro 5:8).</td></tr>
+    <tr><td>Hay alegría por el que volvió.</td><td>Hay agradecimiento y celebración de lo que Cristo hizo.</td></tr>
+    <tr><td>El padre invita a entrar, incluso al que está afuera (v. 28).</td><td>«Pruébese cada uno a sí mismo, y coma así» (1 Co 11:28).</td></tr>
+    <tr><td>No se dice qué costó. Solo vemos la fiesta.</td><td>Aquí sí se dice: «mi cuerpo, que por vosotros es dado», «mi sangre, que por vosotros se derrama».</td></tr>
+  </table>
+  <div class="key">La cena del Señor es la mesa de la parábola con el costo a la vista. En la parábola vemos la fiesta; en la cena recordamos lo que costó que hubiera fiesta.</div>
+  <div class="warn"><b class="tag">CUIDADO CON LA EQUIVALENCIA</b> No digas que el pan y el vino «son» el becerro de la parábola. Lucas 15 no hace esa conexión y Lucas 22 tampoco. La conexión que sí está en el texto es de otro tipo: Jesús come con pecadores (Lc 15:2) y esa misma mesa culmina en la Cena donde él da su cuerpo y su sangre «por vosotros». Esa idea de que es la misma mesa la estoy proponiendo yo como puente, y no la afirma ningún versículo.</div>
+  <h3>e) Cómo llegar a la mesa: ni como el menor asustado ni como el mayor distante</h3>
+  <p>Esto es aplicación mía, apoyada en lo que MacArthur dice de los dos pasajes. En Lucas 15, el hijo que dice «ya no soy digno» es el que recibe la fiesta. En 1 Corintios 11, «indignamente» no habla de sentirse poco digno (nadie lo es, según Ro 5:6-8) sino de la <em>actitud</em>: MacArthur la define como «actitud indiferente y ritualista, con un corazón no arrepentido, un espíritu de amargura o cualquier otra disposición no piadosa».</p>
+  <p>Y ahí aparece el hermano mayor: cerca de la casa, cumpliendo, pero con amargura y sin querer entrar a la fiesta. La cena nos invita a llegar con el corazón del hijo que volvió, no con el del que se queda afuera con cuentas pendientes.</p>
+  <h3>f) La mesa que viene</h3>
+  <p>La Cena también mira hacia adelante: «no beberé más del fruto de la vid, hasta que el reino de Dios venga» (Lc 22:18). Y la Biblia termina con otras mesas: «yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo» (<button class="vref" data-ref="Apocalipsis 3:20">Ap 3:20</button>) y «Bienaventurados los que son llamados a la cena de las bodas del Cordero» (<button class="vref" data-ref="Apocalipsis 19:9">Ap 19:9</button>).</p>
+  <div class="chains"><button class="chain" data-chain="1902">1902 · La Cena del Señor</button></div>
+</section>
+
+<section id="s7">
+  <h2><span class="n">7</span> Cuidado: cómo no tergiversar <button class="say">🔊</button></h2>
+  <p>Esto responde a tu pregunta directa. Va en tres colores de aviso: lo que puedes decir con seguridad, lo que debes decir con cuidado, y lo que conviene evitar.</p>
+  <div class="key">✅ <b>Puedes decirlo con seguridad.</b> El padre de la parábola representa a Dios y su deseo de recibir al pecador (MacArthur, Lc 15:11-12). Dios toma la iniciativa de buscar a los perdidos (Lc 15:4; Lc 19:10). Y esa iniciativa tuvo forma concreta: «Dios envió a su Hijo» (Gá 4:4; 1 Jn 4:9-10; Jn 3:16-17).</div>
+  <div class="warn"><b class="tag">⚠️ 1 · «Dios corrió por medio de Jesús» es una unión de textos</b> No es algo que Lucas 15 diga por sí solo. Una forma segura de decirlo: «la parábola nos muestra el corazón del Padre; la cruz nos muestra el camino que tomó». No digas que la parábola «habla de Jesús» o «ya anunciaba la cruz».</div>
+  <div class="warn"><b class="tag">⚠️ 2 · Cuida quién es quién</b> En la parábola el padre es Dios. En Juan 3:16 el Padre «ha dado a su Hijo», y en 2 Corintios 5:19 «Dios estaba en Cristo». Puedes decir «Dios vino a nosotros en Jesús». Evita decir «el padre de la parábola es Jesús», porque el texto no lo plantea así.</div>
+  <div class="warn"><b class="tag">⚠️ 3 · El hijo vuelve por sí mismo, pero Efesios dice que estábamos muertos</b> En la parábola el hijo «vuelve en sí» y se levanta (v. 17-20). En Efesios 2:1,5 estábamos «muertos en pecados» y Dios «nos dio vida». Las dos cosas están en la Biblia. La parábola es una imagen y no explica todo el proceso de la salvación. MacArthur apunta a lo segundo en Ro 5:6: «Los pecadores no regenerados están muertos en su espíritu y son incapaces de hacer algo para ayudarse a sí mismos». Si en tu mensaje dices que el hijo «dio el primer paso», aclara que la parábola no está explicando eso.</div>
+  <div class="warn"><b class="tag">⚠️ 4 · El becerro gordo = Jesús es una lectura popular</b> El texto lo presenta como banquete. MacArthur lo explica como la abundancia de las bendiciones de la salvación, y no como Cristo. Puedes mencionarlo si lo dices como «algunos lo ven así», pero no lo pongas como el punto de la parábola.</div>
+  <div class="warn"><b class="tag">⚠️ 5 · El final es abierto</b> El texto no dice si el hermano mayor entró. Evita decir que «se quedó fuera para siempre» o que «al final entró». Lo que sí dice es que el padre salió por él (v. 28).</div>
+  <div class="warn"><b class="tag">❌ 6 · Evita estas dos</b> (a) «El pan y el vino son el becerro de la parábola»: ningún texto lo dice. (b) «La parábola explica cómo se paga el pecado»: no lo explica, y por eso necesitas Romanos 5 y 2 Corintios 5.</div>
+  <div class="study"><b class="tag">LO QUE NO ENCONTRÉ</b> No encontré en tus archivos que ningún texto de la Biblia ligue de forma directa Lucas 15 con la Cena. La unión es una lectura de conjunto (la mesa, el perdón, el costo), válida para un mensaje, pero se debe presentar como tu forma de unir los textos y no como algo que la Biblia diga con esas palabras.</div>
+</section>
+
+<section id="s8" data-escena="casa">
+  <h2><span class="n">8</span> Cómo armar el mensaje (propuesta mía) <button class="say">🔊</button></h2>
+  <p>Esta es una sugerencia de orden, lo agregué yo. Parte de tu idea de adoración y usa los textos que ya verificamos.</p>
+  <div class="grid">
+    <div class="chip">1 · La mesa<small>Lc 15:1-2. Jesús come con pecadores. Aquí nace la historia.</small></div>
+    <div class="chip">2 · El que se fue<small>Lc 15:13-19. Se alejó, se arruinó y volvió con un discurso ensayado.</small></div>
+    <div class="chip">3 · El Padre que corre<small>Lc 15:20-24. «Aún estaba lejos». Corrió, abrazó, vistió, hizo fiesta.</small></div>
+    <div class="chip">4 · Cómo corrió Dios<small>Jn 3:16; Ro 5:8; 2 Co 5:18-19. Corrió en Jesús, hasta la cruz.</small></div>
+    <div class="chip">5 · Esta mesa<small>Lc 22:19-20; 1 Co 11:26. Aquí recordamos lo que costó la fiesta.</small></div>
+    <div class="chip">6 · La invitación<small>Lc 15:28. El Padre sale otra vez a rogar: «entra».</small></div>
+  </div>
+  <div class="key">Frase puente entre la parábola y la cruz, para decirla tal cual: «La parábola nos enseña el corazón del Padre. La cruz nos enseña hasta dónde estuvo dispuesto a correr».</div>
+  <h3>Frases de adoración que salen de los textos</h3>
+  <ul>
+    <li>Tú me viste cuando aún estaba lejos (Lc 15:20).</li>
+    <li>Tú no esperaste a que yo me lo mereciera: «siendo aún pecadores, Cristo murió por nosotros» (Ro 5:8).</li>
+    <li>Tú no te quedaste quieto: «Dios estaba en Cristo reconciliando consigo al mundo» (2 Co 5:19).</li>
+    <li>Estando muerto, me diste vida (Ef 2:5).</li>
+    <li>Y me sientas a tu mesa como hijo (Lc 15:22-24; Gá 4:5).</li>
+  </ul>
+</section>
+
+<section id="ap">
+  <h2>Para aplicar <button class="say">🔊</button></h2>
+  <p class="q">1. ¿Llego a la mesa como el hijo menor, sintiéndome indigno, o como el mayor, cumpliendo pero sin gozo?</p>
+  <p class="q">2. ¿Qué parte de «corrió» me cuesta creer que sea para mí?</p>
+  <p class="q">3. ¿A quién necesito «salir a buscar» o recibir en mi propia mesa?</p>
+  <div class="chk"><input type="checkbox" data-save="c1" id="c1"><label for="c1">Leer Lucas 15 completo, en voz alta.</label></div>
+  <div class="chk"><input type="checkbox" data-save="c2" id="c2"><label for="c2">Ordenar el mensaje con los pasos de la sección 8.</label></div>
+  <div class="chk"><input type="checkbox" data-save="c3" id="c3"><label for="c3">Revisar los avisos ⚠️ de la sección 7 y decidir cómo decirlos.</label></div>
+  <div class="chk"><input type="checkbox" data-save="c4" id="c4"><label for="c4">Preguntar en mi iglesia cómo se enseña la Cena.</label></div>
+  <h3>Preguntas para tu pastor o líder</h3>
+  <ul>
+    <li>¿Cómo enseña nuestra iglesia lo que significan el pan y la copa?</li>
+    <li>¿Está bien unir la parábola con la cruz y la Cena si lo digo como una lectura de conjunto?</li>
+  </ul>
+  <h3>Mis reflexiones</h3>
+  <textarea data-save="notas" placeholder="Escribe aquí lo que Dios te muestra con este estudio…"></textarea>
+  <p class="noprint"><button class="btn" onclick="saveCopy()">Descargar copia con mis notas</button> <button class="btn" onclick="copySummary()">Copiar resumen para WhatsApp</button></p>
+</section>
+
+<section id="rep" class="noprint">
+  <h2>Repaso</h2>
+  <p>Versículo para memorizar (lo elegí yo porque une la parábola con la cruz). Toca las palabras tapadas para verlas.</p>
+  <div class="mem" id="mem"></div>
+  <p><button class="btn" onclick="memStep(1)">Tapar más</button> <button class="btn" onclick="memStep(-1)">Tapar menos</button> <button class="btn" onclick="memStep(0)">Mostrar todo</button></p>
+  <h3>Autoevaluación</h3>
+  <div class="quiz" id="quiz"></div>
+  <p class="small" id="score"></p>
+</section>
+
+<section id="plan">
+  <h2>Plan de lectura de 5 días</h2>
+  <div class="plan">
+    <div class="d"><b>Día 1</b><span>Las dos primeras parábolas: <button class="vref" data-ref="Lucas 15:1-10">Lc 15:1-10</button></span></div>
+    <div class="d"><b>Día 2</b><span>El hijo menor y el Padre que corre: <button class="vref" data-ref="Lucas 15:11-24">Lc 15:11-24</button></span></div>
+    <div class="d"><b>Día 3</b><span>El hermano mayor: <button class="vref" data-ref="Lucas 15:25-32">Lc 15:25-32</button> y <button class="vref" data-ref="Mateo 9:10-13">Mt 9:10-13</button></span></div>
+    <div class="d"><b>Día 4</b><span>El camino de Dios hacia nosotros: <button class="vref" data-ref="Romanos 5:6-11">Ro 5:6-11</button> y <button class="vref" data-ref="Efesios 2:1-5">Ef 2:1-5</button></span></div>
+    <div class="d"><b>Día 5</b><span>La mesa: <button class="vref" data-ref="Lucas 22:14-20">Lc 22:14-20</button> y <button class="vref" data-ref="1 Corintios 11:23-29">1 Co 11:23-29</button></span></div>
+  </div>
+</section>
+
+<section id="glo">
+  <h2>Glosario <button class="say">🔊</button></h2>
+  <dl class="glos" id="glos"></dl>
+</section>
+
+<section id="ver">
+  <h2>Notas de verificación</h2>
+  <ul>
+    <li><b>Versículos:</b> todos salen de tu archivo RVR1960. El generador compara cada versículo mostrado con el archivo y no encontró diferencias. Revisé que los pasajes citados no tengan cortes corridos (el inicio de un versículo pegado al final del anterior).</li>
+    <li><b>NTV:</b> los textos comparados salen de tu archivo de la NTV.</li>
+    <li><b>MacArthur:</b> las notas que cito vienen de tu archivo, con el pasaje al lado de cada una. MacArthur toma posturas propias en algunos puntos (por ejemplo, su nota sobre el alcance de la expiación en 2 Co 5:19 y su nota sobre el sentido del pan y la copa en Lc 22:19). Usé solo lo que sirve a tu tema y señalé la lectura sobre la Cena como suya.</li>
+    <li><b>Thompson:</b> las cadenas vienen de tu archivo. Thompson alinea peor en algunas páginas de Lucas, por eso ignoré cadenas con títulos que no tienen relación con el versículo («Aarón», «S 12:16») y la cadena «El hijo pródigo 11», que tiene un solo eslabón y se ve corrida.</li>
+    <li><b>Web:</b> el dato cultural sobre correr sale de <a href="https://www.gty.org/library/blog/B210426/~" rel="noopener">Grace to You (gty.org)</a>, que cita a Kenneth Bailey. No lo comprobé en el libro original, por eso está marcado como dato fuera de tus archivos.</li>
+    <li><b>Lo que agregué yo:</b> el cuadro de ecos con la columna «qué tan firme», la sección 7, la propuesta de la sección 8, la forma de ver la mesa en el apartado 6e, el versículo para memorizar, la autoevaluación y el plan de lectura. Las definiciones del glosario dicen de dónde salen.</li>
+    <li><b>Audio:</b> la lectura en voz alta usa las voces de tu navegador, así que suena distinto según el equipo.</li>
+  </ul>
+</section>
+
+</div>
+<div class="player" id="player" role="region" aria-label="Lectura en voz alta">
+  <div class="row">
+    <button class="btn" id="pPrev" title="Anterior">⏮</button>
+    <button class="btn pri" id="pPlay" title="Reproducir / pausar">⏸</button>
+    <button class="btn" id="pNext" title="Siguiente">⏭</button>
+    <button class="btn" id="pStop" title="Detener">⏹</button>
+    <select id="pRate" title="Velocidad"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select>
+    <select id="pVoice" title="Voz"></select>
+  </div>
+  <div class="now" id="pNow"></div>
+</div>
+<div class="pop" id="pop" role="dialog"></div>
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="data">{"verses": {"1 Corintios 11:23-29": [[23, "Porque yo recibí del Señor lo que también os he enseñado: Que el Señor Jesús, la noche que fue entregado, tomó pan;"], [24, "y habiendo dado gracias, lo partió, y dijo: Tomad, comed; esto es mi cuerpo que por vosotros es partido; haced esto en memoria de mí."], [25, "Asimismo tomó también la copa, después de haber cenado, diciendo: Esta copa es el nuevo pacto en mi sangre; haced esto todas las veces que la bebiereis, en memoria de mí."], [26, "Así, pues, todas las veces que comiereis este pan, y bebiereis esta copa, la muerte del Señor anunciáis hasta que él venga."], [27, "De manera que cualquiera que comiere este pan o bebiere esta copa del Señor indignamente, será culpado del cuerpo y de la sangre del Señor."], [28, "Por tanto, pruébese cada uno a sí mismo, y coma así del pan, y beba de la copa."], [29, "Porque el que come y bebe indignamente, sin discernir el cuerpo del Señor, juicio come y bebe para sí."]], "2 Corintios 5:20": [[20, "Así que, somos embajadores en nombre de Cristo, como si Dios rogase por medio de nosotros; os rogamos en nombre de Cristo: Reconciliaos con Dios."]], "Apocalipsis 19:9": [[9, "Y el ángel me dijo: Escribe: Bienaventurados los que son llamados a la cena de las bodas del Cordero. Y me dijo: Éstas son palabras verdaderas de Dios."]], "Apocalipsis 3:20": [[20, "He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo."]], "Efesios 2:1-5": [[1, "Y él os dio vida a vosotros, cuando estabais muertos en vuestros delitos y pecados,"], [2, "en los cuales anduvisteis en otro tiempo, siguiendo la corriente de este mundo, conforme al príncipe de la potestad del aire, el espíritu que ahora opera en los hijos de desobediencia,"], [3, "entre los cuales también todos nosotros vivimos en otro tiempo en los deseos de nuestra carne, haciendo la voluntad de la carne y de los pensamientos, y éramos por naturaleza hijos de ira, lo mismo que los demás."], [4, "Pero Dios, que es rico en misericordia, por su gran amor con que nos amó,"], [5, "aun estando nosotros muertos en pecados, nos dio vida juntamente con Cristo (por gracia sois salvos),"]], "Lucas 15:1-10": [[1, "Se acercaban a Jesús todos los publicanos y pecadores para oírle,"], [2, "y los fariseos y los escribas murmuraban, diciendo: Éste a los pecadores recibe, y con ellos come."], [3, "Entonces él les refirió esta parábola, diciendo:"], [4, "¿Qué hombre de vosotros, teniendo cien ovejas, si pierde una de ellas, no deja las noventa y nueve en el desierto, y va tras la que se perdió, hasta encontrarla?"], [5, "Y cuando la encuentra, la pone sobre sus hombros gozoso;"], [6, "y al llegar a casa, reúne a sus amigos y vecinos, diciéndoles: Gozaos conmigo, porque he encontrado mi oveja que se había perdido."], [7, "Os digo que así habrá más gozo en el cielo por un pecador que se arrepiente, que por noventa y nueve justos que no necesitan de arrepentimiento."], [8, "¿O qué mujer que tiene diez dracmas, si pierde una dracma, no enciende la lámpara, y barre la casa, y busca con diligencia hasta encontrarla?"], [9, "Y cuando la encuentra, reúne a sus amigas y vecinas, diciendo: Gozaos conmigo, porque he encontrado la dracma que había perdido."], [10, "Así os digo que hay gozo delante de los ángeles de Dios por un pecador que se arrepiente."]], "Lucas 15:11-24": [[11, "También dijo: Un hombre tenía dos hijos;"], [12, "y el menor de ellos dijo a su padre: Padre, dame la parte de los bienes que me corresponde; y les repartió los bienes."], [13, "No muchos días después, juntándolo todo el hijo menor, se fue lejos a una provincia apartada; y allí desperdició sus bienes viviendo perdidamente."], [14, "Y cuando todo lo hubo malgastado, vino una gran hambre en aquella provincia, y comenzó a faltarle."], [15, "Y fue y se arrimó a uno de los ciudadanos de aquella tierra, el cual le envió a su hacienda para que apacentase cerdos."], [16, "Y deseaba llenar su vientre de las algarrobas que comían los cerdos, pero nadie le daba."], [17, "Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan, y yo aquí perezco de hambre!"], [18, "Me levantaré e iré a mi padre, y le diré: Padre, he pecado contra el cielo y contra ti."], [19, "Ya no soy digno de ser llamado tu hijo; hazme como a uno de tus jornaleros."], [20, "Y levantándose, vino a su padre. Y cuando aún estaba lejos, lo vio su padre, y fue movido a misericordia, y corrió, y se echó sobre su cuello, y le besó."], [21, "Y el hijo le dijo: Padre, he pecado contra el cielo y contra ti, y ya no soy digno de ser llamado tu hijo."], [22, "Pero el padre dijo a sus siervos: Sacad el mejor vestido, y vestidle; y poned un anillo en su mano, y calzado en sus pies."], [23, "Y traed el becerro gordo y matadlo, y comamos y hagamos fiesta;"], [24, "porque este mi hijo muerto era, y ha revivido; se había perdido, y es hallado. Y comenzaron a regocijarse."]], "Lucas 15:2": [[2, "y los fariseos y los escribas murmuraban, diciendo: Éste a los pecadores recibe, y con ellos come."]], "Lucas 15:20": [[20, "Y levantándose, vino a su padre. Y cuando aún estaba lejos, lo vio su padre, y fue movido a misericordia, y corrió, y se echó sobre su cuello, y le besó."]], "Lucas 15:25-32": [[25, "Y su hijo mayor estaba en el campo; y cuando vino, y llegó cerca de la casa, oyó la música y las danzas;"], [26, "y llamando a uno de los criados, le preguntó qué era aquello."], [27, "Él le dijo: Tu hermano ha venido; y tu padre ha hecho matar el becerro gordo, por haberle recibido bueno y sano."], [28, "Entonces se enojó, y no quería entrar. Salió por tanto su padre, y le rogaba que entrase."], [29, "Mas él, respondiendo, dijo al padre: He aquí, tantos años te sirvo, no habiéndote desobedecido jamás, y nunca me has dado ni un cabrito para gozarme con mis amigos."], [30, "Pero cuando vino este tu hijo, que ha consumido tus bienes con rameras, has hecho matar para él el becerro gordo."], [31, "Él entonces le dijo: Hijo, tú siempre estás conmigo, y todas mis cosas son tuyas."], [32, "Mas era necesario hacer fiesta y regocijarnos, porque este tu hermano era muerto, y ha revivido; se había perdido, y es hallado."]], "Lucas 19:10": [[10, "Porque el Hijo del Hombre vino a buscar y a salvar lo que se había perdido."]], "Lucas 22:14-20": [[14, "Cuando era la hora, se sentó a la mesa, y con él los apóstoles."], [15, "Y les dijo: ¡Cuánto he deseado comer con vosotros esta pascua antes que padezca!"], [16, "Porque os digo que no la comeré más, hasta que se cumpla en el reino de Dios."], [17, "Y habiendo tomado la copa, dio gracias, y dijo: Tomad esto, y repartidlo entre vosotros;"], [18, "porque os digo que no beberé más del fruto de la vid, hasta que el reino de Dios venga."], [19, "Y tomó el pan y dio gracias, y lo partió y les dio, diciendo: Esto es mi cuerpo, que por vosotros es dado; haced esto en memoria de mí."], [20, "De igual manera, después que hubo cenado, tomó la copa, diciendo: Esta copa es el nuevo pacto en mi sangre, que por vosotros se derrama."]], "Mateo 9:10-13": [[10, "Y aconteció que estando él sentado a la mesa en la casa, he aquí que muchos publicanos y pecadores, que habían venido, se sentaron juntamente a la mesa con Jesús y sus discípulos."], [11, "Cuando vieron esto los fariseos, dijeron a los discípulos: ¿Por qué come vuestro Maestro con los publicanos y pecadores?"], [12, "Al oír esto Jesús, les dijo: Los sanos no tienen necesidad de médico, sino los enfermos."], [13, "Id, pues, y aprended lo que significa: Misericordia quiero, y no sacrificio. Porque no he venido a llamar a justos, sino a pecadores, al arrepentimiento."]], "Romanos 5:6-11": [[6, "Porque Cristo, cuando aún éramos débiles, a su tiempo murió por los impíos."], [7, "Ciertamente, apenas morirá alguno por un justo; con todo, pudiera ser que alguno osara morir por el bueno."], [8, "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros."], [9, "Pues mucho más, estando ya justificados en su sangre, por él seremos salvos de la ira."], [10, "Porque si siendo enemigos, fuimos reconciliados con Dios por la muerte de su Hijo, mucho más, estando reconciliados, seremos salvos por su vida."], [11, "Y no sólo esto, sino que también nos gloriamos en Dios por el Señor nuestro Jesucristo, por quien hemos recibido ahora la reconciliación."]], "Génesis 4:7": [[7, "Si bien hicieres, ¿no serás enaltecido? y si no hicieres bien, el pecado está a la puerta; con todo esto, a ti será su deseo, y tú te enseñorearás de él."]], "Éxodo 28:38": [[38, "Y estará sobre la frente de Aarón, y llevará Aarón las faltas cometidas en todas las cosas santas, que los hijos de Israel hubieren consagrado en todas sus santas ofrendas; y sobre su frente estará continuamente, para que obtengan gracia delante de Jehová."]], "2 Samuel 24:22": [[22, "Y Arauna dijo a David: Tome y ofrezca mi señor el rey lo que bien le pareciere; he aquí bueyes para el holocausto, y los trillos y los yugos de los bueyes para leña."]], "Job 42:9": [[9, "Fueron, pues, Elifaz temanita, Bildad suhita y Zofar naamatita, e hicieron como Jehová les dijo; y Jehová aceptó la oración de Job."]], "Salmos 6:9": [[9, "Jehová ha oído mi ruego; Ha recibido Jehová mi oración."]], "Ezequiel 20:40": [[40, "Pero en mi santo monte, en el alto monte de Israel, dice Jehová el Señor, allí me servirá toda la casa de Israel, toda ella en la tierra; allí los aceptaré, y allí demandaré vuestras ofrendas, y las primicias de vuestros dones, con todas vuestras cosas consagradas."]], "Ezequiel 43:27": [[27, "Y acabados estos días, del octavo día en adelante, los sacerdotes sacrificarán sobre el altar vuestros holocaustos y vuestras ofrendas de paz; y me seréis aceptos, dice Jehová el Señor."]], "Lucas 15:22": [[22, "Pero el padre dijo a sus siervos: Sacad el mejor vestido, y vestidle; y poned un anillo en su mano, y calzado en sus pies."]], "Juan 6:38": [[38, "Porque he descendido del cielo, no para hacer mi voluntad, sino la voluntad del que me envió."]], "Hechos 10:35": [[35, "sino que en toda nación se agrada del que le teme y hace justicia."]], "Romanos 14:18": [[18, "Porque el que en esto sirve a Cristo, agrada a Dios, y es aprobado por los hombres."]], "2 Corintios 5:9": [[9, "Por tanto procuramos también, o ausentes o presentes, serle agradables."]], "2 Corintios 6:17": [[17, "Por lo cual, Salid de en medio de ellos, y apartaos, dice el Señor, Y no toquéis lo inmundo; Y yo os recibiré,"]], "Efesios 1:6": [[6, "para alabanza de la gloria de su gracia, con la cual nos hizo aceptos en el Amado,"]], "Mateo 11:19": [[19, "Vino el Hijo del Hombre, que come y bebe, y dicen: He aquí un hombre comilón, y bebedor de vino, amigo de publicanos y de pecadores. Pero la sabiduría es justificada por sus hijos."]], "Marcos 2:17": [[17, "Al oír esto Jesús, les dijo: Los sanos no tienen necesidad de médico, sino los enfermos. No he venido a llamar a justos, sino a pecadores."]], "Lucas 7:39": [[39, "Cuando vio esto el fariseo que le había convidado, dijo para sí: Éste, si fuera profeta, conocería quién y qué clase de mujer es la que le toca, que es pecadora."]], "Lucas 19:7": [[7, "Al ver esto, todos murmuraban, diciendo que había entrado a posar con un hombre pecador."]], "Juan 8:10": [[10, "Enderezándose Jesús, y no viendo a nadie sino a la mujer, le dijo: Mujer, ¿dónde están los que te acusaban? ¿Ninguno te condenó?"]], "Romanos 5:8": [[8, "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros."]], "Deuteronomio 7:7": [[7, "No por ser vosotros más que todos los pueblos os ha querido Jehová y os ha escogido, pues vosotros erais el más insignificante de todos los pueblos;"]], "Deuteronomio 7:13": [[13, "Y te amará, te bendecirá y te multiplicará, y bendecirá el fruto de tu vientre y el fruto de tu tierra, tu grano, tu mosto, tu aceite, la cría de tus vacas, y los rebaños de tus ovejas, en la tierra que juró a tus padres que te daría."]], "Deuteronomio 23:5": [[5, "Mas no quiso Jehová tu Dios oír a Balaam; y Jehová tu Dios te convirtió la maldición en bendición, porque Jehová tu Dios te amaba."]], "Deuteronomio 33:3": [[3, "Aun amó a su pueblo; Todos los consagrados a él estaban en su mano; Por tanto, ellos siguieron en tus pasos, Recibiendo dirección de ti,"]], "2 Samuel 12:24": [[24, "Y consoló David a Betsabé su mujer, y llegándose a ella durmió con ella; y ella le dio a luz un hijo, y llamó su nombre Salomón, al cual amó Jehová,"]], "2 Crónicas 2:11": [[11, "Entonces Hiram rey de Tiro respondió por escrito que envió a Salomón: Porque Jehová amó a su pueblo, te ha puesto por rey sobre ellos."]], "Job 14:15": [[15, "Entonces llamarás, y yo te responderé; Tendrás afecto a la hechura de tus manos."]], "Salmos 47:4": [[4, "Él nos elegirá nuestras heredades; La hermosura de Jacob, al cual amó. Selah"]], "Salmos 146:7": [[7, "Que hace justicia a los agraviados, Que da pan a los hambrientos. Jehová liberta a los cautivos;"]], "Proverbios 15:9": [[9, "Abominación es a Jehová el camino del impío; Mas él ama al que sigue justicia."]], "Isaías 38:17": [[17, "He aquí, amargura grande me sobrevino en la paz, mas a ti agradó librar mi vida del hoyo de corrupción; porque echaste tras tus espaldas todos mis pecados."]], "Isaías 43:4": [[4, "Porque a mis ojos fuiste de gran estima, fuiste honorable, y yo te amé; daré, pues, hombres por ti, y naciones por tu vida."]], "Isaías 48:13": [[13, "Mi mano fundó también la tierra, y mi mano derecha midió los cielos con el palmo; al llamarlos yo, comparecieron juntamente."]], "Isaías 49:15": [[15, "¿Se olvidará la mujer de lo que dio a luz, para dejar de compadecerse del hijo de su vientre? Aunque olvide ella, yo nunca me olvidaré de ti."]], "Isaías 63:9": [[9, "En toda angustia de ellos él fue angustiado, y el ángel de su faz los salvó; en su amor y en su clemencia los redimió, y los trajo, y los levantó todos los días de la antigüedad."]], "Jeremías 31:3": [[3, "Jehová se manifestó a mí hace ya mucho tiempo, diciendo: Con amor eterno te he amado; por tanto, te prolongué mi misericordia."]], "Oseas 2:14": [[14, "Pero he aquí que yo la atraeré y la llevaré al desierto, y hablaré a su corazón."]], "Oseas 3:1": [[1, "Me dijo otra vez Jehová: Ve, ama a una mujer amada de su compañero, aunque adúltera, como el amor de Jehová para con los hijos de Israel, los cuales miran a dioses ajenos, y aman tortas de pasas."]], "Oseas 11:1": [[1, "Cuando Israel era muchacho, yo lo amé, y de Egipto llamé a mi hijo."]], "Oseas 11:8": [[8, "¿Cómo podré abandonarte, oh Efraín? ¿Te entregaré yo, Israel? ¿Cómo podré yo hacerte como Adma, o ponerte como a Zeboim? Mi corazón se conmueve dentro de mí, se inflama toda mi compasión."]], "Oseas 14:3": [[3, "No nos librará el asirio; no montaremos en caballos, ni nunca más diremos a la obra de nuestras manos: Dioses nuestros; porque en ti el huérfano alcanzará misericordia."]], "Sofonías 3:17": [[17, "Jehová está en medio de ti, poderoso, él salvará; se gozará sobre ti con alegría, callará de amor, se regocijará sobre ti con cánticos."]], "Malaquías 1:2": [[2, "Yo os he amado, dice Jehová; y dijisteis: ¿En qué nos amaste? ¿No era Esaú hermano de Jacob? dice Jehová. Y amé a Jacob,"]], "Mateo 18:14": [[14, "Así, no es la voluntad de vuestro Padre que está en los cielos, que se pierda uno de estos pequeños."]], "Mateo 21:37": [[37, "Finalmente les envió su hijo, diciendo: Tendrán respeto a mi hijo."]], "Marcos 12:6": [[6, "Por último, teniendo aún un hijo suyo, amado, lo envió también a ellos, diciendo: Tendrán respeto a mi hijo."]], "Juan 3:16": [[16, "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna."]], "Juan 14:21": [[21, "El que tiene mis mandamientos, y los guarda, ése es el que me ama; y el que me ama, será amado por mi Padre, y yo le amaré, y me manifestaré a él."]], "Juan 16:27": [[27, "pues el Padre mismo os ama, porque vosotros me habéis amado, y habéis creído que yo salí de Dios."]], "Juan 17:23": [[23, "Yo en ellos, y tú en mí, para que sean perfectos en unidad, para que el mundo conozca que tú me enviaste, y que los has amado a ellos como también a mí me has amado."]], "Romanos 5:5": [[5, "y la esperanza no avergüenza; porque el amor de Dios ha sido derramado en nuestros corazones por el Espíritu Santo que nos fue dado."]], "Romanos 8:32": [[32, "El que no escatimó ni a su propio Hijo, sino que lo entregó por todos nosotros, ¿cómo no nos dará también con él todas las cosas?"]], "Romanos 8:39": [[39, "ni lo alto, ni lo profundo, ni ninguna otra cosa creada nos podrá separar del amor de Dios, que es en Cristo Jesús Señor nuestro."]], "2 Corintios 13:14": [[14, "La gracia del Señor Jesucristo, el amor de Dios, y la comunión del Espíritu Santo sean con todos vosotros. Amén."]], "Efesios 2:4": [[4, "Pero Dios, que es rico en misericordia, por su gran amor con que nos amó,"]], "2 Tesalonicenses 2:16": [[16, "Y el mismo Jesucristo Señor nuestro, y Dios nuestro Padre, el cual nos amó y nos dio consolación eterna y buena esperanza por gracia,"]], "Tito 3:4": [[4, "Pero cuando se manifestó la bondad de Dios nuestro Salvador, y su amor para con los hombres,"]], "Hebreos 12:6": [[6, "Porque el Señor al que ama, disciplina, Y azota a todo el que recibe por hijo."]], "1 Juan 3:1": [[1, "Mirad cuál amor nos ha dado el Padre, para que seamos llamados hijos de Dios; por esto el mundo no nos conoce, porque no le conoció a él."]], "1 Juan 4:9": [[9, "En esto se mostró el amor de Dios para con nosotros, en que Dios envió a su Hijo unigénito al mundo, para que vivamos por él."]], "1 Juan 4:16": [[16, "Y nosotros hemos conocido y creído el amor que Dios tiene para con nosotros. Dios es amor; y el que permanece en amor, permanece en Dios, y Dios en él."]], "1 Juan 4:19": [[19, "Nosotros le amamos a él, porque él nos amó primero."]], "Mateo 5:17": [[17, "No penséis que he venido para abrogar la ley o los profetas; no he venido para abrogar, sino para cumplir."]], "Mateo 9:13": [[13, "Id, pues, y aprended lo que significa: Misericordia quiero, y no sacrificio. Porque no he venido a llamar a justos, sino a pecadores, al arrepentimiento."]], "Mateo 10:34": [[34, "No penséis que he venido para traer paz a la tierra; no he venido para traer paz, sino espada."]], "Mateo 12:18": [[18, "He aquí mi siervo, a quien he escogido; Mi Amado, en quien se agrada mi alma; Pondré mi Espíritu sobre él, Y a los gentiles anunciará juicio."]], "Mateo 20:28": [[28, "como el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos."]], "Marcos 1:38": [[38, "Él les dijo: Vamos a los lugares vecinos, para que predique también allí; porque para esto he venido."]], "Lucas 4:43": [[43, "Pero él les dijo: Es necesario que también a otras ciudades anuncie el evangelio del reino de Dios; porque para esto he sido enviado."]], "Lucas 12:13": [[13, "Le dijo uno de la multitud: Maestro, di a mi hermano que parta conmigo la herencia."]], "Lucas 12:49": [[49, "Fuego vine a echar en la tierra; ¿y qué quiero, si ya se ha encendido?"]], "Lucas 15:4": [[4, "¿Qué hombre de vosotros, teniendo cien ovejas, si pierde una de ellas, no deja las noventa y nueve en el desierto, y va tras la que se perdió, hasta encontrarla?"]], "Lucas 20:26": [[26, "Y no pudieron sorprenderle en palabra alguna delante del pueblo, sino que maravillados de su respuesta, callaron."]], "Juan 3:17": [[17, "Porque no envió Dios a su Hijo al mundo para condenar al mundo, sino para que el mundo sea salvo por él."]], "Juan 6:39": [[39, "Y ésta es la voluntad del Padre, el que me envió: Que de todo lo que me diere, no pierda yo nada, sino que lo resucite en el día postrero."]], "Juan 8:15": [[15, "Vosotros juzgáis según la carne; yo no juzgo a nadie."]], "Juan 9:39": [[39, "Dijo Jesús: Para juicio he venido yo a este mundo; para que los que no ven, vean, y los que ven, sean cegados."]], "Juan 10:10": [[10, "El ladrón no viene sino para hurtar y matar y destruir; yo he venido para que tengan vida, y para que la tengan en abundancia."]], "Juan 12:27": [[27, "Ahora está turbada mi alma; ¿y qué diré? ¿Padre, sálvame de esta hora? Mas para esto he llegado a esta hora."]], "Juan 12:47": [[47, "Al que oye mis palabras, y no las guarda, yo no le juzgo; porque no he venido a juzgar al mundo, sino a salvar al mundo."]], "Juan 18:37": [[37, "Le dijo entonces Pilato: ¿Luego, eres tú rey? Respondió Jesús: Tú dices que yo soy rey. Yo para esto he nacido, y para esto he venido al mundo, para dar testimonio a la verdad. Todo aquel que es de la verdad, oye mi voz."]], "Hebreos 2:14": [[14, "Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por medio de la muerte al que tenía el imperio de la muerte, esto es, al diablo,"]], "1 Juan 3:5": [[5, "Y sabéis que él apareció para quitar nuestros pecados, y no hay pecado en él."]], "1 Juan 3:8": [[8, "El que practica el pecado es del diablo; porque el diablo peca desde el principio. Para esto apareció el Hijo de Dios, para deshacer las obras del diablo."]], "1 Juan 4:14": [[14, "Y nosotros hemos visto y testificamos que el Padre ha enviado al Hijo, el Salvador del mundo."]], "Hechos 15:11": [[11, "Antes creemos que por la gracia del Señor Jesús seremos salvos, de igual modo que ellos."]], "Romanos 3:24": [[24, "siendo justificados gratuitamente por su gracia, mediante la redención que es en Cristo Jesús,"]], "Romanos 4:16": [[16, "Por tanto, es por fe, para que sea por gracia, a fin de que la promesa sea firme para toda su descendencia; no solamente para la que es de la ley, sino también para la que es de la fe de Abraham, el cual es padre de todos nosotros"]], "Romanos 5:15": [[15, "Pero el don no fue como la transgresión; porque si por la transgresión de aquel uno murieron los muchos, abundaron mucho más para los muchos la gracia y el don de Dios por la gracia de un hombre, Jesucristo."]], "Romanos 11:6": [[6, "Y si por gracia, ya no es por obras; de otra manera la gracia ya no es gracia. Y si por obras, ya no es gracia; de otra manera la obra ya no es obra."]], "Gálatas 2:16": [[16, "sabiendo que el hombre no es justificado por las obras de la ley, sino por la fe de Jesucristo, nosotros también hemos creído en Jesucristo, para ser justificados por la fe de Cristo y no por las obras de la ley, por cuanto por las obras de la ley nadie será justificado."]], "Efesios 2:5": [[5, "aun estando nosotros muertos en pecados, nos dio vida juntamente con Cristo (por gracia sois salvos),"]], "Efesios 2:8": [[8, "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios;"]], "2 Timoteo 1:9": [[9, "quien nos salvó y llamó con llamamiento santo, no conforme a nuestras obras, sino según el propósito suyo y la gracia que nos fue dada en Cristo Jesús antes de los tiempos de los siglos,"]], "Tito 2:11": [[11, "Porque la gracia de Dios se ha manifestado para salvación a todos los hombres,"]], "Tito 3:7": [[7, "para que justificados por su gracia, viniésemos a ser herederos conforme a la esperanza de la vida eterna."]], "Hebreos 13:9": [[9, "No os dejéis llevar de doctrinas diversas y extrañas; porque buena cosa es afirmar el corazón con la gracia, no con viandas, que nunca aprovecharon a los que se han ocupado de ellas."]], "Mateo 26:26": [[26, "Y mientras comían, tomó Jesús el pan, y bendijo, y lo partió, y dio a sus discípulos, y dijo: Tomad, comed; esto es mi cuerpo."]], "Marcos 14:22": [[22, "Y mientras comían, Jesús tomó pan y bendijo, y lo partió y les dio, diciendo: Tomad, esto es mi cuerpo."]], "Lucas 22:19": [[19, "Y tomó el pan y dio gracias, y lo partió y les dio, diciendo: Esto es mi cuerpo, que por vosotros es dado; haced esto en memoria de mí."]], "1 Corintios 11:20": [[20, "Cuando, pues, os reunís vosotros, esto no es comer la cena del Señor."]], "1 Corintios 11:23": [[23, "Porque yo recibí del Señor lo que también os he enseñado: Que el Señor Jesús, la noche que fue entregado, tomó pan;"]], "1 Crónicas 17:13": [[13, "Yo le seré por padre, y él me será por hijo; y no quitaré de él mi misericordia, como la quité de aquel que fue antes de ti;"]], "1 Crónicas 29:10": [[10, "Asimismo se alegró mucho el rey David, y bendijo a Jehová delante de toda la congregación; y dijo David: Bendito seas tú, oh Jehová, Dios de Israel nuestro padre, desde el siglo y hasta el siglo."]], "Salmos 89:26": [[26, "Él me clamará: Mi padre eres tú, Mi Dios, y la roca de mi salvación."]], "Isaías 63:16": [[16, "Pero tú eres nuestro padre, si bien Abraham nos ignora, e Israel no nos conoce; tú, oh Jehová, eres nuestro padre; nuestro Redentor perpetuo es tu nombre."]], "Isaías 64:8": [[8, "Ahora pues, Jehová, tú eres nuestro padre; nosotros barro, y tú el que nos formaste; así que obra de tus manos somos todos nosotros."]], "Jeremías 3:4": [[4, "A lo menos desde ahora, ¿no me llamarás a mí, Padre mío, guiador de mi juventud?"]], "Jeremías 3:19": [[19, "Yo preguntaba: ¿Cómo os pondré por hijos, y os daré la tierra deseable, la rica heredad de las naciones? Y dije: Me llamaréis: Padre mío, y no os apartaréis de en pos de mí."]], "Jeremías 31:9": [[9, "Irán con lloro, mas con misericordia los haré volver, y los haré andar junto a arroyos de aguas, por camino derecho en el cual no tropezarán; porque soy a Israel por padre, y Efraín es mi primogénito."]], "Mateo 5:16": [[16, "Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos."]], "Mateo 6:1": [[1, "Guardaos de hacer vuestra justicia delante de los hombres, para ser vistos de ellos; de otra manera no tendréis recompensa de vuestro Padre que está en los cielos."]], "Mateo 6:10": [[10, "Venga tu reino. Hágase tu voluntad, como en el cielo, así también en la tierra."]], "Mateo 6:18": [[18, "para no mostrar a los hombres que ayunas, sino a tu Padre que está en secreto; y tu Padre que ve en lo secreto te recompensará en público."]], "Mateo 6:26": [[26, "Mirad las aves del cielo, que no siembran, ni siegan, ni recogen en graneros; y vuestro Padre celestial las alimenta. ¿No valéis vosotros mucho más que ellas?"]], "Mateo 13:1": [[1, "Aquel día salió Jesús de la casa y se sentó junto al mar."]], "Mateo 13:44": [[44, "Además, el reino de los cielos es semejante a un tesoro escondido en un campo, el cual un hombre halla, y lo esconde de nuevo; y gozoso por ello va y vende todo lo que tiene, y compra aquel campo."]], "Mateo 16:17": [[17, "Entonces le respondió Jesús: Bienaventurado eres, Simón, hijo de Jonás, porque no te lo reveló carne ni sangre, sino mi Padre que está en los cielos."]], "Mateo 18:10": [[10, "Mirad que no menospreciéis a uno de estos pequeños; porque os digo que sus ángeles en los cielos ven siempre el rostro de mi Padre que está en los cielos."]], "Mateo 18:35": [[35, "Así también mi Padre celestial hará con vosotros si no perdonáis de todo corazón cada uno a su hermano sus ofensas."]], "Lucas 11:2": [[2, "Y les dijo: Cuando oréis, decid: Padre nuestro que estás en los cielos, santificado sea tu nombre. Venga tu reino. Hágase tu voluntad, como en el cielo, así también en la tierra."]], "Lucas 12:36": [[36, "y vosotros sed semejantes a hombres que aguardan a que su señor regrese de las bodas, para que cuando llegue y llame, le abran en seguida."]], "Lucas 15:27": [[27, "Él le dijo: Tu hermano ha venido; y tu padre ha hecho matar el becerro gordo, por haberle recibido bueno y sano."]], "Juan 16:25": [[25, "Estas cosas os he hablado en alegorías; la hora viene cuando ya no os hablaré por alegorías, sino que claramente os anunciaré acerca del Padre."]], "Juan 20:17": [[17, "Jesús le dijo: No me toques, porque aún no he subido a mi Padre; mas ve a mis hermanos, y diles: Subo a mi Padre y a vuestro Padre, a mi Dios y a vuestro Dios."]], "Romanos 8:15": [[15, "Pues no habéis recibido el espíritu de esclavitud para estar otra vez en temor, sino que habéis recibido el espíritu de adopción, por el cual clamamos: ¡Abba, Padre!"]], "Romanos 15:6": [[6, "para que unánimes, a una voz, glorifiquéis al Dios y Padre de nuestro Señor Jesucristo."]], "1 Corintios 1:3": [[3, "Gracia y paz a vosotros, de Dios nuestro Padre y del Señor Jesucristo."]], "2 Corintios 1:3": [[3, "Bendito sea el Dios y Padre de nuestro Señor Jesucristo, Padre de misericordias y Dios de toda consolación,"]], "2 Corintios 6:18": [[18, "Y seré para vosotros por Padre, Y vosotros me seréis hijos e hijas, dice el Señor Todopoderoso."]], "Gálatas 1:3": [[3, "Gracia y paz sean a vosotros, de Dios el Padre y de nuestro Señor Jesucristo,"]], "Gálatas 4:7": [[7, "Así que ya no eres esclavo, sino hijo; y si hijo, también heredero de Dios por medio de Cristo."]], "Efesios 1:2": [[2, "Gracia y paz a vosotros, de Dios nuestro Padre y del Señor Jesucristo."]], "Efesios 1:17": [[17, "para que el Dios de nuestro Señor Jesucristo, el Padre de gloria, os dé espíritu de sabiduría y de revelación en el conocimiento de él,"]], "Filipenses 4:20": [[20, "Al Dios y Padre nuestro sea gloria por los siglos de los siglos. Amén."]], "Colosenses 1:3": [[3, "Siempre orando por vosotros, damos gracias a Dios, Padre de nuestro Señor Jesucristo,"]], "Colosenses 1:12": [[12, "con gozo dando gracias al Padre que nos hizo aptos para participar de la herencia de los santos en luz;"]], "1 Tesalonicenses 3:11": [[11, "Mas el mismo Dios y Padre nuestro, y nuestro Señor Jesucristo, dirija nuestro camino a vosotros."]], "2 Tesalonicenses 1:1": [[1, "Pablo, Silvano y Timoteo, a la iglesia de los tesalonicenses en Dios nuestro Padre y en el Señor Jesucristo:"]], "1 Timoteo 1:2": [[2, "a Timoteo, verdadero hijo en la fe: Gracia, misericordia y paz, de Dios nuestro Padre y de Cristo Jesús nuestro Señor."]], "Tito 1:4": [[4, "a Tito, verdadero hijo en la común fe: Gracia, misericordia y paz, de Dios Padre y del Señor Jesucristo nuestro Salvador."]], "1 Pedro 1:17": [[17, "Y si invocáis por Padre a aquel que sin acepción de personas juzga según la obra de cada uno, conducíos en temor todo el tiempo de vuestra peregrinación;"]], "Judas 1:1": [[1, "Judas, siervo de Jesucristo, y hermano de Jacobo, a los llamados, santificados en Dios Padre, y guardados en Jesucristo:"]], "Salmos 69:9": [[9, "Porque me consumió el celo de tu casa; Y los denuestos de los que te vituperaban cayeron sobre mí."]], "Isaías 53:5": [[5, "Mas él herido fue por nuestras rebeliones, molido por nuestros pecados; el castigo de nuestra paz fue sobre él, y por su llaga fuimos nosotros curados."]], "Juan 10:15": [[15, "así como el Padre me conoce, y yo conozco al Padre; y pongo mi vida por las ovejas."]], "Romanos 4:25": [[25, "el cual fue entregado por nuestras transgresiones, y resucitado para nuestra justificación."]], "Romanos 15:3": [[3, "Porque ni aun Cristo se agradó a sí mismo; antes bien, como está escrito: Los vituperios de los que te vituperaban, cayeron sobre mí."]], "1 Corintios 15:3": [[3, "Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo murió por nuestros pecados, conforme a las Escrituras;"]], "2 Corintios 5:14": [[14, "Porque el amor de Cristo nos constriñe, pensando esto: que si uno murió por todos, luego todos murieron;"]], "Gálatas 3:13": [[13, "Cristo nos redimió de la maldición de la ley, hecho por nosotros maldición (porque está escrito: Maldito todo el que es colgado en un madero),"]], "Hebreos 2:9": [[9, "Pero vemos a aquel que fue hecho un poco menor que los ángeles, a Jesús, coronado de gloria y de honra, a causa del padecimiento de la muerte, para que por la gracia de Dios gustase la muerte por todos."]], "Hebreos 9:28": [[28, "así también Cristo fue ofrecido una sola vez para llevar los pecados de muchos; y aparecerá por segunda vez, sin relación con el pecado, para salvar a los que le esperan."]], "1 Pedro 2:24": [[24, "quien llevó él mismo nuestros pecados en su cuerpo sobre el madero, para que nosotros, estando muertos a los pecados, vivamos a la justicia; y por cuya herida fuisteis sanados."]], "1 Pedro 3:18": [[18, "Porque también Cristo padeció una sola vez por los pecados, el justo por los injustos, para llevarnos a Dios, siendo a la verdad muerto en la carne, pero vivificado en espíritu;"]], "Isaías 53:4": [[4, "Ciertamente llevó él nuestras enfermedades, y sufrió nuestros dolores; y nosotros le tuvimos por azotado, por herido de Dios y abatido."]], "Mateo 27:42": [[42, "A otros salvó, a sí mismo no se puede salvar; si es el Rey de Israel, descienda ahora de la cruz, y creeremos en él."]], "Marcos 10:45": [[45, "Porque el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos."]], "Juan 1:30": [[30, "Éste es aquél de quien yo dije: Después de mí viene un varón, el cual es antes de mí; porque era primero que yo."]], "Juan 6:51": [[51, "Yo soy el pan vivo que descendió del cielo; si alguno comiere de este pan, vivirá para siempre; y el pan que yo daré es mi carne, la cual yo daré por la vida del mundo."]], "Juan 10:11": [[11, "Yo soy el buen pastor; el buen pastor su vida da por las ovejas."]], "Juan 10:17": [[17, "Por eso me ama el Padre, porque yo pongo mi vida, para volverla a tomar."]], "Juan 11:50": [[50, "ni pensáis que nos conviene que un hombre muera por el pueblo, y no que toda la nación perezca."]], "Juan 18:14": [[14, "Era Caifás el que había dado el consejo a los judíos, de que convenía que un solo hombre muriese por el pueblo."]], "1 Corintios 5:8": [[8, "Así que celebremos la fiesta, no con la vieja levadura, ni con la levadura de malicia y de maldad, sino con panes sin levadura, de sinceridad y de verdad."]], "1 Corintios 8:11": [[11, "Y por el conocimiento tuyo, se perderá el hermano débil por quien Cristo murió."]], "2 Corintios 5:15": [[15, "y por todos murió, para que los que viven, ya no vivan para sí, sino para aquel que murió y resucitó por ellos."]], "2 Corintios 8:9": [[9, "Porque ya conocéis la gracia de nuestro Señor Jesucristo, que por amor a vosotros se hizo pobre, siendo rico, para que vosotros con su pobreza fueseis enriquecidos."]], "Gálatas 1:4": [[4, "el cual se dio a sí mismo por nuestros pecados para librarnos del presente siglo malo, conforme a la voluntad de nuestro Dios y Padre,"]], "Gálatas 2:20": [[20, "Con Cristo estoy juntamente crucificado, y ya no vivo yo, mas vive Cristo en mí; y lo que ahora vivo en la carne, lo vivo en la fe del Hijo de Dios, el cual me amó y se entregó a sí mismo por mí."]], "Efesios 5:2": [[2, "Y andad en amor, como también Cristo nos amó, y se entregó a sí mismo por nosotros, ofrenda y sacrificio a Dios en olor fragante."]], "1 Timoteo 2:6": [[6, "el cual se dio a sí mismo en rescate por todos, de lo cual se dio testimonio a su debido tiempo."]], "Tito 2:14": [[14, "quien se dio a sí mismo por nosotros para redimirnos de toda iniquidad y purificar para sí un pueblo propio, celoso de buenas obras."]], "Hebreos 9:14": [[14, "¿cuánto más la sangre de Cristo, el cual mediante el Espíritu eterno se ofreció a sí mismo sin mancha a Dios, limpiará vuestras conciencias de obras muertas para que sirváis al Dios vivo?"]], "Hebreos 9:26": [[26, "De otra manera le hubiera sido necesario padecer muchas veces desde el principio del mundo; pero ahora, en la consumación de los siglos, se presentó una vez para siempre por el sacrificio de sí mismo para quitar de en medio el pecado."]], "Hebreos 10:12": [[12, "pero Cristo, habiendo ofrecido una vez para siempre un solo sacrificio por los pecados, se ha sentado a la diestra de Dios,"]], "1 Juan 3:16": [[16, "En esto hemos conocido el amor, en que él puso su vida por nosotros; también nosotros debemos poner nuestras vidas por los hermanos."]], "Apocalipsis 1:6": [[6, "y nos hizo reyes y sacerdotes para Dios, su Padre; a él sea gloria e imperio por los siglos de los siglos. Amén."]], "Salmos 32:2": [[2, "Bienaventurado el hombre a quien Jehová no culpa de iniquidad, Y en cuyo espíritu no hay engaño."]], "Mateo 26:28": [[28, "porque esto es mi sangre del nuevo pacto, que por muchos es derramada para remisión de los pecados."]], "Marcos 1:5": [[5, "Y salían a él toda la provincia de Judea, y todos los de Jerusalén; y eran bautizados por él en el río Jordán, confesando sus pecados."]], "Lucas 1:77": [[77, "Para dar conocimiento de salvación a su pueblo, Para perdón de sus pecados,"]], "Lucas 3:3": [[3, "Y él fue por toda la región contigua al Jordán, predicando el bautismo del arrepentimiento para perdón de pecados,"]], "Lucas 24:48": [[48, "Y vosotros sois testigos de estas cosas."]], "Hechos 2:39": [[39, "Porque para vosotros es la promesa, y para vuestros hijos, y para todos los que están lejos; para cuantos el Señor nuestro Dios llamare."]], "Hechos 3:19": [[19, "Así que, arrepentíos y convertíos, para que sean borrados vuestros pecados; para que vengan de la presencia del Señor tiempos de refrigerio,"]], "Hechos 5:31": [[31, "A éste, Dios ha exaltado con su diestra por Príncipe y Salvador, para dar a Israel arrepentimiento y perdón de pecados."]], "Hechos 10:44": [[44, "Mientras aún hablaba Pedro estas palabras, el Espíritu Santo cayó sobre todos los que oían el discurso."]], "Hechos 13:39": [[39, "y que de todo aquello de que por la ley de Moisés no pudisteis ser justificados, en él es justificado todo aquel que cree."]], "Romanos 3:25": [[25, "a quien Dios puso como propiciación por medio de la fe en su sangre, para manifestar su justicia, a causa de haber pasado por alto, en su paciencia, los pecados pasados,"]], "Romanos 11:27": [[27, "Y éste será mi pacto con ellos, Cuando yo quite sus pecados."]], "2 Corintios 5:19": [[19, "que Dios estaba en Cristo reconciliando consigo al mundo, no tomándoles en cuenta a los hombres sus pecados, y nos encargó a nosotros la palabra de la reconciliación."]], "Efesios 1:8": [[8, "que hizo sobreabundar para con nosotros en toda sabiduría e inteligencia,"]], "Hebreos 9:22": [[22, "Y casi todo es purificado, según la ley, con sangre; y sin derramamiento de sangre no se hace remisión."]], "Hebreos 10:19": [[19, "Así que, hermanos, teniendo libertad para entrar en el Lugar Santísimo por la sangre de Jesucristo,"]], "Mateo 18:12": [[12, "¿Qué os parece? Si un hombre tiene cien ovejas, y se descarría una de ellas, ¿no deja las noventa y nueve y va por los montes a buscar la que se había descarriado?"]], "Lucas 15:5": [[5, "Y cuando la encuentra, la pone sobre sus hombros gozoso;"]], "Juan 1:43": [[43, "El siguiente día quiso Jesús ir a Galilea, y halló a Felipe, y le dijo: Sígueme."]], "Juan 5:14": [[14, "Después le halló Jesús en el templo, y le dijo: Mira, has sido sanado; no peques más, para que no te venga alguna cosa peor."]], "Juan 9:35": [[35, "Oyó Jesús que le habían expulsado; y hallándole, le dijo: ¿Crees tú en el Hijo de Dios?"]]}, "chains": {"34": {"t": "Aceptos a Dios", "r": ["Génesis 4:7", "Éxodo 28:38", "2 Samuel 24:22", "Job 42:9", "Salmos 6:9", "Ezequiel 20:40", "Ezequiel 43:27", "Lucas 15:22", "Juan 6:38", "Hechos 10:35", "Romanos 14:18", "2 Corintios 5:9", "2 Corintios 6:17", "Efesios 1:6"]}, "201": {"t": "Amigo de los pecadores", "r": ["Mateo 11:19", "Marcos 2:17", "Lucas 7:39", "Lucas 19:7", "Juan 8:10", "Romanos 5:8"]}, "220": {"t": "El amor de Dios", "r": ["Deuteronomio 7:7", "Deuteronomio 7:13", "Deuteronomio 23:5", "Deuteronomio 33:3", "2 Samuel 12:24", "2 Crónicas 2:11", "Job 14:15", "Salmos 47:4", "Salmos 146:7", "Proverbios 15:9", "Isaías 38:17", "Isaías 43:4", "Isaías 48:13", "Isaías 49:15", "Isaías 63:9", "Jeremías 31:3", "Oseas 2:14", "Oseas 3:1", "Oseas 11:1", "Oseas 11:8", "Oseas 14:3", "Sofonías 3:17", "Malaquías 1:2", "Mateo 18:14", "Mateo 21:37", "Marcos 12:6", "Juan 3:16", "Juan 14:21", "Juan 16:27", "Juan 17:23", "Romanos 5:5", "Romanos 5:8", "Romanos 8:32", "Romanos 8:39", "2 Corintios 13:14", "Efesios 2:4", "2 Tesalonicenses 2:16", "Tito 3:4", "Hebreos 12:6", "1 Juan 3:1", "1 Juan 4:9", "1 Juan 4:16", "1 Juan 4:19"]}, "968": {"t": "La misión de Cristo", "r": ["Mateo 5:17", "Mateo 9:13", "Mateo 10:34", "Mateo 12:18", "Mateo 20:28", "Marcos 1:38", "Marcos 2:17", "Lucas 4:43", "Lucas 12:13", "Lucas 12:49", "Lucas 15:4", "Lucas 19:10", "Lucas 20:26", "Juan 3:17", "Juan 6:39", "Juan 8:15", "Juan 9:39", "Juan 10:10", "Juan 12:27", "Juan 12:47", "Juan 18:37", "Hebreos 2:14", "1 Juan 3:5", "1 Juan 3:8", "1 Juan 4:14"]}, "1627": {"t": "Salvación por gracia", "r": ["Hechos 15:11", "Romanos 3:24", "Romanos 4:16", "Romanos 5:15", "Romanos 11:6", "Gálatas 2:16", "Efesios 2:5", "Efesios 2:8", "2 Timoteo 1:9", "Tito 2:11", "Tito 3:7", "Hebreos 13:9"]}, "1902": {"t": "La Cena del Señor", "r": ["Mateo 26:26", "Marcos 14:22", "Lucas 22:19", "1 Corintios 11:20", "1 Corintios 11:23"]}, "2963": {"t": "Dios como padre", "r": ["1 Crónicas 17:13", "1 Crónicas 29:10", "Salmos 89:26", "Isaías 63:16", "Isaías 64:8", "Jeremías 3:4", "Jeremías 3:19", "Jeremías 31:9", "Mateo 5:16", "Mateo 6:1", "Mateo 6:10", "Mateo 6:18", "Mateo 6:26", "Mateo 13:1", "Mateo 13:44", "Mateo 16:17", "Mateo 18:10", "Mateo 18:35", "Lucas 11:2", "Lucas 12:36", "Lucas 15:27", "Juan 16:25", "Juan 20:17", "Romanos 8:15", "Romanos 15:6", "1 Corintios 1:3", "2 Corintios 1:3", "2 Corintios 6:18", "Gálatas 1:3", "Gálatas 4:7", "Efesios 1:2", "Efesios 1:17", "Filipenses 4:20", "Colosenses 1:3", "Colosenses 1:12", "1 Tesalonicenses 3:11", "2 Tesalonicenses 1:1", "2 Tesalonicenses 2:16", "1 Timoteo 1:2", "Tito 1:4", "1 Pedro 1:17", "Judas 1:1"]}, "2996": {"t": "Substitución", "r": ["Salmos 69:9", "Isaías 53:5", "Juan 10:15", "Romanos 4:25", "Romanos 5:8", "Romanos 15:3", "1 Corintios 15:3", "2 Corintios 5:14", "Gálatas 3:13", "Hebreos 2:9", "Hebreos 9:28", "1 Pedro 2:24", "1 Pedro 3:18"]}, "3001": {"t": "El sacrificio de Cristo", "r": ["Isaías 53:4", "Mateo 20:28", "Mateo 27:42", "Marcos 10:45", "Lucas 22:19", "Juan 1:30", "Juan 6:51", "Juan 10:11", "Juan 10:15", "Juan 10:17", "Juan 11:50", "Juan 18:14", "Romanos 5:8", "1 Corintios 5:8", "1 Corintios 8:11", "2 Corintios 5:15", "2 Corintios 8:9", "Gálatas 1:4", "Gálatas 2:20", "Efesios 5:2", "1 Timoteo 2:6", "Tito 2:14", "Hebreos 9:14", "Hebreos 9:26", "Hebreos 10:12", "1 Pedro 3:18", "1 Juan 3:16", "Apocalipsis 1:6"]}, "3443": {"t": "Perdón de pecados", "r": ["Salmos 32:2", "Mateo 26:28", "Marcos 1:5", "Lucas 1:77", "Lucas 3:3", "Lucas 24:48", "Hechos 2:39", "Hechos 3:19", "Hechos 5:31", "Hechos 10:44", "Hechos 13:39", "Romanos 3:25", "Romanos 11:27", "2 Corintios 5:19", "Efesios 1:8", "Hebreos 9:22", "Hebreos 10:19"]}, "3449": {"t": "El Salvador buscador", "r": ["Mateo 18:12", "Lucas 15:5", "Lucas 19:10", "Juan 1:43", "Juan 5:14", "Juan 9:35"]}}, "glos": {"subrayado": {"t": "Subrayado punteado", "d": "Las palabras con este subrayado tienen una explicación breve. Tócalas para verla; se cierra con la X o con la tecla Escape.", "s": "Este estudio"}, "publicanos": {"t": "Publicanos", "d": "Cobradores de impuestos para el gobierno romano. La gente los despreciaba y los ponía junto a los «pecadores». MacArthur los incluye entre «los excluidos de la sociedad» que se acercaban a Jesús.", "s": "MacArthur (Lc 15:1) y explicación de Claude"}, "fariseos": {"t": "Fariseos", "d": "Grupo religioso muy estricto con la ley. En Lucas 15:2 son los que murmuran porque Jesús come con pecadores. MacArthur ve en el hermano mayor a los fariseos y a quienes practican una «religiosidad hipócrita».", "s": "MacArthur (Lc 15:25) y explicación de Claude"}, "escribas": {"t": "Escribas", "d": "Estudiosos de la ley de Moisés, que la copiaban y la enseñaban. Aparecen junto a los fariseos en la queja de Lucas 15:2.", "s": "Explicación de Claude"}, "parabola": {"t": "Parábola", "d": "Una historia corta, con escenas de la vida diaria, que enseña una verdad. MacArthur dice que la del hijo pródigo, a diferencia de casi todas, tiene más de una lección.", "s": "MacArthur (Lc 15:11-12) y explicación de Claude"}, "algarrobas": {"t": "Algarrobas", "d": "Vainas que se usaban para alimentar a los cerdos. MacArthur: «no eran aptas para el consumo humano».", "s": "MacArthur (Lc 15:16)"}, "jornaleros": {"t": "Jornaleros", "d": "Obreros que trabajan y reciben su pago por el día. No eran hijos de la casa. Por eso el hijo piensa pedir ese puesto (v. 19).", "s": "Explicación de Claude, a partir de Lc 15:17-19"}, "becerro": {"t": "Becerro gordo", "d": "En la NTV, «ternero engordado»: el animal que se reservaba para una gran fiesta. MacArthur: «Reservado única y exclusivamente para las ocasiones más especiales, como un sacrificio o una fiesta de gran celebración».", "s": "MacArthur (Lc 15:23) y NTV"}, "unigenito": {"t": "Unigénito", "d": "Único. MacArthur explica que la palabra griega no habla de «progenitura» sino de «único ser amado», es decir, de «ser amado como ningún otro».", "s": "MacArthur (Jn 1:14)"}, "propiciacion": {"t": "Propiciación", "d": "El sacrificio que satisface la justicia de Dios frente al pecado. MacArthur: Cristo derramó su sangre «en lugar y para beneficio de otros y así satisfizo las demandas de la justicia santa de Dios y su ira contra el pecado».", "s": "MacArthur (1 Jn 4:10)"}, "adopcion": {"t": "Adopción", "d": "Recibir en la propia familia a alguien que no nació en ella. MacArthur: «es el acto de incorporar a la familia propia a una persona que ha sido engendrada por otra persona».", "s": "MacArthur (Gá 4:5)"}, "reconciliacion": {"t": "Reconciliación", "d": "Pasar de estar alejados de Dios a estar en paz con él. MacArthur: Dios «inicia el cambio en la posición del pecador al trasladarlo de un estado de alienación a uno de perdón y relación correcta con Él».", "s": "MacArthur (2 Co 5:19)"}, "reconciliados": {"t": "Reconciliados", "d": "Personas que pasaron de ser enemigas de Dios a estar en paz con él. Vea «Reconciliación». MacArthur sobre Ro 5:10: «Mientras éramos enemigos de Dios, Cristo por su muerte pudo reconciliarnos con Dios».", "s": "MacArthur (Ro 5:10)"}, "embajadores": {"t": "Embajadores", "d": "Representantes de un rey en otro lugar. MacArthur: mensajeros que «representan en la tierra al Rey del cielo con el evangelio».", "s": "MacArthur (2 Co 5:20)"}, "impios": {"t": "Impíos", "d": "Los que viven sin tener en cuenta a Dios. Pablo dice que Cristo murió por ellos (Ro 5:6).", "s": "Explicación de Claude"}, "pascua": {"t": "Pascua", "d": "Fiesta judía que recordaba la salida de Egipto. MacArthur: «era un tipo profético del sacrificio de Cristo».", "s": "MacArthur (Lc 22:16)"}, "indignamente": {"t": "Indignamente", "d": "MacArthur lo define como actuar «con actitud indiferente y ritualista, con un corazón no arrepentido, un espíritu de amargura o cualquier otra disposición no piadosa».", "s": "MacArthur (1 Co 11:27)"}, "misericordia": {"t": "Misericordia", "d": "Compasión que mueve a actuar. La NTV traduce Lucas 15:20 así: «Lleno de amor y de compasión, corrió hacia su hijo».", "s": "Explicación de Claude y NTV"}, "encarnacion": {"t": "Encarnación", "d": "Dios hecho hombre en Jesús. MacArthur (Jn 1:14): «el Infinito se volvió finito, el Eterno se conformó al tiempo, el Invisible se hizo visible».", "s": "MacArthur (Jn 1:14)"}, "justificacion": {"t": "Justificación", "d": "Dios declara justo al que cree. MacArthur: Dios «declara justo al pecador arrepentido y no cuenta sus pecados en contra de él».", "s": "MacArthur (2 Co 5:19)"}}, "quiz": [{"p": "¿Qué provoca que Jesús cuente las tres parábolas de Lucas 15?", "o": ["Los discípulos le piden una enseñanza sobre el perdón", "Los fariseos y escribas murmuran porque Jesús recibe a los pecadores y come con ellos", "Un joven rico le pregunta cómo heredar la vida eterna", "Jesús ve a un pastor que perdió una oveja"], "a": 1, "e": "Lucas 15:1-3. MacArthur llama a esa queja «la clave para la trilogía de parábolas»."}, {"p": "En la parábola, ¿cuándo ve el padre al hijo que vuelve?", "o": ["Cuando el hijo ya había llegado a la puerta", "Cuando el hijo le pidió perdón", "Cuando aún estaba lejos", "Cuando uno de los siervos se lo avisó"], "a": 2, "e": "Lucas 15:20: «Y cuando aún estaba lejos, lo vio su padre». MacArthur concluye que el padre lo había esperado."}, {"p": "¿Cuál de estos textos dice directamente que Dios envió a su Hijo por amor?", "o": ["Lucas 15:20", "Juan 3:16", "Lucas 15:28", "Apocalipsis 3:20"], "a": 1, "e": "Juan 3:16-17 (y también 1 Juan 4:9-10 y Gálatas 4:4). Lucas 15 no habla de enviar al Hijo."}, {"p": "¿Qué frase de la parábola tiene un eco claro en Efesios 2:5?", "o": ["«Hazme como a uno de tus jornaleros»", "«Traed el becerro gordo»", "«Este mi hijo muerto era, y ha revivido»", "«Tú siempre estás conmigo»"], "a": 2, "e": "Efesios 2:5: «aun estando nosotros muertos en pecados, nos dio vida juntamente con Cristo». Es el mismo cuadro de muerte y vida."}, {"p": "Según MacArthur, ¿a quién representa el hermano mayor?", "o": ["A los gentiles", "A los fariseos y a los religiosos hipócritas", "A los discípulos de Jesús", "A los ángeles del cielo"], "a": 1, "e": "MacArthur (Lc 15:25): simboliza a quienes permanecen cerca de la casa del Padre pero carecen de amor real y no comparten su gozo."}, {"p": "¿Cuál es la forma más cuidadosa de unir la parábola con la cruz?", "o": ["«La parábola ya anunciaba la cruz»", "«El becerro gordo es Jesús»", "«La parábola nos muestra el corazón del Padre; la cruz nos muestra el camino que tomó»", "«El padre de la parábola es Jesús»"], "a": 2, "e": "La parábola no menciona la cruz. Esa unión se hace con otros textos como Romanos 5:8 y 2 Corintios 5:19."}], "mem": "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros. (Romanos 5:8)", "summary": "📖 El Padre que corrió (Lucas 15)\n• La parábola nace en una mesa: Jesús recibe a los pecadores y come con ellos (Lc 15:2).\n• El padre ve al hijo «cuando aún estaba lejos» y corre (Lc 15:20).\n• Dios corrió hacia nosotros en Jesús: «Dios estaba en Cristo reconciliando consigo al mundo» (2 Co 5:19) y «siendo aún pecadores, Cristo murió por nosotros» (Ro 5:8).\n• La cena del Señor es la mesa donde recordamos lo que costó la fiesta (Lc 22:19-20; 1 Co 11:26).", "file": "Estudio-Hijo-Prodigo-Cena-04nov.html", "icono": "copa"}</script>
+
+<script>var D = JSON.parse(document.getElementById('data').textContent);
+var KEY = 'apuntes:' + document.title;
+function store(k,v){ try{ if(v===undefined){ return localStorage.getItem(KEY+':'+k); } localStorage.setItem(KEY+':'+k,v); }catch(e){ return null; } }
+function toast(t){ var el=document.getElementById('toast'); el.textContent=t; el.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(function(){el.style.display='none';},2200); }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+/* ---------- tema y letra ---------- */
+function toggleTheme(){
+  var r=document.documentElement;
+  var dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? "light" : "dark"; store('theme', r.dataset.theme);
+}
+function fontStep(d){
+  var cur = parseFloat(store('fs')||'16'); cur = Math.max(13, Math.min(24, cur + d*1.5));
+  document.documentElement.style.setProperty('--fs', cur+'px'); store('fs', String(cur));
+}
+(function(){ var t=store('theme'); if(t) document.documentElement.dataset.theme=t; var f=store('fs'); if(f) document.documentElement.style.setProperty('--fs', f+'px'); })();
+
+/* ---------- ventana emergente (glosario, citas, cadenas) ---------- */
+var pop = document.getElementById('pop');
+function openPop(anchor, html){
+  pop.innerHTML = '<button class="x" aria-label="Cerrar" onclick="closePop()">×</button>' + html;
+  pop.classList.add('on');
+  var r = anchor.getBoundingClientRect(), w = pop.offsetWidth;
+  var left = Math.min(Math.max(12, r.left + window.scrollX), window.scrollX + document.documentElement.clientWidth - w - 12);
+  var top = r.bottom + window.scrollY + 8;
+  if (r.bottom + pop.offsetHeight + 16 > window.innerHeight && r.top > pop.offsetHeight + 16) top = r.top + window.scrollY - pop.offsetHeight - 8;
+  pop.style.left = left+'px'; pop.style.top = top+'px';
+}
+function closePop(){ pop.classList.remove('on'); }
+function verseHtml(ref){
+  var v = D.verses[ref];
+  if(!v) return '<p>No encontré este pasaje en tu RVR1960.</p>';
+  return v.map(function(x){ return '<sup>'+x[0]+'</sup>'+esc(x[1]); }).join(' ');
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest('.g'), vr = e.target.closest('.vref'), ch = e.target.closest('.chain');
+  if (g){ var t = D.glos[g.dataset.g]; if(t) openPop(g, '<h4>'+esc(t.t)+'</h4><div>'+t.d+'</div><div class="src">Fuente: '+esc(t.s)+'</div>'); e.stopPropagation(); return; }
+  if (vr){ openPop(vr, '<h4>'+esc(vr.dataset.ref)+'</h4><div style="font-family:var(--f-body)">'+verseHtml(vr.dataset.ref)+'</div><div class="src">RVR1960</div>'); e.stopPropagation(); return; }
+  if (ch){ var c = D.chains[ch.dataset.chain]; if(!c) return;
+    var items = c.r.map(function(ref){ var v=D.verses[ref]; return '<div><b>'+esc(ref)+'</b> '+(v? esc(v.map(function(x){return x[1];}).join(' ')) : '')+'</div>'; }).join('');
+    openPop(ch, '<h4>Cadena '+esc(ch.dataset.chain)+' · '+esc(c.t)+'</h4><div class="small">'+c.r.length+' eslabones, en orden bíblico</div><div class="list">'+items+'</div><div class="src">Thompson + RVR1960</div>'); e.stopPropagation(); return; }
+  if (!e.target.closest('.pop')) closePop();
+});
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closePop(); });
+
+/* ---------- glosario ---------- */
+(function(){
+  var keys = Object.keys(D.glos).filter(function(k){return k!=='subrayado';}).sort(function(a,b){ return D.glos[a].t.localeCompare(D.glos[b].t,'es'); });
+  document.getElementById('glos').innerHTML = keys.map(function(k){ var t=D.glos[k]; return '<dt>'+esc(t.t)+'</dt><dd>'+t.d+' <span class="src">('+esc(t.s)+')</span></dd>'; }).join('');
+})();
+
+/* ---------- lectura en voz alta ---------- */
+var A = { q:[], i:0, on:false, playing:false, token:0, voice:null, rate:1, errs:0 };
+var SEL = 'h1, .sub, h2, .q, p, li, .key, .me, .study, .warn, .verse .r, .chip, tr, dt, dd';
+function readable(root){
+  var all = Array.prototype.slice.call(root.querySelectorAll(SEL));
+  return all.filter(function(el){
+    if (el.closest('details, .noprint, .player, .pop, nav, .bar, #rep, #plan, #ver')) return false;
+    if (el.matches('tr') && el.querySelector('th')) return false;
+    var p = el.parentElement.closest(SEL); return !p || !root.contains(p);
+  });
+}
+var ABBR = {'Gn':'Génesis','Éx':'Éxodo','Ex':'Éxodo','Lv':'Levítico','Nm':'Números','Dt':'Deuteronomio','Jos':'Josué','Jue':'Jueces','1 S':'1 Samuel','2 S':'2 Samuel','1 R':'1 Reyes','2 R':'2 Reyes','Sal':'Salmos','Pr':'Proverbios','Is':'Isaías','Jer':'Jeremías','Ez':'Ezequiel','Dn':'Daniel','Mal':'Malaquías','Mt':'Mateo','Mr':'Marcos','Lc':'Lucas','Jn':'Juan','Hch':'Hechos','Ro':'Romanos','1 Co':'1 Corintios','2 Co':'2 Corintios','Gá':'Gálatas','Ef':'Efesios','Fil':'Filipenses','Col':'Colosenses','Cl':'Colosenses','1 Ts':'1 Tesalonicenses','2 Ts':'2 Tesalonicenses','1 Ti':'1 Timoteo','2 Ti':'2 Timoteo','Tit':'Tito','He':'Hebreos','Stg':'Santiago','1 P':'1 Pedro','2 P':'2 Pedro','1 Jn':'1 Juan','Ap':'Apocalipsis'};
+var ABBR_RE = new RegExp('(^|[\\s(;,])(' + Object.keys(ABBR).sort(function(a,b){return b.length-a.length;}).map(function(k){return k.replace(/ /g,'\\s');}).join('|') + ')\\.?\\s(?=\\d)', 'g');
+function speakText(el){
+  var c = el.cloneNode(true);
+  c.querySelectorAll('details, .chains, .say, sup, .src').forEach(function(n){ n.remove(); });
+  c.querySelectorAll('.vref').forEach(function(n){ n.textContent = n.dataset.ref; });
+  c.querySelectorAll('button.chain').forEach(function(n){ n.textContent = n.textContent.split('·').pop().trim(); });
+  c.querySelectorAll('td, th, small, li, dt, dd, br').forEach(function(n){ var last=(n.textContent||'').trim().slice(-1); n.append(/[.!?;:…»”)]/.test(last) ? ' ' : '. '); });
+  var t = c.textContent.replace(/\s+/g,' ').replace(/:c\b/g,'').replace(/[🔊💾📋⏮⏭⏸⏹▶✨•]/g,'').replace(/→/g,', ').replace(/\bXD\b/g,'equis de');
+  t = t.replace(ABBR_RE, function(m, pre, ab){ return pre + ABBR[ab.replace(/\s+/g,' ')] + ' '; })
+       .replace(/\bcp\.\s/g,'compárese ').replace(/\bvv\.\s/g,'versículos ').replace(/\bv\.\s/g,'versículo ').replace(/\bLit\.\s/g,'Literalmente ')
+       .replace(/\b([123])\s(Samuel|Reyes|Crónicas)\b/g,function(m,n,b){ return ['Primero','Segundo','Tercero'][n-1]+' de '+b; })
+       .replace(/\b([123])\s(Corintios|Tesalonicenses|Timoteo|Pedro|Juan)\b/g,function(m,n,b){ return ['Primera','Segunda','Tercera'][n-1]+' de '+b; })
+       .replace(/(\d+):(\d+)-(\d+)/g,'$1, versículos $2 al $3').replace(/(\d+):(\d+)/g,'$1, versículo $2');
+  return t.replace(/\s+([.,;])/g,'$1').replace(/\.\s*\./g,'.').trim();
+}
+function chunks(t){
+  var out=[], parts=t.match(/[^.!?;…]+[.!?;…»”)]*\s*/g)||[t], cur='';
+  parts.forEach(function(p){
+    if(p.length>240){ (p.match(/[^,]+,?\s*/g)||[p]).forEach(function(q){ if((cur+q).length>220 && cur){ out.push(cur.trim()); cur=q; } else cur+=q; }); return; }
+    if((cur+p).length>220 && cur){ out.push(cur.trim()); cur=p; } else cur+=p;
+  });
+  if(cur.trim()) out.push(cur.trim()); return out;
+}
+function buildQueue(from){
+  var els = readable(document.querySelector('.wrap')), q=[];
+  els.forEach(function(el){ var t=speakText(el); if(t) chunks(t).forEach(function(c){ q.push({el:el,t:c}); }); });
+  A.q=q; A.i=0;
+  if(from){ for(var k=0;k<q.length;k++){ if(from.contains(q[k].el)){ A.i=k; break; } } }
+}
+function voices(){
+  if(!('speechSynthesis' in window)) return [];
+  return speechSynthesis.getVoices().filter(function(v){ return v.name && v.lang && /^es/i.test(v.lang) && !/undefined/i.test(v.name); })
+    .sort(function(a,b){ function s(v){ return (/natural/i.test(v.name)?0:10) + (/es-PE/i.test(v.lang)?0:/es-(MX|US|419|CO|AR|CL)/i.test(v.lang)?1:2); } return s(a)-s(b); });
+}
+function fillVoices(){
+  var sel=document.getElementById('pVoice'), vs=voices(), saved=store('voice');
+  sel.innerHTML = vs.map(function(v,i){ return '<option value="'+i+'">'+esc(v.name.replace(/^Microsoft\s+/,'').replace(/\s*Online \(Natural\)/,' (Natural)'))+' · '+v.lang+'</option>'; }).join('') || '<option>Sin voces en español</option>';
+  var idx = Math.max(0, vs.findIndex(function(v){ return v.name===saved; }));
+  sel.value = String(idx); A.voice = vs[idx] || null;
+}
+if('speechSynthesis' in window){ fillVoices(); speechSynthesis.onvoiceschanged = fillVoices; }
+function hl(el){ document.querySelectorAll('.reading').forEach(function(n){n.classList.remove('reading');}); if(el){ el.classList.add('reading'); el.scrollIntoView({block:'center',behavior:'smooth'}); } }
+function speakNext(){
+  if(!A.playing) return;
+  if(A.i>=A.q.length){ stopAll(); toast('Fin de la lectura'); return; }
+  var it=A.q[A.i], u=new SpeechSynthesisUtterance(it.t), my=++A.token;
+  u.lang = A.voice ? A.voice.lang : 'es-PE'; if(A.voice) u.voice=A.voice; u.rate=A.rate;
+  u.onend = function(){ if(my!==A.token) return; A.errs=0; A.i++; speakNext(); };
+  u.onerror = function(ev){ if(my!==A.token || ev.error==='interrupted' || ev.error==='canceled') return;
+    if(++A.errs>=3){ stopAll(); toast('No se pudo usar la voz. Prueba otra voz o abre el archivo en Edge o Chrome.'); return; }
+    A.i++; speakNext(); };
+  hl(it.el);
+  var h = it.el.closest('section'); h = h && h.querySelector('h2');
+  document.getElementById('pNow').textContent = (h? h.textContent.replace('🔊','').trim()+' — ' : '') + it.t;
+  speechSynthesis.speak(u);
+}
+function visibleEl(){
+  var els = readable(document.querySelector('.wrap')), mid = innerHeight/2, best = null, bd = 1e9;
+  els.forEach(function(e){ var r = e.getBoundingClientRect(); if(r.bottom < 120 || r.top > innerHeight) return; var d = Math.abs((r.top + r.bottom)/2 - mid); if(d < bd){ bd = d; best = e; } });
+  return best;
+}
+function startFrom(el){
+  if(!('speechSynthesis' in window)){ toast('Tu navegador no tiene lectura en voz alta'); return; }
+  if(!voices().length){ toast('No encontré voces en español; se usará la voz por defecto'); }
+  speechSynthesis.cancel(); A.token++; buildQueue(el); A.playing=true;
+  document.getElementById('player').classList.add('on'); document.getElementById('pPlay').textContent='⏸'; speakNext();
+}
+function pauseResume(){
+  if(!A.q.length){ startFrom(visibleEl()); return; }
+  if(A.playing){ A.playing=false; A.token++; speechSynthesis.cancel(); document.getElementById('pPlay').textContent='▶'; }
+  else { A.playing=true; document.getElementById('pPlay').textContent='⏸'; speakNext(); }
+}
+function jump(d){ A.token++; speechSynthesis.cancel(); var cur=A.q[A.i]&&A.q[A.i].el;
+  if(d>0){ while(A.i<A.q.length && A.q[A.i].el===cur) A.i++; } else { while(A.i>0 && A.q[A.i-1].el===cur) A.i--; if(A.i>0){ var prev=A.q[A.i-1].el; A.i--; while(A.i>0 && A.q[A.i-1].el===prev) A.i--; } }
+  if(A.playing) speakNext(); else hl(A.q[A.i]&&A.q[A.i].el); }
+function stopAll(){ A.playing=false; A.token++; if('speechSynthesis' in window) speechSynthesis.cancel(); hl(null); document.getElementById('pPlay').textContent='▶'; }
+document.getElementById('playAll').onclick=function(){ startFrom(visibleEl()); };
+document.getElementById('pPlay').onclick=pauseResume;
+document.getElementById('pStop').onclick=stopAll;
+document.getElementById('pNext').onclick=function(){ jump(1); };
+document.getElementById('pPrev').onclick=function(){ jump(-1); };
+document.getElementById('pRate').onchange=function(){ A.rate=parseFloat(this.value); store('rate',this.value); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+document.getElementById('pVoice').onchange=function(){ var v=voices()[+this.value]; A.voice=v||null; if(v) store('voice',v.name); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+(function(){ var r=store('rate'); if(r){ A.rate=parseFloat(r); document.getElementById('pRate').value=r; } })();
+document.querySelectorAll('h2 .say').forEach(function(b){ b.title='Escuchar esta sección'; b.onclick=function(){ startFrom(b.closest('section')); }; });
+
+/* ---------- memorizar ---------- */
+var MEM = D.mem.split(' '), memLevel=0, memOrder=MEM.map(function(_,i){return i;}).sort(function(a,b){ return ((a*7919)%MEM.length)-((b*7919)%MEM.length); });
+function memRender(){
+  var hide = Math.round(MEM.length * memLevel/5), hidden = {};
+  memOrder.slice(0,hide).forEach(function(i){ hidden[i]=1; });
+  document.getElementById('mem').innerHTML = MEM.map(function(w,i){ return '<span class="w'+(hidden[i]?' h':'')+'">'+esc(w)+'</span>'; }).join(' ');
+}
+function memStep(d){ memLevel = d===0 ? 0 : Math.max(0, Math.min(5, memLevel+d)); memRender(); }
+document.getElementById('mem').addEventListener('click', function(e){ var w=e.target.closest('.w.h'); if(w) w.classList.remove('h'); });
+memRender();
+
+/* ---------- autoevaluación ---------- */
+(function(){
+  var box=document.getElementById('quiz'), ok=0, done=0;
+  box.innerHTML = D.quiz.map(function(q,qi){
+    return '<div class="qq">'+(qi+1)+'. '+esc(q.p)+'</div>' + q.o.map(function(o,oi){ return '<button class="opt" data-q="'+qi+'" data-o="'+oi+'">'+esc(o)+'</button>'; }).join('') + '<p class="exp" id="exp'+qi+'" hidden></p>';
+  }).join('');
+  box.addEventListener('click', function(e){
+    var b=e.target.closest('.opt'); if(!b) return; var qi=+b.dataset.q, q=D.quiz[qi];
+    if(box.querySelector('.opt[data-q="'+qi+'"].ok, .opt[data-q="'+qi+'"].bad')) return;
+    var right = +b.dataset.o===q.a; b.classList.add(right?'ok':'bad');
+    if(!right) box.querySelector('.opt[data-q="'+qi+'"][data-o="'+q.a+'"]').classList.add('ok');
+    var ex=document.getElementById('exp'+qi); ex.hidden=false; ex.textContent=(right?'¡Bien! ':'Casi. ')+q.e;
+    done++; if(right) ok++; if(done===D.quiz.length) document.getElementById('score').textContent='Resultado: '+ok+' de '+done+'.';
+  });
+})();
+
+/* ---------- notas personales ---------- */
+document.querySelectorAll('[data-save]').forEach(function(el){
+  var k='f:'+el.dataset.save, v=store(k);
+  if(el.type==='checkbox'){ if(v!==null) el.checked = v==='1'; el.onchange=function(){ store(k, el.checked?'1':'0'); }; }
+  else { if(v!==null && !el.value) el.value=v; el.oninput=function(){ store(k, el.value); }; }
+});
+function saveCopy(){
+  stopAll(); closePop();
+  document.querySelectorAll('textarea').forEach(function(t){ t.textContent=t.value; });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(c){ if(c.checked) c.setAttribute('checked',''); else c.removeAttribute('checked'); });
+  var html='<!doctype html>\n'+document.documentElement.outerHTML;
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  a.download=(D.file||'apuntes').replace(/\.html$/,'')+'-con-mis-notas.html'; document.body.appendChild(a); a.click(); a.remove();
+  toast('Copia descargada');
+}
+function copySummary(){
+  var t=D.summary, n=document.querySelector('textarea[data-save="notas"]').value.trim(); if(n) t+='\n\n📝 Mis reflexiones:\n'+n;
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Resumen copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Resumen copiado'); }, fallback); } else fallback();
+}
+
+/* ---------- capa visual: progreso, paisaje, ícono que se llena, riel y pausa ---------- */
+(function(){
+  var R = document.documentElement; R.classList.add('js');
+  if(!document.querySelector('link[href*="Bricolage"]')){ var fl = document.createElement('link'); fl.rel = 'stylesheet'; fl.href = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap'; document.head.appendChild(fl); }
+  var NS = 'http://www.w3.org/2000/svg';
+  function $(id){ return document.getElementById(id); }
+  var bar = document.querySelector('.bar'); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px');
+
+  /* barra de progreso */
+  var prog = document.createElement('div'); prog.className = 'prog'; prog.setAttribute('aria-hidden','true'); prog.innerHTML = '<i></i>';
+  document.body.insertBefore(prog, document.body.firstChild); var pf = prog.firstChild;
+
+  /* ---- ícono del reproductor (D.icono: copa, cruz, vela o libro) ---- */
+  var ICO = {
+    copa:{d:'M6 6H34C34 20 28 26 20 27C12 26 6 20 6 6Z', top:6, bot:27, extra:'<path d="M20 27V39M12 42H28" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle class="gota" cx="5" cy="9" r="1.8" fill="var(--hl)"/><circle class="gota" cx="35" cy="9" r="1.8" fill="var(--hl)"/>'},
+    cruz:{d:'M17 3H23V15H35V21H23V45H17V21H5V15H17Z', top:3, bot:45, extra:''},
+    vela:{d:'M13 19H27V43H13Z', top:19, bot:43, extra:'<path d="M20 4C24 10 25 13 20 16C15 13 16 10 20 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 43H30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'},
+    libro:{d:'M4 10C12 8 17 9 20 12C23 9 28 8 36 10V38C28 36 23 37 20 40C17 37 12 36 4 38Z', top:8, bot:40, extra:'<path d="M20 12V40" stroke="currentColor" stroke-width="1.5" fill="none"/>'}
+  };
+  var ic = ICO[(D && D.icono) || 'libro'] || ICO.libro;
+  var pl = $('player'); pl.classList.add('on');
+  var fillBox = document.createElement('div'); fillBox.className = 'pfill'; fillBox.title = 'Tu avance en la lectura';
+  fillBox.innerHTML = '<svg viewBox="0 0 40 48" aria-hidden="true"><defs><clipPath id="pClip"><path d="'+ic.d+'"/></clipPath></defs><rect id="pFillR" x="0" y="'+ic.bot+'" width="40" height="0" fill="var(--hl)" clip-path="url(#pClip)"/><path d="'+ic.d+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'+ic.extra+'</svg><span class="pct" id="pPct">0%</span>';
+  pl.insertBefore(fillBox, pl.firstChild);
+  var tab = document.createElement('button'); tab.type = 'button'; tab.className = 'ptab';
+  function setMin(m){ pl.classList.toggle('min', m); document.body.classList.toggle('pmin', m); tab.textContent = m ? '\u25B4 Mostrar' : '\u25BE Ocultar'; tab.title = m ? 'Mostrar la barra de lectura' : 'Ocultar la barra de lectura para ver más texto'; tab.setAttribute('aria-expanded', m ? 'false' : 'true'); store('pmin', m ? '1' : '0'); }
+  tab.onclick = function(){ setMin(!pl.classList.contains('min')); };
+  pl.insertBefore(tab, pl.firstChild); setMin(store('pmin') === '1');
+  var info = document.createElement('div'); info.className = 'pinfo';
+  var now = $('pNow'); pl.appendChild(info); info.appendChild(now);
+  var rng = document.createElement('input'); rng.type = 'range'; rng.id = 'pRange'; rng.min = 0; rng.value = 0; rng.setAttribute('aria-label','Posición en el mensaje'); info.appendChild(rng);
+  $('pPlay').textContent = '▶'; $('pStop').title = 'Detener';
+
+  /* ---- paisaje ---- */
+  var ESC = {
+    amanecer:{s1:'#F0C29A',s2:'#F8E8CB',sol:205,luna:0,est:0,som:0,ven:.25,m:'#A5B4A8',h1:'#86A585',h2:'#628A67',pie:'Amanecer'},
+    dia:{s1:'#86BEE3',s2:'#DCEFF7',sol:72,luna:0,est:0,som:0,ven:.1,m:'#9FB4B0',h1:'#7FA67A',h2:'#5B8A5E',pie:'Mediodía'},
+    tarde:{s1:'#E6AE72',s2:'#F7DEB4',sol:150,luna:0,est:0,som:0,ven:.35,m:'#A69A8A',h1:'#879A6E',h2:'#62784F',pie:'Atardecer'},
+    noche:{s1:'#0F1430',s2:'#2E3460',sol:330,luna:1,est:1,som:.42,ven:.95,m:'#2B3448',h1:'#22332B',h2:'#192720',pie:'Noche'},
+    casa:{s1:'#F2B076',s2:'#FCE8C4',sol:118,luna:0,est:0,som:0,ven:1,m:'#B3A99C',h1:'#8FAE7F',h2:'#66915F',pie:'En casa'}
+  };
+  var esc = document.createElement('div'); esc.className = 'escena';
+  var stars = ''; for(var k=0;k<46;k++){ stars += '<circle cx="'+((k*73+17)%300)+'" cy="'+((k*151+11)%185)+'" r="'+((k%3)*.45+.5)+'"/>'; }
+  esc.innerHTML = '<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Paisaje que cambia mientras lees: amanece, anochece y llegas a casa">'+
+    '<defs><linearGradient id="eCielo" x1="0" y1="0" x2="0" y2="1"><stop id="eC1" offset="0" stop-color="#F2C9A0"/><stop id="eC2" offset="1" stop-color="#F7E7C8"/></linearGradient>'+
+    '<radialGradient id="eSol"><stop offset="0" stop-color="#FFF4C9"/><stop offset=".4" stop-color="#F8D57E"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient>'+
+    '<radialGradient id="eLuz"><stop offset="0" stop-color="#FFD98A" stop-opacity=".9"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs>'+
+    '<rect width="300" height="400" fill="url(#eCielo)"/>'+
+    '<g id="eEst" class="an" opacity="0" fill="#fff">'+stars+'</g>'+
+    '<g id="eSol" class="an" style="transform:translate(215px,250px)"><circle r="50" fill="url(#eSol)"/><circle r="17" fill="#FBE3A0"/></g>'+
+    '<g id="eLuna" class="an" opacity="0"><path transform="translate(70 92)" d="M0-14A14 14 0 1 0 14 0A11 11 0 1 1 0-14Z" fill="#F4F1D8"/></g>'+
+    '<path id="eMt" class="an" d="M0 215L40 172L78 198L122 140L166 188L208 150L252 192L300 160L300 270L0 270Z" fill="#9DB0A6"/>'+
+    '<path id="eH1" class="an" d="M0 252C60 218 120 232 170 224S262 206 300 216L300 400L0 400Z" fill="#7FA07F"/>'+
+    '<g transform="translate(228 186)"><path d="M0 14L13 3L26 14V30H0Z" fill="#ECE4D6"/><path d="M-3 15L13 1L29 15" fill="none" stroke="#7A4E3A" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="21" width="5" height="9" fill="#7A4E3A"/><rect id="eV1" class="an" x="3" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/><rect id="eV2" class="an" x="18" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/></g>'+
+    '<path id="eH2" class="an" d="M0 322C70 296 150 344 212 326S280 300 300 308L300 400L0 400Z" fill="#5E8463"/>'+
+    '<path id="eSenda" d="M60 400C90 382 180 388 190 352S128 306 172 284S236 254 241 218" fill="none" stroke="#EADFC4" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 7" opacity=".9"/>'+
+    '<g fill="#4E7553" opacity=".9"><path d="M160 392l3-10l3 10zM168 394l2-8l3 8z"/><path d="M250 372l3-10l3 10zM258 374l2-8l3 8z"/><path d="M14 330l3-9l3 9z"/></g>'+
+    '<rect id="eSom" class="an" width="300" height="400" fill="#070B1C" opacity="0"/>'+
+    '<g id="eViajero"><g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="5" r="2" fill="#FFD36B"/></g></g></svg><div class="pie" id="ePie"></div>';
+  var strip = document.createElement('div'); strip.className = 'strip';
+  var rail = document.createElement('nav'); rail.className = 'rail'; rail.setAttribute('aria-label','Secciones');
+  rail.innerHTML = '<ol><span class="line"></span></ol>';
+  document.body.appendChild(strip); document.body.appendChild(rail);
+  var ol = rail.querySelector('ol'), line = rail.querySelector('.line');
+  function place(){ var wide = innerWidth >= 1240; var host = wide ? rail : strip; if(esc.parentNode !== host){ host.insertBefore(esc, host.firstChild); } }
+  place();
+  var sinEsc = store('sinesc') === '1'; if(sinEsc) document.body.classList.add('sin-escena');
+  if(bar){ var bp = document.createElement('button'); bp.className = 'btn'; bp.id = 'bPais'; bp.type = 'button'; bp.textContent = 'Paisaje'; bp.title = 'Mostrar u ocultar el paisaje';
+    bp.onclick = function(){ document.body.classList.toggle('sin-escena'); store('sinesc', document.body.classList.contains('sin-escena') ? '1' : '0'); R.style.setProperty('--barh', bar.offsetHeight + 'px'); };
+    bar.insertBefore(bp, bar.querySelector('button[onclick^="fontStep(-1)"]') || null); }
+  var escActual = null, svgSenda = $('eSenda'), largo = svgSenda.getTotalLength(), viaj = $('eViajero');
+  function setEsc(n){
+    var e = ESC[n]; if(!e || n === escActual) return; escActual = n;
+    $('eC1').style.stopColor = e.s1; $('eC2').style.stopColor = e.s2;
+    $('eSol').style.transform = 'translate(215px,' + e.sol + 'px)';
+    $('eEst').style.opacity = e.est; $('eLuna').style.opacity = e.luna; $('eSom').style.opacity = e.som;
+    $('eV1').style.opacity = e.ven; $('eV2').style.opacity = e.ven;
+    $('eMt').style.fill = e.m; $('eH1').style.fill = e.h1; $('eH2').style.fill = e.h2;
+  }
+  function moverViajero(p){
+    p = Math.max(0, Math.min(1, p)); var pt = svgSenda.getPointAtLength(p*largo), s = 1.7 - .9*p;
+    viaj.setAttribute('transform', 'translate('+pt.x.toFixed(1)+' '+pt.y.toFixed(1)+') scale('+s.toFixed(3)+')');
+  }
+
+  /* ---- riel de secciones ---- */
+  var secs = [], links = [], sig = '';
+  function label(s){ var h = s.querySelector('h2'); if(!h) return ''; var c = h.cloneNode(true);
+    [].forEach.call(c.querySelectorAll('.n,.say,.min,button'), function(n){ n.remove(); }); return c.textContent.trim(); }
+  function build(){
+    var all = [].filter.call(document.querySelectorAll('.wrap section[id]'), function(s){ return s.offsetParent !== null && label(s); });
+    var s2 = all.map(function(s){ return s.id; }).join('|'); if(s2 === sig) return; sig = s2; secs = all;
+    [].slice.call(ol.querySelectorAll('a')).forEach(function(a){ a.remove(); }); links = [];
+    secs.forEach(function(s){ var a = document.createElement('a'); a.href = '#' + s.id; a.textContent = label(s); a.title = a.textContent; ol.appendChild(a); links.push(a); });
+  }
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:0}) : null;
+  function watch(){ [].forEach.call(document.querySelectorAll('.wrap section, .verse, .pp'), function(n){ if(io && !n._w){ n._w = 1; io.observe(n); } else if(!io){ n.classList.add('in'); } }); }
+  function escAuto(c){
+    var cont = secs.filter(function(s){ return /^s\d+$/.test(s.id); }), s = secs[c], k = cont.indexOf(s);
+    if(k < 0) return 'casa'; var f = cont.length > 1 ? k/(cont.length-1) : 0;
+    return f < .12 ? 'amanecer' : f < .4 ? 'dia' : f < .65 ? 'tarde' : f < .88 ? 'noche' : 'casa';
+  }
+
+  /* ---- lista de lo que se puede escuchar (para la barra de posición) ---- */
+  var RD = [];
+  function refreshRD(){ RD = readable(document.querySelector('.wrap')); rng.max = Math.max(0, RD.length - 1); }
+  rng.addEventListener('input', function(){ var el = RD[+rng.value]; if(!el) return; if(A.playing){ startFrom(el); } else { el.scrollIntoView({block:'center'}); } });
+
+  function upd(){
+    build(); watch(); if(!secs.length) return;
+    if(!RD.length) refreshRD();
+    var y = innerHeight*.4, c = 0;
+    secs.forEach(function(s,i){ if(s.getBoundingClientRect().top < y){ c = i; links[i].classList.add('seen'); } });
+    links.forEach(function(a,i){ a.classList.toggle('now', i === c); });
+    var h = R, p = h.scrollTop / ((h.scrollHeight - innerHeight) || 1); p = Math.max(0, Math.min(1, p));
+    pf.style.setProperty('--p', p);
+    var nm = secs[c].dataset.escena || escAuto(c); setEsc(nm);
+    $('ePie').textContent = ESC[nm].pie;
+    moverViajero(p);
+    if(innerWidth >= 1240){ line.style.height = (links[c].offsetTop + 14) + 'px'; }
+    var alto = (ic.bot - ic.top) * p, fr = $('pFillR'); fr.setAttribute('y', (ic.bot - alto).toFixed(2)); fr.setAttribute('height', alto.toFixed(2));
+    $('pPct').textContent = Math.round(p*100) + '%'; fillBox.classList.toggle('completo', p > .97);
+    var mid = innerHeight/2, bi = 0, bd = 1e9;
+    if(A.playing && A.q[A.i]){ var ix = RD.indexOf(A.q[A.i].el); if(ix >= 0) bi = ix; }
+    else { RD.forEach(function(e,i){ var r = e.getBoundingClientRect(), d = Math.abs((r.top+r.bottom)/2 - mid); if(d < bd){ bd = d; bi = i; } });
+      now.textContent = 'Toca ▶ para escuchar desde aquí · ' + links[c].textContent; }
+    rng.value = bi;
+  }
+  addEventListener('resize', function(){ place(); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px'); upd(); });
+  addEventListener('scroll', upd, {passive:true});
+  document.addEventListener('click', function(){ setTimeout(function(){ refreshRD(); upd(); }, 60); });
+  addEventListener('load', function(){ refreshRD(); upd(); }); refreshRD(); upd();
+
+  /* ---- pausa para respirar (opcional: <div class="pausa">…</div>) ---- */
+  [].forEach.call(document.querySelectorAll('.pausa'), function(box){
+    var btn = box.querySelector('button'), est = box.querySelector('.estado'), busy = false, tot = parseInt(box.dataset.seg || '30', 10);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      if(busy) return; busy = true; if(typeof stopAll === 'function') stopAll(); btn.disabled = true; box.classList.add('activa'); var s = tot, rj, circ = box.querySelector('.circulo'), an = null;
+      if(circ && circ.animate){ an = circ.animate([{transform:'scale(.6)'},{transform:'scale(1.4)',offset:.5},{transform:'scale(.6)'}], {duration:8000, iterations:Infinity, easing:'ease-in-out'}); }
+      function tic(){ var fase = Math.floor((tot - s)/4) % 2 === 0 ? 'Inhala' : 'Exhala'; est.textContent = fase + ' · ' + s + ' s';
+        if(s <= 0){ clearInterval(rj); if(an){ an.cancel(); } box.classList.remove('activa'); est.textContent = box.dataset.fin || 'Listo.'; btn.disabled = false; busy = false; return; } s--; }
+      tic(); rj = setInterval(tic, 1000);
+    });
+  });
+})();
+</script></body></html>

@@ -1,0 +1,1626 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Guía de estudio CBC: ¿Dónde guardas tu Biblia? y El algoritmo de Dios.">
+<meta name="author" content="Franklin Joel Leon Zorrilla">
+<title>Dos mensajes, un mismo Libro · CBC</title>
+<style>html{color-scheme:light dark}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+
+<!-- BLOQUE 1 · PALETA, TIPOGRAFÍA Y COMPONENTES -->
+<style>
+:root{
+  --paper:#FAF8F6;--surface:#FFFFFF;--surface-2:#F3EFEC;
+  --ink:#1B1614;--ink-2:#544A45;--ink-3:#8A7D76;
+  --rule:#DED5CF;--rule-2:#EDE6E1;
+  --carmine:#A6192E;--carmine-soft:#F6E7E9;
+  --marker:#1F6B4A;--marker-soft:#E5F0EA;
+  --blueprint:#1F4E79;--blueprint-soft:#E6EDF4;
+  --highlight:rgba(240,196,32,.42);
+  --shadow:0 1px 2px rgba(27,22,20,.06), 0 8px 24px -12px rgba(27,22,20,.14);
+  --fs-display:clamp(2.1rem,1.2rem + 3.4vw,3.6rem);
+  --fs-h2:clamp(1.5rem,1.15rem + 1.3vw,2.05rem);
+  --fs-h3:1.12rem;--fs-body:1.0625rem;--fs-small:.875rem;--fs-micro:.75rem;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#131010;--surface:#1C1817;--surface-2:#241F1D;
+    --ink:#EFE9E5;--ink-2:#BDB1AA;--ink-3:#8B7F78;
+    --rule:#39312E;--rule-2:#2A2422;
+    --carmine:#EE7080;--carmine-soft:#3A1D22;
+    --marker:#67C79B;--marker-soft:#172E24;
+    --blueprint:#82B4E0;--blueprint-soft:#152736;
+    --highlight:rgba(240,196,32,.24);
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#131010;--surface:#1C1817;--surface-2:#241F1D;
+  --ink:#EFE9E5;--ink-2:#BDB1AA;--ink-3:#8B7F78;
+  --rule:#39312E;--rule-2:#2A2422;
+  --carmine:#EE7080;--carmine-soft:#3A1D22;
+  --marker:#67C79B;--marker-soft:#172E24;
+  --blueprint:#82B4E0;--blueprint-soft:#152736;
+  --highlight:rgba(240,196,32,.24);
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.7);
+}
+*{box-sizing:border-box}
+body{
+  background:var(--paper);color:var(--ink);
+  font-family:Georgia,"Iowan Old Style","Palatino Linotype","Book Antiqua","Times New Roman",serif;
+  font-size:var(--fs-body);line-height:1.62;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(1rem,4vw,3rem) 6rem}
+h1,h2,h3,h4,.ui{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif}
+h2,h3,h4{text-wrap:balance;line-height:1.15}
+code,.mono,.eq,.sym{font-family:ui-monospace,"Cascadia Mono","Consolas","SFMono-Regular",Menlo,"DejaVu Sans Mono",monospace}
+a{color:var(--carmine)}
+:focus-visible{outline:2px solid var(--carmine);outline-offset:3px;border-radius:2px}
+
+/* ---------- figuras ---------- */
+figure{margin:0;display:grid;gap:.6rem}
+figure.slide img{width:100%;display:block;border:1px solid var(--rule);border-radius:4px;background:#fff}
+figure.dgm{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+figure.dgm svg{width:100%;height:auto;display:block;color:var(--ink)}
+figcaption{font-size:var(--fs-small);color:var(--ink-2);line-height:1.55;max-width:72ch}
+figcaption b{display:block;font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-size:var(--fs-micro);font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--carmine);margin-bottom:.2rem}
+figure.dgm .bx{fill:var(--surface-2);stroke:var(--rule);stroke-width:1.5}
+figure.dgm .t1{font:700 11px "Segoe UI",Arial,sans-serif;letter-spacing:.14em;fill:var(--carmine)}
+figure.dgm .t2{font:600 15px "Segoe UI",Arial,sans-serif;fill:var(--ink)}
+figure.dgm .t3{font:12.5px "Segoe UI",Arial,sans-serif;fill:var(--ink-2)}
+figure.dgm .ar{stroke:var(--ink-3);stroke-width:2;fill:none}
+
+/* ---------- header ---------- */
+.masthead{border-bottom:3px solid var(--carmine);padding:clamp(2.2rem,5vw,3.6rem) 0 1.6rem;display:grid;gap:1.1rem}
+.eyebrow{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-weight:700;font-size:var(--fs-micro);letter-spacing:.16em;text-transform:uppercase;color:var(--carmine)}
+h1{font-size:var(--fs-display);font-weight:900;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--carmine)}
+.dek{font-size:1.1rem;color:var(--ink-2);max-width:60ch;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem .5rem;font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-size:var(--fs-micro);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.meta span{background:var(--surface-2);border:1px solid var(--rule-2);padding:.28rem .55rem;border-radius:3px}
+
+/* ---------- layout ---------- */
+.cols{display:grid;grid-template-columns:1fr;gap:2.5rem;margin-top:2.5rem;align-items:start}
+@media (min-width:960px){
+  .cols{grid-template-columns:15rem minmax(0,1fr);gap:3.5rem}
+  nav.toc{position:sticky;top:1.5rem;max-height:calc(100vh - 3rem);overflow-y:auto}
+}
+main{display:grid;gap:3.2rem;min-width:0}
+section{scroll-margin-top:1.5rem;display:grid;gap:1.1rem}
+section > h2{font-size:var(--fs-h2);font-weight:900;letter-spacing:-.015em;margin:0;padding-bottom:.5rem;border-bottom:1px solid var(--rule)}
+.secnum{display:block;font-size:var(--fs-micro);letter-spacing:.16em;text-transform:uppercase;color:var(--carmine);font-weight:700;margin-bottom:.3rem}
+h3{font-size:var(--fs-h3);font-weight:700;margin:.6rem 0 -.4rem;letter-spacing:-.005em}
+p{margin:0;max-width:68ch}
+ul,ol{margin:0;padding-left:1.25rem;max-width:66ch;display:grid;gap:.4rem}
+li::marker{color:var(--ink-3)}
+strong{font-weight:600;color:var(--ink)}
+.mark{background:linear-gradient(transparent 58%,var(--highlight) 58%);padding:0 .1em}
+
+/* ---------- cita ---------- */
+.cite{border-left:3px solid var(--blueprint);background:var(--blueprint-soft);padding:.9rem 1.1rem;display:grid;gap:.45rem;max-width:70ch;border-radius:0 3px 3px 0}
+.cite .src{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-size:var(--fs-micro);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blueprint)}
+.cite p{font-size:.98rem;color:var(--ink-2);font-style:italic;max-width:none}
+.cite p.plain{font-style:normal}
+
+/* ---------- tablas ---------- */
+.tablewrap{overflow-x:auto;max-width:100%;border:1px solid var(--rule);border-radius:4px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:var(--fs-small);min-width:min(100%,32rem)}
+caption{text-align:left;padding:.6rem .8rem;font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-size:var(--fs-micro);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:700;border-bottom:1px solid var(--rule-2);background:var(--surface-2)}
+th,td{padding:.5rem .8rem;text-align:left;border-bottom:1px solid var(--rule-2);vertical-align:top}
+thead th{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-weight:700;font-size:var(--fs-micro);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{font-family:ui-monospace,"Cascadia Mono","Consolas","SFMono-Regular",Menlo,"DejaVu Sans Mono",monospace;font-variant-numeric:tabular-nums;text-align:right}
+td.sym{font-family:ui-monospace,"Cascadia Mono","Consolas","SFMono-Regular",Menlo,"DejaVu Sans Mono",monospace;color:var(--carmine);white-space:nowrap}
+span.sym{font-family:inherit}
+
+/* ---------- avisos ---------- */
+.flag{border:1px solid var(--rule);border-top:3px solid var(--carmine);background:var(--surface);padding:1rem 1.1rem;display:grid;gap:.5rem;border-radius:0 0 4px 4px;max-width:70ch}
+.flag .lbl{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-size:var(--fs-micro);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--carmine)}
+.flag p{font-size:.98rem;color:var(--ink-2)}
+.check{border-top-color:var(--marker)}
+.check .lbl{color:var(--marker)}
+
+/* ---------- pasos ---------- */
+ol.steps{list-style:none;padding:0;counter-reset:s;gap:.9rem;max-width:70ch}
+ol.steps > li{counter-increment:s;display:grid;grid-template-columns:2rem 1fr;gap:.8rem;align-items:start}
+ol.steps > li::before{content:counter(s);font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-weight:900;font-size:var(--fs-small);color:var(--carmine);background:var(--carmine-soft);border-radius:50%;width:1.7rem;height:1.7rem;display:grid;place-items:center;margin-top:.15rem}
+ol.steps li p{max-width:none}
+
+/* ---------- glosario de siglas ---------- */
+dl.gloss{display:grid;grid-template-columns:1fr;gap:0;margin:0;border:1px solid var(--rule);border-radius:4px;overflow:hidden;background:var(--surface)}
+@media (min-width:640px){dl.gloss{grid-template-columns:auto 1fr}}
+dl.gloss dt{font-family:ui-monospace,"Cascadia Mono","Consolas","SFMono-Regular",Menlo,"DejaVu Sans Mono",monospace;font-weight:600;color:var(--carmine);padding:.45rem .9rem;border-bottom:1px solid var(--rule-2);white-space:nowrap}
+dl.gloss dd{margin:0;padding:.45rem .9rem;font-size:var(--fs-small);color:var(--ink-2);border-bottom:1px solid var(--rule-2)}
+@media (max-width:639px){dl.gloss dt{border-bottom:none;padding-bottom:0}}
+dl.gloss dt:last-of-type,dl.gloss dd:last-of-type{border-bottom:none}
+
+/* ---------- autoevaluación ---------- */
+details.q{border:1px solid var(--rule);border-radius:4px;background:var(--surface);max-width:70ch;overflow:hidden}
+details.q + details.q{margin-top:.55rem}
+details.q summary{cursor:pointer;padding:.75rem 1rem;font-weight:600;list-style:none;display:flex;gap:.6rem;align-items:baseline}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::before{content:"?";font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-weight:900;color:var(--carmine);flex:none}
+details.q[open] summary{border-bottom:1px solid var(--rule-2);background:var(--surface-2)}
+details.q .ans{padding:.85rem 1rem;font-size:.98rem;color:var(--ink-2);display:grid;gap:.5rem}
+details.q .ans p{max-width:none}
+
+/* ---------- mapa ---------- */
+.map{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr))}
+.map div{border:1px solid var(--rule);border-left:3px solid var(--marker);background:var(--surface);padding:.65rem .8rem;border-radius:0 3px 3px 0}
+.map b{display:block;font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,"Liberation Sans",system-ui,sans-serif;font-size:var(--fs-micro);letter-spacing:.09em;text-transform:uppercase;color:var(--marker);margin-bottom:.15rem}
+.map span{font-size:var(--fs-small);color:var(--ink-2)}
+
+footer{margin-top:4rem;padding-top:1.4rem;border-top:1px solid var(--rule);font-size:var(--fs-small);color:var(--ink-3);display:grid;gap:.5rem}
+footer p{max-width:70ch}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- glosario emergente ---------- */
+.gl{border-bottom:1px dashed var(--blueprint);cursor:help;color:inherit;text-decoration:none;transition:background-color .12s ease}
+.gl:hover,.gl:focus-visible,.gl.on{background:var(--blueprint-soft);border-bottom-style:solid}
+.gl::after{content:"";}
+#gltip{
+  position:fixed;z-index:9999;max-width:min(30rem,calc(100vw - 2rem));
+  background:var(--surface);color:var(--ink);
+  border:1px solid var(--rule);border-left:3px solid var(--blueprint);
+  border-radius:4px;box-shadow:0 4px 12px rgba(27,22,20,.10),0 18px 40px -18px rgba(27,22,20,.45);
+  padding:.7rem .9rem .8rem;font-size:.9rem;line-height:1.5;
+  opacity:0;visibility:hidden;transform:translateY(4px);
+  transition:opacity .13s ease,transform .13s ease,visibility .13s;
+}
+#gltip.show{opacity:1;visibility:visible;transform:translateY(0)}
+#gltip h4{margin:0 0 .35rem;font-size:.9rem;letter-spacing:.01em;color:var(--blueprint);font-weight:700;padding-right:1.2rem}
+#gltip p{margin:0;max-width:none;color:var(--ink-2);font-family:Georgia,"Iowan Old Style",serif}
+#gltip .cat{display:inline-block;margin-top:.5rem;font-size:var(--fs-micro);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);font-family:"Segoe UI",Helvetica,Arial,sans-serif}
+#gltip .close{position:absolute;top:.35rem;right:.45rem;border:0;background:none;color:var(--ink-3);font-size:1rem;line-height:1;cursor:pointer;padding:.2rem .3rem;display:none}
+#gltip.pinned .close{display:block}
+#gltip.pinned{border-left-color:var(--carmine)}
+@media (prefers-reduced-motion:reduce){#gltip{transition:none}}
+
+.glhint{display:flex;gap:.6rem;align-items:flex-start;margin:1.6rem 0 0;padding:.7rem .9rem;border:1px solid var(--rule);border-left:3px solid var(--blueprint);background:var(--blueprint-soft);border-radius:0 3px 3px 0;font-size:var(--fs-small);color:var(--ink-2);max-width:70ch}
+.glhint b{color:var(--blueprint);font-family:"Segoe UI",Helvetica,Arial,sans-serif}
+.glhint p{margin:0;max-width:none}
+</style>
+
+<!-- BLOQUE 2 · PANEL LATERAL, PLEGABLES Y AJUSTES DE ANCHO (no tocar) -->
+<style>
+.cols{display:block;margin-top:2.5rem}
+@media (min-width:900px){ .cols{display:block} }
+main{max-width:78ch;margin:0 auto}
+.wrap{max-width:min(1120px, 100%)}
+
+#navbtn{
+  position:fixed;top:.85rem;left:.85rem;z-index:1002;
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-family:"Segoe UI",Helvetica,Arial,sans-serif;font-size:var(--fs-small);font-weight:700;letter-spacing:.04em;
+  background:var(--surface);color:var(--ink-2);
+  border:1px solid var(--rule);border-radius:999px;
+  padding:.45rem .85rem .45rem .7rem;cursor:pointer;
+  box-shadow:0 1px 2px rgba(27,22,20,.06),0 8px 22px -14px rgba(27,22,20,.5);
+}
+#navbtn:hover{color:var(--carmine);border-color:var(--carmine)}
+#navbtn .bars{font-size:1rem;line-height:1}
+@media (max-width:560px){ #navbtn .lbl{display:none} #navbtn{padding:.5rem .65rem} }
+
+#navback{position:fixed;inset:0;z-index:1000;background:rgba(27,22,20,.28);opacity:0;visibility:hidden;transition:opacity .18s ease,visibility .18s}
+#navback.open{opacity:1;visibility:visible}
+
+#panel{
+  position:fixed;top:0;left:0;bottom:0;z-index:1001;width:min(23rem,88vw);
+  background:var(--surface);border-right:1px solid var(--rule);
+  box-shadow:0 0 0 rgba(0,0,0,0);
+  transform:translateX(-101%);transition:transform .22s cubic-bezier(.4,0,.2,1);
+  display:flex;flex-direction:column;
+  font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+}
+#panel.open{transform:translateX(0);box-shadow:0 0 60px -10px rgba(27,22,20,.35)}
+#panel header{flex:none;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.9rem 1rem .75rem;border-bottom:1px solid var(--rule)}
+#panel header b{font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+#panelclose{border:0;background:none;color:var(--ink-3);font-size:1.15rem;line-height:1;cursor:pointer;padding:.25rem .4rem;border-radius:4px}
+#panelclose:hover{color:var(--carmine);background:var(--surface-2)}
+#panelbody{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;padding:.35rem 0 2.5rem}
+
+.pgrp{border-bottom:1px solid var(--rule-2)}
+.pgrp > summary{list-style:none;cursor:pointer;padding:.7rem 1rem;display:flex;align-items:center;gap:.5rem;font-size:var(--fs-micro);letter-spacing:.11em;text-transform:uppercase;font-weight:800;color:var(--ink-2)}
+.pgrp > summary::-webkit-details-marker{display:none}
+.pgrp > summary::before{content:"▸";color:var(--carmine);font-size:.8rem;transition:transform .15s ease;display:inline-block}
+.pgrp[open] > summary::before{transform:rotate(90deg)}
+.pgrp > summary:hover{background:var(--surface-2)}
+.pgrp .cnt{margin-left:auto;font-size:var(--fs-micro);color:var(--ink-3);letter-spacing:.04em;font-weight:600}
+.pbody{padding:.1rem 1rem 1rem}
+
+ol.pnav{list-style:none;margin:0;padding:0;display:grid;gap:.3rem;counter-reset:t}
+ol.pnav a{color:var(--ink-2);text-decoration:none;display:block;position:relative;padding:.28rem .4rem .28rem 2rem;line-height:1.3;font-size:var(--fs-small);border-radius:3px}
+ol.pnav a::before{counter-increment:t;content:counter(t,decimal-leading-zero);color:var(--ink-3);font-variant-numeric:tabular-nums;font-size:var(--fs-micro);position:absolute;left:.35rem;top:.38rem}
+ol.pnav a:hover{color:var(--carmine);background:var(--surface-2)}
+ol.pnav a.here{color:var(--carmine);background:var(--carmine-soft);font-weight:700}
+
+ul.pfig{list-style:none;margin:0;padding:0;display:grid;gap:.15rem}
+ul.pfig a{display:block;color:var(--ink-2);text-decoration:none;font-size:var(--fs-small);padding:.32rem .4rem;border-radius:3px;line-height:1.35}
+ul.pfig .k{display:block;margin-bottom:.05rem}
+ul.pfig .tx{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ul.pfig a:hover{color:var(--carmine);background:var(--surface-2)}
+ul.pfig .k{font-size:var(--fs-micro);letter-spacing:.06em;text-transform:uppercase;font-weight:800;color:var(--blueprint);flex:none}
+ul.pfig .k.t{color:var(--marker)}
+ul.pfig span.tx{color:var(--ink-2)}
+
+.gsearchwrap{padding:.55rem 1rem .7rem;position:sticky;top:0;background:var(--surface);z-index:2;border-bottom:1px solid var(--rule-2)}
+#psearch{width:100%;font:inherit;font-size:var(--fs-small);padding:.45rem .8rem;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--ink)}
+#psearch:focus{outline:2px solid var(--carmine);outline-offset:1px}
+.gmeta{display:flex;justify-content:space-between;align-items:center;margin-top:.45rem;font-size:var(--fs-micro);color:var(--ink-3);letter-spacing:.05em}
+.gmeta button{border:0;background:none;color:var(--carmine);cursor:pointer;font:inherit;padding:0;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.ghead{font-size:var(--fs-micro);letter-spacing:.11em;text-transform:uppercase;font-weight:800;color:var(--ink-3);padding:.7rem 1rem .3rem}
+details.gi{border-bottom:1px solid var(--rule-2)}
+details.gi > summary{list-style:none;cursor:pointer;padding:.4rem 1rem;font-size:var(--fs-small);color:var(--ink);display:flex;gap:.5rem;align-items:baseline}
+details.gi > summary::-webkit-details-marker{display:none}
+details.gi > summary:hover{background:var(--surface-2)}
+details.gi[open] > summary{color:var(--carmine);font-weight:700;background:var(--surface-2)}
+details.gi .gcat{margin-left:auto;font-size:var(--fs-micro);color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em;flex:none}
+details.gi .gdef{padding:.15rem 1rem .75rem;font-size:var(--fs-small);color:var(--ink-2);line-height:1.5;font-family:Georgia,"Iowan Old Style",serif}
+details.gi[hidden]{display:none}
+.gempty{padding:1rem;color:var(--ink-3);font-size:var(--fs-small)}
+
+section.foldsec{margin-top:3.5rem}
+details.fold > summary{
+  list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:.75rem;flex-wrap:wrap;
+  font-family:"Segoe UI",Helvetica,Arial,sans-serif;font-size:var(--fs-h2);font-weight:800;line-height:1.15;color:var(--ink);
+  border-bottom:1px solid var(--rule);padding-bottom:.55rem;
+}
+details.fold > summary::-webkit-details-marker{display:none}
+details.fold > summary:hover{color:var(--carmine)}
+details.fold > summary .foldhint{
+  margin-left:auto;font-size:var(--fs-micro);letter-spacing:.1em;text-transform:uppercase;
+  color:var(--carmine);font-weight:700;border:1px solid var(--carmine-soft);background:var(--carmine-soft);
+  border-radius:999px;padding:.2rem .6rem;align-self:center;
+}
+details.fold[open] > summary .foldhint{color:var(--ink-3);background:var(--surface-2);border-color:var(--rule)}
+.foldbody{padding-top:1.2rem}
+
+kbd{font-family:ui-monospace,Consolas,monospace;font-size:.85em;border:1px solid var(--rule);border-bottom-width:2px;border-radius:4px;padding:.05em .35em;background:var(--surface-2);color:var(--ink-2)}
+@media (prefers-reduced-motion:reduce){#panel,#navback{transition:none}}
+@media print{#navbtn,#panel,#navback{display:none!important} details.fold>.foldbody{display:block!important}}
+
+.eq .gl,.mono .gl{border-bottom:1px dotted var(--ink-3);background:none;cursor:help}
+td.sym.gl,span.sym.gl{cursor:help}
+.glhint{display:block}
+.glhint p + p{margin-top:.55rem}
+#navbtn.away{opacity:0;pointer-events:none;transform:translateX(-.5rem)}
+#navbtn{transition:opacity .18s ease,transform .18s ease}
+
+main{grid-template-columns:minmax(0,1fr)}
+main > section,main > footer,main > *{min-width:0}
+main section{grid-template-columns:minmax(0,1fr)}
+main section > *,.foldbody,.foldbody > *,details.fold,details.fold > summary{min-width:0}
+details.q > summary{flex-wrap:wrap}
+details.fold > summary{min-width:0}
+header.masthead,.wrap > footer{max-width:78ch;margin-left:auto;margin-right:auto}
+
+/* ============ reproductor de lectura en voz alta ============ */
+#ttsbtn{
+  position:fixed;top:.85rem;right:.85rem;z-index:1002;
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+  font-size:var(--fs-small);font-weight:700;letter-spacing:.04em;
+  background:var(--surface);color:var(--ink-2);
+  border:1px solid var(--rule);border-radius:999px;
+  padding:.45rem .85rem .45rem .7rem;cursor:pointer;
+  box-shadow:0 1px 2px rgba(27,22,20,.06),0 8px 22px -14px rgba(27,22,20,.5);
+}
+#ttsbtn:hover{color:var(--carmine);border-color:var(--carmine)}
+#ttsbtn .ic{font-size:1rem;line-height:1}
+@media (max-width:560px){ #ttsbtn .lbl{display:none} #ttsbtn{padding:.5rem .65rem;top:.85rem;right:.85rem} }
+
+#ttsbar{
+  position:fixed;left:50%;bottom:1rem;transform:translateX(-50%) translateY(140%);
+  opacity:0;visibility:hidden;transition:transform .2s cubic-bezier(.4,0,.2,1),opacity .2s ease,visibility .2s;
+  z-index:1003;display:flex;align-items:center;gap:.4rem;
+  background:var(--surface);border:1px solid var(--rule);border-radius:999px;
+  box-shadow:0 1px 2px rgba(27,22,20,.06),0 10px 28px -14px rgba(27,22,20,.55);
+  padding:.45rem .6rem .45rem .5rem;
+  font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+  font-size:var(--fs-small);color:var(--ink-2);
+  max-width:min(32rem,94vw);
+}
+#ttsbar.open{transform:translateX(-50%) translateY(0);opacity:1;visibility:visible}
+#ttsbar button{border:0;background:none;cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;justify-content:center;width:2.05rem;height:2.05rem;border-radius:999px;font-size:1rem;line-height:1;flex:none}
+#ttsbar button:hover{background:var(--surface-2);color:var(--carmine)}
+#ttsbar button#ttsPlay{background:var(--carmine);color:#fff;width:2.3rem;height:2.3rem}
+#ttsbar button#ttsPlay:hover{background:var(--carmine);opacity:.88;color:#fff}
+#ttsbar button[disabled]{opacity:.35;cursor:default;pointer-events:none}
+#ttsLabel{flex:1 1 auto;min-width:3.5rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:var(--fs-micro);letter-spacing:.02em;color:var(--ink-3);padding:0 .1rem}
+#ttsLabel b{color:var(--ink-2);font-weight:600}
+#ttsRate,#ttsVoice{font-family:inherit;font-size:var(--fs-micro);color:var(--ink-2);background:var(--surface-2);border:1px solid var(--rule-2);border-radius:6px;padding:.3rem .25rem;flex:none}
+#ttsVoice{max-width:8.5rem}
+#ttsbar{flex-wrap:wrap;row-gap:.4rem;justify-content:center}
+#ttsClose{color:var(--ink-3)!important;font-size:.8rem;width:1.7rem!important;height:1.7rem!important}
+body.has-ttsbar{padding-bottom:4.4rem}
+@media (max-width:560px){
+  #ttsbar{left:.5rem;right:.5rem;bottom:.5rem;transform:translateY(140%);max-width:none;padding-bottom:calc(.5rem + env(safe-area-inset-bottom,0px))}
+  #ttsbar.open{transform:translateY(0)}
+  #ttsLabel{order:5;flex-basis:100%;text-align:center;white-space:normal}
+  #ttsVoice{max-width:47%}
+  #ttsRate{max-width:30%}
+  body.has-ttsbar{padding-bottom:5.6rem}
+}
+.tts-current{color:var(--carmine)!important}
+.tts-current::after{content:" 🔊";font-size:.72em;vertical-align:.05em}
+@media (prefers-reduced-motion:reduce){#ttsbar,#ttsbtn{transition:none}}
+@media print{#ttsbtn,#ttsbar{display:none!important}}
+#ttsnosupport{position:fixed;top:.85rem;right:.85rem;z-index:1002;max-width:14rem;font-family:"Segoe UI",Helvetica,Arial,sans-serif;font-size:var(--fs-micro);background:var(--surface-2);border:1px solid var(--rule);border-radius:8px;padding:.5rem .65rem;color:var(--ink-3);display:none}
+</style>
+<meta name="robots" content="noindex">
+</head>
+<body>
+
+<div class="wrap">
+
+<!-- BLOQUE 3 · CABECERA -->
+<header class="masthead">
+  <div class="eyebrow">CBC · Centro Bíblico Cajamarca · Grupo de jóvenes Visión · Estudio bíblico · Septiembre 2026</div>
+  <h1>Dos mensajes, <em>un mismo Libro</em></h1>
+  <p class="dek">Guía de estudio que une «¿Dónde guardas tu Biblia?» (mensaje del domingo) y «El algoritmo de Dios» (grupo de jóvenes Visión). Ordena tus notas, contrasta los datos con fuentes y remite cada pasaje a la Reina-Valera 1960.</p>
+  <div class="meta">
+    <span>Centro Bíblico Cajamarca</span><span>Mensaje del domingo</span><span>Grupo Visión</span><span>Reina-Valera 1960</span><span>27 pasajes</span>
+  </div>
+
+  <div class="glhint">
+    <p><b>Cómo leer esta guía.</b> Las palabras con <span class="gl" data-gl="alucinacion">subrayado punteado</span> tienen definición propia: pasa el cursor por encima para verla, o tócala en el celular. Las referencias bíblicas (por ejemplo <span class="sym">Salmo 119:9</span>) también responden al cursor: muestran de qué trata el pasaje. El glosario completo vive en el panel: <a href="#s12t">términos</a> y <a href="#s12">siglas</a>, con buscador.</p>
+    <p style="margin-top:.55rem"><b>Navegación.</b> El botón <kbd>☰</kbd> de arriba a la izquierda abre un panel con el <em>índice</em>, la lista de <em>figuras y tablas</em> y el <em>glosario</em>. Atajos: <kbd>Esc</kbd> cierra, <kbd>/</kbd> abre el panel directo en el buscador. El botón <kbd>🔊</kbd> de arriba a la derecha lee la guía en voz alta.</p>
+    <p style="margin-top:.55rem"><b>Sobre los versículos.</b> La Reina-Valera 1960 tiene derechos de autor (Sociedades Bíblicas Unidas), así que aquí cada pasaje lleva su referencia, un resumen fiel y una nota de contexto, pero no el texto literal. Ábrelo en tu Biblia o en <em>biblia.com/bible/rvr60</em> para leerlo palabra por palabra.</p>
+  </div>
+</header>
+
+<div class="cols">
+<main>
+
+<!-- BLOQUE 4 · SECCIONES DE CONTENIDO -->
+
+<section id="s1">
+  <h2><span class="secnum">Marco</span>Cómo se conectan los dos mensajes</h2>
+
+  <p>El mensaje del domingo pregunta <strong>dónde</strong> guardas la Biblia: en el estante, en la mente o en el corazón. El mensaje de Visión pregunta <strong>a qué sistema le haces caso</strong> cuando decides: a uno hecho por personas, que puede equivocarse, o a una Palabra que no cambia. Puestos juntos, dicen una sola cosa: guárdala adentro, y úsala cada día.</p>
+
+  <div class="flag check">
+    <span class="lbl">La idea madre</span>
+    <p>Una Biblia guardada en el corazón se convierte en el «prompt» diario que dirige las decisiones. Guardarla sin usarla es tenerla en el estante; usarla sin humildad es tenerla solo en la cabeza.</p>
+  </div>
+
+  <div class="flag">
+    <span class="lbl">De dónde salen los datos</span>
+    <p>Esta guía parte de tus apuntes y de lo que te contaron de los mensajes. Los datos históricos y tecnológicos se contrastaron con fuentes (ver la sección 9) y lo que es fe se distingue de lo que es dato comprobable. Las referencias de Proverbios 22 se asumieron como <span class="sym">Proverbios 22:17-19</span> y <span class="sym">Proverbios 22:3</span>.</p>
+  </div>
+
+  <h3>Mapa de la guía</h3>
+  <div class="map">
+    <div><b>Sec. 2 · Mensaje del domingo</b><span>2 Reyes 22: el Libro hallado y la reacción del rey.</span></div>
+    <div><b>Sec. 3</b><span>¿Dónde guardas tu Biblia? Estante, mente, corazón.</span></div>
+    <div><b>Sec. 4</b><span>El corazón humilde, la Palabra revelada y la fe que crece (no solo pertenece).</span></div>
+    <div><b>Sec. 5 · Mensaje Visión</b><span>La IA se equivoca; la Palabra, no.</span></div>
+    <div><b>Sec. 6</b><span>Comparativa de sistemas.</span></div>
+    <div><b>Sec. 7</b><span>Un Libro que ha sobrevivido.</span></div>
+    <div><b>Sec. 8</b><span>Úsala cada día: el ciclo entrada, proceso, salida.</span></div>
+    <div><b>Sec. 9–10</b><span>Verificación de datos y aplicación práctica.</span></div>
+  </div>
+</section>
+
+<section id="s2">
+  <h2><span class="secnum">Mensaje del domingo · 1</span>Cuando el Libro estaba en casa y nadie lo leía</h2>
+
+  <p>El mensaje arranca con una escena de la historia de Judá. Mientras se reparaba el templo, el sumo sacerdote encontró el <span class="gl" data-gl="libro-ley">libro de la ley</span>. Lo que impacta del relato no es el hallazgo, sino lo que provocó al oírlo.</p>
+
+  <ol class="steps">
+    <li><div><strong>El contexto (v. 3-7).</strong> En el año 18 del rey <span class="gl" data-gl="josias">Josías</span> (hacia el 622 a. C.), el rey envía al escriba <span class="gl" data-gl="safan">Safán</span> al sumo sacerdote <span class="gl" data-gl="hilcias">Hilcías</span> para gestionar el dinero de las reparaciones del templo.</div></li>
+    <li><div><strong>El hallazgo (v. 8).</strong> Hilcías informa que ha hallado el libro de la ley en la casa de Jehová y se lo entrega a Safán, que lo lee.</div></li>
+    <li><div><strong>La lectura ante el rey (v. 9-10).</strong> Safán informa de las obras y añade que el sacerdote le ha dado un libro; entonces lo lee delante del rey.</div></li>
+    <li><div><strong>La reacción (v. 11).</strong> Al oírlo, el rey <span class="gl" data-gl="rasgar">rasgó sus vestidos</span>: entendió que el pueblo había vivido lejos de lo que allí estaba escrito.</div></li>
+    <li><div><strong>Lo que sigue.</strong> El rey manda consultar a la profetisa <span class="gl" data-gl="hulda">Hulda</span> (<span class="sym">2 Reyes 22:14-20</span>) y después lee el libro ante todo el pueblo, con un pacto de obedecerlo (<span class="sym">2 Reyes 23:1-3</span>).</div></li>
+  </ol>
+
+  <div class="flag check">
+    <span class="lbl">Lo que enseña el pasaje</span>
+    <p>La Palabra estaba físicamente en la casa de Dios y aun así estaba olvidada. Lo que cambió al rey no fue tener el libro, sino oírlo. Ese es el puente hacia la pregunta del mensaje: ¿dónde guardas tu Biblia?</p>
+  </div>
+
+  <div class="flag">
+    <span class="lbl">Sobre la imagen del libro «empolvado»</span>
+    <p>El texto dice que el libro se halló en la casa de Jehová mientras se hacían reparaciones (más que una limpieza). No menciona polvo ni cuánto tiempo llevaba allí, pero la reacción del rey sugiere que su contenido casi no se conocía. La imagen funciona muy bien como ilustración: puedes decir «se encontró durante las reparaciones del templo, después de haber estado olvidado», y usar el polvo como imagen de ese abandono.</p>
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <caption>Pasajes de esta parte</caption>
+      <thead><tr><th>Pasaje</th><th>Qué cuenta</th><th>Para el mensaje</th></tr></thead>
+      <tbody>
+        <tr><td class="sym">2 Reyes 22:3-11</td><td>Hallazgo del libro, lectura ante el rey y reacción de Josías.</td><td>Escena central del mensaje.</td></tr>
+        <tr><td class="sym">2 Crónicas 34:14-19</td><td>El mismo episodio contado en Crónicas.</td><td>Confirma el relato desde otro libro.</td></tr>
+        <tr><td class="sym">2 Reyes 22:14-20</td><td>La profetisa Hulda responde al rey.</td><td>Dios responde a un corazón que se humilla.</td></tr>
+        <tr><td class="sym">2 Reyes 23:1-3</td><td>Lectura pública y pacto del pueblo.</td><td>Oír la Palabra lleva a obedecerla.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="s3">
+  <h2><span class="secnum">Mensaje del domingo · 2</span>¿Dónde guardas tu Biblia?</h2>
+
+  <p>La pregunta suena simple. Muchos la guardan en el estante, sobre la mesa o en el celular. Es un buen comienzo, pero el mensaje apunta a un lugar más profundo: guardar algo valioso no es dejarlo a mano, es ponerlo donde no se pierda.</p>
+
+  <div class="map">
+    <div><b>El estante</b><span>Está a la mano, pero no cambia nada mientras esté cerrada.</span></div>
+    <div><b>La mente</b><span>Un buen lugar: memoria y estudio. Pero el conocimiento solo puede inflar sin humildad.</span></div>
+    <div><b>El corazón</b><span>El mejor lugar: de ahí salen las decisiones y las actitudes.</span></div>
+  </div>
+
+  <div class="cite">
+    <span class="src">Proverbios 22:17-19 · resumen (no es el texto de la RVR 1960)</span>
+    <p class="plain">El sabio invita a inclinar el oído y aplicar el corazón a su sabiduría. Resulta agradable guardar esas palabras dentro de uno mismo y tenerlas listas en los labios. El propósito final es que la confianza esté puesta en Jehová.</p>
+  </div>
+
+  <p>Otros dos pasajes refuerzan la idea. En <span class="sym">Salmo 119:11</span> el salmista dice que guardó la palabra en su corazón con un objetivo concreto: no pecar contra Dios. Y en <span class="sym">Josué 1:8</span> se manda meditar en el libro de la ley de día y de noche, para obedecerlo. Guardar y usar van juntos.</p>
+
+  <div class="flag check">
+    <span class="lbl">Idea para retener</span>
+    <p>Pregúntate tres cosas: ¿dónde está mi Biblia?, ¿qué parte de ella está en mi memoria?, ¿qué parte de ella está dirigiendo mis decisiones?</p>
+  </div>
+</section>
+
+<section id="s4">
+  <h2><span class="secnum">Mensaje del domingo · 3</span>El corazón humilde y la Palabra revelada</h2>
+
+  <p>El segundo bloque del mensaje responde a una duda real: ¿hace falta cierto nivel de estudios para entender la Biblia? La respuesta de las notas es que Dios revela su Palabra a los humildes, y que tener conocimiento no reemplaza la actitud del corazón.</p>
+
+  <h3>Juan 5:39-40: estudiar sin llegar a Cristo</h3>
+  <p>Aquí Jesús habla con personas que <span class="gl" data-gl="escudrinar">escudriñaban</span> las Escrituras con mucho esmero, creyendo que en ellas hallarían la vida. Les dice que esas mismas Escrituras dan testimonio de él, pero que ellos no quieren venir a él para tener vida. El pasaje (<span class="sym">Juan 5:39-40</span>) no critica el estudio: critica un estudio que no termina en Cristo.</p>
+
+  <h3>Lucas 10:21: a quién se revela</h3>
+  <p>En <span class="sym">Lucas 10:21</span> Jesús se alegra en el Espíritu y agradece al Padre porque estas cosas quedaron ocultas a los sabios y entendidos y fueron reveladas a los niños. El texto habla de quién recibe la revelación, y el contraste es de actitud: la autosuficiencia frente a la dependencia sencilla.</p>
+
+  <div class="tablewrap">
+    <table>
+      <caption>Estudio con corazón abierto frente a solo conocimiento</caption>
+      <thead><tr><th>Rasgo</th><th>Corazón abierto</th><th>Solo conocimiento</th></tr></thead>
+      <tbody>
+        <tr><td>Motivo</td><td>Conocer a Cristo y obedecerle.</td><td>Acumular datos o ser reconocido.</td></tr>
+        <tr><td>Actitud ante el texto</td><td>Recibirlo como niño.</td><td>Juzgarlo desde la propia opinión.</td></tr>
+        <tr><td>Resultado</td><td>Obediencia y comunión.</td><td>Orgullo o duda.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="flag check">
+    <span class="lbl">Equilibrio importante</span>
+    <p>Esto no es una razón para descuidar el estudio. Los bereanos son elogiados por examinar cada día las Escrituras (<span class="sym">Hechos 17:11</span>), y Pablo pide a Timoteo que se esfuerce en usar bien la palabra de verdad (<span class="sym">2 Timoteo 2:15</span>). Estudiar y ser humilde no compiten: se necesitan.</p>
+  </div>
+
+  <h3>Pedir el Espíritu</h3>
+  <p>Las notas dicen que tener intimidad con la Palabra no es cuestión de inteligencia sino de pedir el <span class="gl" data-gl="espiritu">Espíritu Santo</span>. Tres textos lo respaldan: el Padre da el Espíritu a quienes se lo piden (<span class="sym">Lucas 11:13</span>); el Espíritu de verdad guía a toda la verdad (<span class="sym">Juan 16:13</span>); y sin él la persona no percibe las cosas de Dios (<span class="sym">1 Corintios 2:12-14</span>).</p>
+
+  <h3>«Evangelio social»: pertenecer sin crecer</h3>
+  <p>Por lo que te contaron, el orador usó la expresión «evangelio social» para hablar de una fe de pertenencia: ir a un grupo, participar y sentirse parte, pero sin un crecimiento propio, y quedarse en «Jesús murió, soy salvo y ya no tengo que hacer nada». La advertencia es válida y tiene respaldo bíblico.</p>
+
+  <div class="tablewrap">
+    <table>
+      <caption>Fe de pertenencia frente a fe que crece</caption>
+      <thead><tr><th>Rasgo</th><th>Solo pertenecer</th><th>Crecer personalmente</th></tr></thead>
+      <tbody>
+        <tr><td>Pregunta central</td><td>«¿Estoy en el grupo?»</td><td>«¿Estoy creciendo en Cristo?»</td></tr>
+        <tr><td>Salvación</td><td>«Ya estoy salvo, no hay más que hacer.»</td><td>Salvo por gracia, para buenas obras.</td></tr>
+        <tr><td>La Biblia</td><td>La escucho cuando voy a la iglesia.</td><td>La leo yo, cada día.</td></tr>
+        <tr><td>Fruto</td><td>Asistencia y participación.</td><td>Obediencia y carácter.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="flag check">
+    <span class="lbl">Lo que dice la Biblia</span>
+    <p>La salvación es por gracia, no por obras (<span class="sym">Efesios 2:8-10</span>), pero esa misma gracia nos crea para buenas obras. La fe que no produce nada está muerta (<span class="sym">Santiago 2:17</span>). Por eso Pablo habla de ocuparse en la propia salvación (<span class="sym">Filipenses 2:12-13</span>) y Pedro de crecer en la gracia y el conocimiento de Cristo (<span class="sym">2 Pedro 3:18</span>). Saber que Cristo murió es el comienzo, no la meta.</p>
+  </div>
+
+  <div class="flag">
+    <span class="lbl">Ojo con el término</span>
+    <p>En la historia de la iglesia, «evangelio social» nombra otro movimiento (fines del siglo XIX, Walter Rauschenbusch), que insistía en la acción social. Lo que describe el orador se parece más a lo que Dietrich Bonhoeffer llamó la <span class="gl" data-gl="gracia-barata">gracia barata</span> (1937): perdón sin cambio de vida. Para evitar confusión en el grupo, quizá convenga decir «cristianismo de membresía» o «gracia barata». Tus notas también anotan «liberalista?» con signo de pregunta; conviene preguntar al orador qué quiso decir antes de compartirlo.</p>
+  </div>
+</section>
+
+<section id="s5">
+  <h2><span class="secnum">Mensaje Visión · 1</span>La única mente que jamás alucina</h2>
+
+  <p>El segundo mensaje parte de una palabra de moda. En inteligencia artificial, una <span class="gl" data-gl="alucinacion">alucinación</span> es una respuesta que suena convincente pero es falsa o inventada. El término se volvió popular tras el lanzamiento público de los chatbots en 2022, y en 2023 el diccionario de Cambridge amplió el significado de «alucinar» para incluir este uso.</p>
+
+  <h3>Por qué ocurre</h3>
+  <p>Un <span class="gl" data-gl="llm">modelo de lenguaje</span> está diseñado para producir el texto más probable, no para comprobar hechos. Cuando le falta información, rellena el vacío con algo que suena bien. Por eso puede dar una respuesta perfectamente redactada y equivocada.</p>
+
+  <div class="cite">
+    <span class="src">Un ejemplo documentado</span>
+    <p class="plain">Días antes de la coronación de Carlos III (6 de mayo de 2023), un chatbot dio una fecha equivocada para la ceremonia, aunque el resto de la respuesta sonaba coherente. Este ejemplo lo recogió la BBC.</p>
+  </div>
+
+  <p>Tu ejemplo de preguntarle a la IA si algo es comestible ilustra el riesgo: una respuesta errónea con apariencia de certeza puede tener consecuencias reales. La regla práctica es contrastar siempre con fuentes fiables lo que sea importante.</p>
+
+  <p>El mensaje también habló de que detrás de la IA hay programación que puede tener errores (en tus notas: «errores de sintaxis»). En sentido estricto, un error de sintaxis suele impedir que un programa se ejecute; lo que preocupa en la IA son más bien errores de diseño, datos malos o respuestas inventadas. Como idea sirve igual: los sistemas hechos por personas se equivocan.</p>
+
+  <h3>No es lo mismo que el sesgo</h3>
+  <p>Los modelos también reflejan los <span class="gl" data-gl="sesgo">sesgos</span> de los datos humanos con que se entrenan. Es un problema distinto: el sesgo inclina el enfoque, la alucinación inventa el dato. Tus notas los mencionan juntos, y conviene distinguirlos.</p>
+
+  <p>Sobre la <span class="gl" data-gl="agi">AGI</span>: es una IA hipotética con capacidad general a nivel humano. No hay consenso sobre cuándo o si llegará, y la idea de que «se autoconozca y se autodomine» no forma parte de la definición habitual.</p>
+
+  <div class="flag check">
+    <span class="lbl">El contraste que propone el mensaje</span>
+    <p>Los sistemas humanos, incluida la IA, pueden fallar, cambiar y depender de la moda. Según la fe cristiana, la Palabra de Dios es la verdad objetiva y no cambia; esa es la razón de guiarse por ella. Es una afirmación de fe (la doctrina de la <span class="gl" data-gl="infalible">infalibilidad</span> de la Escritura), no un dato de laboratorio, y así conviene presentarla.</p>
+  </div>
+
+  <div class="flag">
+    <span class="lbl">Límite del contraste</span>
+    <p>Aunque la Palabra no falle, nuestra interpretación sí puede fallar. Por eso los bereanos contrastaban lo que oían con las Escrituras (<span class="sym">Hechos 17:11</span>): verificar es parte de la fidelidad, no falta de fe.</p>
+  </div>
+</section>
+
+<section id="s6">
+  <h2><span class="secnum">Mensaje Visión · 2</span>Comparativa de sistemas</h2>
+
+  <p>Tus notas traen una tabla comparativa entre la IA como fuente de dirección y la Palabra de Dios. La reproduzco ordenada y con una columna de verificación, para que se note qué parte es dato y qué parte es convicción de fe.</p>
+
+  <div class="tablewrap">
+    <table>
+      <caption>Comparativa de sistemas (del mensaje Visión)</caption>
+      <thead><tr><th>Criterio</th><th>IA</th><th>Palabra de Dios</th><th>Verificación</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Fuente de datos</strong></td><td>Sesgo humano.</td><td>Creador de la realidad.</td><td>Lo técnico es correcto: los modelos aprenden de textos humanos. Lo segundo es afirmación de fe.</td></tr>
+        <tr><td><strong>Tasa de error</strong></td><td>Alucina, especula y cambia.</td><td>Verdad objetiva y transparente.</td><td>El error de la IA está documentado. La verdad de la Biblia es doctrina de fe.</td></tr>
+        <tr><td><strong>Vigencia</strong></td><td>Expira con la tendencia de moda.</td><td>Incorruptible.</td><td>Los modelos se quedan desactualizados. Sobre la Biblia, ver <span class="sym">Mateo 24:35</span> e <span class="sym">Isaías 40:8</span>.</td></tr>
+        <tr><td><strong>Resultado final</strong></td><td>Ansiedad, miedo y confusión.</td><td>Claridad y estabilidad emocional.</td><td>Es una generalización retórica: usada con criterio, la IA también es útil. Presentarla como contraste, no como regla.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Otra frase de tus notas dice que la IA «te da los datos por donde la orientes». Es una intuición razonable: los modelos tienden a seguir el planteamiento de quien pregunta. Por eso el mensaje insiste en que la verdad debe ser el filtro inicial, antes de cualquier emoción o deseo del momento.</p>
+</section>
+
+<section id="s7">
+  <h2><span class="secnum">Mensaje Visión · 3</span>Un Libro que ha sobrevivido</h2>
+
+  <p>El mensaje sostiene que la Biblia es indestructible: emperadores, modas y personas han intentado eliminarla y sigue en pie. Esto se puede apoyar con hechos, pero hay que separar lo documentado de lo que solo circula.</p>
+
+  <div class="tablewrap">
+    <table>
+      <caption>Lo que sí se puede afirmar con fuente</caption>
+      <thead><tr><th class="num">Año</th><th>Hecho</th></tr></thead>
+      <tbody>
+        <tr><td class="num">303</td><td>El emperador <span class="gl" data-gl="diocleciano">Diocleciano</span> emite el primer edicto de la «Gran Persecución»: ordena destruir las Escrituras y los templos cristianos.</td></tr>
+        <tr><td class="num">311</td><td>Galerio, enfermo, ordena el cese de la persecución. La persecución de Diocleciano fracasó en su intento.</td></tr>
+        <tr><td class="num">2025</td><td>Las Sociedades Bíblicas Unidas informan traducciones publicadas en 100 idiomas en ese año, incluidas primeras traducciones en 66 lenguas (13 Biblias completas).</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Hoy la Biblia, completa o en partes, está traducida a más de 2,000 lenguas; la cifra exacta cambia según el año y la fuente que se use. Sobre su permanencia, <span class="sym">Mateo 24:35</span> registra la promesa de Jesús de que sus palabras no pasarán, e <span class="sym">Isaías 40:8</span> afirma que la palabra de nuestro Dios permanece para siempre.</p>
+
+  <div class="flag">
+    <span class="lbl">Sobre «muchos investigadores lo predijeron»</span>
+    <p>Tus notas no dicen quiénes fueron. Suele citarse a algunos escépticos famosos, pero muchas de esas frases circulan sin una fuente comprobable, así que esta guía se apoya solo en el ejemplo documentado (Diocleciano). Si el orador nombró a alguien, anótalo y lo verificamos antes de usarlo.</p>
+  </div>
+</section>
+
+<section id="s8">
+  <h2><span class="secnum">Mensaje Visión · 4</span>Úsala cada día: tu «prompt» diario</h2>
+
+  <p>Un <span class="gl" data-gl="prompt">prompt</span> es la instrucción que le das a una IA; de él depende gran parte de la respuesta. El mensaje usa esa imagen: si quieres que la Biblia sea tu dirección, tiene que ser tu prompt, y eso requiere ejecución diaria.</p>
+
+  <h3>Cuatro razones para usarla</h3>
+  <ol class="steps">
+    <li><div><strong>Para vencer el pecado.</strong> «¿Quieres luchar y vencer?» La respuesta de las notas es que la Biblia te ayuda. Un joven limpia su camino guardando la palabra (<span class="sym">Salmo 119:9</span>), y en <span class="sym">Salmo 119:11</span> se guarda en el corazón para no pecar.</div></li>
+    <li><div><strong>Porque es útil para todo.</strong> Toda la Escritura es inspirada y útil para enseñar, redargüir, corregir e instruir en justicia (<span class="sym">2 Timoteo 3:16</span>).</div></li>
+    <li><div><strong>Porque es luz en la oscuridad.</strong> Como quien camina de noche y capta el ambiente con los sentidos, la Palabra es lámpara a los pies y lumbrera al camino (<span class="sym">Salmo 119:105</span>). Ilumina el siguiente paso, no todo el trayecto.</div></li>
+    <li><div><strong>Porque ella no pasa.</strong> Cielo y tierra pasarán, pero las palabras de Jesús no (<span class="sym">Mateo 24:35</span>).</div></li>
+  </ol>
+
+  <figure class="dgm">
+    <svg viewBox="0 0 720 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ciclo diario: entrada, proceso y salida">
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+      <rect class="bx" x="20" y="40" width="200" height="110" rx="6"/>
+      <rect class="bx" x="260" y="40" width="200" height="110" rx="6"/>
+      <rect class="bx" x="500" y="40" width="200" height="110" rx="6"/>
+      <text class="t1" x="36" y="66">ENTRADA</text>
+      <text class="t2" x="36" y="96">La Palabra diaria</text>
+      <text class="t3" x="36" y="120">Leer, oír, meditar</text>
+      <text class="t3" x="36" y="138">Salmo 119:9</text>
+      <text class="t1" x="276" y="66">PROCESO</text>
+      <text class="t2" x="276" y="96">Renovación del</text>
+      <text class="t2" x="276" y="115">entendimiento</text>
+      <text class="t3" x="276" y="138">Romanos 12:2</text>
+      <text class="t1" x="516" y="66">SALIDA</text>
+      <text class="t2" x="516" y="96">Comprobar la</text>
+      <text class="t2" x="516" y="115">voluntad de Dios</text>
+      <text class="t3" x="516" y="138">Romanos 12:2</text>
+      <path class="ar" d="M222,95 H256" marker-end="url(#ah)"/>
+      <path class="ar" d="M462,95 H496" marker-end="url(#ah)"/>
+      <path class="ar" d="M600,152 V188 H120 V154" marker-end="url(#ah)"/>
+      <text class="t3" x="360" y="204" text-anchor="middle">Cada día se repite</text>
+    </svg>
+    <figcaption><b>Diagrama — El ciclo diario de la Palabra</b>Entrada de la Palabra, proceso de renovación y salida en obediencia, según el esquema de tus notas.</figcaption>
+  </figure>
+
+  <p>El ciclo viene de <span class="sym">Romanos 12:2</span>: no conformarse a este siglo, sino transformarse por la <span class="gl" data-gl="renovacion">renovación del entendimiento</span>, para comprobar cuál es la voluntad de Dios. La entrada es la Palabra diaria; el proceso es esa renovación; la salida es una vida que comprueba la voluntad de Dios.</p>
+
+  <h3>«No tengo tiempo para la Biblia»</h3>
+  <p>La réplica de tus notas es directa: no tener tiempo para la Biblia es no tener tiempo para vivir. Y la sabiduría lo confirma: el avisado ve el mal y se esconde, mientras que los simples pasan y llevan el daño (<span class="sym">Proverbios 22:3</span>). Quien escoge sus caminos con la Palabra ve el peligro antes; quien sigue adelante sin ella suele enterarse tarde.</p>
+
+  <div class="flag">
+    <span class="lbl">Límite de la analogía</span>
+    <p>La imagen del prompt es útil pero limitada: una persona no es una máquina que ejecuta instrucciones. La Biblia no solo se «ejecuta»: se lee con oración, se obedece por amor y se vive en comunidad. Además, la Palabra no es solo información; es «hacedores y no solamente oidores» (<span class="sym">Santiago 1:22</span>).</p>
+  </div>
+</section>
+
+<section id="s9">
+  <h2><span class="secnum">Control de calidad</span>Verificación de datos de tus notas</h2>
+
+  <p>Contrasté las afirmaciones de ambos mensajes con fuentes. Esta tabla dice qué quedó <strong>verificado</strong>, qué requiere un <strong>matiz</strong> y qué quedó <strong>sin fuente</strong>.</p>
+
+  <div class="tablewrap">
+    <table>
+      <caption>Afirmaciones de los mensajes y su estado</caption>
+      <thead><tr><th>Afirmación</th><th>Estado</th><th>Nota</th></tr></thead>
+      <tbody>
+        <tr><td>Josías y el libro de la ley (2 Reyes 22).</td><td><strong>Verificado</strong></td><td>Contrastado con el texto de 2 Reyes 22:3-11 en la Reina-Valera. Año 18 de Josías ≈ 622 a. C.</td></tr>
+        <tr><td>El libro estaba «empolvado» / se halló haciendo limpieza.</td><td><strong>Matiz</strong></td><td>El texto dice que se halló durante las reparaciones del templo. El polvo no se menciona; funciona como ilustración del abandono.</td></tr>
+        <tr><td>Juan 5:39-40 y Lucas 10:21 contra los estudiosos.</td><td><strong>Matiz</strong></td><td>El contraste es de actitud, no contra el estudio. Ver Hechos 17:11 y 2 Timoteo 2:15.</td></tr>
+        <tr><td>Alucinación de la IA: «dice una cosa por otra».</td><td><strong>Matiz</strong></td><td>Es generar contenido plausible pero falso. En psicología es otra cosa (percepción sin estímulo).</td></tr>
+        <tr><td>La IA da «la mejor solución» pero con información errada.</td><td><strong>Matiz</strong></td><td>Da la respuesta más probable, no necesariamente la mejor.</td></tr>
+        <tr><td>Ejemplo del alimento «comestible».</td><td><strong>Verificado en principio</strong></td><td>Es un ejemplo hipotético; el riesgo de respuestas falsas con apariencia de certeza está documentado (p. ej. la fecha de la coronación de Carlos III).</td></tr>
+        <tr><td>Código con «errores de sintaxis» afectó a influencers e ideologías.</td><td><strong>Matiz</strong></td><td>La idea general (la IA tiene fallas y puede equivocarse) es correcta. El detalle concreto lo conoces de segunda mano y no lo pude respaldar con un caso específico.</td></tr>
+        <tr><td>AGI: «se autoconozca, capacite y autodomine».</td><td><strong>Matiz</strong></td><td>AGI es IA con capacidad general a nivel humano; no hay consenso sobre su definición ni sobre si existe.</td></tr>
+        <tr><td>La IA tiene sesgos humanos.</td><td><strong>Verificado</strong></td><td>Los modelos reflejan sesgos de los datos. Distinto de alucinar.</td></tr>
+        <tr><td>Diocleciano intentó destruir las Escrituras.</td><td><strong>Verificado</strong></td><td>Primer edicto, febrero del 303.</td></tr>
+        <tr><td>«Muchos investigadores predijeron que la Biblia desaparecería».</td><td><strong>Sin fuente</strong></td><td>Las notas no nombran a nadie. No se usó ningún nombre sin poder comprobarlo.</td></tr>
+        <tr><td>«Evangelio social» como fe de pertenencia sin crecimiento.</td><td><strong>Matiz</strong></td><td>La idea es bíblica (Efesios 2:8-10; Santiago 2:17). Pero históricamente «evangelio social» nombra otro movimiento; ver sección 4.</td></tr>
+        <tr><td>«No lo venderían porque lo comprarías una sola vez».</td><td><strong>Retórica</strong></td><td>Es una figura del orador, no un dato. Además, la Biblia sí se vende y también se reparte gratis.</td></tr>
+        <tr><td>Salmo 119:105 «lumbreras».</td><td><strong>Corrección menor</strong></td><td>En la RVR 1960 aparece «lumbrera» en singular.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="s10">
+  <h2><span class="secnum">Para llevar</span>Aplicación: cinco pasos para esta semana</h2>
+
+  <ol class="steps">
+    <li><div><strong>Decide dónde y cuándo.</strong> Una hora fija y un lugar fijo. Sin horario, la Biblia se queda en el estante.</div></li>
+    <li><div><strong>Pide al Espíritu antes de leer.</strong> Una oración corta (<span class="sym">Lucas 11:13</span>): no se trata de inteligencia sino de intimidad.</div></li>
+    <li><div><strong>Lee y verifica como bereano.</strong> Compara lo que oyes (incluido lo de la IA) con lo que dice el texto (<span class="sym">Hechos 17:11</span>).</div></li>
+    <li><div><strong>Guarda un versículo.</strong> Elige uno de la semana (por ejemplo <span class="sym">Salmo 119:11</span>) y llévalo memorizado.</div></li>
+    <li><div><strong>Obedece algo concreto.</strong> Una acción pequeña hoy (<span class="sym">Santiago 1:22</span>). Ahí termina el ciclo: la Palabra entra, se procesa y sale en obediencia.</div></li>
+  </ol>
+
+  <div class="flag check">
+    <span class="lbl">Pregunta para el grupo</span>
+    <p>Si tu Biblia fuera el «prompt» que dirige tus decisiones de esta semana, ¿qué decisión concreta cambiaría? Y si hoy solo participas en la iglesia, ¿cuál sería tu primer paso para crecer por tu cuenta?</p>
+  </div>
+</section>
+
+<!-- BLOQUE 5 · SECCIONES PLEGABLES -->
+
+<section id="s13" class="foldsec">
+  <details class="fold" open>
+    <summary><span class="secnum">Práctica</span>Autoevaluación<span class="foldhint">abrir</span></summary>
+    <div class="foldbody">
+      <p>Nueve preguntas. Si puedes responderlas sin abrir la guía, el estudio está asimilado.</p>
+
+      <details class="q"><summary>En 2 Reyes 22, ¿qué cambió al rey Josías: tener el libro o oírlo?</summary>
+        <div class="ans"><p>Oírlo. El libro estaba en el templo, pero solo cuando Safán lo leyó ante el rey este reaccionó, rasgó sus vestidos y buscó a Dios. La Palabra guardada sin oírse no transforma.</p></div>
+      </details>
+
+      <details class="q"><summary>¿Qué dice el texto sobre cómo se halló el libro?</summary>
+        <div class="ans"><p>Que se halló en la casa de Jehová mientras se hacían reparaciones. No menciona polvo ni limpieza; el polvo es una imagen ilustrativa del abandono.</p></div>
+      </details>
+
+      <details class="q"><summary>Según Juan 5:39-40, ¿qué se puede hacer con las Escrituras sin llegar a Cristo?</summary>
+        <div class="ans"><p>Escudriñarlas con esmero y aun así no venir a él para tener vida. El pasaje critica un estudio que no termina en Cristo, no el estudio en sí.</p></div>
+      </details>
+
+      <details class="q"><summary>¿Lucas 10:21 está en contra del estudio?</summary>
+        <div class="ans"><p>No. El contraste es de actitud: la autosuficiencia de quien cree entenderlo todo frente a la sencillez de un niño. Otros textos (Hechos 17:11; 2 Timoteo 2:15) valoran el estudio serio.</p></div>
+      </details>
+
+      <details class="q"><summary>¿Qué diferencia hay entre pertenecer a una iglesia y crecer en la fe?</summary>
+        <div class="ans"><p>Pertenecer es estar y participar; crecer es leer la Palabra por uno mismo, obedecerla y dar fruto. Somos salvos por gracia, pero creados para buenas obras (Efesios 2:8-10), y la fe sin obras está muerta (Santiago 2:17).</p></div>
+      </details>
+
+      <details class="q"><summary>¿Qué es una alucinación de la IA y por qué ocurre?</summary>
+        <div class="ans"><p>Es una respuesta plausible pero falsa o inventada. Ocurre porque los modelos de lenguaje producen el texto más probable y no verifican los hechos; cuando les falta información, rellenan el vacío.</p></div>
+      </details>
+
+      <details class="q"><summary>¿Qué límite tiene decir «la Biblia no falla» respecto a nosotros?</summary>
+        <div class="ans"><p>Que nuestra interpretación sí puede fallar. Por eso conviene contrastar lo que oímos con el texto, como hacían los bereanos, y hacerlo con humildad y oración.</p></div>
+      </details>
+
+      <details class="q"><summary>¿Por qué la guía usa el edicto de Diocleciano como ejemplo y no citas de escépticos famosos?</summary>
+        <div class="ans"><p>Porque el edicto del año 303 está documentado, mientras que muchas frases atribuidas a escépticos circulan sin fuente comprobable. Es mejor apoyarse en lo que se puede demostrar.</p></div>
+      </details>
+
+      <details class="q"><summary>Explica el ciclo entrada, proceso y salida de Romanos 12:2.</summary>
+        <div class="ans"><p>La entrada es la Palabra diaria; el proceso es la renovación del entendimiento, que impide moldearse por este siglo; la salida es comprobar la voluntad de Dios, buena, agradable y perfecta, viviéndola en obediencia.</p></div>
+      </details>
+    </div>
+  </details>
+</section>
+
+<section id="s14" class="foldsec">
+  <details class="fold">
+    <summary><span class="secnum">Fuentes</span>Material de referencia<span class="foldhint">abrir</span></summary>
+    <div class="foldbody">
+      <ul>
+        <li><strong>Reina-Valera 1960 (2 Reyes 22:3-11).</strong> — Contrastado con biblia.com/bible/rvr60 y con las ediciones en línea de la RVR. Los demás pasajes se revisaron por contenido y contexto; conviene una lectura rápida en tu Biblia. Proverbios 22: referencia asumida (22:17-19 y 22:3).</li>
+        <li><strong>United Bible Societies. (2026).</strong> <em>Translation Statistics Report 2025</em>. — Cifras de traducción de 2025.</li>
+        <li><strong>Newtral, UnoTV/SciELO y Cambridge Dictionary (vía Leanpub).</strong> — Definición de alucinación en IA, ejemplo de la coronación de Carlos III y «palabra del año 2023».</li>
+        <li><strong>Universidad de Puerto Rico y HistoryOfInformation.</strong> — Edicto de Diocleciano (303) y cese de la persecución (311).</li>
+        <li><strong>Southern Baptist Theological Seminary y Christian Century.</strong> — Contexto sobre Walter Rauschenbusch y el evangelio social histórico.</li>
+        <li><strong>Bonhoeffer, D. (1937).</strong> <em>Nachfolge</em> (en español, «El precio de la gracia»). — Concepto de «gracia barata»; referencia clásica, verifica la edición que uses.</li>
+        <li>Datos de tus notas <strong>de segunda mano o sin respaldo</strong> (marcados en la sección 9): el detalle de «errores de sintaxis» y el nombre de los «investigadores» que predijeron la desaparición de la Biblia.</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<!-- BLOQUE 6 · GLOSARIO DE SIGLAS -->
+<section id="s12" data-topanel="simbolos">
+  <h2><span class="secnum">Referencia</span>Glosario de siglas</h2>
+  <dl class="gloss">
+    <dt>CBC</dt><dd>Centro Bíblico Cajamarca: la iglesia de donde vienen los dos mensajes.</dd>
+    <dt>IA</dt><dd>Inteligencia artificial: sistemas informáticos que realizan tareas que normalmente requieren inteligencia humana, como redactar, traducir o reconocer imágenes.</dd>
+    <dt>AGI</dt><dd>Inteligencia artificial general: IA hipotética con capacidad general a nivel humano.</dd>
+    <dt>LLM</dt><dd>Modelo de lenguaje de gran tamaño: la tecnología detrás de los chatbots actuales.</dd>
+    <dt>RVR60</dt><dd>Reina-Valera, revisión de 1960: la versión bíblica en español de esta guía.</dd>
+    <dt>AT</dt><dd>Antiguo Testamento.</dd>
+    <dt>NT</dt><dd>Nuevo Testamento.</dd>
+    <dt>a. C.</dt><dd>Antes de Cristo: se usa para fechar hechos anteriores al año 1.</dd>
+  </dl>
+</section>
+
+<section id="s12t" data-topanel="terminos" hidden></section>
+
+</main>
+</div>
+
+<footer>
+  <p>Nota de cierre: esta guía ordena los apuntes de los dos mensajes y añade contexto bíblico, datos verificados con fuentes y una aplicación práctica. Lo que es afirmación de fe se distingue de lo que es dato comprobable, y lo que no pudo verificarse quedó marcado.</p>
+  <p>Preparado por Franklin León · Centro Bíblico Cajamarca (CBC) · Grupo de jóvenes Visión.</p>
+</footer>
+
+</div>
+
+<script>
+/* BLOQUE 7 · DICCIONARIO DE TÉRMINOS */
+window.GUIA_TERMINOS = [
+
+  { id: "alucinacion",
+    t:  "Alucinación (en IA)",
+    v:  ["alucinación","alucinaciones","alucina","alucinan","alucinar"],
+    d:  "Respuesta que suena segura y coherente pero es falsa o inventada. Ocurre porque un modelo de lenguaje produce el texto más probable, no porque compruebe hechos. El nombre es una metáfora: en psicología humana la alucinación es percibir algo que no existe; en IA es <i>afirmar</i> algo que no existe. Se puede contrastar con una fuente, y por eso conviene verificar.",
+    c:  "Tecnología" },
+
+  { id: "agi",
+    t:  "AGI (inteligencia artificial general)",
+    v:  ["AGI","inteligencia artificial general"],
+    d:  "Concepto de una IA capaz de aprender y razonar en cualquier tarea al nivel de una persona, y no solo en una tarea concreta. Hoy es un objetivo de investigación y de debate: no hay consenso sobre qué la define ni sobre si ya existe. Lo de «que se autoconozca y se autodomine» de las notas no forma parte de la definición habitual.",
+    c:  "Tecnología" },
+
+  { id: "algoritmo",
+    t:  "Algoritmo",
+    v:  ["algoritmo","algoritmos"],
+    d:  "Conjunto ordenado de pasos que una computadora sigue para resolver un problema. En el mensaje se usa en sentido amplio: el «sistema» que decide qué respuesta o qué contenido recibes.",
+    c:  "Tecnología" },
+
+  { id: "sesgo",
+    t:  "Sesgo (en IA)",
+    v:  ["sesgo","sesgos"],
+    d:  "Inclinación sistemática de un modelo, que viene de los datos con que se entrenó (producidos por personas) o de cómo se diseñó. No es lo mismo que alucinar: el sesgo tuerce el enfoque, la alucinación inventa el dato.",
+    c:  "Tecnología" },
+
+  { id: "prompt",
+    t:  "Prompt",
+    v:  ["prompt","prompts","promt"],
+    d:  "La instrucción o pregunta que se le da a una IA; la calidad de la respuesta depende mucho de ella. En el mensaje sirve de analogía: si tu «prompt» diario es la Biblia, tus decisiones se orientan por ella.",
+    c:  "Tecnología" },
+
+  { id: "llm",
+    t:  "Modelo de lenguaje (LLM)",
+    v:  ["modelo de lenguaje","modelos de lenguaje","LLM"],
+    d:  "Programa entrenado con enormes cantidades de texto para predecir la palabra siguiente; así redacta, resume y conversa. Es la tecnología detrás de los chatbots actuales y la que puede alucinar.",
+    c:  "Tecnología" },
+
+  { id: "josias",
+    t:  "Josías",
+    v:  ["Josías"],
+    d:  "Rey de Judá que comenzó a reinar a los 8 años y reinó 31 (2 Reyes 22:1). En su año 18 (≈ 622 a. C.) se halló el libro de la ley. Se le recuerda por su reforma religiosa (2 Reyes 23).",
+    c:  "Personaje" },
+
+  { id: "hilcias",
+    t:  "Hilcías",
+    v:  ["Hilcías"],
+    d:  "Sumo sacerdote en tiempos de Josías. Es quien informa haber hallado el libro de la ley en la casa de Jehová (2 Reyes 22:8).",
+    c:  "Personaje" },
+
+  { id: "safan",
+    t:  "Safán",
+    v:  ["Safán"],
+    d:  "Escriba (secretario) del rey Josías. Recibe el libro de manos de Hilcías, lo lee y luego lo lee ante el rey (2 Reyes 22:8-10).",
+    c:  "Personaje" },
+
+  { id: "hulda",
+    t:  "Hulda",
+    v:  ["Hulda"],
+    d:  "Profetisa que vivía en Jerusalén y a quien el rey mandó consultar tras oír el libro (2 Reyes 22:14). Su respuesta confirma el juicio anunciado y reconoce la humildad de Josías.",
+    c:  "Personaje" },
+
+  { id: "libro-ley",
+    t:  "Libro de la ley",
+    v:  ["libro de la ley"],
+    d:  "En 2 Reyes 22, el libro que se halló en el templo. El texto no precisa cuál era; muchos estudiosos lo identifican con Deuteronomio o con una parte de él.",
+    c:  "Pasaje" },
+
+  { id: "rasgar",
+    t:  "Rasgar los vestidos",
+    v:  ["rasgó sus vestidos","rasgar los vestidos"],
+    d:  "Gesto de duelo, angustia y arrepentimiento en el mundo bíblico. Josías lo hace al oír la ley (2 Reyes 22:11): entiende que su pueblo ha vivido lejos de lo que allí está escrito.",
+    c:  "Pasaje" },
+
+  { id: "escudrinar",
+    t:  "Escudriñar",
+    v:  ["escudriñar","escudriñad","escudriñaban","escudriñan"],
+    d:  "Examinar con detenimiento. En Juan 5:39 Jesús habla con quienes examinaban con esmero las Escrituras pero no llegaban a él: el estudio es bueno, pero su fin es conocerle.",
+    c:  "Pasaje" },
+
+  { id: "liberalismo",
+    t:  "Liberalismo teológico",
+    v:  ["liberalismo teológico","liberalismo"],
+    d:  "Corriente teológica moderna, con raíces en el siglo XIX (p. ej. Friedrich Schleiermacher), que reinterpreta la doctrina a la luz del pensamiento y la crítica modernos, muchas veces restando autoridad a la Escritura. En tus notas aparece como «liberalista?»: conviene confirmar con el orador qué quiso decir.",
+    c:  "Teología" },
+
+  { id: "evangelio-social",
+    t:  "Evangelio social",
+    v:  ["evangelio social"],
+    d:  "Dos sentidos. <b>En el mensaje</b>, según lo que te contaron: una fe de pertenencia, de grupo y participación, sin crecimiento propio y con la idea de que «ya no hay nada que hacer». <b>En la historia</b>: movimiento de fines del siglo XIX (Walter Rauschenbusch, 1861–1918) que puso el énfasis en transformar la sociedad. No son lo mismo; conviene aclarar a cuál te refieres.",
+    c:  "Teología" },
+
+  { id: "gracia-barata",
+    t:  "Gracia barata",
+    v:  ["gracia barata"],
+    d:  "Expresión de Dietrich Bonhoeffer (1937) para el perdón sin arrepentimiento ni seguimiento de Cristo: gracia que no cambia la vida. Se opone a la gracia costosa, que llama a seguir a Jesús. Describe bien el «Jesús murió, soy salvo y ya no tengo que hacer nada».",
+    c:  "Teología" },
+
+  { id: "infalible",
+    t:  "Infalibilidad de la Escritura",
+    v:  ["infalible","infalibilidad","inerrancia"],
+    d:  "Convicción cristiana de que la Escritura, como palabra de Dios, no enseña error. Es una afirmación de fe, no un dato de laboratorio, y se refiere a lo que Dios dijo; no garantiza que toda interpretación humana sea correcta.",
+    c:  "Teología" },
+
+  { id: "espiritu",
+    t:  "Espíritu Santo",
+    v:  ["Espíritu Santo"],
+    d:  "Persona de la Trinidad que, según Juan 16:13, guía a los creyentes a toda la verdad. En el primer mensaje: sin él la Biblia se lee sin intimidad, y por eso se le pide (Lucas 11:13).",
+    c:  "Teología" },
+
+  { id: "renovacion",
+    t:  "Renovación del entendimiento",
+    v:  ["renovación del entendimiento"],
+    d:  "Frase de Romanos 12:2: cambio de la manera de pensar por la acción de Dios, para dejar de moldearse por el mundo. El mensaje la usa como el «proceso» del ciclo diario.",
+    c:  "Pasaje" },
+
+  { id: "diocleciano",
+    t:  "Diocleciano",
+    v:  ["Diocleciano"],
+    d:  "Emperador romano (284–305). En 303 emitió el primer edicto de la «Gran Persecución»: mandaba destruir las Escrituras cristianas y los templos. La persecución terminó en 311 con el edicto de tolerancia de Galerio.",
+    c:  "Historia" }
+
+];
+
+/* BLOQUE 7b · REFERENCIAS BÍBLICAS Y SIGLAS
+   Clave = texto tal como aparece en la página, en minúsculas y sin espacios. */
+window.GUIA_REFERENCIAS = {
+
+  "2reyes22:3-11": ["2 Reyes 22:3-11 — RVR 1960",
+    "En el año 18 de Josías, el rey manda a Safán a Hilcías por el dinero de las reparaciones del templo. Hilcías informa que halló el libro de la ley, Safán lo lee y luego lo lee ante el rey, que rasga sus vestidos."],
+
+  "2reyes22:14-20": ["2 Reyes 22:14-20 — RVR 1960",
+    "Los enviados consultan a la profetisa Hulda. Ella confirma que el juicio vendrá por la desobediencia del pueblo, pero reconoce que el rey se humilló y le promete no ver el mal en su tiempo."],
+
+  "2reyes23:1-3": ["2 Reyes 23:1-3 — RVR 1960",
+    "Josías reúne al pueblo, lee el libro del pacto y hace pacto delante de Jehová de andar en pos de él y cumplir sus palabras; el pueblo se une al pacto."],
+
+  "2crónicas34:14-19": ["2 Crónicas 34:14-19 — RVR 1960",
+    "Relato paralelo del hallazgo del libro de la ley mientras se sacaba el dinero del templo. Safán lo lee ante el rey, y Josías rasga sus vestidos al oír sus palabras."],
+
+  "proverbios22:17-19": ["Proverbios 22:17-19 — RVR 1960",
+    "El sabio invita a inclinar el oído y aplicar el corazón a su sabiduría. Es agradable guardar esas palabras dentro de uno y tenerlas listas en los labios, con un propósito: que la confianza esté puesta en Jehová."],
+
+  "proverbios22:3": ["Proverbios 22:3 — RVR 1960",
+    "Contrasta al avisado, que ve el mal y se esconde, con los simples, que pasan de largo y cargan con el daño. Es la idea detrás del «necio que sigue adelante» de las notas."],
+
+  "salmo119:9": ["Salmo 119:9 — RVR 1960",
+    "Pregunta cómo puede limpiar el joven su camino y responde: guardando la palabra de Dios. Encaja con un mensaje dirigido a jóvenes."],
+
+  "salmo119:11": ["Salmo 119:11 — RVR 1960",
+    "El salmista dice que guardó la palabra en su corazón para no pecar contra Dios. Es el vínculo directo entre guardar la Biblia adentro y vencer el pecado."],
+
+  "salmo119:105": ["Salmo 119:105 — RVR 1960",
+    "La palabra de Dios es lámpara para los pies y lumbrera (en singular) para el camino. Ilumina el paso siguiente, más que todo el recorrido."],
+
+  "josué1:8": ["Josué 1:8 — RVR 1960",
+    "Se manda no apartar el libro de la ley de la boca y meditar en él de día y de noche, para guardar y hacer lo que está escrito."],
+
+  "juan5:39-40": ["Juan 5:39-40 — RVR 1960",
+    "Jesús dice a quienes examinan las Escrituras creyendo hallar en ellas vida eterna que ellas dan testimonio de él, y que no quieren venir a él para tener vida. Critica un estudio que no termina en Cristo."],
+
+  "lucas10:21": ["Lucas 10:21 — RVR 1960",
+    "Jesús se regocija en el Espíritu y da gracias al Padre porque ocultó estas cosas a sabios y entendidos y las reveló a los niños. El contraste es de actitud: autosuficiencia frente a dependencia sencilla."],
+
+  "lucas11:13": ["Lucas 11:13 — RVR 1960",
+    "Si los padres humanos saben dar buenas dádivas a sus hijos, cuánto más el Padre celestial dará el Espíritu Santo a los que se lo pidan."],
+
+  "juan16:13": ["Juan 16:13 — RVR 1960",
+    "Jesús promete que el Espíritu de verdad guiará a los discípulos a toda la verdad."],
+
+  "1corintios2:12-14": ["1 Corintios 2:12-14 — RVR 1960",
+    "Pablo dice que los creyentes recibieron el Espíritu de Dios para conocer lo que Dios les concedió, y que la persona natural no percibe las cosas del Espíritu."],
+
+  "hechos17:11": ["Hechos 17:11 — RVR 1960",
+    "Los de Berea reciben la palabra con solicitud y examinan cada día las Escrituras para ver si lo que oían era así. Modelo de verificación diaria con humildad."],
+
+  "2timoteo2:15": ["2 Timoteo 2:15 — RVR 1960",
+    "Pablo exhorta a Timoteo a presentarse a Dios aprobado, como obrero que usa bien la palabra de verdad. El estudio serio es parte del servicio."],
+
+  "2timoteo3:16": ["2 Timoteo 3:16 — RVR 1960",
+    "Toda la Escritura es inspirada por Dios y útil para enseñar, redargüir, corregir e instruir en justicia."],
+
+  "santiago1:22": ["Santiago 1:22 — RVR 1960",
+    "Manda ser hacedores de la palabra y no solamente oidores, engañándose a sí mismos."],
+
+  "santiago1:27": ["Santiago 1:27 — RVR 1960",
+    "La religión pura incluye visitar a huérfanos y viudas en su necesidad y guardarse sin mancha del mundo. Muestra que el cuidado del necesitado es bíblico."],
+
+  "santiago2:17": ["Santiago 2:17 — RVR 1960",
+    "La fe que no tiene obras está muerta en sí misma. Una fe real se nota en lo que hace."],
+
+  "efesios2:8-10": ["Efesios 2:8-10 — RVR 1960",
+    "Somos salvos por gracia, mediante la fe, no por obras; pero fuimos creados en Cristo para buenas obras que Dios preparó de antemano. La gracia salva y también produce fruto."],
+
+  "filipenses2:12-13": ["Filipenses 2:12-13 — RVR 1960",
+    "Pablo pide ocuparse en la propia salvación con temor y temblor, porque es Dios quien produce en nosotros tanto el querer como el hacer. Nuestro esfuerzo y la obra de Dios van juntos."],
+
+  "2pedro3:18": ["2 Pedro 3:18 — RVR 1960",
+    "Exhorta a crecer en la gracia y en el conocimiento de nuestro Señor y Salvador Jesucristo."],
+
+  "mateo24:35": ["Mateo 24:35 — RVR 1960",
+    "Jesús dice que el cielo y la tierra pasarán, pero sus palabras no pasarán."],
+
+  "isaías40:8": ["Isaías 40:8 — RVR 1960",
+    "La hierba se seca y la flor se marchita, pero la palabra de nuestro Dios permanece para siempre."],
+
+  "romanos12:2": ["Romanos 12:2 — RVR 1960",
+    "No conformarse a este siglo, sino transformarse por la renovación del entendimiento, para comprobar cuál es la voluntad de Dios, buena, agradable y perfecta."]
+
+};
+</script>
+
+<!-- BLOQUE 8 · MOTOR (no tocar) -->
+<script>
+(function(){
+"use strict";
+var TERMS = window.GUIA_TERMINOS || [];
+var EXTRA = window.GUIA_REFERENCIAS || {};
+
+var byId = {}; TERMS.forEach(function(t){ byId[t.id]=t; });
+
+/* ---------- 1. siglas: se leen del glosario del documento ---------- */
+var SYM = {}, SYMORDER = [];
+function symKey(t){ return (t||"").replace(/[\s\u00a0\u202f]/g,"").replace(/[.,;:]+$/,"").toLowerCase(); }
+(function(){
+  var dl = document.querySelector('[data-topanel="simbolos"] dl.gloss');
+  if(!dl) return;
+  var pend = [];
+  Array.prototype.forEach.call(dl.children, function(el){
+    if(el.tagName === "DT"){ pend.push(el); }
+    else if(el.tagName === "DD"){
+      pend.forEach(function(dt){
+        var parts = dt.innerHTML.split(/\s*,\s*(?![^<]*>)/);
+        parts.forEach(function(h){
+          var k = symKey(h.replace(/<[^>]+>/g,""));
+          if(k && !SYM[k]){ SYM[k] = {k:k, html:h.trim(), t:h.trim(), d:el.innerHTML, c:"Sigla"}; SYMORDER.push(k); }
+        });
+      });
+      pend = [];
+    }
+  });
+})();
+Object.keys(EXTRA).forEach(function(k){
+  if(!SYM[k]){ SYM[k] = {k:k, html:"", t:EXTRA[k][0], d:EXTRA[k][1], c:"Pasaje"}; SYMORDER.push(k); }
+});
+
+/* ---------- 2. tooltip ---------- */
+var tip = document.createElement("div");
+tip.id = "gltip"; tip.setAttribute("role","tooltip");
+tip.innerHTML = '<button class="close" type="button" aria-label="Cerrar">&#10005;</button><h4></h4><p></p><span class="cat"></span>';
+document.body.appendChild(tip);
+var tH=tip.querySelector("h4"), tP=tip.querySelector("p"), tC=tip.querySelector(".cat"), tX=tip.querySelector(".close");
+var current=null, pinned=false, hideT=null;
+
+function place(el){
+  var r = el.getBoundingClientRect();
+  tip.style.left="0px"; tip.style.top="0px";
+  var w=tip.offsetWidth, h=tip.offsetHeight, m=10;
+  var left = r.left + r.width/2 - w/2;
+  left = Math.max(m, Math.min(left, window.innerWidth - w - m));
+  var top = r.top - h - 8;
+  if(top < m) top = r.bottom + 8;
+  if(top + h > window.innerHeight - m) top = Math.max(m, window.innerHeight - h - m);
+  tip.style.left=left+"px"; tip.style.top=top+"px";
+}
+function show(el,t,d,c,pin){
+  if(hideT){clearTimeout(hideT);hideT=null;}
+  if(current && current!==el) current.classList.remove("on");
+  current=el; pinned=!!pin;
+  tH.innerHTML=t; tP.innerHTML=d; tC.innerHTML=c||""; tC.style.display=c?"":"none";
+  tip.classList.toggle("pinned",pinned); tip.classList.add("show");
+  el.classList.add("on"); place(el);
+}
+function hide(now){
+  if(pinned && !now) return;
+  if(hideT) clearTimeout(hideT);
+  hideT = setTimeout(function(){
+    tip.classList.remove("show","pinned");
+    if(current) current.classList.remove("on");
+    current=null; pinned=false;
+  }, now?0:90);
+}
+tX.addEventListener("click", function(){ hide(true); });
+tip.addEventListener("mouseenter", function(){ if(hideT){clearTimeout(hideT);hideT=null;} });
+tip.addEventListener("mouseleave", function(){ hide(); });
+document.addEventListener("click", function(e){
+  if(pinned && !tip.contains(e.target) && !e.target.closest(".gl")) hide(true);
+});
+window.addEventListener("scroll", function(){ if(current) place(current); }, {passive:true});
+window.addEventListener("resize", function(){ if(current) place(current); });
+
+function payload(el){
+  var id = el.getAttribute("data-gl");
+  if(id && byId[id]) return {t:byId[id].t, d:byId[id].d, c:byId[id].c};
+  var k = el.getAttribute("data-sym");
+  if(k && SYM[k]) return {t:SYM[k].t, d:SYM[k].d, c:SYM[k].c};
+  return null;
+}
+function wire(el){
+  if(el.__w) return; el.__w = 1;
+  el.tabIndex = 0; el.setAttribute("role","button");
+  el.addEventListener("mouseenter", function(){ var p=payload(el); if(p && !pinned) show(el,p.t,p.d,p.c,false); });
+  el.addEventListener("mouseleave", function(){ if(!pinned) hide(); });
+  el.addEventListener("focus", function(){ var p=payload(el); if(p) show(el,p.t,p.d,p.c,false); });
+  el.addEventListener("blur", function(){ if(!pinned) hide(); });
+  el.addEventListener("click", function(ev){
+    ev.preventDefault(); ev.stopPropagation();
+    var p=payload(el); if(!p) return;
+    if(pinned && current===el) hide(true); else show(el,p.t,p.d,p.c,true);
+  });
+  el.addEventListener("keydown", function(ev){
+    if(ev.key==="Enter"||ev.key===" "){ ev.preventDefault(); el.click(); }
+  });
+}
+
+/* ---------- 3. resaltado de terminos en el texto ---------- */
+var main = document.querySelector("main");
+var MAXHITS = 4, hits = {}, pats = [];
+TERMS.forEach(function(t){ hits[t.id]=0; t.v.forEach(function(v){ pats.push({id:t.id,v:v}); }); });
+pats.sort(function(a,b){ return b.v.length - a.v.length; });
+function esc(x){ return x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"); }
+var rx;
+try{ rx = new RegExp("(?<![\\p{L}\\p{N}_])(" + pats.map(function(p){return esc(p.v);}).join("|") + ")(?![\\p{L}\\p{N}_])","giu"); }
+catch(e){ rx = new RegExp("\\b(" + pats.map(function(p){return esc(p.v);}).join("|") + ")\\b","gi"); }
+var lookup = {}; pats.forEach(function(p){ var k=p.v.toLowerCase(); if(!(k in lookup)) lookup[k]=p.id; });
+
+var SKIP = {SCRIPT:1,STYLE:1,SVG:1,NOSCRIPT:1,H1:1,H2:1,CODE:1,DT:1,DD:1,CAPTION:1,TITLE:1,SUMMARY:1,KBD:1};
+function collect(root){
+  var out=[], w=document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode:function(n){
+      if(!n.nodeValue || !/\S/.test(n.nodeValue)) return NodeFilter.FILTER_REJECT;
+      var p=n.parentNode;
+      while(p && p!==root){
+        if(p.nodeType===1){
+          if(SKIP[p.tagName.toUpperCase()]) return NodeFilter.FILTER_REJECT;
+          if(p.classList && (p.classList.contains("gl")||p.classList.contains("mono")||p.classList.contains("eq")
+             ||p.classList.contains("sym")||p.classList.contains("glhint"))) return NodeFilter.FILTER_REJECT;
+          if(p.hasAttribute && p.hasAttribute("data-topanel")) return NodeFilter.FILTER_REJECT;
+        }
+        p=p.parentNode;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  var n; while((n=w.nextNode())) out.push(n);
+  return out;
+}
+if(main){
+  collect(main).forEach(function(node){
+    var txt=node.nodeValue; rx.lastIndex=0;
+    if(!rx.test(txt)) return;
+    rx.lastIndex=0;
+    var frag=document.createDocumentFragment(), last=0, m, changed=false;
+    while((m=rx.exec(txt))!==null){
+      var id=lookup[m[1].toLowerCase()];
+      if(!id || hits[id]>=MAXHITS) continue;
+      hits[id]++;
+      if(m.index>last) frag.appendChild(document.createTextNode(txt.slice(last,m.index)));
+      var sp=document.createElement("span");
+      sp.className="gl"; sp.setAttribute("data-gl",id); sp.textContent=m[1];
+      frag.appendChild(sp); wire(sp);
+      last=m.index+m[1].length; changed=true;
+    }
+    if(!changed) return;
+    if(last<txt.length) frag.appendChild(document.createTextNode(txt.slice(last)));
+    node.parentNode.replaceChild(frag,node);
+  });
+}
+
+/* ---------- 4. referencias y siglas: .sym exactos + envoltura dentro de formulas ---------- */
+if(main){
+  Array.prototype.forEach.call(main.querySelectorAll(".sym"), function(el){
+    if(el.closest("[data-topanel]")) return;
+    var k = symKey(el.textContent);
+    if(!SYM[k]) return;
+    el.setAttribute("data-sym",k); el.classList.add("gl"); wire(el);
+  });
+
+  var WRAPPABLE = SYMORDER.map(function(k){ return SYM[k]; })
+    .filter(function(s){ return s.html && (s.html.indexOf("<sub>")>-1 || /^[A-ZÁÉÍÓÚ]{2,4}$/.test(s.html)); })
+    .sort(function(a,b){ return b.html.length - a.html.length; });
+
+  Array.prototype.forEach.call(main.querySelectorAll(".eq, .mono"), function(el){
+    if(el.querySelector(".gl")) return;
+    var html = el.innerHTML, changed = false, n = 0;
+    WRAPPABLE.forEach(function(s){
+      if(n >= 6) return;
+      var i = html.indexOf(s.html);
+      if(i < 0) return;
+      if(html.lastIndexOf("<", i) > html.lastIndexOf(">", i)) return;
+      html = html.slice(0,i) + '<span class="gl" data-sym="'+s.k+'">' + s.html + '</span>' + html.slice(i+s.html.length);
+      changed = true; n++;
+    });
+    if(changed){ el.innerHTML = html; Array.prototype.forEach.call(el.querySelectorAll(".gl"), wire); }
+  });
+}
+Array.prototype.forEach.call(document.querySelectorAll(".glhint .gl"), wire);
+Array.prototype.forEach.call(document.querySelectorAll(".glhint .sym"), function(el){
+  var k = symKey(el.textContent);
+  if(!SYM[k]) return;
+  el.setAttribute("data-sym",k); el.classList.add("gl"); wire(el);
+});
+Array.prototype.forEach.call(document.querySelectorAll("main .gl[data-gl]"), wire);
+
+/* ---------- 5. panel lateral ---------- */
+function txtOf(el, drop){
+  var c = el.cloneNode(true);
+  (drop||[]).forEach(function(sel){ Array.prototype.forEach.call(c.querySelectorAll(sel), function(x){ x.remove(); }); });
+  return c.innerHTML.trim();
+}
+var btn = document.createElement("button");
+btn.id="navbtn"; btn.type="button";
+btn.setAttribute("aria-label","Abrir el índice");
+btn.setAttribute("aria-expanded","false");
+btn.innerHTML = '<span class="bars" aria-hidden="true">☰</span><span class="lbl">Índice</span>';
+document.body.appendChild(btn);
+
+var back = document.createElement("div"); back.id="navback"; document.body.appendChild(back);
+
+var panel = document.createElement("aside");
+panel.id="panel"; panel.setAttribute("aria-label","Navegación de la guía"); panel.setAttribute("aria-hidden","true");
+panel.innerHTML =
+  '<header><b>Navegación</b><button id="panelclose" type="button" aria-label="Cerrar">&#10005;</button></header>' +
+  '<div id="panelbody">' +
+    '<details class="pgrp" id="g-idx" open><summary>Contenido<span class="cnt"></span></summary><div class="pbody"><ol class="pnav"></ol></div></details>' +
+    '<details class="pgrp" id="g-fig"><summary>Figuras y tablas<span class="cnt"></span></summary><div class="pbody"><ul class="pfig"></ul></div></details>' +
+    '<details class="pgrp" id="g-glo"><summary>Glosario<span class="cnt"></span></summary>' +
+      '<div class="gsearchwrap"><input type="search" id="psearch" placeholder="Buscar término, sigla o pasaje…" aria-label="Buscar en el glosario">' +
+      '<div class="gmeta"><span id="pcount"></span><button type="button" id="pclear">limpiar</button></div></div>' +
+      '<div id="glist"></div>' +
+    '</details>' +
+  '</div>';
+document.body.appendChild(panel);
+
+function openPanel(focusSearch){
+  panel.classList.add("open"); back.classList.add("open");
+  panel.setAttribute("aria-hidden","false"); btn.setAttribute("aria-expanded","true"); btn.classList.add("away");
+  if(focusSearch){
+    document.getElementById("g-glo").open = true;
+    setTimeout(function(){ var s=document.getElementById("psearch"); if(s){ s.focus(); s.select(); } }, 180);
+  }
+}
+function closePanel(){
+  panel.classList.remove("open"); back.classList.remove("open");
+  panel.setAttribute("aria-hidden","true"); btn.setAttribute("aria-expanded","false"); btn.classList.remove("away");
+}
+btn.addEventListener("click", function(){ panel.classList.contains("open") ? closePanel() : openPanel(false); });
+back.addEventListener("click", closePanel);
+panel.querySelector("#panelclose").addEventListener("click", closePanel);
+document.addEventListener("keydown", function(e){
+  if(e.key === "Escape"){ if(pinned||tip.classList.contains("show")) hide(true); closePanel(); return; }
+  var t = e.target, typing = t && (t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.isContentEditable);
+  if(e.key === "/" && !typing){ e.preventDefault(); openPanel(true); }
+});
+
+/* --- indice --- */
+var ol = panel.querySelector("ol.pnav"), secs = [], links = [];
+Array.prototype.forEach.call(document.querySelectorAll("main section"), function(s){
+  if(s.hasAttribute("data-topanel")) return;
+  var h = s.querySelector(":scope > h2") || s.querySelector(":scope > details.fold > summary");
+  if(!h) return;
+  var label = txtOf(h, [".secnum", ".foldhint"]).replace(/^\s*[—–-]\s*/,"");
+  var li = document.createElement("li");
+  var a = document.createElement("a");
+  a.href = "#" + s.id; a.innerHTML = label;
+  a.addEventListener("click", function(){ closePanel(); });
+  li.appendChild(a); ol.appendChild(li);
+  secs.push(s); links.push(a);
+});
+panel.querySelector("#g-idx .cnt").textContent = secs.length;
+
+/* --- figuras y tablas --- */
+function clip(t, n){ return t.length > n ? t.slice(0, n-1).replace(/[\s,;·—-]+$/,"") + "…" : t; }
+function shortKey(raw, n){
+  var m = raw.match(/^Pizarra\s+(p\.\d+)/i);   if(m) return "Lám. " + m[1];
+  m = raw.match(/^Redibujo/i);                    if(m) return "Esquema " + n;
+  var cut = raw.split(/\s+[—–·]\s+/)[0].trim();
+  if(cut.length > 26) cut = cut.slice(0,25).trim() + "…";
+  return cut || ("Figura " + n);
+}
+var ul = panel.querySelector("ul.pfig"), nf=0, nt=0;
+var items = [];
+Array.prototype.forEach.call(document.querySelectorAll("main figure, main table"), function(el){
+  if(el.closest("[data-topanel]")) return;
+  var kind, key, desc;
+  if(el.tagName === "FIGURE"){
+    var fc = el.querySelector("figcaption"); if(!fc) return;
+    nf++; kind = "f";
+    var b = fc.querySelector("b");
+    var raw = b ? b.textContent.trim() : ("Figura " + nf);
+    key = shortKey(raw, nf);
+    desc = clip(txtOf(fc, ["b"]).replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim(), 95);
+    if(!el.id) el.id = "fig-" + nf;
+  } else {
+    var cp = el.querySelector("caption"); if(!cp) return;
+    nt++; kind = "t"; key = "Tabla " + nt;
+    desc = clip(cp.textContent.replace(/\s+/g," ").trim(), 95);
+    if(!el.id) el.id = "tab-" + nt;
+  }
+  items.push({kind:kind, id:el.id, key:key, desc:desc});
+});
+items.forEach(function(it){
+  var li = document.createElement("li");
+  li.innerHTML = '<a href="#'+it.id+'"><span class="k'+(it.kind==="t"?" t":"")+'">'+it.key+'</span><span class="tx">'+it.desc+'</span></a>';
+  li.querySelector("a").addEventListener("click", function(){ closePanel(); });
+  ul.appendChild(li);
+});
+panel.querySelector("#g-fig .cnt").textContent = nf + " fig · " + nt + " tab";
+
+/* --- glosario --- */
+var glist = panel.querySelector("#glist");
+function norm(x){ return x.normalize ? x.normalize("NFD").replace(/[\u0300-\u036f]/g,"") : x; }
+function addHead(t){ var d=document.createElement("div"); d.className="ghead"; d.textContent=t; glist.appendChild(d); return d; }
+var entries = [];
+function addItem(title, def, cat, hay){
+  var d = document.createElement("details");
+  d.className = "gi";
+  d.innerHTML = '<summary><span>'+title+'</span><span class="gcat">'+cat+'</span></summary><div class="gdef">'+def+'</div>';
+  glist.appendChild(d);
+  entries.push({el:d, hay:norm((hay||"").toLowerCase())});
+}
+var hT = addHead("Términos");
+var termSorted = TERMS.slice().sort(function(a,b){ return a.t.localeCompare(b.t,"es",{sensitivity:"base"}); });
+var firstTerm = entries.length;
+termSorted.forEach(function(t){
+  addItem(t.t, t.d, t.c, t.t + " " + t.v.join(" ") + " " + t.d.replace(/<[^>]+>/g," "));
+});
+var hS = addHead("Siglas y pasajes bíblicos");
+var firstSym = entries.length;
+SYMORDER.forEach(function(k){
+  var s = SYM[k];
+  addItem(s.t, s.d, s.c, s.t.replace(/<[^>]+>/g," ") + " " + k + " " + s.d.replace(/<[^>]+>/g," "));
+});
+var searchEl = panel.querySelector("#psearch"), countEl = panel.querySelector("#pcount");
+var emptyEl = document.createElement("div"); emptyEl.className="gempty"; emptyEl.hidden=true;
+emptyEl.textContent = "Sin resultados."; glist.appendChild(emptyEl);
+function refresh(){
+  var q = norm((searchEl.value||"").trim().toLowerCase()), n=0, nt2=0, ns=0;
+  entries.forEach(function(e,i){
+    var ok = !q || e.hay.indexOf(q) !== -1;
+    e.el.hidden = !ok;
+    if(ok){ n++; if(i<firstSym) nt2++; else ns++; }
+    if(!ok) e.el.open = false;
+  });
+  hT.hidden = nt2===0; hS.hidden = ns===0; emptyEl.hidden = n>0;
+  countEl.textContent = n + (n===1?" resultado":" resultados");
+}
+searchEl.addEventListener("input", refresh);
+panel.querySelector("#pclear").addEventListener("click", function(){ searchEl.value=""; refresh(); searchEl.focus(); });
+refresh();
+panel.querySelector("#g-glo .cnt").textContent = entries.length;
+
+/* --- los enlaces al glosario abren el panel --- */
+Array.prototype.forEach.call(document.querySelectorAll('a[href="#s12"], a[href="#s12t"]'), function(a){
+  a.setAttribute("href","#");
+  a.addEventListener("click", function(e){ e.preventDefault(); openPanel(true); });
+});
+/* --- quitar del cuerpo las secciones que ya viven en el panel --- */
+Array.prototype.forEach.call(document.querySelectorAll("[data-topanel]"), function(s){ s.remove(); });
+
+/* --- resaltado de la seccion actual --- */
+if("IntersectionObserver" in window && secs.length){
+  var vis = {};
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ vis[e.target.id] = e.isIntersecting ? e.intersectionRatio : 0; });
+    var best=null, bv=0;
+    secs.forEach(function(s){ var v=vis[s.id]||0; if(v>bv){ bv=v; best=s.id; } });
+    links.forEach(function(a){ a.classList.toggle("here", best && a.getAttribute("href")==="#"+best); });
+  }, {rootMargin:"-15% 0px -70% 0px", threshold:[0,.25,.5,1]});
+  secs.forEach(function(s){ io.observe(s); });
+}
+})();
+</script>
+
+<!-- BLOQUE 9 · LECTOR EN VOZ ALTA (Web Speech API) (no tocar) -->
+<script>
+(function(){
+  "use strict";
+  if(!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined"){
+    var warn = document.getElementById("ttsnosupport");
+    if(warn){ warn.style.display = "block"; warn.textContent = "Este navegador no admite lectura en voz alta."; }
+    return;
+  }
+
+  var header = document.querySelector("header.masthead");
+  var sections = Array.prototype.filter.call(document.querySelectorAll("main section"), function(s){
+    return !s.hasAttribute("data-topanel") && !s.hidden;
+  });
+  if(!header && !sections.length) return;
+
+  function headOf(s){ return s.querySelector(":scope > h2") || s.querySelector(":scope > details.fold > summary"); }
+  function titleOf(s){
+    var h = headOf(s);
+    if(!h) return "Sección";
+    var c = h.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll(".secnum,.foldhint"), function(x){ x.remove(); });
+    return (c.textContent||"").replace(/\s+/g," ").trim().replace(/^[—–-]\s*/,"") || "Sección";
+  }
+  function extractText(s){
+    var c = s.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll(".eqbox,.map,script,style,figure,table,.secnum"), function(x){ x.remove(); });
+    return (c.textContent||"").replace(/\s+/g," ").trim();
+  }
+  function extractIntro(h){
+    var parts = [];
+    var ey = h.querySelector(":scope > .eyebrow"), h1 = h.querySelector(":scope > h1"), dek = h.querySelector(":scope > .dek");
+    if(ey) parts.push(ey.textContent);
+    if(h1) parts.push(h1.textContent);
+    if(dek) parts.push(dek.textContent);
+    return parts.join(". ").replace(/\s+/g," ").trim();
+  }
+  function splitChunks(text, max){
+    max = max || 220;
+    var parts = text.match(/[^.!?;:\n]+[.!?;:\n]*/g) || (text ? [text] : []);
+    var chunks = [], cur = "";
+    parts.forEach(function(p){
+      p = p.trim(); if(!p) return;
+      if(cur && (cur.length + p.length + 1) > max){ chunks.push(cur); cur = p; }
+      else { cur = cur ? (cur + " " + p) : p; }
+    });
+    if(cur) chunks.push(cur);
+    return chunks;
+  }
+
+  var queue = [];
+  if(header){
+    var h1 = header.querySelector(":scope > h1");
+    queue.push({ el: header, head: h1, title: h1 ? h1.textContent.replace(/\s+/g," ").trim() : "Portada",
+      chunks: null, getText: function(){ return extractIntro(header); } });
+  }
+  sections.forEach(function(s){
+    queue.push({ el: s, head: headOf(s), title: titleOf(s), chunks: null,
+      getText: function(){ return extractText(s); } });
+  });
+
+  var state = { idx:-1, chunkIdx:0, playing:false, paused:false, rate:1 };
+  var voice = null;
+
+  function pickVoice(vs){
+    if(!vs || !vs.length) return null;
+    return vs.find(function(v){ return /^es-(419|PE|MX|AR|CL|CO|ES)/i.test(v.lang); })
+        || vs.find(function(v){ return /^es/i.test(v.lang); })
+        || vs[0];
+  }
+  var voicesList = [];
+  function refreshVoices(){
+    voicesList = speechSynthesis.getVoices() || [];
+    if(!voice || voicesList.indexOf(voice) === -1) voice = pickVoice(voicesList);
+    populateVoiceSelect();
+  }
+  if("onvoiceschanged" in speechSynthesis){
+    speechSynthesis.addEventListener("voiceschanged", refreshVoices);
+  }
+
+  /* --- UI --- */
+  var btn = document.createElement("button");
+  btn.id = "ttsbtn"; btn.type = "button";
+  btn.setAttribute("aria-label","Escuchar esta guía");
+  btn.innerHTML = '<span class="ic" aria-hidden="true">🔊</span><span class="lbl">Escuchar</span>';
+  document.body.appendChild(btn);
+
+  var bar = document.createElement("div");
+  bar.id = "ttsbar"; bar.setAttribute("role","region"); bar.setAttribute("aria-label","Reproductor de lectura");
+  bar.innerHTML =
+    '<button id="ttsPrev" type="button" aria-label="Anterior">⏮</button>' +
+    '<button id="ttsPlay" type="button" aria-label="Reproducir">▶</button>' +
+    '<button id="ttsNext" type="button" aria-label="Siguiente">⏭</button>' +
+    '<span id="ttsLabel">Toca play para escuchar</span>' +
+    '<select id="ttsVoice" aria-label="Voz de lectura"></select>' +
+    '<select id="ttsRate" aria-label="Velocidad de lectura">' +
+      '<option value=".85">0.85×</option><option value="1" selected>1×</option>' +
+      '<option value="1.25">1.25×</option><option value="1.5">1.5×</option></select>' +
+    '<button id="ttsClose" type="button" aria-label="Cerrar reproductor">✕</button>';
+  document.body.appendChild(bar);
+
+  var $play = bar.querySelector("#ttsPlay"), $prev = bar.querySelector("#ttsPrev"),
+      $next = bar.querySelector("#ttsNext"), $label = bar.querySelector("#ttsLabel"),
+      $voiceSel = bar.querySelector("#ttsVoice"),
+      $rate = bar.querySelector("#ttsRate"), $close = bar.querySelector("#ttsClose");
+
+  function populateVoiceSelect(){
+    $voiceSel.innerHTML = "";
+    if(!voicesList.length){
+      var opt = document.createElement("option");
+      opt.textContent = "Sin voces instaladas"; opt.value = "";
+      $voiceSel.appendChild(opt);
+      $voiceSel.disabled = true;
+      return;
+    }
+    $voiceSel.disabled = false;
+    var sorted = voicesList.map(function(v,i){ return {v:v,i:i}; }).sort(function(a,b){
+      var as = /^es/i.test(a.v.lang) ? 0 : 1, bs = /^es/i.test(b.v.lang) ? 0 : 1;
+      if(as !== bs) return as - bs;
+      return a.v.name.localeCompare(b.v.name);
+    });
+    sorted.forEach(function(entry){
+      var o = document.createElement("option");
+      o.value = String(entry.i);
+      o.textContent = entry.v.name + " (" + entry.v.lang + ")";
+      if(entry.v === voice) o.selected = true;
+      $voiceSel.appendChild(o);
+    });
+  }
+  $voiceSel.addEventListener("change", function(){
+    var chosen = voicesList[parseInt($voiceSel.value,10)];
+    if(chosen){
+      voice = chosen; errStreak = 0;
+      if(state.playing){ speechSynthesis.cancel(); speakChunk(); }
+    }
+  });
+
+  function openBar(){ bar.classList.add("open"); document.body.classList.add("has-ttsbar"); }
+  function closeBarUI(){ bar.classList.remove("open"); document.body.classList.remove("has-ttsbar"); }
+  function markHead(el, on){ if(el) el.classList.toggle("tts-current", !!on); }
+
+  function updateUI(){
+    $play.innerHTML = state.playing ? "⏸" : "▶";
+    $play.setAttribute("aria-label", state.playing ? "Pausar" : "Reproducir");
+    $prev.disabled = state.idx <= 0;
+    $next.disabled = state.idx === -1 ? false : state.idx >= queue.length - 1;
+    if(warnMsg){ $label.innerHTML = warnMsg; }
+    else if(state.idx === -1){ $label.innerHTML = "Toca play para escuchar"; }
+    else { $label.innerHTML = "<b>" + (state.idx+1) + "/" + queue.length + "</b> · " + queue[state.idx].title; }
+  }
+
+  var errStreak = 0, warnMsg = "", chainTimer = null;
+  function clearChainTimer(){ if(chainTimer){ clearTimeout(chainTimer); chainTimer = null; } }
+
+  function speakChunk(){
+    var item = queue[state.idx];
+    if(!item){ stopAll(); return; }
+    if(!item.chunks) item.chunks = splitChunks(item.getText ? item.getText() : extractText(item.el));
+    if(!item.chunks.length || state.chunkIdx >= item.chunks.length){
+      clearChainTimer();
+      chainTimer = setTimeout(function(){ goTo(state.idx + 1, true); }, 120);
+      return;
+    }
+    if(!voice && voicesList.length){ voice = pickVoice(voicesList); }
+    var u = new SpeechSynthesisUtterance(item.chunks[state.chunkIdx]);
+    u.lang = (voice && voice.lang) || "es-ES";
+    if(voice) u.voice = voice;
+    u.rate = state.rate;
+    u.onend = function(){
+      errStreak = 0;
+      if(!state.playing) return;
+      state.chunkIdx++;
+      clearChainTimer();
+      chainTimer = setTimeout(speakChunk, 90);
+    };
+    u.onerror = function(){
+      if(!state.playing) return;
+      errStreak++;
+      if(errStreak >= 3){
+        speechSynthesis.cancel();
+        state.playing = false; state.paused = false;
+        warnMsg = voicesList.length
+          ? "No se pudo reproducir voz. Elige otra voz en el selector ▾ y toca play de nuevo."
+          : "Tu navegador no tiene voces de lectura instaladas. En Android: Ajustes → Accesibilidad (o Sistema) → Salida de texto a voz → instala el motor de Google. Si usas un navegador distinto a Chrome, prueba abrir el archivo en Chrome.";
+        updateUI();
+        return;
+      }
+      state.chunkIdx++;
+      clearChainTimer();
+      chainTimer = setTimeout(speakChunk, 220);
+    };
+    speechSynthesis.speak(u);
+  }
+
+  function goTo(idx, auto){
+    clearChainTimer();
+    speechSynthesis.cancel();
+    markHead(queue[state.idx] && queue[state.idx].head, false);
+    if(idx < 0 || idx >= queue.length){ stopAll(); return; }
+    warnMsg = ""; errStreak = 0;
+    state.idx = idx; state.chunkIdx = 0; state.playing = true; state.paused = false;
+    markHead(queue[idx].head, true);
+    openBar(); updateUI();
+    if(!auto){ queue[idx].el.scrollIntoView({behavior:"smooth", block:"start"}); }
+    setTimeout(speakChunk, auto ? 0 : 60);
+  }
+
+  function nearestVisibleIndex(){
+    for(var i=0;i<queue.length;i++){
+      var r = queue[i].el.getBoundingClientRect();
+      if(r.bottom > 90) return i;
+    }
+    return 0;
+  }
+
+  function playPause(){
+    if(state.playing){ speechSynthesis.pause(); state.playing=false; state.paused=true; updateUI(); return; }
+    if(state.paused){ speechSynthesis.resume(); state.playing=true; state.paused=false; updateUI(); return; }
+    warnMsg = "";
+    goTo(state.idx === -1 ? nearestVisibleIndex() : state.idx);
+  }
+
+  function stopAll(){
+    clearChainTimer();
+    speechSynthesis.cancel();
+    markHead(queue[state.idx] && queue[state.idx].head, false);
+    state.idx=-1; state.chunkIdx=0; state.playing=false; state.paused=false;
+    updateUI();
+  }
+
+  btn.addEventListener("click", function(){
+    if(!bar.classList.contains("open")){ openBar(); if(state.idx===-1) updateUI(); }
+    else if(!state.playing && !state.paused){ closeBarUI(); }
+    else { playPause(); }
+  });
+  $play.addEventListener("click", playPause);
+  $prev.addEventListener("click", function(){ goTo(Math.max(0, state.idx - 1)); });
+  $next.addEventListener("click", function(){ goTo(state.idx + 1); });
+  $rate.addEventListener("change", function(){
+    state.rate = parseFloat($rate.value) || 1;
+    if(state.playing){ clearChainTimer(); speechSynthesis.cancel(); speakChunk(); }
+  });
+  $close.addEventListener("click", function(){ stopAll(); closeBarUI(); });
+  window.addEventListener("beforeunload", function(){ speechSynthesis.cancel(); });
+
+  refreshVoices();
+  setTimeout(function(){
+    if(!voicesList.length){
+      refreshVoices();
+      if(!voicesList.length){ warnMsg = "Este navegador no tiene voces de lectura instaladas todavía. Toca play igual: si tu Android instala el motor de voz, empezará a andar."; updateUI(); }
+    }
+  }, 1200);
+  updateUI();
+})();
+</script>
+
+<div id="ttsnosupport"></div>
+
+</body>
+</html>

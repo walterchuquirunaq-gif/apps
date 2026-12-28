@@ -1,0 +1,1020 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shalom · Transformados para Transformar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef0e8;--card:#f8f9f4;--ink:#1b2421;--muted:#5d6a64;--line:#cfd5c8;
+  --accent:#0e5a5f;--accent-soft:#d6e6e2;--verse:#0e5a5f;--verse-soft:#f8f9f4;
+  --me:#6b5600;--me-soft:#fbf0b4;--warn:#b8402b;--warn-soft:#fbeeea;
+  --study:#2d4f8f;--study-soft:#dde6f4;--hl:#ffe66b;--hl-ink:#1b2421;
+  --fs:18px;
+  --f-head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+    --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+    --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+    --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+  --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+  --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+  --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.72 var(--f-body);-webkit-font-smoothing:antialiased}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:700px;margin:0 auto;padding:64px 18px 120px}
+header{padding:48px 0 24px;margin-bottom:6px}
+.kicker{font:500 .85rem var(--f-head);color:var(--muted);margin:0 0 .6rem}
+h1{font:700 clamp(2.1rem,6.2vw,3.4rem)/1.04 var(--f-head);letter-spacing:-.02em;margin:0 0 .5rem}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--hl) 62% 92%,transparent 92%) no-repeat;background-size:100% 100%}
+.sub{color:var(--muted);font-size:1.05rem;margin:0}
+h2{font:700 1.65rem/1.14 var(--f-head);letter-spacing:-.01em;margin:0 0 1rem;display:flex;gap:.7rem;align-items:baseline}
+h2 .n{font:700 .95rem var(--f-head);color:var(--accent);min-width:1.4rem}
+h2 .say{margin-left:auto}
+section{padding:44px 0 8px;border-top:1px solid var(--line);scroll-margin-top:56px}
+p{margin:.6rem 0}
+ul,ol{padding-left:1.2rem;margin:.4rem 0 .8rem}
+li{margin:.3rem 0}
+a{color:var(--study)}
+.q{font-weight:600}
+.key{border-left:6px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:1.1rem 0;font:600 1.15rem/1.45 var(--f-head)}
+.me{margin:1.1rem 0;padding:.75rem 1rem;background:var(--me-soft);border-radius:3px 12px 12px 3px}
+.me b.tag{font:700 .8rem var(--f-head);color:var(--me)}
+.warn{margin:1.1rem 0;padding:.8rem 1rem;border:2px dashed var(--warn);border-radius:12px;font-size:.95rem}
+.warn b.tag{font:700 .8rem var(--f-head);color:var(--warn)}
+.study{margin:1.1rem 0;padding:.8rem 1rem;background:var(--study-soft);border-radius:3px 12px 12px 3px;font-size:.95rem}
+.study b.tag{font:700 .8rem var(--f-head);color:var(--study)}
+.verse{margin:1.4rem 0;padding:1.1rem 1.2rem 1.1rem 1.4rem;background:var(--verse-soft);border-radius:2px 14px 14px 2px;border-left:6px solid var(--verse);box-shadow:0 1px 0 var(--line)}
+.verse .r{font:700 .85rem var(--f-head);color:var(--verse);margin-bottom:.3rem}
+.verse p{margin:.1rem 0;font-size:1.1rem;line-height:1.7}
+.verse sup{font:700 .65rem var(--f-head);color:var(--verse);margin-right:.2rem}
+.hl{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/100% 70%;color:var(--hl-ink);padding:0 .05em}
+details{margin-top:6px;font-size:.92rem}
+summary{cursor:pointer;color:var(--verse);font:600 .85rem var(--f-head)}
+details p{font-family:var(--f-body)!important;font-size:.92rem!important;color:var(--muted)}
+.chains{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chain{border:1.5px solid var(--study);color:var(--study);background:transparent;border-radius:999px;padding:1px 10px;font:600 .78rem var(--f-head);cursor:pointer}
+.chain:hover{background:var(--study);color:var(--card)}
+.vref{color:var(--verse);font-weight:600;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit;font-weight:600}
+.g{border-bottom:2px dotted var(--study);cursor:help}
+.small{font-size:.85rem;color:var(--muted)}
+.draw{color:var(--muted);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.chip{background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-weight:500}
+.chip small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.pp{border-left:5px solid var(--c,var(--accent));padding:.1rem 0 .1rem .9rem;margin:.9rem 0}
+.pp>b:first-child{font:700 .85rem var(--f-head);color:var(--c,var(--accent));display:block}
+.pp ul{margin:.3rem 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font:500 .8rem var(--f-head);color:var(--muted);margin-top:18px}
+.legend span::before{content:"";display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.4rem;vertical-align:-1px}
+.l1::before{background:var(--accent)}.l2::before{background:var(--hl)}.l3::before{background:var(--warn)}.l4::before{background:var(--verse)}.l5::before{background:var(--study)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+nav.toc a{font:500 .8rem var(--f-head);text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+button{font:inherit;color:inherit}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font:600 .8rem var(--f-head)}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.say{background:none;border:1px solid var(--line);border-radius:999px;font:600 .72rem var(--f-head);padding:2px 9px;cursor:pointer;color:var(--muted)}
+.say:hover{color:var(--accent);border-color:var(--accent)}
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px;justify-content:flex-end;padding:10px 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .t{margin-right:auto;font:600 .85rem var(--f-head);color:var(--muted);align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:9px max(14px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.player .pfill{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.player .pfill svg{width:32px;height:38px;overflow:visible}
+.player .pfill .pct{font:600 .8rem var(--f-head);font-variant-numeric:tabular-nums;min-width:2.9em;color:var(--muted)}
+.player .pfill.completo svg{filter:drop-shadow(0 0 6px var(--hl))}
+.player .gota{opacity:0}
+.player .pfill.completo .gota{animation:gota 1.6s ease-in infinite}
+.player .pfill.completo .gota:nth-of-type(2){animation-delay:.8s}
+@keyframes gota{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+.player .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.player .pinfo{flex:1 1 220px;min-width:0}
+.player .now{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player input[type=range]{width:100%;accent-color:var(--accent);margin:4px 0 0}
+.player select{font:inherit;font-size:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 6px;max-width:200px}
+.player .btn.pri{width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:1rem}
+/* pestaña para plegar la barra de lectura */
+.player .ptab{order:-1;margin-left:auto;font:600 .75rem var(--f-head);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;color:var(--muted)}
+.player .ptab:hover{color:var(--accent);border-color:var(--accent)}
+.player.min{left:auto;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));flex-wrap:nowrap;gap:8px;padding:5px 8px 5px 12px;border:1px solid var(--line);border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.player.min>*:not(.pfill):not(.ptab){display:none}
+.player.min .pfill svg{width:20px;height:24px}
+.player.min .ptab{order:0;margin-left:0}
+body.pmin{padding-bottom:70px}
+@media (max-width:620px){.player{gap:4px 10px}.player .pinfo{order:3;flex-basis:100%}.player select{max-width:100px}#pVoice{display:none}.player .btn{padding:4px 9px}}
+code{overflow-wrap:anywhere}
+.reading{outline:3px solid var(--hl);outline-offset:3px;border-radius:8px;background-color:var(--hl)!important;color:var(--hl-ink)!important}
+.pop{position:absolute;z-index:40;max-width:min(420px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:12px 14px;font-size:.92rem;display:none}
+.pop.on{display:block}
+.pop h4{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pop .src{font-size:.75rem;color:var(--muted);margin-top:6px}
+.pop .list{max-height:50vh;overflow:auto;margin-top:6px}
+.pop .list div{padding:6px 0;border-bottom:1px solid var(--line)}
+.pop .list b{color:var(--verse)}
+.pop .x{float:right;background:none;border:0;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+dl.glos{margin:0}
+dl.glos dt{font-weight:700;margin-top:10px}
+dl.glos dd{margin:2px 0 0 0}
+dl.glos .src{font-size:.75rem;color:var(--muted)}
+.mem{font-size:1.1rem;line-height:1.9;background:var(--card);border-left:6px solid var(--verse);border-radius:2px 12px 12px 2px;padding:12px 14px}
+.mem .w{transition:.15s}
+.mem .w.h{color:transparent;background:var(--line);border-radius:4px;cursor:pointer}
+.quiz .qq{margin:14px 0 6px;font-weight:600}
+.quiz .opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
+.quiz .opt.ok{border-color:var(--verse);background:var(--accent-soft)}
+.quiz .opt.bad{border-color:var(--warn);background:var(--warn-soft)}
+.quiz .exp{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+.plan .d{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.plan .d b{min-width:84px;font-family:var(--f-head)}
+textarea{width:100%;min-height:120px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.toast{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font:600 .85rem var(--f-head);z-index:50;display:none}
+/* — capa de movimiento (todo en el propio archivo, sin internet) — */
+.prog{position:fixed;inset:0 0 auto 0;height:4px;z-index:60;pointer-events:none}
+.prog i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+body{padding-bottom:132px}
+.rail{display:none;position:fixed;z-index:25}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:block;text-decoration:none;color:var(--muted);font:500 .82rem/1.3 var(--f-head)}
+.rail a::before{content:"";display:inline-block;box-sizing:border-box;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.25s}
+.rail a.seen::before{border-color:var(--accent);background:var(--accent)}
+.rail a.now{color:var(--ink);font-weight:700}
+.rail a.now::before{transform:scale(1.35);box-shadow:0 0 0 4px var(--accent-soft)}
+/* paisaje que cambia: en la columna izquierda (pantallas anchas) o en una franja bajo la barra */
+.escena{position:relative;overflow:hidden;background:#cfd5c8}
+.escena svg{display:block;width:100%;height:100%}
+.escena .pie{position:absolute;left:10px;bottom:8px;right:10px;font:600 .72rem var(--f-head);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.65)}
+.escena stop{transition:stop-color 1.4s ease}
+.escena .an{transition:fill 1.4s ease,opacity 1.4s ease,transform 1.8s ease}
+.strip{position:fixed;top:var(--barh,50px);left:0;right:0;height:108px;z-index:15;border-bottom:1px solid var(--line)}
+.strip .escena{height:100%}
+body.sin-escena .strip{display:none}
+body:not(.sin-escena) .wrap{padding-top:176px}
+body:not(.sin-escena) section{scroll-margin-top:170px}
+@media (min-width:1240px){
+  .strip{display:none}
+  body:not(.sin-escena) .wrap{padding-top:64px}
+  body:not(.sin-escena) section{scroll-margin-top:56px}
+  .rail{display:block;top:78px;left:calc(50% - 350px - 230px);width:200px;max-height:calc(100vh - 220px);overflow:auto}
+  .rail .escena{width:200px;height:230px;border-radius:12px;margin-bottom:14px}
+  body.sin-escena .rail .escena{display:none}
+  .rail ol{position:relative;padding-left:30px}
+  .rail ol::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;background:var(--line)}
+  .rail .line{position:absolute;left:4px;top:8px;width:2px;background:var(--accent);height:0;transition:height .35s ease}
+  .rail a{position:relative;padding:.38rem 0}
+  .rail a::before{position:absolute;left:-30px;top:.62rem}
+}
+/* pausa para respirar */
+.pausa{margin:1.6rem 0;padding:26px 20px;border-radius:14px;background:#1b2240;color:#e7eaf6;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.pausa .circulo{width:84px;height:84px;will-change:transform;border-radius:50%;background:radial-gradient(circle,#f6d98e 0%,#c9a24c 55%,rgba(201,162,76,.15) 70%);transform:scale(.75)}
+.pausa h3{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pausa p{margin:0 0 10px;font-size:.95rem;color:#c5cbe4}
+.pausa .btn{background:#2b3563;color:#fff;border-color:#4a5590}
+.pausa .estado{font:600 .85rem var(--f-head);margin-left:10px;color:#f6d98e}
+@media (prefers-reduced-motion:no-preference){
+  .js h1 em{background-size:0% 100%;animation:draw 1.2s .3s cubic-bezier(.3,.7,.2,1) forwards}
+  @keyframes draw{to{background-size:100% 100%}}
+  .js h2{clip-path:inset(0 100% 0 0);transition:clip-path .7s cubic-bezier(.2,.7,.2,1)}
+  .js section.in h2{clip-path:inset(0 0 0 0)}
+  .js .pp{opacity:0;transform:translateX(-10px);transition:.45s ease}
+  .js .pp.in{opacity:1;transform:none}
+  .js .hl{background-size:0% 70%;transition:background-size 1.1s cubic-bezier(.3,.7,.2,1) .25s}
+  .js .verse.in .hl{background-size:100% 70%}
+}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .js .hl,.js .verse.in .hl{transition:none;background-size:0% 70%;animation:sweep linear both;animation-timeline:view();animation-range:entry 35% cover 52%}
+    @keyframes sweep{to{background-size:100% 70%}}
+    .js .verse p{animation:wake linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+    @keyframes wake{from{opacity:.35}to{opacity:1}}
+    .prog i{transform:scaleX(0);animation:fill linear both;animation-timeline:scroll(root)}
+    @keyframes fill{to{transform:scaleX(1)}}
+  }
+}
+@media (prefers-reduced-motion:reduce){.escena stop,.escena .an{transition:none}.player .pfill.completo .gota{animation:none}}
+@media (max-width:560px){.bar .t{display:none}}
+@media print{.bar,.player,.pop,nav.toc,.say,.noprint,.toast,.rail,.prog,.strip,.pausa{display:none!important}body{background:#fff;color:#000;padding-bottom:0}.wrap,body:not(.sin-escena) .wrap{padding-top:0}section{break-inside:avoid;border-top:0}.js h2,.js .pp{clip-path:none;opacity:1;transform:none}.js .hl{background-size:100% 70%;animation:none}.js .verse p{animation:none;opacity:1}.mem .w.h{color:inherit;background:none}}
+/* ---------- complemento Shalom / rebaño ---------- */
+h2 .min{font:500 .75rem Inter,sans-serif;color:var(--muted);white-space:nowrap}
+.guion{border-left:3px dashed var(--accent);padding:6px 14px;margin:12px 0;font-family:Fraunces,Georgia,serif;font-size:1.04rem}
+.guion::before{content:"Dilo así";display:block;font:600 .7rem Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.me textarea{min-height:84px;margin-top:8px}
+.steps{counter-reset:st;list-style:none;padding:0}
+.steps li{counter-increment:st;position:relative;padding-left:2.1rem;margin:.6rem 0}
+.steps li::before{content:counter(st);position:absolute;left:0;top:.05rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent);color:#fff;font:700 .8rem/1.5rem Inter,sans-serif;text-align:center}
+.ask{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0}
+.ask .k{font:600 .7rem Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ask p{margin:.2rem 0;font-weight:600}
+.ask details{margin-top:4px}
+.prayer{background:var(--verse-soft);border-radius:10px;padding:12px 16px;margin:12px 0;font-family:Fraunces,Georgia,serif;font-style:italic}
+.card-resp{border:2px dashed var(--line);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:.95rem}
+/* seguimiento de personas */
+.track .tools{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.track .tools label.btn{display:inline-flex;align-items:center}
+.track .stat{font-size:.85rem;color:var(--muted);margin:4px 0 8px}
+.track .p{border:1px solid var(--line);border-radius:12px;padding:10px;margin:8px 0;background:var(--bg);display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center}
+.track .p.done{opacity:.72}
+.track input[type=text],.track select{width:100%;min-width:0;font:inherit;font-size:.9rem;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.track input[data-k="n"]{font-weight:600}
+.track .cks{display:flex;gap:10px;flex-wrap:wrap}
+.track label.ck{display:flex;gap:5px;align-items:center;font-size:.85rem;white-space:nowrap}
+.track .del{background:none;border:1px solid transparent;border-radius:999px;color:var(--muted);cursor:pointer;font-size:.9rem;padding:2px 8px}
+.track .del.arm{border-color:#b54a3a;color:#b54a3a}
+.track .row2{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}
+.track .row2 label span{display:block;font-size:.72rem;color:var(--muted);margin-bottom:2px}
+.sp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.track .falta{font-size:.72rem;font-weight:600;color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:1px 8px;white-space:nowrap}
+.btn.arm{border-color:#b54a3a;color:#b54a3a}
+/* cronómetro */
+.timer{position:fixed;top:58px;right:12px;z-index:25;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.18);padding:10px 12px;width:min(270px,calc(100% - 24px));display:none}
+.timer.on{display:block}
+.timer .tm-now{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer .tm-time{font:700 1.9rem/1.2 Inter,sans-serif;font-variant-numeric:tabular-nums}
+.timer .tm-time small{font-size:.75rem;font-weight:500;color:var(--muted);margin-left:8px}
+.timer.over .tm-time span{color:#b54a3a}
+.timer .bar2{height:5px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:4px}
+.timer .bar2 i{display:block;height:100%;width:0;background:var(--accent)}
+.timer.over .bar2 i{background:#b54a3a}
+.timer .row{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+@media (max-width:560px){.bar{gap:4px;padding:10px 8px}.bar .btn{padding:5px 9px}
+  .track .p{grid-template-columns:minmax(0,1fr) auto}.track .p input[data-k="n"]{order:1}.track .del{order:2}.track .cks{order:3;grid-column:1/-1}.track .row2{order:4}}
+@media print{
+  .timer,.track{display:none!important}
+  body.only-hoja .wrap>:not(.hoja){display:none!important}
+  body.only-hoja .study,body.only-hoja .chains,body.only-hoja details,body.only-hoja .me,body.only-hoja .warn,body.only-hoja .noprint{display:none!important}
+  body.only-hoja section{border:0;padding:4px 0;margin:0 0 6px;break-inside:auto}
+  body.only-hoja .ask{padding:4px 10px;margin:4px 0;break-inside:avoid}
+  body.only-hoja .verse{padding:8px 10px;margin:6px 0}
+  body.only-hoja table td,body.only-hoja table th{padding:3px 4px}
+  body.only-hoja h2{margin-bottom:.3rem}
+  body.only-hoja header{padding:0 0 6px;margin-bottom:6px}
+  body.only-hoja .legend{display:none}
+}
+
+</style><meta name="robots" content="noindex">
+</head><body>
+<div class="bar">
+  <span class="t">Shalom · Transformados para Transformar</span>
+  <button class="btn pri" id="playAll" title="Escuchar todo el mensaje">🔊 Escuchar</button>
+  <button class="btn" onclick="tmToggle()" title="Cronómetro por partes">⏱</button>
+  <button class="btn" onclick="printHoja()" title="Imprimir solo el bosquejo">🖨</button>
+  <button class="btn" onclick="fontStep(-1)" title="Letra más pequeña">A−</button>
+  <button class="btn" onclick="fontStep(1)" title="Letra más grande">A+</button>
+  <button class="btn" onclick="toggleTheme()" title="Modo claro / oscuro">☀︎/☾</button>
+</div>
+<div class="wrap">
+<header class="hoja">
+  <div class="kicker">Shalom · Mensaje evangelístico</div>
+  <h1>Transformados para Transformar</h1>
+  <div class="sub">Génesis 32:22-32 · Jacob · 28 minutos · para chicos de secundaria, creyentes y no creyentes</div>
+  <div class="legend"><span class="l1">Idea y guion</span><span class="l2">Tu parte (la llenas tú)</span><span class="l4">Versículo</span><span class="l5">Estudio (solo para ti)</span><span class="l3">Cuidado</span></div>
+  <p class="small noprint">Toca las palabras <span class="g" data-g="subrayado">subrayadas</span> para ver qué significan y las citas para leerlas. ⏱ abre el cronómetro por partes y 🖨 imprime solo el bosquejo de una página.</p>
+</header>
+<nav class="toc"><a href="#s0">Plan</a><a href="#s1">1 Gancho</a><a href="#s2">2 Texto</a><a href="#s3">3 Explicación</a><a href="#s4">4 Aplicación</a><a href="#s5">5 Invitación</a><a href="#seg">Después</a><a href="#bosq">Bosquejo</a><a href="#rep">Trivia</a><a href="#plan">5 días</a><a href="#glo">Glosario</a><a href="#ver">Verificación</a></nav>
+
+<section id="s0"><h2>En una frase <button class="say">🔊</button></h2>
+  <div class="key">El cambio lo hace Dios en nosotros, y por eso la gloria es solo para Él. Nosotros nos esforzamos, pero apoyados en Él. Nos cambia porque nos quiere y para que otros lo conozcan.</div>
+  <p><b>Versículo central (lo elegí yo):</b> <button class="vref" data-ref="2 Corintios 5:17">2 Co 5:17</button>. Dice «nueva criatura» (transformados) y los versos siguientes, 18 a 20, dicen «embajadores» (para transformar). Cubre las dos mitades del título.</p>
+  <table>
+    <tr><th>Parte</th><th>Tiempo</th><th>Para qué</th></tr>
+    <tr><td>1. Gancho</td><td>4 min</td><td>Deja abierta una pregunta: ¿una persona puede cambiar de verdad?</td></tr>
+    <tr><td>2. Texto</td><td>3 min</td><td>Se lee la noche de Jacob junto al río, con voluntarios.</td></tr>
+    <tr><td>3. Explicación</td><td>10 min</td><td>Tres ideas del texto, cada una con una frase fácil de recordar.</td></tr>
+    <tr><td>4. Aplicación</td><td>5 min</td><td>Qué significa para quien todavía no sigue a Jesús, y un reto para quien ya lo sigue.</td></tr>
+    <tr><td>5. Invitación</td><td>6 min</td><td>El evangelio claro y una respuesta libre, sin presión.</td></tr>
+  </table>
+  <div class="grid">
+    <div class="chip">Materiales<span class="sp">. </span><small>Papelitos y lapiceros (uno por chico), y los papelitos de respuesta del final.</small></div>
+    <div class="chip">Para quien no cree<span class="sp">. </span><small>No tienes que arreglarte primero: Dios empieza contigo tal como eres, y Él hace el cambio.</small></div>
+    <div class="chip">Para quien ya cree<span class="sp">. </span><small>Esfuérzate, pero apoyado en Dios, y dale a Él la gloria.</small></div>
+    <div class="chip">Versículo<span class="sp">. </span><small><button class="vref" data-ref="2 Corintios 5:17">2 Co 5:17</button>, para memorizarlo juntos.</small></div>
+  </div>
+</section>
+
+<section id="s1"><h2><span class="n">1</span> Gancho <span class="min">4 min</span> <button class="say">🔊</button></h2>
+  <p><b>Dinámica: «¿Cómo te dicen?».</b> Pide voluntarios (nadie obligado). Cada uno dice un apodo que le han puesto, de cariño o de broma, y si le gusta o no. Empieza tú con el tuyo para romper el hielo.</p>
+  <div class="warn"><b class="tag">Cuidado:</b> no dejes que se repitan apodos que duelan o que se rían de alguien. Si sale uno hiriente, corta con cariño: «Ese nombre no define a nadie aquí». Quien no quiera hablar, simplemente no habla.</div>
+  <div class="guion">Un apodo se pega rápido y cuesta quitarlo. A veces nos define más que nuestro nombre real: «el flojo», «la callada», «el pesado», «la mentirosa». Hoy les cuento de un chico, bueno, un hombre, al que le pusieron un nombre al nacer, y ese nombre terminó describiendo cómo vivió. Su nombre era Jacob. Y una noche, solo, junto a un río, alguien le cambió ese nombre.</div>
+  <p class="q">¿Una persona puede cambiar de verdad, o solo cambia de disfraz?</p>
+  <p class="small">Plan B si no hay tiempo: salta la dinámica y lee el guion directo; la pregunta abre igual.</p>
+  <div class="me"><b class="tag">Tu parte, opcional (1 min):</b> un apodo o una etiqueta que tú cargaste cuando eras más joven, o un cambio que viste en alguien. No la inventé: escríbela aquí si quieres usarla.
+    <textarea data-save="exp1" placeholder="Mi experiencia…"></textarea></div>
+</section>
+
+<section id="s2"><h2><span class="n">2</span> Texto <span class="min">3 min</span> <button class="say">🔊</button></h2>
+  <p>Lee Génesis 32:24-30 con tres voluntarios: uno narrador, uno que hace de Jacob y otro que hace del varón. Se entiende mejor en la NTV, ábrela en el cuadro de abajo.</p>
+  <div class="verse"><div class="r">Génesis 32:24-30 · RVR1960</div><p><sup>24</sup>Así se quedó Jacob solo; y luchó con él un varón hasta que rayaba el <span class="g" data-g="alba">alba</span>. <sup>25</sup>Y cuando el varón vio que no podía con él, tocó en el sitio del <span class="g" data-g="encaje">encaje</span> de su muslo, y se descoyuntó el muslo de Jacob mientras con él luchaba. <sup>26</sup>Y dijo: Déjame, porque raya el alba. Y Jacob le respondió: No te dejaré, si no me <span class="g" data-g="bendicion">bendices</span>. <sup>27</sup>Y el varón le dijo: ¿Cuál es tu nombre? Y él respondió: Jacob. <sup>28</sup>Y el varón le dijo: No se dirá más tu nombre Jacob, sino <span class="g" data-g="israel">Israel</span>; porque has luchado con Dios y con los hombres, y has vencido. <sup>29</sup>Entonces Jacob le preguntó, y dijo: Declárame ahora tu nombre. Y el varón respondió: ¿Por qué me preguntas por mi nombre? Y lo bendijo allí. <sup>30</sup>Y llamó Jacob el nombre de aquel lugar, <span class="g" data-g="peniel">Peniel</span>; porque dijo: Vi a Dios cara a cara, y fue librada mi alma.</p><details><summary>Leer en NTV (más fácil para los chicos)</summary><p><sup>24</sup>Entonces Jacob se quedó solo en el campamento, y llegó un hombre y luchó con él hasta el amanecer. <sup>25</sup>Cuando el hombre vio que no ganaría el combate, tocó la cadera de Jacob y la dislocó. <sup>26</sup>Luego el hombre le dijo: —¡Déjame ir, pues ya amanece! —No te dejaré ir a menos que me bendigas —le dijo Jacob. <sup>27</sup>—¿Cómo te llamas? —preguntó el hombre. —Jacob —contestó él. <sup>28</sup>—Tu nombre ya no será Jacob —le dijo el hombre—. De ahora en adelante, serás llamado Israel, porque has luchado con Dios y con los hombres, y has vencido. <sup>29</sup>—Por favor, dime cuál es tu nombre —le dijo Jacob. —¿Por qué quieres saber mi nombre? —respondió el hombre. Entonces bendijo a Jacob allí. <sup>30</sup>Jacob llamó a aquel lugar Peniel (que significa rostro de Dios), porque dijo: He visto a Dios cara a cara, y sin embargo conservo la vida.</p></details></div>
+  <div class="study"><b class="tag">Contexto en 30 segundos (MacArthur):</b> la nota sobre 32:22-32 dice que esta lucha de toda una noche en Peniel termina con un cambio de nombre para Jacob «a sus noventa y siete años de edad» y con un nombre nuevo para el lugar; la cojera sirvió de recordatorio. La nota sobre 33:3-4 habla de «veintiún años de separación atormentada» entre los hermanos. Lo que sigue lo agrego yo (explicación de Claude), con el texto: Jacob se había ido de su casa porque engañó a su hermano (<button class="vref" data-ref="Génesis 27:35-36">Gn 27:35-36</button>), y ahora volvía. Sus mensajeros le avisan que Esaú viene con cuatrocientos hombres (<button class="vref" data-ref="Génesis 32:6-7">Gn 32:6-7</button>) y Jacob «tuvo gran temor».</div>
+  <div class="guion">Imagínate que le hiciste una trampa grande a tu mejor amigo, te fuiste lejos por años, y ahora te cuentan que viene a tu encuentro con cuatrocientos tipos. Eso sentía Jacob. Mandó a su familia al otro lado del río y se quedó solo, de noche. Ahí empieza lo que vamos a leer.</div>
+</section>
+
+<section id="s3"><h2><span class="n">3</span> Explicación <span class="min">10 min</span> <button class="say">🔊</button></h2>
+  <h3>a) Jacob era «el tramposo», y aun así Dios se quedó con él <span class="small">(Gn 25:26; 27:36; 28:15)</span></h3>
+  <ul>
+    <li>Al nacer, Jacob salió «trabada su mano al <span class="g" data-g="calcanar">calcañar</span> de Esaú; y fue llamado su nombre Jacob» (<button class="vref" data-ref="Génesis 25:26">Gn 25:26</button>). Años después Esaú dice: «Bien llamaron su nombre Jacob, pues ya me ha <span class="g" data-g="suplantar">suplantado</span> dos veces» (<button class="vref" data-ref="Génesis 27:36">Gn 27:36</button>). Primero la <span class="g" data-g="primogenitura">primogenitura</span>, luego la bendición.</li>
+    <li>La nota de MacArthur sobre 32:28 dice que el nombre Jacob significa «asidor de talón» o «engañador». Ojo: el texto no esconde sus errores.</li>
+    <li>Pero mira lo que pasó antes de que Jacob cambiara: huyendo, solo, dormido en el camino, Dios le dijo «yo estoy contigo, y te guardaré por dondequiera que fueres» (<button class="vref" data-ref="Génesis 28:15">Gn 28:15</button>). Dios no esperó a que Jacob fuera bueno para acercarse (esto es lectura de Claude; el texto solo cuenta que Dios habló así).</li>
+  </ul>
+  <div class="key">Dios no espera que seas bueno para acercarse a ti.</div>
+  <div class="chains"><button class="chain" data-chain="2808">2808 · Nombres cambiados</button></div>
+
+  <h3>b) En Peniel, Dios le cambió el nombre y le dejó una marca <span class="small">(Gn 32:24-31)</span></h3>
+  <ul>
+    <li>Jacob se queda «solo» y lucha toda la noche (<button class="vref" data-ref="Génesis 32:24">Gn 32:24</button>). Cuando amanece, no suelta: «No te dejaré, si no me bendices» (<button class="vref" data-ref="Génesis 32:26">v. 26</button>). Estaba asustado y se agarró de Dios.</li>
+    <li>Entonces el varón le pregunta: «¿Cuál es tu nombre?» y Jacob responde «Jacob» (<button class="vref" data-ref="Génesis 32:27">v. 27</button>). Dios ya lo sabía. Explicación de Claude: decir su nombre era decir quién había sido, sin esconderse. Y justo ahí viene el cambio: «No se dirá más tu nombre Jacob, sino Israel» (<button class="vref" data-ref="Génesis 32:28">v. 28</button>). Según MacArthur, Israel significa «peleador de Dios» o «él pelea con Dios».</li>
+    <li><b>Fíjate quién hace el cambio.</b> Jacob sí puso de su parte: no soltó a Dios en toda la noche. Pero no se puso el nombre nuevo: se lo dio Dios («No se dirá más tu nombre Jacob, sino Israel», v. 28) y se lo repitió en Bet-el (<button class="vref" data-ref="Génesis 35:9-10">Gn 35:9-10</button>). Antes, Jacob había intentado salirse con la suya con sus propias mañas. Explicación de Claude: lo que Dios tocó fue su cadera, justo la parte con que luchaba, y la cojera le recordaba que el cambio no venía de su fuerza.</li>
+    <li>Jacob dice «Vi a Dios cara a cara, y fue librada mi alma» (<button class="vref" data-ref="Génesis 32:30">v. 30</button>) y «cojeaba de su cadera» (<button class="vref" data-ref="Génesis 32:31">v. 31</button>). El cambio fue real, y dejó huella.</li>
+  </ul>
+  <div class="key">Dios cambia tu nombre cuando le dices quién eres de verdad, y el cambio lo hace Él.</div>
+  <div class="study"><b class="tag">Para ti (MacArthur):</b> sobre 32:24, MacArthur dice que el nombre Peniel («rostro de Dios») y Oseas 12:4 identifican al varón con el Ángel de Jehová, una aparición del Señor Jesucristo antes de nacer. Es su lectura; hay otras. A los chicos basta decirles lo que dijo Jacob: «Vi a Dios cara a cara» (<button class="vref" data-ref="Oseas 12:3-4">Os 12:3-4</button>).</div>
+
+  <h3>c) Cambiado para bendecir a otros <span class="small">(Gn 33:4; 35:2-4; 28:14)</span></h3>
+  <ul>
+    <li>Jacob temía a Esaú, pero «Esaú corrió a su encuentro y le abrazó, y se echó sobre su cuello, y le besó; y lloraron» (<button class="vref" data-ref="Génesis 33:4">Gn 33:4</button>). MacArthur, en 33:3-4, dice que los hermanos quedaron reconciliados; en 33:10 dice que Dios había cambiado a Esaú.</li>
+    <li>Después Dios lo manda a Bet-el, y Jacob dice a su familia: «Quitad los dioses ajenos que hay entre vosotros» (<button class="vref" data-ref="Génesis 35:1-4">Gn 35:2</button>). El cambio de Jacob empezó a alcanzar a los de su casa. MacArthur lo llama «consagración del corazón al Señor».</li>
+    <li>Y desde el principio Dios había dicho que «todas las familias de la tierra serán benditas en ti» (<button class="vref" data-ref="Génesis 28:14">Gn 28:14</button>). El cambio no era solo para él.</li>
+  </ul>
+  <div class="key">Dios no te cambia solo para ti: te cambia para que otros lo noten.</div>
+
+  <h3>Cierre: <button class="vref" data-ref="2 Corintios 5:17-20">2 Corintios 5:17-20</button></h3>
+  <div class="verse"><div class="r">2 Corintios 5:17-20 · RVR1960</div><p><sup>17</sup>De modo que si alguno está en Cristo, <span class="g" data-g="criatura">nueva criatura</span> es; las cosas viejas pasaron; he aquí todas son hechas nuevas. <sup>18</sup>Y todo esto proviene de Dios, quien nos <span class="g" data-g="reconciliar">reconcilió</span> consigo mismo por Cristo, y nos dio el ministerio de la reconciliación; <sup>19</sup>que Dios estaba en Cristo reconciliando consigo al mundo, no tomándoles en cuenta a los hombres sus pecados, y nos encargó a nosotros la palabra de la reconciliación. <sup>20</sup>Así que, somos <span class="g" data-g="embajadores">embajadores</span> en nombre de Cristo, como si Dios rogase por medio de nosotros; os rogamos en nombre de Cristo: Reconciliaos con Dios.</p><details><summary>Leer en NTV</summary><p><sup>17</sup>Esto significa que todo el que pertenece a Cristo se ha convertido en una persona nueva. La vida antigua ha pasado, ¡una nueva vida ha comenzado! <sup>18</sup>Y todo esto es un regalo de Dios, quien nos trajo de vuelta a sí mismo por medio de Cristo. Y Dios nos ha dado la tarea de reconciliar a la gente con él. <sup>19</sup>Pues Dios estaba en Cristo reconciliando al mundo consigo mismo, no tomando más en cuenta el pecado de la gente. Y nos dio a nosotros este maravilloso mensaje de reconciliación. <sup>20</sup>Así que somos embajadores de Cristo; Dios hace su llamado por medio de nosotros. Hablamos en nombre de Cristo cuando les rogamos: ¡Vuelvan a Dios!</p></details></div>
+  <h3>La gloria es para Dios</h3>
+  <div class="verse"><div class="r">Filipenses 2:13 · RVR1960</div><p><sup>13</sup>porque Dios es el que en vosotros produce así el querer como el hacer, por su buena voluntad.</p><details><summary>Leer en NTV</summary><p><sup>13</sup>Pues Dios trabaja en ustedes y les da el deseo y el poder para que hagan lo que a él le agrada.</p></details></div>
+  <ul>
+    <li><b>Dios sí quiere que te esfuerces.</b> «Mira que te mando que te esfuerces y seas valiente… porque Jehová tu Dios estará contigo» (<button class="vref" data-ref="Josué 1:9">Jos 1:9</button>). La razón para esforzarte es que Dios va contigo.</li>
+    <li>Pablo lo junta: «ocupaos en vuestra salvación» (<button class="vref" data-ref="Filipenses 2:12">Fil 2:12</button>) y enseguida «Dios es el que en vosotros produce así el querer como el hacer» (<button class="vref" data-ref="Filipenses 2:13">Fil 2:13</button>). Tú te esfuerzas y Dios obra; hasta el deseo de cambiar viene de Él.</li>
+    <li>Pablo mismo dice «he trabajado más que todos ellos; pero no yo, sino la gracia de Dios conmigo» (<button class="vref" data-ref="1 Corintios 15:10">1 Co 15:10</button>). Trabajó mucho, y no se atribuyó el mérito.</li>
+    <li>«El que comenzó en vosotros la buena obra, la perfeccionará» (<button class="vref" data-ref="Filipenses 1:6">Fil 1:6</button>). Él empieza y Él termina.</li>
+    <li>Y 2 Co 5:18 lo dice así: «todo esto proviene de Dios». Por eso Ef 2:9 termina con «para que nadie se gloríe».</li>
+  </ul>
+  <div class="key">Tú te esfuerzas, pero Dios es quien cambia; por eso la gloria es suya.</div>
+  <div class="chains"><button class="chain" data-chain="4033">4033 · Regeneración</button> <button class="chain" data-chain="3260">3260 · Reconciliación</button></div>
+  <div class="guion">Jacob tuvo un cambio de nombre. Hoy Dios ofrece algo más grande: una vida nueva en Cristo. «Si alguno está en Cristo, nueva criatura es». Y Dios no nos guarda ese regalo para nosotros: nos hace sus embajadores, como Jacob que volvió a abrazar a su hermano. Y todo esto lo hace Dios en nosotros; por eso la gloria es solo para Él. Esto vale para todos, porque todos nos hemos perdido alguna vez.</div>
+  <div class="warn"><b class="tag">Para ti:</b> tres riesgos. (1) No presentes a Jacob como ejemplo a copiar: el texto cuenta sus engaños y después sus errores (por ejemplo, amó a José «más que a todos sus hijos», <button class="vref" data-ref="Génesis 37:3">Gn 37:3</button>). El héroe del pasaje es Dios. (2) No digas «cambia y todos te recibirán bien»; Esaú reaccionó así porque, según MacArthur, Dios lo había cambiado a él (33:10), no por una fórmula. (3) No prometas cambio instantáneo ni perfección: Jacob salió cojeando y siguió siendo imperfecto. (4) Cuida los dos extremos: no digas «esfuérzate y ya» (Dios es quien cambia) ni «no hagas nada, Dios lo hace» (Jos 1:9 y Fil 2:12 mandan esforzarse). Lo bíblico es esforzarse apoyado en Dios.</div>
+</section>
+
+<section id="s4"><h2><span class="n">4</span> Aplicación <span class="min">5 min</span> <button class="say">🔊</button></h2>
+  <h3>Si todavía no sigues a Jesús</h3>
+  <ul>
+    <li><b>No tienes que arreglarte primero.</b> Dios habló con Jacob mientras huía de lo que había hecho (<button class="vref" data-ref="Génesis 28:15">Gn 28:15</button>).</li>
+    <li><b>El cambio es un regalo, no un premio.</b> «Por gracia sois salvos… no por obras» (<button class="vref" data-ref="Efesios 2:8-9">Ef 2:8-9</button>).</li>
+    <li><b>Puedes acercarte tal como eres, hoy.</b> Dios nos amó «siendo aún pecadores» (<button class="vref" data-ref="Romanos 5:8">Ro 5:8</button>).</li>
+  </ul>
+  <h3>Si ya sigues a Jesús</h3>
+  <ul>
+    <li><b>Esfuérzate, pero apoyado en Dios.</b> «Esfuérzate y sé valiente… Jehová tu Dios estará contigo» (<button class="vref" data-ref="Josué 1:9">Jos 1:9</button>). Pídele que te cambie (<button class="vref" data-ref="Filipenses 2:13">Fil 2:13</button>) y cuando veas un cambio en ti, dale las gracias a Él, no te creas mejor que nadie.</li>
+    <li>¿Qué «dios ajeno» (<button class="vref" data-ref="Génesis 35:2">Gn 35:2</button>) sigue guardado en tu vida: el celular, la aprobación de los demás, un resentimiento?</li>
+    <li><b>Reto de la semana:</b> suelta una cosa concreta que te aleja de Dios y busca a una persona para servirla o reconciliarte (como Jacob con Esaú).</li>
+  </ul>
+  <p class="q">En parejas, 1 minuto: ¿qué nombre o etiqueta te gustaría que Dios cambiara en ti?</p>
+  <div class="me"><b class="tag">Tu parte, opcional (30 s):</b> qué cambió en ti cuando conociste a Jesús, si ya lo sigues. Solo si es verdad y quieres contarlo.
+    <textarea data-save="exp2" placeholder="Lo que cambió en mí…"></textarea></div>
+</section>
+
+<section id="s5"><h2><span class="n">5</span> Invitación <span class="min">6 min</span> <button class="say">🔊</button></h2>
+  <div class="guion">Jacob tuvo que agarrarse de Dios toda una noche para recibir un nombre nuevo. Nosotros no tenemos que luchar para que Dios nos acepte: Jesús ya hizo lo necesario en la cruz. A ti solo te toca recibirlo. Si hoy sientes que cargas un nombre que no quieres, el de «fracasado», «mentiroso», «no sirvo», puedes acercarte a Dios tal como eres.</div>
+  <h3>El evangelio en cuatro frases</h3>
+  <ol class="steps">
+    <li><b>Dios te ama, aunque cargues un mal nombre.</b> <button class="vref" data-ref="Juan 3:16">Jn 3:16</button></li>
+    <li><b>Todos nos perdimos:</b> el pecado nos alejó de Dios. <button class="vref" data-ref="Romanos 3:23">Ro 3:23</button></li>
+    <li><b>Jesús vino a buscarte:</b> murió por tus pecados y resucitó. <button class="vref" data-ref="Romanos 5:8">Ro 5:8</button> · <button class="vref" data-ref="1 Corintios 15:3-4">1 Co 15:3-4</button></li>
+    <li><b>Recíbelo hoy por fe:</b> es un regalo, no un premio. <button class="vref" data-ref="Juan 1:12">Jn 1:12</button> · <button class="vref" data-ref="Romanos 10:9">Ro 10:9</button></li>
+  </ol>
+  <div class="verse"><div class="r">Efesios 2:8-9 · RVR1960</div><p><sup>8</sup>Porque por <span class="g" data-g="gracia">gracia</span> sois salvos por medio de la <span class="g" data-g="fe">fe</span>; y esto no de vosotros, pues es don de Dios; <sup>9</sup>no por obras, para que nadie se gloríe.</p><details><summary>Leer en NTV</summary><p><sup>8</sup>Dios los salvó por su gracia cuando creyeron. Ustedes no tienen ningún mérito en eso; es un regalo de Dios. <sup>9</sup>La salvación no es un premio por las cosas buenas que hayamos hecho, así que ninguno de nosotros puede jactarse de ser salvo.</p></details></div>
+  <div class="guion">Si hoy quieres recibir a Jesús, puedes decírselo con tus palabras. Te doy una oración de ejemplo. No son palabras mágicas: lo que importa es que confíes en Él.</div>
+  <div class="prayer">Dios, reconozco que me alejé de ti y que no puedo cambiarme solo. Creo que Jesús murió por mis pecados y resucitó. Hoy lo recibo como mi Señor y Salvador. Dame una vida nueva y enséñame a seguirte. Amén.</div>
+  <h3>Cómo responder, sin presión</h3>
+  <div class="card-resp">En el papelito, marca una y ponle tu nombre si quieres que alguien te busque:<br>☐ Hoy recibí a Jesús   ☐ Quiero saber más   ☐ Oren por mí   ☐ Ya sigo a Jesús y esta semana voy a soltar algo y a servir a alguien</div>
+  <p>Y al final: «Si quieres conversar, quédate un ratito; aquí estamos los líderes».</p>
+  <div class="warn"><b class="tag">Antes de invitar:</b> no presiones ni cuentes manos como si fuera un logro; una decisión de verdad se acompaña. Habla despacio, deja un momento de silencio y ora. Con menores, el seguimiento se hace en la iglesia o en grupo, por un líder de su mismo sexo y con conocimiento de sus papás y del líder de Shalom.</div>
+</section>
+
+<section id="seg"><h2>Después del mensaje <button class="say">🔊</button></h2>
+  <p>Anota a quienes respondieron. La lista se guarda solo en este navegador; usa «Exportar lista» para tener una copia y no perderla.</p>
+  <div class="track noprint">
+    <div class="tools">
+      <button class="btn pri" onclick="tkAdd()">+ Persona</button>
+      <button class="btn" onclick="tkReport()">📋 Copiar reporte</button>
+      <button class="btn" onclick="tkExport()">⬇ Exportar lista</button>
+      <label class="btn">⬆ Importar<input type="file" accept=".json,application/json" hidden onchange="tkImport(this)"></label>
+    </div>
+    <p class="stat" id="trkStat"></p>
+    <div id="trk"></div>
+  </div>
+  <h3>Esta semana</h3>
+  <label class="chk"><input type="checkbox" data-save="c1"> Orar por cada nombre de la lista.</label>
+  <label class="chk"><input type="checkbox" data-save="c2"> Avisar al líder de Shalom quiénes respondieron.</label>
+  <label class="chk"><input type="checkbox" data-save="c3"> En 48 horas, saludar a cada uno por el medio que la iglesia aprueba.</label>
+  <label class="chk"><input type="checkbox" data-save="c4"> Compartirles el plan de 5 días (más abajo).</label>
+  <label class="chk"><input type="checkbox" data-save="c5"> Invitarlos al próximo Shalom.</label>
+  <h3>Mis notas para predicar</h3>
+  <textarea data-save="notas" placeholder="Cambios, ideas, cómo me fue…"></textarea>
+  <p class="noprint"><button class="btn" onclick="saveCopy()">💾 Descargar copia con mis notas</button> <button class="btn" onclick="copySummary()">📋 Copiar resumen para WhatsApp</button></p>
+</section>
+
+<section id="bosq" class="hoja"><h2>Bosquejo de una página <button class="say">🔊</button></h2>
+  <p><b>Idea:</b> El cambio lo hace Dios en nosotros (nos esforzamos apoyados en Él), y por eso la gloria es para Él. <b>Versículo:</b> 2 Co 5:17.</p>
+  <ol>
+    <li><b>Gancho (4′):</b> «¿Cómo te dicen?» (apodos) «¿Una persona puede cambiar de verdad?»</li>
+    <li><b>Texto (3′):</b> Gn 32:24-30, con tres voluntarios (NTV).</li>
+    <li><b>Explicación (10′):</b><ul><li>Dios no espera que seas bueno para acercarse (Gn 25:26; 27:36; 28:15)</li><li>Dios cambia tu nombre cuando le dices quién eres (Gn 32:24-31)</li><li>Te cambia para que otros lo noten (Gn 33:4; 35:2-4; 28:14)</li><li>Tú te esfuerzas (Jos 1:9), Dios cambia y la gloria es suya (Fil 2:12-13; 1:6)</li><li>Cierre: 2 Co 5:17-20</li></ul></li>
+    <li><b>Aplicación (5′):</b> No creyentes: no tienes que arreglarte primero · Creyentes: suelta algo y sirve a alguien · Parejas: ¿qué etiqueta quieres que Dios cambie?</li>
+    <li><b>Invitación (6′):</b> Jacob se agarró de Dios; Jesús ya hizo la obra. El evangelio en cuatro frases, Ef 2:8-9, oración de ejemplo y papelito.</li>
+  </ol>
+</section>
+
+<section id="rep" class="noprint"><h2>Trivia y versículo <button class="say">🔊</button></h2>
+  <p class="small">Para cerrar con el grupo o para empezar el próximo Shalom. Ve ocultando palabras hasta que lo digan de memoria.</p>
+  <div class="mem" id="mem"></div>
+  <p><button class="btn" onclick="memStep(1)">Ocultar más</button> <button class="btn" onclick="memStep(-1)">Mostrar más</button> <button class="btn" onclick="memStep(0)">Reiniciar</button></p>
+  <div class="quiz" id="quiz"></div><p class="small" id="score"></p>
+</section>
+
+<section id="plan"><h2>Plan de 5 días para quien respondió <button class="say">🔊</button></h2>
+  <p class="small">Compártelo con quien marcó «Hoy recibí a Jesús» o «Quiero saber más».</p>
+  <div class="plan">
+    <div class="d"><b>Día 1</b><span><button class="vref" data-ref="Juan 1:12-13">Juan 1:12-13</button>: recibir a Jesús te hace hijo de Dios.</span></div>
+    <div class="d"><b>Día 2</b><span><button class="vref" data-ref="Efesios 2:8-10">Efesios 2:8-10</button>: salvo por gracia, y para hacer el bien que Dios preparó.</span></div>
+    <div class="d"><b>Día 3</b><span><button class="vref" data-ref="Gálatas 2:20">Gálatas 2:20</button>: Cristo vive en mí.</span></div>
+    <div class="d"><b>Día 4</b><span><button class="vref" data-ref="Romanos 12:1-2">Romanos 12:1-2</button>: Dios renueva tu manera de pensar.</span></div>
+    <div class="d"><b>Día 5</b><span><button class="vref" data-ref="2 Corintios 5:17-20">2 Corintios 5:17-20</button>: nueva criatura y embajador de Cristo.</span></div>
+  </div>
+</section>
+
+<section id="glo"><h2>Glosario <button class="say">🔊</button></h2><dl class="glos" id="glos"></dl></section>
+
+<section id="ver"><h2>Notas de verificación <button class="say">🔊</button></h2>
+  <ul>
+    <li>Los textos bíblicos salen de los JSON de RVR1960 y NTV; el generador comprobó cada fragmento citado.</li>
+    <li>La idea de que la gloria es de Dios viene de Fil 2:12-13, Fil 1:6, 1 Co 15:10, 2 Co 5:18 y Ef 2:9; el equilibrio con el esfuerzo viene de Jos 1:9 y lo agregué a petición tuya. Notas de MacArthur usadas: Gn 32:22-32, 32:24, 32:28, 33:3-4, 33:10, 35:2-4 (atribuidas con su nombre). Cadenas Thompson usadas: 2808, 4033 y 3260. Descarté la 2765 «Embajadores» porque trata de embajadas políticas del Antiguo Testamento, no de 2 Co 5:20.</li>
+    <li>No usé datos externos de historia o costumbres: lo del «tendón» de 32:32 queda fuera a propósito.</li>
+    <li>Lo que agregó Claude va marcado como «explicación de Claude»: leer «¿Cuál es tu nombre?» como confesión, la frase «Dios no esperó a que Jacob fuera bueno», el puente a la cruz en la invitación y el versículo central 2 Co 5:17-20.</li>
+    <li>Te toca llenar: «Tu parte» del gancho y la de la aplicación (tus experiencias reales), y tus notas.</li>
+    <li>El audio usa las voces de tu navegador; en Edge suenan mejor las voces «Natural».</li>
+  </ul>
+</section>
+</div>
+<div class="timer" id="timer" role="region" aria-label="Cronómetro por partes">
+  <div class="tm-now" id="tmNow"></div>
+  <div class="tm-time"><span id="tmPart">00:00</span><small id="tmTot"></small></div>
+  <div class="bar2"><i id="tmBar"></i></div>
+  <div class="row">
+    <button class="btn" onclick="tmGo(-1)" title="Parte anterior">⏮</button>
+    <button class="btn pri" id="tmPlay" onclick="tmPlay()" title="Iniciar / pausar">▶</button>
+    <button class="btn" onclick="tmGo(1)" title="Siguiente parte">⏭</button>
+    <button class="btn" onclick="tmReset()" title="Reiniciar">↺</button>
+    <button class="btn" onclick="tmToggle()" title="Cerrar cronómetro">✕</button>
+  </div>
+</div>
+
+<div class="player" id="player" role="region" aria-label="Lectura en voz alta">
+  <div class="row">
+    <button class="btn" id="pPrev" title="Anterior">⏮</button>
+    <button class="btn pri" id="pPlay" title="Reproducir / pausar">⏸</button>
+    <button class="btn" id="pNext" title="Siguiente">⏭</button>
+    <button class="btn" id="pStop" title="Detener">⏹</button>
+    <select id="pRate" title="Velocidad"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select>
+    <select id="pVoice" title="Voz"></select>
+  </div>
+  <div class="now" id="pNow"></div>
+</div>
+<div class="pop" id="pop" role="dialog"></div>
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="data">{"mem": "De modo que si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas. (2 Corintios 5:17)", "summary": "✝️ Shalom · Transformados para Transformar\nTexto: Génesis 32:22-32 (Jacob en Peniel).\nIdea: el cambio lo hace Dios en nosotros (nos esforzamos apoyados en Él), y por eso la gloria es para Él.\n1) Dios no espera que seas bueno para acercarse a ti.\n2) Dios cambia tu nombre cuando le dices quién eres de verdad.\n3) Dios no te cambia solo para ti: te cambia para que otros lo noten.\n4) Tú te esfuerzas (Jos 1:9), pero Dios es quien cambia (Fil 2:12-13), y la gloria es suya.\nVersículo: «De modo que si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas» (2 Corintios 5:17).\nPlan de 5 días: Jn 1:12-13 · Ef 2:8-10 · Gá 2:20 · Ro 12:1-2 · 2 Co 5:17-20.", "timer": [{"t": "Gancho", "m": 4, "s": "s1"}, {"t": "Texto", "m": 3, "s": "s2"}, {"t": "Explicación", "m": 10, "s": "s3"}, {"t": "Aplicación", "m": 5, "s": "s4"}, {"t": "Invitación", "m": 6, "s": "s5"}], "track": {"key": "shalom:respuestas", "titulo": "✝️ Shalom · respuestas", "tema": "Transformados para Transformar (Génesis 32:22-32)", "resp": "resp", "step": "paso", "done": "ok", "cols": [{"k": "n", "t": "Nombre", "type": "text"}, {"k": "ok", "t": "Hecho", "type": "check"}, {"k": "resp", "t": "Respuesta", "type": "select", "o": ["Hoy recibió a Jesús", "Quiere saber más", "Pidió oración", "Ya cree y va a invitar a alguien", "Quiere bautizarse"]}, {"k": "paso", "t": "Próximo paso", "type": "select", "o": ["Saludarlo esta semana", "Darle el plan de 5 días", "Invitarlo al próximo Shalom", "Avisar al líder y a sus papás", "Que converse con el pastor"]}, {"k": "quien", "t": "¿Quién lo acompaña?", "type": "text", "ph": "Líder de su mismo sexo"}, {"k": "pet", "t": "Petición o nota", "type": "text", "ph": "Opcional"}], "seed": []}, "quiz": [{"p": "¿Qué recuerda el nombre «Jacob» desde que nació?", "o": ["Que nació envuelto en una túnica de colores", "Que su mano agarró el talón de Esaú", "Que nació junto a un río muy grande", "Que su papá Isaac ya era muy anciano"], "a": 1, "e": "Nació «trabada su mano al calcañar de Esaú; y fue llamado su nombre Jacob» (Gn 25:26)."}, {"p": "¿Cómo estaba Jacob cuando luchó con el varón?", "o": ["En la casa de su padre, con toda su familia", "Rodeado de los hombres de Esaú, de día", "Solo, de noche, junto al vado de Jaboc", "Con sus dos mujeres, en su propia tienda"], "a": 2, "e": "«Así se quedó Jacob solo; y luchó con él un varón hasta que rayaba el alba» (Gn 32:22-24)."}, {"p": "¿Qué dijo Jacob cuando amanecía?", "o": ["«No te dejaré, si no me bendices»", "«Déjame ir, que tengo mucho miedo»", "«Ya no puedo más, suéltame tú»", "«Llévame de vuelta a la casa de mi padre»"], "a": 0, "e": "«No te dejaré, si no me bendices» (Gn 32:26)."}, {"p": "¿Qué nombre nuevo recibió Jacob?", "o": ["Peniel", "Esaú", "Isaac", "Israel"], "a": 3, "e": "«No se dirá más tu nombre Jacob, sino Israel» (Gn 32:28). Peniel es el nombre del lugar (v. 30)."}, {"p": "¿Qué marca le quedó a Jacob de esa noche?", "o": ["Una cicatriz grande en la mano", "Perdió la vista de un ojo", "Quedó cojeando de la cadera", "Le quedó una voz muy ronca por la lucha"], "a": 2, "e": "«Le salió el sol; y cojeaba de su cadera» (Gn 32:31)."}, {"p": "Según 2 Corintios 5:17, ¿qué pasa con quien está en Cristo?", "o": ["Que ya nunca más se va a equivocar", "Que es nueva criatura y lo viejo pasó", "Que se vuelve famoso entre todos", "Que ya no necesita de nadie más para vivir"], "a": 1, "e": "«Si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas» (2 Co 5:17)."}, {"p": "Según Filipenses 2:13, ¿quién produce en nosotros el querer y el hacer?", "o": ["La fuerza de voluntad de cada uno", "Los buenos consejos de los amigos", "El paso de los años y la experiencia", "Dios, quien obra dentro de nosotros"], "a": 3, "e": "«Dios es el que en vosotros produce así el querer como el hacer, por su buena voluntad» (Fil 2:13)."}], "glos": {"subrayado": {"t": "Palabras subrayadas", "d": "Tócalas para ver qué significan. Cada definición dice de dónde sale.", "s": "Ayuda"}, "calcanar": {"t": "Calcañar", "d": "El talón, la parte de atrás del pie. Jacob nació agarrando el talón de su hermano.", "s": "Comparación RVR/NTV: Gn 25:26 (la NTV dice «talón»)"}, "suplantar": {"t": "Suplantar", "d": "Quitarle el lugar a otro con trampa. Esaú dice que Jacob ya lo había «suplantado» dos veces.", "s": "Comparación RVR/NTV: Gn 27:36 (la NTV dice «engañado»)"}, "primogenitura": {"t": "Primogenitura", "d": "Los derechos del hijo mayor de una familia.", "s": "Comparación RVR/NTV: Gn 27:36 (la NTV dice «derechos del hijo mayor»)"}, "encaje": {"t": "Encaje del muslo", "d": "La parte de la cadera donde entra el hueso del muslo. Dios tocó ahí a Jacob y por eso quedó cojeando.", "s": "Comparación RVR/NTV: Gn 32:25 (la NTV dice «cadera dislocada» en el v. 31)"}, "bendicion": {"t": "Bendecir", "d": "Pedir o dar el bien de parte de Dios a alguien. Jacob no soltó a Dios hasta recibirla.", "s": "Explicación de Claude"}, "israel": {"t": "Israel", "d": "El nuevo nombre de Jacob. Significa «peleador de Dios» o «él pelea con Dios».", "s": "MacArthur, nota de Gn 32:28"}, "peniel": {"t": "Peniel", "d": "El nombre que Jacob le puso al lugar: «rostro de Dios».", "s": "MacArthur, nota de Gn 32:24"}, "alba": {"t": "Alba", "d": "El amanecer, cuando empieza a salir el sol.", "s": "Comparación RVR/NTV: Gn 32:24-26 (la NTV dice «ya amanece»)"}, "criatura": {"t": "Criatura", "d": "Alguien creado. «Nueva criatura» es una persona a quien Dios le da una vida nueva.", "s": "Comparación RVR/NTV: 2 Co 5:17 (la NTV dice «persona nueva»)"}, "reconciliar": {"t": "Reconciliar", "d": "Volver a ser amigos después de estar peleados. Dios nos trajo de vuelta a Él por Cristo.", "s": "Comparación RVR/NTV: 2 Co 5:18 (la NTV dice «nos trajo de vuelta a sí mismo»)"}, "embajadores": {"t": "Embajadores", "d": "Quienes hablan en nombre de otro. Los que siguen a Cristo hablan de parte de Él.", "s": "Comparación RVR/NTV: 2 Co 5:20 (la NTV dice «Dios hace su llamado por medio de nosotros»)"}, "gracia": {"t": "Gracia", "d": "Un regalo de Dios que no se compra ni se gana.", "s": "Ef 2:8-9 en RVR y NTV (la RVR dice «don de Dios»)"}, "fe": {"t": "Fe", "d": "Confiar en Jesús y recibir lo que Él hizo por ti.", "s": "Explicación de Claude, basada en Ef 2:8"}}, "verses": {"1 Corintios 15:10": [[10, "Pero por la gracia de Dios soy lo que soy; y su gracia no ha sido en vano para conmigo, antes he trabajado más que todos ellos; pero no yo, sino la gracia de Dios conmigo."]], "1 Corintios 15:3-4": [[3, "Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo murió por nuestros pecados, conforme a las Escrituras;"], [4, "y que fue sepultado, y que resucitó al tercer día, conforme a las Escrituras;"]], "1 Corintios 4:15": [[15, "Porque aunque tengáis diez mil ayos en Cristo, no tendréis muchos padres; pues en Cristo Jesús yo os engendré por medio del evangelio."]], "1 Corintios 6:11": [[11, "Y esto erais algunos; mas ya habéis sido lavados, ya habéis sido santificados, ya habéis sido justificados en el nombre del Señor Jesús, y por el Espíritu de nuestro Dios."]], "1 Juan 4:7": [[7, "Amados, amémonos unos a otros; porque el amor es de Dios. Todo aquel que ama, es nacido de Dios, y conoce a Dios."]], "1 Juan 5:1": [[1, "Todo aquel que cree que Jesús es el Cristo, es nacido de Dios; y todo aquel que ama al que engendró, ama también al que ha sido engendrado por él."]], "1 Juan 5:18": [[18, "Sabemos que todo aquel que ha nacido de Dios, no practica el pecado, pues Aquel que fue engendrado por Dios le guarda, y el maligno no le toca."]], "1 Pedro 1:23": [[23, "siendo renacidos, no de simiente corruptible, sino de incorruptible, por la palabra de Dios que vive y permanece para siempre."]], "1 Pedro 1:3": [[3, "Bendito el Dios y Padre de nuestro Señor Jesucristo, que según su grande misericordia nos hizo renacer para una esperanza viva, por la resurrección de Jesucristo de los muertos,"]], "1 Pedro 3:19": [[19, "en el cual también fue y predicó a los espíritus encarcelados,"]], "1 Reyes 18:31": [[31, "Y tomando Elías doce piedras, conforme al número de las tribus de los hijos de Jacob, al cual había sido dada palabra de Jehová diciendo, Israel será tu nombre,"]], "2 Corintios 3:3": [[3, "siendo manifiesto que sois carta de Cristo expedida por nosotros, escrita no con tinta, sino con el Espíritu del Dios vivo; no en tablas de piedra, sino en tablas de carne del corazón."]], "2 Corintios 5:17": [[17, "De modo que si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas."]], "2 Corintios 5:17-20": [[17, "De modo que si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas."], [18, "Y todo esto proviene de Dios, quien nos reconcilió consigo mismo por Cristo, y nos dio el ministerio de la reconciliación;"], [19, "que Dios estaba en Cristo reconciliando consigo al mundo, no tomándoles en cuenta a los hombres sus pecados, y nos encargó a nosotros la palabra de la reconciliación."], [20, "Así que, somos embajadores en nombre de Cristo, como si Dios rogase por medio de nosotros; os rogamos en nombre de Cristo: Reconciliaos con Dios."]], "2 Corintios 5:18": [[18, "Y todo esto proviene de Dios, quien nos reconcilió consigo mismo por Cristo, y nos dio el ministerio de la reconciliación;"]], "2 Crónicas 29:24": [[24, "y los sacerdotes los mataron, e hicieron ofrenda de expiación con la sangre de ellos sobre el altar, para reconciliar a todo Israel; porque por todo Israel mandó el rey hacer el holocausto y la expiación."]], "2 Pedro 1:4": [[4, "por medio de las cuales nos ha dado preciosas y grandísimas promesas, para que por ellas llegaseis a ser participantes de la naturaleza divina, habiendo huido de la corrupción que hay en el mundo a causa de la concupiscencia;"]], "2 Reyes 21:18": [[18, "Y durmió Manasés con sus padres, y fue sepultado en el huerto de su casa, en el huerto de Uza, y reinó en su lugar Amón su hijo."]], "2 Reyes 24:17": [[17, "Y el rey de Babilonia puso por rey en lugar de Joaquín a Matanías su tío, y le cambió el nombre por el de Sedequías."]], "2 Samuel 12:25": [[25, "y envió un mensaje por medio de Natán profeta; así llamó su nombre Jedidías, a causa de Jehová."]], "Colosenses 1:20": [[20, "y por medio de él reconciliar consigo todas las cosas, así las que están en la tierra como las que están en los cielos, haciendo la paz mediante la sangre de su cruz."]], "Daniel 1:7": [[7, "A éstos el jefe de los eunucos puso nombres: puso a Daniel, Beltsasar; a Ananías, Sadrac; a Misael, Mesac; y a Azarías, Abed-nego."]], "Daniel 5:12": [[12, "por cuanto fue hallado en él mayor espíritu y ciencia y entendimiento, para interpretar sueños y descifrar enigmas y resolver dudas; esto es, en Daniel, al cual el rey puso por nombre Beltsasar. Llámese, pues, ahora a Daniel, y él te dará la interpretación."]], "Daniel 9:24": [[24, "Setenta semanas están determinadas sobre tu pueblo y sobre tu santa ciudad, para terminar la prevaricación, y poner fin al pecado, y expiar la iniquidad, para traer la justicia perdurable, y sellar la visión y la profecía, y ungir al Santo de los santos."]], "Efesios 2:10": [[10, "Porque somos hechura suya, creados en Cristo Jesús para buenas obras, las cuales Dios preparó de antemano para que anduviésemos en ellas."]], "Efesios 2:16": [[16, "y mediante la cruz reconciliar con Dios a ambos en un solo cuerpo, matando en ella las enemistades."]], "Efesios 2:8-10": [[8, "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios;"], [9, "no por obras, para que nadie se gloríe."], [10, "Porque somos hechura suya, creados en Cristo Jesús para buenas obras, las cuales Dios preparó de antemano para que anduviésemos en ellas."]], "Efesios 2:8-9": [[8, "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios;"], [9, "no por obras, para que nadie se gloríe."]], "Ezequiel 11:19": [[19, "Y les daré un corazón, y un espíritu nuevo pondré dentro de ellos; y quitaré el corazón de piedra de en medio de su carne, y les daré un corazón de carne,"]], "Ezequiel 36:26": [[26, "Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros; y quitaré de vuestra carne el corazón de piedra, y os daré un corazón de carne."]], "Ezequiel 45:15": [[15, "Y una cordera del rebaño de doscientas, de las engordadas de Israel, para sacrificio, y para holocausto y para ofrendas de paz, para expiación por ellos, dice Jehová el Señor."]], "Filipenses 1:6": [[6, "estando persuadido de esto, que el que comenzó en vosotros la buena obra, la perfeccionará hasta el día de Jesucristo;"]], "Filipenses 2:12": [[12, "Por tanto, amados míos, como siempre habéis obedecido, no como en mi presencia solamente, sino mucho más ahora en mi ausencia, ocupaos en vuestra salvación con temor y temblor,"]], "Filipenses 2:13": [[13, "porque Dios es el que en vosotros produce así el querer como el hacer, por su buena voluntad."]], "Gálatas 2:20": [[20, "Con Cristo estoy juntamente crucificado, y ya no vivo yo, mas vive Cristo en mí; y lo que ahora vivo en la carne, lo vivo en la fe del Hijo de Dios, el cual me amó y se entregó a sí mismo por mí."]], "Gálatas 4:29": [[29, "Pero como entonces el que había nacido según la carne perseguía al que había nacido según el Espíritu, así también ahora."]], "Gálatas 6:15": [[15, "Porque en Cristo Jesús ni la circuncisión vale nada, ni la incircuncisión, sino una nueva creación."]], "Génesis 17:15": [[15, "Dijo también Dios a Abraham: A Sarai tu mujer no la llamarás Sarai, mas Sara será su nombre."]], "Génesis 17:5": [[5, "Y no se llamará más tu nombre Abram, sino que será tu nombre Abraham, porque te he puesto por padre de muchedumbre de gentes."]], "Génesis 25:26": [[26, "Después salió su hermano, trabada su mano al calcañar de Esaú; y fue llamado su nombre Jacob. Y era Isaac de edad de sesenta años cuando ella los dio a luz."]], "Génesis 27:35-36": [[35, "Y él dijo: Vino tu hermano con engaño, y tomó tu bendición."], [36, "Y Esaú respondió: Bien llamaron su nombre Jacob, pues ya me ha suplantado dos veces: se apoderó de mi primogenitura, y he aquí ahora ha tomado mi bendición. Y dijo: ¿No has guardado bendición para mí?"]], "Génesis 27:36": [[36, "Y Esaú respondió: Bien llamaron su nombre Jacob, pues ya me ha suplantado dos veces: se apoderó de mi primogenitura, y he aquí ahora ha tomado mi bendición. Y dijo: ¿No has guardado bendición para mí?"]], "Génesis 28:14": [[14, "Será tu descendencia como el polvo de la tierra, y te extenderás al occidente, al oriente, al norte y al sur; y todas las familias de la tierra serán benditas en ti y en tu simiente."]], "Génesis 28:15": [[15, "He aquí, yo estoy contigo, y te guardaré por dondequiera que fueres, y volveré a traerte a esta tierra; porque no te dejaré hasta que haya hecho lo que te he dicho."]], "Génesis 32:24": [[24, "Así se quedó Jacob solo; y luchó con él un varón hasta que rayaba el alba."]], "Génesis 32:26": [[26, "Y dijo: Déjame, porque raya el alba. Y Jacob le respondió: No te dejaré, si no me bendices."]], "Génesis 32:27": [[27, "Y el varón le dijo: ¿Cuál es tu nombre? Y él respondió: Jacob."]], "Génesis 32:28": [[28, "Y el varón le dijo: No se dirá más tu nombre Jacob, sino Israel; porque has luchado con Dios y con los hombres, y has vencido."]], "Génesis 32:30": [[30, "Y llamó Jacob el nombre de aquel lugar, Peniel; porque dijo: Vi a Dios cara a cara, y fue librada mi alma."]], "Génesis 32:31": [[31, "Y cuando había pasado Peniel, le salió el sol; y cojeaba de su cadera."]], "Génesis 32:6-7": [[6, "Y los mensajeros volvieron a Jacob, diciendo: Vinimos a tu hermano Esaú, y él también viene a recibirte, y cuatrocientos hombres con él."], [7, "Entonces Jacob tuvo gran temor, y se angustió; y distribuyó el pueblo que tenía consigo, y las ovejas y las vacas y los camellos, en dos campamentos."]], "Génesis 33:4": [[4, "Pero Esaú corrió a su encuentro y le abrazó, y se echó sobre su cuello, y le besó; y lloraron."]], "Génesis 35:1-4": [[1, "Dijo Dios a Jacob: Levántate y sube a Bet-el, y quédate allí; y haz allí un altar al Dios que te apareció cuando huías de tu hermano Esaú."], [2, "Entonces Jacob dijo a su familia y a todos los que con él estaban: Quitad los dioses ajenos que hay entre vosotros, y limpiaos, y mudad vuestros vestidos."], [3, "Y levantémonos, y subamos a Bet-el; y haré allí altar al Dios que me respondió en el día de mi angustia, y ha estado conmigo en el camino que he andado."], [4, "Así dieron a Jacob todos los dioses ajenos que había en poder de ellos, y los zarcillos que estaban en sus orejas; y Jacob los escondió debajo de una encina que estaba junto a Siquem."]], "Génesis 35:10": [[10, "Y le dijo Dios: Tu nombre es Jacob; no se llamará más tu nombre Jacob, sino Israel será tu nombre; y llamó su nombre Israel."]], "Génesis 35:2": [[2, "Entonces Jacob dijo a su familia y a todos los que con él estaban: Quitad los dioses ajenos que hay entre vosotros, y limpiaos, y mudad vuestros vestidos."]], "Génesis 35:9-10": [[9, "Apareció otra vez Dios a Jacob, cuando había vuelto de Padan-aram, y le bendijo."], [10, "Y le dijo Dios: Tu nombre es Jacob; no se llamará más tu nombre Jacob, sino Israel será tu nombre; y llamó su nombre Israel."]], "Génesis 37:3": [[3, "Y amaba Israel a José más que a todos sus hijos, porque lo había tenido en su vejez; y le hizo una túnica de diversos colores."]], "Génesis 41:45": [[45, "Y llamó Faraón el nombre de José, Zafnat-panea; y le dio por mujer a Asenat, hija de Potifera sacerdote de On. Y salió José por toda la tierra de Egipto."]], "Hebreos 2:17": [[17, "Por lo cual debía ser en todo semejante a sus hermanos, para venir a ser misericordioso y fiel sumo sacerdote en lo que a Dios se refiere, para expiar los pecados del pueblo."]], "Hechos 13:9": [[9, "Entonces Saulo, que también es Pablo, lleno del Espíritu Santo, fijando en él los ojos,"]], "Hechos 4:36": [[36, "Entonces José, a quien los apóstoles pusieron por sobrenombre Bernabé (que traducido es, Hijo de consolación), levita, natural de Chipre,"]], "Jeremías 32:39": [[39, "Y les daré un corazón, y un camino, para que me teman perpetuamente, para que tengan bien ellos, y sus hijos después de ellos."]], "Josué 1:9": [[9, "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas."]], "Juan 1:12": [[12, "Mas a todos los que le recibieron, a los que creen en su nombre, les dio potestad de ser hechos hijos de Dios;"]], "Juan 1:12-13": [[12, "Mas a todos los que le recibieron, a los que creen en su nombre, les dio potestad de ser hechos hijos de Dios;"], [13, "los cuales no son engendrados de sangre, ni de voluntad de carne, ni de voluntad de varón, sino de Dios."]], "Juan 1:13": [[13, "los cuales no son engendrados de sangre, ni de voluntad de carne, ni de voluntad de varón, sino de Dios."]], "Juan 1:42": [[42, "Y le trajo a Jesús. Y mirándole Jesús, dijo: Tú eres Simón, hijo de Jonás; tú serás llamado Cefas (que quiere decir, Pedro)."]], "Juan 3:16": [[16, "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna."]], "Jueces 6:32": [[32, "Aquel día Gedeón fue llamado Jerobaal, esto es: Contienda Baal contra él, por cuanto derribó su altar."]], "Lucas 12:58": [[58, "Cuando vayas al magistrado con tu adversario, procura en el camino arreglarte con él, no sea que te arrastre al juez, y el juez te entregue al alguacil, y el alguacil te meta en la cárcel."]], "Nehemías 9:7": [[7, "Tú eres, oh Jehová, el Dios que escogiste a Abram, y lo sacaste de Ur de los caldeos, y le pusiste el nombre Abraham;"]], "Oseas 12:3-4": [[3, "En el seno materno tomó por el calcañar a su hermano, y con su poder venció al ángel."], [4, "Venció al ángel, y prevaleció; lloró, y le rogó; en Bet-el le halló, y allí habló con nosotros."]], "Romanos 10:9": [[9, "que si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo."]], "Romanos 12:1-2": [[1, "Así que, hermanos, os ruego por las misericordias de Dios, que presentéis vuestros cuerpos en sacrificio vivo, santo, agradable a Dios, que es vuestro culto racional."], [2, "No os conforméis a este siglo, sino transformaos por medio de la renovación de vuestro entendimiento, para que comprobéis cuál sea la buena voluntad de Dios, agradable y perfecta."]], "Romanos 3:23": [[23, "por cuanto todos pecaron, y están destituidos de la gloria de Dios,"]], "Romanos 5:10": [[10, "Porque si siendo enemigos, fuimos reconciliados con Dios por la muerte de su Hijo, mucho más, estando reconciliados, seremos salvos por su vida."]], "Romanos 5:8": [[8, "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros."]], "Tito 3:5": [[5, "nos salvó, no por obras de justicia que nosotros hubiéramos hecho, sino por su misericordia, por el lavamiento de la regeneración y por la renovación en el Espíritu Santo,"]]}, "chains": {"2808": {"t": "Nombres cambiados", "r": ["Génesis 17:5", "Génesis 17:15", "Génesis 32:28", "Génesis 35:10", "Génesis 41:45", "Jueces 6:32", "2 Samuel 12:25", "1 Reyes 18:31", "2 Reyes 24:17", "Nehemías 9:7", "Daniel 1:7", "Daniel 5:12", "Juan 1:42", "Hechos 4:36", "Hechos 13:9"]}, "3260": {"t": "Reconciliación", "r": ["2 Crónicas 29:24", "Ezequiel 45:15", "Daniel 9:24", "Lucas 12:58", "Romanos 5:10", "2 Corintios 5:18", "Efesios 2:16", "Colosenses 1:20", "Hebreos 2:17", "1 Pedro 3:19"]}, "4033": {"t": "Regeneración", "r": ["2 Reyes 21:18", "Jeremías 32:39", "Ezequiel 11:19", "Ezequiel 36:26", "Juan 1:13", "1 Corintios 4:15", "1 Corintios 6:11", "2 Corintios 3:3", "2 Corintios 5:17", "Gálatas 4:29", "Gálatas 6:15", "Efesios 2:10", "Tito 3:5", "1 Pedro 1:3", "1 Pedro 1:23", "2 Pedro 1:4", "1 Juan 4:7", "1 Juan 5:1", "1 Juan 5:18"]}}, "file": "Shalom-Mensaje-Transformados-para-Transformar.html"}</script>
+<script>
+var D = JSON.parse(document.getElementById('data').textContent);
+var KEY = 'apuntes:' + document.title;
+function store(k,v){ try{ if(v===undefined){ return localStorage.getItem(KEY+':'+k); } localStorage.setItem(KEY+':'+k,v); }catch(e){ return null; } }
+function toast(t){ var el=document.getElementById('toast'); el.textContent=t; el.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(function(){el.style.display='none';},2200); }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+/* ---------- tema y letra ---------- */
+function toggleTheme(){
+  var r=document.documentElement;
+  var dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? "light" : "dark"; store('theme', r.dataset.theme);
+}
+function fontStep(d){
+  var cur = parseFloat(store('fs')||'16'); cur = Math.max(13, Math.min(24, cur + d*1.5));
+  document.documentElement.style.setProperty('--fs', cur+'px'); store('fs', String(cur));
+}
+(function(){ var t=store('theme'); if(t) document.documentElement.dataset.theme=t; var f=store('fs'); if(f) document.documentElement.style.setProperty('--fs', f+'px'); })();
+
+/* ---------- ventana emergente (glosario, citas, cadenas) ---------- */
+var pop = document.getElementById('pop');
+function openPop(anchor, html){
+  pop.innerHTML = '<button class="x" aria-label="Cerrar" onclick="closePop()">×</button>' + html;
+  pop.classList.add('on');
+  var r = anchor.getBoundingClientRect(), w = pop.offsetWidth;
+  var left = Math.min(Math.max(12, r.left + window.scrollX), window.scrollX + document.documentElement.clientWidth - w - 12);
+  var top = r.bottom + window.scrollY + 8;
+  if (r.bottom + pop.offsetHeight + 16 > window.innerHeight && r.top > pop.offsetHeight + 16) top = r.top + window.scrollY - pop.offsetHeight - 8;
+  pop.style.left = left+'px'; pop.style.top = top+'px';
+}
+function closePop(){ pop.classList.remove('on'); }
+function verseHtml(ref){
+  var v = D.verses[ref];
+  if(!v) return '<p>No encontré este pasaje en tu RVR1960.</p>';
+  return v.map(function(x){ return '<sup>'+x[0]+'</sup>'+esc(x[1]); }).join(' ');
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest('.g'), vr = e.target.closest('.vref'), ch = e.target.closest('.chain');
+  if (g){ var t = D.glos[g.dataset.g]; if(t) openPop(g, '<h4>'+esc(t.t)+'</h4><div>'+t.d+'</div><div class="src">Fuente: '+esc(t.s)+'</div>'); e.stopPropagation(); return; }
+  if (vr){ openPop(vr, '<h4>'+esc(vr.dataset.ref)+'</h4><div style="font-family:var(--f-body)">'+verseHtml(vr.dataset.ref)+'</div><div class="src">RVR1960</div>'); e.stopPropagation(); return; }
+  if (ch){ var c = D.chains[ch.dataset.chain]; if(!c) return;
+    var items = c.r.map(function(ref){ var v=D.verses[ref]; return '<div><b>'+esc(ref)+'</b> '+(v? esc(v.map(function(x){return x[1];}).join(' ')) : '')+'</div>'; }).join('');
+    openPop(ch, '<h4>Cadena '+esc(ch.dataset.chain)+' · '+esc(c.t)+'</h4><div class="small">'+c.r.length+' eslabones, en orden bíblico</div><div class="list">'+items+'</div><div class="src">Thompson + RVR1960</div>'); e.stopPropagation(); return; }
+  if (!e.target.closest('.pop')) closePop();
+});
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closePop(); });
+
+/* ---------- glosario ---------- */
+(function(){
+  var keys = Object.keys(D.glos).filter(function(k){return k!=='subrayado';}).sort(function(a,b){ return D.glos[a].t.localeCompare(D.glos[b].t,'es'); });
+  document.getElementById('glos').innerHTML = keys.map(function(k){ var t=D.glos[k]; return '<dt>'+esc(t.t)+'</dt><dd>'+t.d+' <span class="src">('+esc(t.s)+')</span></dd>'; }).join('');
+})();
+
+/* ---------- lectura en voz alta ---------- */
+var A = { q:[], i:0, on:false, playing:false, token:0, voice:null, rate:1, errs:0 };
+var SEL = 'h1, .sub, h2, .q, p, li, .key, .me, .study, .warn, .verse .r, .chip, tr, dt, dd';
+function readable(root){
+  var all = Array.prototype.slice.call(root.querySelectorAll(SEL));
+  return all.filter(function(el){
+    if (el.closest('details, .noprint, .player, .pop, nav, .bar, #rep, #plan, #ver')) return false;
+    if (el.matches('tr') && el.querySelector('th')) return false;
+    var p = el.parentElement.closest(SEL); return !p || !root.contains(p);
+  });
+}
+var ABBR = {'Gn':'Génesis','Éx':'Éxodo','Ex':'Éxodo','Lv':'Levítico','Nm':'Números','Dt':'Deuteronomio','Jos':'Josué','Jue':'Jueces','1 S':'1 Samuel','2 S':'2 Samuel','1 R':'1 Reyes','2 R':'2 Reyes','Sal':'Salmos','Pr':'Proverbios','Is':'Isaías','Jer':'Jeremías','Ez':'Ezequiel','Dn':'Daniel','Mal':'Malaquías','Mt':'Mateo','Mr':'Marcos','Lc':'Lucas','Jn':'Juan','Hch':'Hechos','Ro':'Romanos','1 Co':'1 Corintios','2 Co':'2 Corintios','Gá':'Gálatas','Ef':'Efesios','Fil':'Filipenses','Col':'Colosenses','Cl':'Colosenses','1 Ts':'1 Tesalonicenses','2 Ts':'2 Tesalonicenses','1 Ti':'1 Timoteo','2 Ti':'2 Timoteo','Tit':'Tito','He':'Hebreos','Stg':'Santiago','1 P':'1 Pedro','2 P':'2 Pedro','1 Jn':'1 Juan','Ap':'Apocalipsis'};
+var ABBR_RE = new RegExp('(^|[\\s(;,])(' + Object.keys(ABBR).sort(function(a,b){return b.length-a.length;}).map(function(k){return k.replace(/ /g,'\\s');}).join('|') + ')\\.?\\s(?=\\d)', 'g');
+function speakText(el){
+  var c = el.cloneNode(true);
+  c.querySelectorAll('details, .chains, .say, sup, .src').forEach(function(n){ n.remove(); });
+  c.querySelectorAll('.vref').forEach(function(n){ n.textContent = n.dataset.ref; });
+  c.querySelectorAll('button.chain').forEach(function(n){ n.textContent = n.textContent.split('·').pop().trim(); });
+  c.querySelectorAll('td, th, small, li, dt, dd, br').forEach(function(n){ var last=(n.textContent||'').trim().slice(-1); n.append(/[.!?;:…»”)]/.test(last) ? ' ' : '. '); });
+  var t = c.textContent.replace(/\s+/g,' ').replace(/:c\b/g,'').replace(/[🔊💾📋⏮⏭⏸⏹▶✨•]/g,'').replace(/→/g,', ').replace(/\bXD\b/g,'equis de');
+  t = t.replace(ABBR_RE, function(m, pre, ab){ return pre + ABBR[ab.replace(/\s+/g,' ')] + ' '; })
+       .replace(/\bcp\.\s/g,'compárese ').replace(/\bvv\.\s/g,'versículos ').replace(/\bv\.\s/g,'versículo ').replace(/\bLit\.\s/g,'Literalmente ')
+       .replace(/\b([123])\s(Samuel|Reyes|Crónicas)\b/g,function(m,n,b){ return ['Primero','Segundo','Tercero'][n-1]+' de '+b; })
+       .replace(/\b([123])\s(Corintios|Tesalonicenses|Timoteo|Pedro|Juan)\b/g,function(m,n,b){ return ['Primera','Segunda','Tercera'][n-1]+' de '+b; })
+       .replace(/(\d+):(\d+)-(\d+)/g,'$1, versículos $2 al $3').replace(/(\d+):(\d+)/g,'$1, versículo $2');
+  return t.replace(/\s+([.,;])/g,'$1').replace(/\.\s*\./g,'.').trim();
+}
+function chunks(t){
+  var out=[], parts=t.match(/[^.!?;…]+[.!?;…»”)]*\s*/g)||[t], cur='';
+  parts.forEach(function(p){
+    if(p.length>240){ (p.match(/[^,]+,?\s*/g)||[p]).forEach(function(q){ if((cur+q).length>220 && cur){ out.push(cur.trim()); cur=q; } else cur+=q; }); return; }
+    if((cur+p).length>220 && cur){ out.push(cur.trim()); cur=p; } else cur+=p;
+  });
+  if(cur.trim()) out.push(cur.trim()); return out;
+}
+function buildQueue(from){
+  var els = readable(document.querySelector('.wrap')), q=[];
+  els.forEach(function(el){ var t=speakText(el); if(t) chunks(t).forEach(function(c){ q.push({el:el,t:c}); }); });
+  A.q=q; A.i=0;
+  if(from){ for(var k=0;k<q.length;k++){ if(from.contains(q[k].el)){ A.i=k; break; } } }
+}
+function voices(){
+  if(!('speechSynthesis' in window)) return [];
+  return speechSynthesis.getVoices().filter(function(v){ return v.name && v.lang && /^es/i.test(v.lang) && !/undefined/i.test(v.name); })
+    .sort(function(a,b){ function s(v){ return (/natural/i.test(v.name)?0:10) + (/es-PE/i.test(v.lang)?0:/es-(MX|US|419|CO|AR|CL)/i.test(v.lang)?1:2); } return s(a)-s(b); });
+}
+function fillVoices(){
+  var sel=document.getElementById('pVoice'), vs=voices(), saved=store('voice');
+  sel.innerHTML = vs.map(function(v,i){ return '<option value="'+i+'">'+esc(v.name.replace(/^Microsoft\s+/,'').replace(/\s*Online \(Natural\)/,' (Natural)'))+' · '+v.lang+'</option>'; }).join('') || '<option>Sin voces en español</option>';
+  var idx = Math.max(0, vs.findIndex(function(v){ return v.name===saved; }));
+  sel.value = String(idx); A.voice = vs[idx] || null;
+}
+if('speechSynthesis' in window){ fillVoices(); speechSynthesis.onvoiceschanged = fillVoices; }
+function hl(el){ document.querySelectorAll('.reading').forEach(function(n){n.classList.remove('reading');}); if(el){ el.classList.add('reading'); el.scrollIntoView({block:'center',behavior:'smooth'}); } }
+function speakNext(){
+  if(!A.playing) return;
+  if(A.i>=A.q.length){ stopAll(); toast('Fin de la lectura'); return; }
+  var it=A.q[A.i], u=new SpeechSynthesisUtterance(it.t), my=++A.token;
+  u.lang = A.voice ? A.voice.lang : 'es-PE'; if(A.voice) u.voice=A.voice; u.rate=A.rate;
+  u.onend = function(){ if(my!==A.token) return; A.errs=0; A.i++; speakNext(); };
+  u.onerror = function(ev){ if(my!==A.token || ev.error==='interrupted' || ev.error==='canceled') return;
+    if(++A.errs>=3){ stopAll(); toast('No se pudo usar la voz. Prueba otra voz o abre el archivo en Edge o Chrome.'); return; }
+    A.i++; speakNext(); };
+  hl(it.el);
+  var h = it.el.closest('section'); h = h && h.querySelector('h2');
+  document.getElementById('pNow').textContent = (h? h.textContent.replace('🔊','').trim()+' — ' : '') + it.t;
+  speechSynthesis.speak(u);
+}
+function visibleEl(){
+  var els = readable(document.querySelector('.wrap')), mid = innerHeight/2, best = null, bd = 1e9;
+  els.forEach(function(e){ var r = e.getBoundingClientRect(); if(r.bottom < 120 || r.top > innerHeight) return; var d = Math.abs((r.top + r.bottom)/2 - mid); if(d < bd){ bd = d; best = e; } });
+  return best;
+}
+function startFrom(el){
+  if(!('speechSynthesis' in window)){ toast('Tu navegador no tiene lectura en voz alta'); return; }
+  if(!voices().length){ toast('No encontré voces en español; se usará la voz por defecto'); }
+  speechSynthesis.cancel(); A.token++; buildQueue(el); A.playing=true;
+  document.getElementById('player').classList.add('on'); document.getElementById('pPlay').textContent='⏸'; speakNext();
+}
+function pauseResume(){
+  if(!A.q.length){ startFrom(visibleEl()); return; }
+  if(A.playing){ A.playing=false; A.token++; speechSynthesis.cancel(); document.getElementById('pPlay').textContent='▶'; }
+  else { A.playing=true; document.getElementById('pPlay').textContent='⏸'; speakNext(); }
+}
+function jump(d){ A.token++; speechSynthesis.cancel(); var cur=A.q[A.i]&&A.q[A.i].el;
+  if(d>0){ while(A.i<A.q.length && A.q[A.i].el===cur) A.i++; } else { while(A.i>0 && A.q[A.i-1].el===cur) A.i--; if(A.i>0){ var prev=A.q[A.i-1].el; A.i--; while(A.i>0 && A.q[A.i-1].el===prev) A.i--; } }
+  if(A.playing) speakNext(); else hl(A.q[A.i]&&A.q[A.i].el); }
+function stopAll(){ A.playing=false; A.token++; if('speechSynthesis' in window) speechSynthesis.cancel(); hl(null); document.getElementById('pPlay').textContent='▶'; }
+document.getElementById('playAll').onclick=function(){ startFrom(visibleEl()); };
+document.getElementById('pPlay').onclick=pauseResume;
+document.getElementById('pStop').onclick=stopAll;
+document.getElementById('pNext').onclick=function(){ jump(1); };
+document.getElementById('pPrev').onclick=function(){ jump(-1); };
+document.getElementById('pRate').onchange=function(){ A.rate=parseFloat(this.value); store('rate',this.value); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+document.getElementById('pVoice').onchange=function(){ var v=voices()[+this.value]; A.voice=v||null; if(v) store('voice',v.name); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+(function(){ var r=store('rate'); if(r){ A.rate=parseFloat(r); document.getElementById('pRate').value=r; } })();
+document.querySelectorAll('h2 .say').forEach(function(b){ b.title='Escuchar esta sección'; b.onclick=function(){ startFrom(b.closest('section')); }; });
+
+/* ---------- memorizar ---------- */
+var MEM = D.mem.split(' '), memLevel=0, memOrder=MEM.map(function(_,i){return i;}).sort(function(a,b){ return ((a*7919)%MEM.length)-((b*7919)%MEM.length); });
+function memRender(){
+  var hide = Math.round(MEM.length * memLevel/5), hidden = {};
+  memOrder.slice(0,hide).forEach(function(i){ hidden[i]=1; });
+  document.getElementById('mem').innerHTML = MEM.map(function(w,i){ return '<span class="w'+(hidden[i]?' h':'')+'">'+esc(w)+'</span>'; }).join(' ');
+}
+function memStep(d){ memLevel = d===0 ? 0 : Math.max(0, Math.min(5, memLevel+d)); memRender(); }
+document.getElementById('mem').addEventListener('click', function(e){ var w=e.target.closest('.w.h'); if(w) w.classList.remove('h'); });
+memRender();
+
+/* ---------- autoevaluación ---------- */
+(function(){
+  var box=document.getElementById('quiz'), ok=0, done=0;
+  box.innerHTML = D.quiz.map(function(q,qi){
+    return '<div class="qq">'+(qi+1)+'. '+esc(q.p)+'</div>' + q.o.map(function(o,oi){ return '<button class="opt" data-q="'+qi+'" data-o="'+oi+'">'+esc(o)+'</button>'; }).join('') + '<p class="exp" id="exp'+qi+'" hidden></p>';
+  }).join('');
+  box.addEventListener('click', function(e){
+    var b=e.target.closest('.opt'); if(!b) return; var qi=+b.dataset.q, q=D.quiz[qi];
+    if(box.querySelector('.opt[data-q="'+qi+'"].ok, .opt[data-q="'+qi+'"].bad')) return;
+    var right = +b.dataset.o===q.a; b.classList.add(right?'ok':'bad');
+    if(!right) box.querySelector('.opt[data-q="'+qi+'"][data-o="'+q.a+'"]').classList.add('ok');
+    var ex=document.getElementById('exp'+qi); ex.hidden=false; ex.textContent=(right?'¡Bien! ':'Casi. ')+q.e;
+    done++; if(right) ok++; if(done===D.quiz.length) document.getElementById('score').textContent='Resultado: '+ok+' de '+done+'.';
+  });
+})();
+
+/* ---------- notas personales ---------- */
+document.querySelectorAll('[data-save]').forEach(function(el){
+  var k='f:'+el.dataset.save, v=store(k);
+  if(el.type==='checkbox'){ if(v!==null) el.checked = v==='1'; el.onchange=function(){ store(k, el.checked?'1':'0'); }; }
+  else { if(v!==null && !el.value) el.value=v; el.oninput=function(){ store(k, el.value); }; }
+});
+function saveCopy(){
+  stopAll(); closePop();
+  document.querySelectorAll('textarea').forEach(function(t){ t.textContent=t.value; });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(c){ if(c.checked) c.setAttribute('checked',''); else c.removeAttribute('checked'); });
+  var html='<!doctype html>\n'+document.documentElement.outerHTML;
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  a.download=(D.file||'apuntes').replace(/\.html$/,'')+'-con-mis-notas.html'; document.body.appendChild(a); a.click(); a.remove();
+  toast('Copia descargada');
+}
+function copySummary(){
+  var t=D.summary, n=document.querySelector('textarea[data-save="notas"]').value.trim(); if(n) t+='\n\n📝 Mis reflexiones:\n'+n;
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Resumen copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Resumen copiado'); }, fallback); } else fallback();
+}
+
+/* ---------- capa visual: progreso, paisaje, ícono que se llena, riel y pausa ---------- */
+(function(){
+  var R = document.documentElement; R.classList.add('js');
+  if(!document.querySelector('link[href*="Bricolage"]')){ var fl = document.createElement('link'); fl.rel = 'stylesheet'; fl.href = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap'; document.head.appendChild(fl); }
+  var NS = 'http://www.w3.org/2000/svg';
+  function $(id){ return document.getElementById(id); }
+  var bar = document.querySelector('.bar'); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px');
+
+  /* barra de progreso */
+  var prog = document.createElement('div'); prog.className = 'prog'; prog.setAttribute('aria-hidden','true'); prog.innerHTML = '<i></i>';
+  document.body.insertBefore(prog, document.body.firstChild); var pf = prog.firstChild;
+
+  /* ---- ícono del reproductor (D.icono: copa, cruz, vela o libro) ---- */
+  var ICO = {
+    copa:{d:'M6 6H34C34 20 28 26 20 27C12 26 6 20 6 6Z', top:6, bot:27, extra:'<path d="M20 27V39M12 42H28" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle class="gota" cx="5" cy="9" r="1.8" fill="var(--hl)"/><circle class="gota" cx="35" cy="9" r="1.8" fill="var(--hl)"/>'},
+    cruz:{d:'M17 3H23V15H35V21H23V45H17V21H5V15H17Z', top:3, bot:45, extra:''},
+    vela:{d:'M13 19H27V43H13Z', top:19, bot:43, extra:'<path d="M20 4C24 10 25 13 20 16C15 13 16 10 20 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 43H30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'},
+    libro:{d:'M4 10C12 8 17 9 20 12C23 9 28 8 36 10V38C28 36 23 37 20 40C17 37 12 36 4 38Z', top:8, bot:40, extra:'<path d="M20 12V40" stroke="currentColor" stroke-width="1.5" fill="none"/>'}
+  };
+  var ic = ICO[(D && D.icono) || 'libro'] || ICO.libro;
+  var pl = $('player'); pl.classList.add('on');
+  var fillBox = document.createElement('div'); fillBox.className = 'pfill'; fillBox.title = 'Tu avance en la lectura';
+  fillBox.innerHTML = '<svg viewBox="0 0 40 48" aria-hidden="true"><defs><clipPath id="pClip"><path d="'+ic.d+'"/></clipPath></defs><rect id="pFillR" x="0" y="'+ic.bot+'" width="40" height="0" fill="var(--hl)" clip-path="url(#pClip)"/><path d="'+ic.d+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'+ic.extra+'</svg><span class="pct" id="pPct">0%</span>';
+  pl.insertBefore(fillBox, pl.firstChild);
+  var tab = document.createElement('button'); tab.type = 'button'; tab.className = 'ptab';
+  function setMin(m){ pl.classList.toggle('min', m); document.body.classList.toggle('pmin', m); tab.textContent = m ? '\u25B4 Mostrar' : '\u25BE Ocultar'; tab.title = m ? 'Mostrar la barra de lectura' : 'Ocultar la barra de lectura para ver más texto'; tab.setAttribute('aria-expanded', m ? 'false' : 'true'); store('pmin', m ? '1' : '0'); }
+  tab.onclick = function(){ setMin(!pl.classList.contains('min')); };
+  pl.insertBefore(tab, pl.firstChild); setMin(store('pmin') === '1');
+  var info = document.createElement('div'); info.className = 'pinfo';
+  var now = $('pNow'); pl.appendChild(info); info.appendChild(now);
+  var rng = document.createElement('input'); rng.type = 'range'; rng.id = 'pRange'; rng.min = 0; rng.value = 0; rng.setAttribute('aria-label','Posición en el mensaje'); info.appendChild(rng);
+  $('pPlay').textContent = '▶'; $('pStop').title = 'Detener';
+
+  /* ---- paisaje ---- */
+  var ESC = {
+    amanecer:{s1:'#F0C29A',s2:'#F8E8CB',sol:205,luna:0,est:0,som:0,ven:.25,m:'#A5B4A8',h1:'#86A585',h2:'#628A67',pie:'Amanecer'},
+    dia:{s1:'#86BEE3',s2:'#DCEFF7',sol:72,luna:0,est:0,som:0,ven:.1,m:'#9FB4B0',h1:'#7FA67A',h2:'#5B8A5E',pie:'Mediodía'},
+    tarde:{s1:'#E6AE72',s2:'#F7DEB4',sol:150,luna:0,est:0,som:0,ven:.35,m:'#A69A8A',h1:'#879A6E',h2:'#62784F',pie:'Atardecer'},
+    noche:{s1:'#0F1430',s2:'#2E3460',sol:330,luna:1,est:1,som:.42,ven:.95,m:'#2B3448',h1:'#22332B',h2:'#192720',pie:'Noche'},
+    casa:{s1:'#F2B076',s2:'#FCE8C4',sol:118,luna:0,est:0,som:0,ven:1,m:'#B3A99C',h1:'#8FAE7F',h2:'#66915F',pie:'En casa'}
+  };
+  var esc = document.createElement('div'); esc.className = 'escena';
+  var stars = ''; for(var k=0;k<46;k++){ stars += '<circle cx="'+((k*73+17)%300)+'" cy="'+((k*151+11)%185)+'" r="'+((k%3)*.45+.5)+'"/>'; }
+  esc.innerHTML = '<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Paisaje que cambia mientras lees: amanece, anochece y llegas a casa">'+
+    '<defs><linearGradient id="eCielo" x1="0" y1="0" x2="0" y2="1"><stop id="eC1" offset="0" stop-color="#F2C9A0"/><stop id="eC2" offset="1" stop-color="#F7E7C8"/></linearGradient>'+
+    '<radialGradient id="eSol"><stop offset="0" stop-color="#FFF4C9"/><stop offset=".4" stop-color="#F8D57E"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient>'+
+    '<radialGradient id="eLuz"><stop offset="0" stop-color="#FFD98A" stop-opacity=".9"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs>'+
+    '<rect width="300" height="400" fill="url(#eCielo)"/>'+
+    '<g id="eEst" class="an" opacity="0" fill="#fff">'+stars+'</g>'+
+    '<g id="eSol" class="an" style="transform:translate(215px,250px)"><circle r="50" fill="url(#eSol)"/><circle r="17" fill="#FBE3A0"/></g>'+
+    '<g id="eLuna" class="an" opacity="0"><path transform="translate(70 92)" d="M0-14A14 14 0 1 0 14 0A11 11 0 1 1 0-14Z" fill="#F4F1D8"/></g>'+
+    '<path id="eMt" class="an" d="M0 215L40 172L78 198L122 140L166 188L208 150L252 192L300 160L300 270L0 270Z" fill="#9DB0A6"/>'+
+    '<path id="eH1" class="an" d="M0 252C60 218 120 232 170 224S262 206 300 216L300 400L0 400Z" fill="#7FA07F"/>'+
+    '<g transform="translate(228 186)"><path d="M0 14L13 3L26 14V30H0Z" fill="#ECE4D6"/><path d="M-3 15L13 1L29 15" fill="none" stroke="#7A4E3A" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="21" width="5" height="9" fill="#7A4E3A"/><rect id="eV1" class="an" x="3" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/><rect id="eV2" class="an" x="18" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/></g>'+
+    '<path id="eH2" class="an" d="M0 322C70 296 150 344 212 326S280 300 300 308L300 400L0 400Z" fill="#5E8463"/>'+
+    '<path id="eSenda" d="M60 400C90 382 180 388 190 352S128 306 172 284S236 254 241 218" fill="none" stroke="#EADFC4" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 7" opacity=".9"/>'+
+    '<g fill="#4E7553" opacity=".9"><path d="M160 392l3-10l3 10zM168 394l2-8l3 8z"/><path d="M250 372l3-10l3 10zM258 374l2-8l3 8z"/><path d="M14 330l3-9l3 9z"/></g>'+
+    '<rect id="eSom" class="an" width="300" height="400" fill="#070B1C" opacity="0"/>'+
+    '<g id="eViajero"><g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="5" r="2" fill="#FFD36B"/></g></g></svg><div class="pie" id="ePie"></div>';
+  var strip = document.createElement('div'); strip.className = 'strip';
+  var rail = document.createElement('nav'); rail.className = 'rail'; rail.setAttribute('aria-label','Secciones');
+  rail.innerHTML = '<ol><span class="line"></span></ol>';
+  document.body.appendChild(strip); document.body.appendChild(rail);
+  var ol = rail.querySelector('ol'), line = rail.querySelector('.line');
+  function place(){ var wide = innerWidth >= 1240; var host = wide ? rail : strip; if(esc.parentNode !== host){ host.insertBefore(esc, host.firstChild); } }
+  place();
+  var sinEsc = store('sinesc') === '1'; if(sinEsc) document.body.classList.add('sin-escena');
+  if(bar){ var bp = document.createElement('button'); bp.className = 'btn'; bp.id = 'bPais'; bp.type = 'button'; bp.textContent = 'Paisaje'; bp.title = 'Mostrar u ocultar el paisaje';
+    bp.onclick = function(){ document.body.classList.toggle('sin-escena'); store('sinesc', document.body.classList.contains('sin-escena') ? '1' : '0'); R.style.setProperty('--barh', bar.offsetHeight + 'px'); };
+    bar.insertBefore(bp, bar.querySelector('button[onclick^="fontStep(-1)"]') || null); }
+  var escActual = null, svgSenda = $('eSenda'), largo = svgSenda.getTotalLength(), viaj = $('eViajero');
+  function setEsc(n){
+    var e = ESC[n]; if(!e || n === escActual) return; escActual = n;
+    $('eC1').style.stopColor = e.s1; $('eC2').style.stopColor = e.s2;
+    $('eSol').style.transform = 'translate(215px,' + e.sol + 'px)';
+    $('eEst').style.opacity = e.est; $('eLuna').style.opacity = e.luna; $('eSom').style.opacity = e.som;
+    $('eV1').style.opacity = e.ven; $('eV2').style.opacity = e.ven;
+    $('eMt').style.fill = e.m; $('eH1').style.fill = e.h1; $('eH2').style.fill = e.h2;
+  }
+  function moverViajero(p){
+    p = Math.max(0, Math.min(1, p)); var pt = svgSenda.getPointAtLength(p*largo), s = 1.7 - .9*p;
+    viaj.setAttribute('transform', 'translate('+pt.x.toFixed(1)+' '+pt.y.toFixed(1)+') scale('+s.toFixed(3)+')');
+  }
+
+  /* ---- riel de secciones ---- */
+  var secs = [], links = [], sig = '';
+  function label(s){ var h = s.querySelector('h2'); if(!h) return ''; var c = h.cloneNode(true);
+    [].forEach.call(c.querySelectorAll('.n,.say,.min,button'), function(n){ n.remove(); }); return c.textContent.trim(); }
+  function build(){
+    var all = [].filter.call(document.querySelectorAll('.wrap section[id]'), function(s){ return s.offsetParent !== null && label(s); });
+    var s2 = all.map(function(s){ return s.id; }).join('|'); if(s2 === sig) return; sig = s2; secs = all;
+    [].slice.call(ol.querySelectorAll('a')).forEach(function(a){ a.remove(); }); links = [];
+    secs.forEach(function(s){ var a = document.createElement('a'); a.href = '#' + s.id; a.textContent = label(s); a.title = a.textContent; ol.appendChild(a); links.push(a); });
+  }
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:0}) : null;
+  function watch(){ [].forEach.call(document.querySelectorAll('.wrap section, .verse, .pp'), function(n){ if(io && !n._w){ n._w = 1; io.observe(n); } else if(!io){ n.classList.add('in'); } }); }
+  function escAuto(c){
+    var cont = secs.filter(function(s){ return /^s\d+$/.test(s.id); }), s = secs[c], k = cont.indexOf(s);
+    if(k < 0) return 'casa'; var f = cont.length > 1 ? k/(cont.length-1) : 0;
+    return f < .12 ? 'amanecer' : f < .4 ? 'dia' : f < .65 ? 'tarde' : f < .88 ? 'noche' : 'casa';
+  }
+
+  /* ---- lista de lo que se puede escuchar (para la barra de posición) ---- */
+  var RD = [];
+  function refreshRD(){ RD = readable(document.querySelector('.wrap')); rng.max = Math.max(0, RD.length - 1); }
+  rng.addEventListener('input', function(){ var el = RD[+rng.value]; if(!el) return; if(A.playing){ startFrom(el); } else { el.scrollIntoView({block:'center'}); } });
+
+  function upd(){
+    build(); watch(); if(!secs.length) return;
+    if(!RD.length) refreshRD();
+    var y = innerHeight*.4, c = 0;
+    secs.forEach(function(s,i){ if(s.getBoundingClientRect().top < y){ c = i; links[i].classList.add('seen'); } });
+    links.forEach(function(a,i){ a.classList.toggle('now', i === c); });
+    var h = R, p = h.scrollTop / ((h.scrollHeight - innerHeight) || 1); p = Math.max(0, Math.min(1, p));
+    pf.style.setProperty('--p', p);
+    var nm = secs[c].dataset.escena || escAuto(c); setEsc(nm);
+    $('ePie').textContent = ESC[nm].pie;
+    moverViajero(p);
+    if(innerWidth >= 1240){ line.style.height = (links[c].offsetTop + 14) + 'px'; }
+    var alto = (ic.bot - ic.top) * p, fr = $('pFillR'); fr.setAttribute('y', (ic.bot - alto).toFixed(2)); fr.setAttribute('height', alto.toFixed(2));
+    $('pPct').textContent = Math.round(p*100) + '%'; fillBox.classList.toggle('completo', p > .97);
+    var mid = innerHeight/2, bi = 0, bd = 1e9;
+    if(A.playing && A.q[A.i]){ var ix = RD.indexOf(A.q[A.i].el); if(ix >= 0) bi = ix; }
+    else { RD.forEach(function(e,i){ var r = e.getBoundingClientRect(), d = Math.abs((r.top+r.bottom)/2 - mid); if(d < bd){ bd = d; bi = i; } });
+      now.textContent = 'Toca ▶ para escuchar desde aquí · ' + links[c].textContent; }
+    rng.value = bi;
+  }
+  addEventListener('resize', function(){ place(); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px'); upd(); });
+  addEventListener('scroll', upd, {passive:true});
+  document.addEventListener('click', function(){ setTimeout(function(){ refreshRD(); upd(); }, 60); });
+  addEventListener('load', function(){ refreshRD(); upd(); }); refreshRD(); upd();
+
+  /* ---- pausa para respirar (opcional: <div class="pausa">…</div>) ---- */
+  [].forEach.call(document.querySelectorAll('.pausa'), function(box){
+    var btn = box.querySelector('button'), est = box.querySelector('.estado'), busy = false, tot = parseInt(box.dataset.seg || '30', 10);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      if(busy) return; busy = true; if(typeof stopAll === 'function') stopAll(); btn.disabled = true; box.classList.add('activa'); var s = tot, rj, circ = box.querySelector('.circulo'), an = null;
+      if(circ && circ.animate){ an = circ.animate([{transform:'scale(.6)'},{transform:'scale(1.4)',offset:.5},{transform:'scale(.6)'}], {duration:8000, iterations:Infinity, easing:'ease-in-out'}); }
+      function tic(){ var fase = Math.floor((tot - s)/4) % 2 === 0 ? 'Inhala' : 'Exhala'; est.textContent = fase + ' · ' + s + ' s';
+        if(s <= 0){ clearInterval(rj); if(an){ an.cancel(); } box.classList.remove('activa'); est.textContent = box.dataset.fin || 'Listo.'; btn.disabled = false; busy = false; return; } s--; }
+      tic(); rj = setInterval(tic, 1000);
+    });
+  });
+})();
+/* ---------- complemento Shalom / rebaño ---------- */
+function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+function download(name, text, type){ var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([text],{type:type||'application/json'})); a.download=name; document.body.appendChild(a); a.click(); a.remove(); }
+function copyText(t, ok){
+  function fb(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast(ok||'Copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast(ok||'Copiado'); }, fb); } else fb();
+}
+function hoy(){ try{ return new Date().toLocaleDateString('es-PE',{weekday:'short',day:'numeric',month:'short'}); }catch(e){ return new Date().toDateString(); } }
+function armed(btn, label, fn){ /* confirmar con un segundo toque, sin ventanas del navegador */
+  if(btn.classList.contains('arm')){ btn.classList.remove('arm'); btn.textContent=btn.dataset.l; fn(); return; }
+  btn.dataset.l=btn.textContent; btn.textContent=label; btn.classList.add('arm');
+  setTimeout(function(){ if(btn.classList.contains('arm')){ btn.classList.remove('arm'); btn.textContent=btn.dataset.l; } }, 3000);
+}
+
+/* ---------- hoja rápida para imprimir ---------- */
+function printHoja(){ stopAll(); closePop(); document.body.classList.add('only-hoja'); setTimeout(function(){ window.print(); }, 50); }
+window.addEventListener('afterprint', function(){ document.body.classList.remove('only-hoja'); });
+
+/* ---------- cronómetro por partes ---------- */
+var TM = { p: D.timer||[], i:0, part:0, tot:0, run:false, last:0, iv:null };
+function fmt(ms){ var s=Math.floor(ms/1000); return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); }
+function tmRender(){
+  var el=document.getElementById('timer'); if(!el || !TM.p.length) return;
+  var p=TM.p[TM.i], lim=p.m*60000, totLim=TM.p.reduce(function(a,x){ return a+x.m; },0)*60000;
+  document.getElementById('tmNow').textContent=(TM.i+1)+'/'+TM.p.length+' · '+p.t+' · '+p.m+' min';
+  document.getElementById('tmPart').textContent=fmt(TM.part);
+  document.getElementById('tmTot').textContent='total '+fmt(TM.tot)+' de '+fmt(totLim);
+  document.getElementById('tmBar').style.width=Math.min(100, TM.part/lim*100)+'%';
+  el.classList.toggle('over', TM.part>lim);
+  document.getElementById('tmPlay').textContent = TM.run ? '⏸' : '▶';
+}
+function tmTick(){ var n=Date.now(); if(TM.run){ var d=n-TM.last; TM.part+=d; TM.tot+=d; } TM.last=n; tmRender(); }
+function tmToggle(){
+  var el=document.getElementById('timer'); if(!TM.p.length){ toast('Este archivo no tiene partes con tiempo'); return; }
+  var on=!el.classList.contains('on'); el.classList.toggle('on', on);
+  if(on && !TM.iv){ TM.last=Date.now(); TM.iv=setInterval(tmTick, 500); }
+  tmRender();
+}
+function tmPlay(){ TM.run=!TM.run; TM.last=Date.now(); tmRender(); }
+function tmGo(d){
+  var j=Math.max(0, Math.min(TM.p.length-1, TM.i+d));
+  if(j===TM.i){ if(d>0){ TM.run=false; toast('Era la última parte'); } tmRender(); return; }
+  TM.i=j; TM.part=0;
+  var s=TM.p[j].s && document.getElementById(TM.p[j].s); if(s) s.scrollIntoView({behavior:'smooth', block:'start'});
+  tmRender();
+}
+function tmReset(){ TM.i=0; TM.part=0; TM.tot=0; TM.run=false; tmRender(); }
+
+/* ---------- seguimiento de personas ---------- */
+var TK = D.track || null, TKrows = [];
+function tkKey(){ return 'iglesia:'+TK.key; }
+function tkLoad(){
+  var v=lsGet(tkKey());
+  if(v){ try{ var a=JSON.parse(v); if(Array.isArray(a)) return a; }catch(e){} }
+  return (TK.seed||[]).map(function(x){ return Object.assign({}, x); });
+}
+function tkSave(){ lsSet(tkKey(), JSON.stringify(TKrows)); tkStat(); }
+function tkFaltas(r){ var m=(r.h||'').match(/0+$/); return m ? m[0].length : 0; }
+function tkCols(){ return { checks: TK.cols.filter(function(c){ return c.type==='check'; }), others: TK.cols.filter(function(c){ return c.type!=='check' && c.k!=='n'; }) }; }
+function tkRender(){
+  var box=document.getElementById('trk'); if(!box || !TK) return;
+  var C=tkCols();
+  box.innerHTML = TKrows.map(function(r,i){
+    var h='<div class="p'+(r[TK.done||'ok']?' done':'')+'" data-i="'+i+'">';
+    h+='<input type="text" data-k="n" placeholder="Nombre" aria-label="Nombre" value="'+esc(r.n||'')+'">';
+    var fa=tkFaltas(r);
+    h+='<div class="cks">'+(fa>=2?'<span class="falta" title="Reuniones seguidas sin venir">faltó '+fa+' seguidas</span>':'')+C.checks.map(function(c){ return '<label class="ck"><input type="checkbox" data-k="'+c.k+'"'+(r[c.k]?' checked':'')+'> '+esc(c.t)+'</label>'; }).join('')+'</div>';
+    h+='<button class="del" data-del="'+i+'" title="Quitar de la lista">×</button><div class="row2">';
+    h+=C.others.map(function(c){
+      var v=r[c.k]||'';
+      if(c.type==='select'){
+        var opts=[''].concat(c.o); if(v && opts.indexOf(v)<0) opts.push(v);
+        return '<label><span>'+esc(c.t)+'</span><select data-k="'+c.k+'">'+opts.map(function(o){ return '<option value="'+esc(o)+'"'+(o===v?' selected':'')+'>'+(o?esc(o):'—')+'</option>'; }).join('')+'</select></label>';
+      }
+      return '<label><span>'+esc(c.t)+'</span><input type="text" data-k="'+c.k+'" placeholder="'+esc(c.ph||'')+'" value="'+esc(v)+'"></label>';
+    }).join('');
+    return h+'</div></div>';
+  }).join('') || '<p class="small">Todavía no hay nadie en la lista. Toca «+ Persona».</p>';
+  tkStat();
+}
+function tkStat(){
+  var s=document.getElementById('trkStat'); if(!s || !TK) return;
+  var n=TKrows.filter(function(r){ return (r.n||'').trim(); }).length;
+  var pend=TKrows.filter(function(r){ return r[TK.step||'paso'] && !r[TK.done||'ok']; }).length;
+  var t = TK.count ? 'Vinieron '+TKrows.filter(function(r){ return r[TK.count]; }).length+' de '+n : n+' persona'+(n===1?'':'s');
+  var fa=TKrows.filter(function(r){ return (r.n||'').trim() && tkFaltas(r)>=2; }).length;
+  s.textContent = t + ' · ' + pend + ' seguimiento' + (pend===1?'':'s') + ' pendiente' + (pend===1?'':'s') + (fa ? ' · ' + fa + ' con 2 o más faltas seguidas' : '');
+}
+function tkAdd(){ TKrows.push({}); tkSave(); tkRender(); var l=document.querySelectorAll('#trk input[data-k="n"]'); if(l.length) l[l.length-1].focus(); }
+function tkNew(btn){
+  if(!TK.nuevo){ return; }
+  armed(btn, '¿Seguro? Toca otra vez', function(){
+    TKrows.forEach(function(r){
+      if(TK.nuevo.historial && (r.n||'').trim()) r.h = ((r.h||'') + (r[TK.nuevo.historial] ? '1' : '0')).slice(-12);
+      (TK.nuevo.limpiar||[]).forEach(function(k){ delete r[k]; });
+      if(r[TK.done||'ok']) (TK.nuevo.siHecho||[]).forEach(function(k){ delete r[k]; });
+    });
+    tkSave(); tkRender(); toast('Lista lista para la nueva reunión');
+  });
+}
+function tkExport(){
+  var name='seguimiento-'+TK.key.replace(/[^\w-]+/g,'-')+'-'+new Date().toISOString().slice(0,10)+'.json';
+  download(name, JSON.stringify({tipo:'seguimiento-iglesia', key:TK.key, actualizado:new Date().toISOString(), personas:TKrows}, null, 2));
+  toast('Lista exportada: guárdala en tu carpeta de la iglesia');
+}
+function tkImport(inp){
+  var f=inp.files && inp.files[0]; if(!f) return;
+  var rd=new FileReader();
+  rd.onload=function(){
+    try{
+      var j=JSON.parse(rd.result), a=Array.isArray(j)?j:(j.personas||[]), add=0, upd=0;
+      a.forEach(function(x){
+        if(!x || !(x.n||'').trim()) return;
+        var m=TKrows.filter(function(r){ return (r.n||'').trim().toLowerCase()===x.n.trim().toLowerCase(); })[0];
+        if(m){ Object.assign(m, x); upd++; } else { TKrows.push(Object.assign({}, x)); add++; }
+      });
+      tkSave(); tkRender(); toast('Importé '+add+' nuevas y actualicé '+upd);
+    }catch(e){ toast('Ese archivo no es una lista válida'); }
+    inp.value='';
+  };
+  rd.readAsText(f);
+}
+function tkReport(){
+  var rows=TKrows.filter(function(r){ return (r.n||'').trim(); }), L=[];
+  var head=(TK.titulo||'Seguimiento')+' · '+(TK.fecha||hoy())+(TK.tema?' · '+TK.tema:'');
+  L.push(head);
+  if(TK.count){
+    var si=rows.filter(function(r){ return r[TK.count]; }), no=rows.filter(function(r){ return !r[TK.count]; });
+    L.push('✅ Vinieron ('+si.length+' de '+rows.length+'): '+(si.map(function(r){ return r.n.trim(); }).join(', ')||'—'));
+    if(no.length) L.push('❌ No vinieron: '+no.map(function(r){ return r.n.trim(); }).join(', '));
+    var pv=TK.primera ? rows.filter(function(r){ return r[TK.primera]; }) : [];
+    if(pv.length) L.push('🆕 Primera vez: '+pv.map(function(r){ return r.n.trim(); }).join(', '));
+    var fl=rows.filter(function(r){ return tkFaltas(r)>=2; });
+    if(fl.length) L.push('⚠️ Faltaron 2 o más reuniones seguidas: '+fl.map(function(r){ return r.n.trim()+' ('+tkFaltas(r)+')'; }).join(', '));
+  } else {
+    L.push('Respondieron: '+rows.length);
+  }
+  var pet=rows.filter(function(r){ return (r[TK.pet||'pet']||'').trim(); });
+  if(pet.length){ L.push(''); L.push('🙏 Peticiones:'); pet.forEach(function(r){ L.push('• '+r.n.trim()+': '+r[TK.pet||'pet'].trim()); }); }
+  var seg=rows.filter(function(r){ return r[TK.step||'paso'] || (TK.resp && r[TK.resp]); });
+  if(seg.length){ L.push(''); L.push('➡️ Seguimiento:');
+    seg.forEach(function(r){
+      var t='• '+r.n.trim();
+      if(TK.resp && r[TK.resp]) t+=' ('+r[TK.resp]+')';
+      if(r[TK.step||'paso']) t+=': '+r[TK.step||'paso'];
+      if((r.quien||'').trim()) t+=' — '+r.quien.trim();
+      t+= r[TK.done||'ok'] ? ' ✅' : ' ⏳';
+      L.push(t);
+    });
+  }
+  copyText(L.join('\n'), 'Reporte copiado');
+}
+if(TK){
+  TKrows = tkLoad();
+  var tbox=document.getElementById('trk');
+  if(tbox){
+    var tkEdit = function(e){
+      var el=e.target, p=el.closest('.p'); if(!p || !el.dataset.k) return;
+      var r=TKrows[+p.dataset.i]; r[el.dataset.k] = el.type==='checkbox' ? el.checked : el.value;
+      if(el.dataset.k===(TK.done||'ok')) p.classList.toggle('done', el.checked);
+      if(TK.primera && TK.count && el.dataset.k===TK.primera && el.checked){ r[TK.count]=true; var v=p.querySelector('input[data-k="'+TK.count+'"]'); if(v) v.checked=true; }
+      tkSave();
+    };
+    tbox.addEventListener('input', tkEdit);
+    tbox.addEventListener('change', tkEdit);
+    tbox.addEventListener('click', function(e){
+      var b=e.target.closest('[data-del]'); if(!b) return;
+      armed(b, '¿Quitar?', function(){ TKrows.splice(+b.dataset.del, 1); tkSave(); tkRender(); });
+    });
+  }
+  tkRender();
+  /* la copia «con mis notas» también lleva la lista */
+  var _saveCopy = saveCopy;
+  saveCopy = function(){ D.track.seed = TKrows; document.getElementById('data').textContent = JSON.stringify(D).replace(/<\//g,'<\\/'); _saveCopy(); };
+}
+/* el audio también lee subtítulos, guiones y oraciones */
+SEL += ', h3, .guion, .prayer, .card-resp';
+/* en el rebaño, el resumen para el grupo no lleva las notas privadas del líder */
+if (D.noNotesInSummary) { copySummary = function(){ copyText(D.summary, 'Guía copiada para el grupo'); }; }
+
+</script></body></html>

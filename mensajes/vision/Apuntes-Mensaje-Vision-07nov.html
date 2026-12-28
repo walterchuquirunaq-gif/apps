@@ -1,0 +1,759 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visión · Perfil bajo, poder alto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef0e8;--card:#f8f9f4;--ink:#1b2421;--muted:#5d6a64;--line:#cfd5c8;
+  --accent:#0e5a5f;--accent-soft:#d6e6e2;--verse:#0e5a5f;--verse-soft:#f8f9f4;
+  --me:#6b5600;--me-soft:#fbf0b4;--warn:#b8402b;--warn-soft:#fbeeea;
+  --study:#2d4f8f;--study-soft:#dde6f4;--hl:#ffe66b;--hl-ink:#1b2421;
+  --fs:18px;
+  --f-head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+    --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+    --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+    --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101614;--card:#171f1c;--ink:#e8ede6;--muted:#9bada5;--line:#2e3a35;
+  --accent:#6cc4c0;--accent-soft:#183a3a;--verse:#6cc4c0;--verse-soft:#171f1c;
+  --me:#f0dc7a;--me-soft:#3a3410;--warn:#ff8a73;--warn-soft:#3a1e19;
+  --study:#9bb8f0;--study-soft:#1b2842;--hl:#7a6a12;--hl-ink:#fff8dc;
+}
+*{box-sizing:border-box}
+html{font-size:var(--fs);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.72 var(--f-body);-webkit-font-smoothing:antialiased}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:700px;margin:0 auto;padding:64px 18px 120px}
+header{padding:48px 0 24px;margin-bottom:6px}
+.kicker{font:500 .85rem var(--f-head);color:var(--muted);margin:0 0 .6rem}
+h1{font:700 clamp(2.1rem,6.2vw,3.4rem)/1.04 var(--f-head);letter-spacing:-.02em;margin:0 0 .5rem}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--hl) 62% 92%,transparent 92%) no-repeat;background-size:100% 100%}
+.sub{color:var(--muted);font-size:1.05rem;margin:0}
+h2{font:700 1.65rem/1.14 var(--f-head);letter-spacing:-.01em;margin:0 0 1rem;display:flex;gap:.7rem;align-items:baseline}
+h2 .n{font:700 .95rem var(--f-head);color:var(--accent);min-width:1.4rem}
+h2 .say{margin-left:auto}
+section{padding:44px 0 8px;border-top:1px solid var(--line);scroll-margin-top:56px}
+p{margin:.6rem 0}
+ul,ol{padding-left:1.2rem;margin:.4rem 0 .8rem}
+li{margin:.3rem 0}
+a{color:var(--study)}
+.q{font-weight:600}
+.key{border-left:6px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin:1.1rem 0;font:600 1.15rem/1.45 var(--f-head)}
+.me{margin:1.1rem 0;padding:.75rem 1rem;background:var(--me-soft);border-radius:3px 12px 12px 3px}
+.me b.tag{font:700 .8rem var(--f-head);color:var(--me)}
+.warn{margin:1.1rem 0;padding:.8rem 1rem;border:2px dashed var(--warn);border-radius:12px;font-size:.95rem}
+.warn b.tag{font:700 .8rem var(--f-head);color:var(--warn)}
+.study{margin:1.1rem 0;padding:.8rem 1rem;background:var(--study-soft);border-radius:3px 12px 12px 3px;font-size:.95rem}
+.study b.tag{font:700 .8rem var(--f-head);color:var(--study)}
+.verse{margin:1.4rem 0;padding:1.1rem 1.2rem 1.1rem 1.4rem;background:var(--verse-soft);border-radius:2px 14px 14px 2px;border-left:6px solid var(--verse);box-shadow:0 1px 0 var(--line)}
+.verse .r{font:700 .85rem var(--f-head);color:var(--verse);margin-bottom:.3rem}
+.verse p{margin:.1rem 0;font-size:1.1rem;line-height:1.7}
+.verse sup{font:700 .65rem var(--f-head);color:var(--verse);margin-right:.2rem}
+.hl{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/100% 70%;color:var(--hl-ink);padding:0 .05em}
+details{margin-top:6px;font-size:.92rem}
+summary{cursor:pointer;color:var(--verse);font:600 .85rem var(--f-head)}
+details p{font-family:var(--f-body)!important;font-size:.92rem!important;color:var(--muted)}
+.chains{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chain{border:1.5px solid var(--study);color:var(--study);background:transparent;border-radius:999px;padding:1px 10px;font:600 .78rem var(--f-head);cursor:pointer}
+.chain:hover{background:var(--study);color:var(--card)}
+.vref{color:var(--verse);font-weight:600;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit;font-weight:600}
+.g{border-bottom:2px dotted var(--study);cursor:help}
+.small{font-size:.85rem;color:var(--muted)}
+.draw{color:var(--muted);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.chip{background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-weight:500}
+.chip small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.pp{border-left:5px solid var(--c,var(--accent));padding:.1rem 0 .1rem .9rem;margin:.9rem 0}
+.pp>b:first-child{font:700 .85rem var(--f-head);color:var(--c,var(--accent));display:block}
+.pp ul{margin:.3rem 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font:500 .8rem var(--f-head);color:var(--muted);margin-top:18px}
+.legend span::before{content:"";display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin-right:.4rem;vertical-align:-1px}
+.l1::before{background:var(--accent)}.l2::before{background:var(--hl)}.l3::before{background:var(--warn)}.l4::before{background:var(--verse)}.l5::before{background:var(--study)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+nav.toc a{font:500 .8rem var(--f-head);text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+button{font:inherit;color:inherit}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font:600 .8rem var(--f-head)}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.say{background:none;border:1px solid var(--line);border-radius:999px;font:600 .72rem var(--f-head);padding:2px 9px;cursor:pointer;color:var(--muted)}
+.say:hover{color:var(--accent);border-color:var(--accent)}
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px;justify-content:flex-end;padding:10px 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .t{margin-right:auto;font:600 .85rem var(--f-head);color:var(--muted);align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:9px max(14px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.player .pfill{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.player .pfill svg{width:32px;height:38px;overflow:visible}
+.player .pfill .pct{font:600 .8rem var(--f-head);font-variant-numeric:tabular-nums;min-width:2.9em;color:var(--muted)}
+.player .pfill.completo svg{filter:drop-shadow(0 0 6px var(--hl))}
+.player .gota{opacity:0}
+.player .pfill.completo .gota{animation:gota 1.6s ease-in infinite}
+.player .pfill.completo .gota:nth-of-type(2){animation-delay:.8s}
+@keyframes gota{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+.player .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.player .pinfo{flex:1 1 220px;min-width:0}
+.player .now{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player input[type=range]{width:100%;accent-color:var(--accent);margin:4px 0 0}
+.player select{font:inherit;font-size:.8rem;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 6px;max-width:200px}
+.player .btn.pri{width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:1rem}
+/* pestaña para plegar la barra de lectura */
+.player .ptab{order:-1;margin-left:auto;font:600 .75rem var(--f-head);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;color:var(--muted)}
+.player .ptab:hover{color:var(--accent);border-color:var(--accent)}
+.player.min{left:auto;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));flex-wrap:nowrap;gap:8px;padding:5px 8px 5px 12px;border:1px solid var(--line);border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.player.min>*:not(.pfill):not(.ptab){display:none}
+.player.min .pfill svg{width:20px;height:24px}
+.player.min .ptab{order:0;margin-left:0}
+body.pmin{padding-bottom:70px}
+@media (max-width:620px){.player{gap:4px 10px}.player .pinfo{order:3;flex-basis:100%}.player select{max-width:100px}#pVoice{display:none}.player .btn{padding:4px 9px}}
+code{overflow-wrap:anywhere}
+.reading{outline:3px solid var(--hl);outline-offset:3px;border-radius:8px;background-color:var(--hl)!important;color:var(--hl-ink)!important}
+.pop{position:absolute;z-index:40;max-width:min(420px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:12px 14px;font-size:.92rem;display:none}
+.pop.on{display:block}
+.pop h4{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pop .src{font-size:.75rem;color:var(--muted);margin-top:6px}
+.pop .list{max-height:50vh;overflow:auto;margin-top:6px}
+.pop .list div{padding:6px 0;border-bottom:1px solid var(--line)}
+.pop .list b{color:var(--verse)}
+.pop .x{float:right;background:none;border:0;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+dl.glos{margin:0}
+dl.glos dt{font-weight:700;margin-top:10px}
+dl.glos dd{margin:2px 0 0 0}
+dl.glos .src{font-size:.75rem;color:var(--muted)}
+.mem{font-size:1.1rem;line-height:1.9;background:var(--card);border-left:6px solid var(--verse);border-radius:2px 12px 12px 2px;padding:12px 14px}
+.mem .w{transition:.15s}
+.mem .w.h{color:transparent;background:var(--line);border-radius:4px;cursor:pointer}
+.quiz .qq{margin:14px 0 6px;font-weight:600}
+.quiz .opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
+.quiz .opt.ok{border-color:var(--verse);background:var(--accent-soft)}
+.quiz .opt.bad{border-color:var(--warn);background:var(--warn-soft)}
+.quiz .exp{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+.plan .d{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.plan .d b{min-width:84px;font-family:var(--f-head)}
+textarea{width:100%;min-height:120px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.toast{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font:600 .85rem var(--f-head);z-index:50;display:none}
+/* — capa de movimiento (todo en el propio archivo, sin internet) — */
+.prog{position:fixed;inset:0 0 auto 0;height:4px;z-index:60;pointer-events:none}
+.prog i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+body{padding-bottom:132px}
+.rail{display:none;position:fixed;z-index:25}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:block;text-decoration:none;color:var(--muted);font:500 .82rem/1.3 var(--f-head)}
+.rail a::before{content:"";display:inline-block;box-sizing:border-box;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.25s}
+.rail a.seen::before{border-color:var(--accent);background:var(--accent)}
+.rail a.now{color:var(--ink);font-weight:700}
+.rail a.now::before{transform:scale(1.35);box-shadow:0 0 0 4px var(--accent-soft)}
+/* paisaje que cambia: en la columna izquierda (pantallas anchas) o en una franja bajo la barra */
+.escena{position:relative;overflow:hidden;background:#cfd5c8}
+.escena svg{display:block;width:100%;height:100%}
+.escena .pie{position:absolute;left:10px;bottom:8px;right:10px;font:600 .72rem var(--f-head);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.65)}
+.escena stop{transition:stop-color 1.4s ease}
+.escena .an{transition:fill 1.4s ease,opacity 1.4s ease,transform 1.8s ease}
+.strip{position:fixed;top:var(--barh,50px);left:0;right:0;height:108px;z-index:15;border-bottom:1px solid var(--line)}
+.strip .escena{height:100%}
+body.sin-escena .strip{display:none}
+body:not(.sin-escena) .wrap{padding-top:176px}
+body:not(.sin-escena) section{scroll-margin-top:170px}
+@media (min-width:1240px){
+  .strip{display:none}
+  body:not(.sin-escena) .wrap{padding-top:64px}
+  body:not(.sin-escena) section{scroll-margin-top:56px}
+  .rail{display:block;top:78px;left:calc(50% - 350px - 230px);width:200px;max-height:calc(100vh - 220px);overflow:auto}
+  .rail .escena{width:200px;height:230px;border-radius:12px;margin-bottom:14px}
+  body.sin-escena .rail .escena{display:none}
+  .rail ol{position:relative;padding-left:30px}
+  .rail ol::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;background:var(--line)}
+  .rail .line{position:absolute;left:4px;top:8px;width:2px;background:var(--accent);height:0;transition:height .35s ease}
+  .rail a{position:relative;padding:.38rem 0}
+  .rail a::before{position:absolute;left:-30px;top:.62rem}
+}
+/* pausa para respirar */
+.pausa{margin:1.6rem 0;padding:26px 20px;border-radius:14px;background:#1b2240;color:#e7eaf6;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.pausa .circulo{width:84px;height:84px;will-change:transform;border-radius:50%;background:radial-gradient(circle,#f6d98e 0%,#c9a24c 55%,rgba(201,162,76,.15) 70%);transform:scale(.75)}
+.pausa h3{margin:0 0 4px;font:700 1.05rem var(--f-head)}
+.pausa p{margin:0 0 10px;font-size:.95rem;color:#c5cbe4}
+.pausa .btn{background:#2b3563;color:#fff;border-color:#4a5590}
+.pausa .estado{font:600 .85rem var(--f-head);margin-left:10px;color:#f6d98e}
+@media (prefers-reduced-motion:no-preference){
+  .js h1 em{background-size:0% 100%;animation:draw 1.2s .3s cubic-bezier(.3,.7,.2,1) forwards}
+  @keyframes draw{to{background-size:100% 100%}}
+  .js h2{clip-path:inset(0 100% 0 0);transition:clip-path .7s cubic-bezier(.2,.7,.2,1)}
+  .js section.in h2{clip-path:inset(0 0 0 0)}
+  .js .pp{opacity:0;transform:translateX(-10px);transition:.45s ease}
+  .js .pp.in{opacity:1;transform:none}
+  .js .hl{background-size:0% 70%;transition:background-size 1.1s cubic-bezier(.3,.7,.2,1) .25s}
+  .js .verse.in .hl{background-size:100% 70%}
+}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .js .hl,.js .verse.in .hl{transition:none;background-size:0% 70%;animation:sweep linear both;animation-timeline:view();animation-range:entry 35% cover 52%}
+    @keyframes sweep{to{background-size:100% 70%}}
+    .js .verse p{animation:wake linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+    @keyframes wake{from{opacity:.35}to{opacity:1}}
+    .prog i{transform:scaleX(0);animation:fill linear both;animation-timeline:scroll(root)}
+    @keyframes fill{to{transform:scaleX(1)}}
+  }
+}
+@media (prefers-reduced-motion:reduce){.escena stop,.escena .an{transition:none}.player .pfill.completo .gota{animation:none}}
+@media (max-width:560px){.bar .t{display:none}}
+@media print{.bar,.player,.pop,nav.toc,.say,.noprint,.toast,.rail,.prog,.strip,.pausa{display:none!important}body{background:#fff;color:#000;padding-bottom:0}.wrap,body:not(.sin-escena) .wrap{padding-top:0}section{break-inside:avoid;border-top:0}.js h2,.js .pp{clip-path:none;opacity:1;transform:none}.js .hl{background-size:100% 70%;animation:none}.js .verse p{animation:none;opacity:1}.mem .w.h{color:inherit;background:none}}
+</style><meta name="robots" content="noindex">
+</head><body>
+<div class="bar">
+  <span class="t">Visión · Perfil bajo, poder alto</span>
+  <button class="btn pri" id="playAll" title="Escuchar todo el mensaje">🔊 Escuchar</button>
+  <button class="btn" onclick="fontStep(-1)" title="Letra más pequeña">A−</button>
+  <button class="btn" onclick="fontStep(1)" title="Letra más grande">A+</button>
+  <button class="btn" onclick="toggleTheme()" title="Modo claro / oscuro">☀︎/☾</button>
+</div>
+<div class="wrap">
+<header>
+  <div class="kicker">Mensaje de Visión · jóvenes de 18 a 25</div>
+  <h1>Perfil bajo, <em>poder</em> alto</h1>
+  <div class="sub">La vida de Eliseo · 2 Reyes 6, 2 y 13 · el costo de buscar a Dios y el legado que dejamos</div>
+  <div class="legend"><span class="l1">Lo que dijo el predicador</span><span class="l2">Mis notas</span><span class="l4">Versículo</span><span class="l5">Estudio (lo agregué yo)</span><span class="l3">Para revisar</span></div>
+  <p class="small noprint">Toca las palabras <span class="g" data-g="subrayado">subrayadas</span> para ver qué significan y las citas para leerlas.</p>
+</header>
+<nav class="toc"><a href="#s0">En una frase</a><a href="#s1">Eliseo</a><a href="#s2">1 Perfil bajo</a><a href="#s3">2 El costo</a><a href="#s4">3 Legado</a><a href="#s5">Reto</a><a href="#ap">Aplicar</a><a href="#rep">Repaso</a><a href="#plan">5 días</a><a href="#glo">Glosario</a><a href="#ver">Verificación</a></nav>
+
+<section id="s0"><h2>En una frase <button class="say">🔊</button></h2>
+  <div class="key">Dios no busca jóvenes perfectos ni con talentos extraordinarios: busca jóvenes dispuestos a pagar el precio de una búsqueda apasionada.</div>
+  <div class="grid">
+    <div class="chip">1. Perfil bajo, poder alto<span class="sp">. </span><small>Dios busca corazones fieles, aunque nadie los vea.</small></div>
+    <div class="chip">2. El costo del poder<span class="sp">. </span><small>No se descarga de una app gratuita.</small></div>
+    <div class="chip">3. Un legado que trasciende la tumba<span class="sp">. </span><small>Lo que dejamos en los demás cuando enfrentan crisis.</small></div>
+    <div class="chip">Reto<span class="sp">. </span><small>Apagar el celular, cerrar la puerta y buscar a Dios.</small></div>
+  </div>
+</section>
+
+<section id="s1"><h2>Eliseo, un profeta de gran poder <button class="say">🔊</button></h2>
+  <ul>
+    <li><b>2 Reyes 6:21.</b> El rey de Israel lo llama «padre mío».</li>
+    <li><b>2 Reyes 6:14-17.</b> El ejército de fuego en <span class="g" data-g="dotan">Dotán</span>.</li>
+  </ul>
+  <div class="verse"><div class="r">2 Reyes 6:14-17 · RVR1960</div><p><sup>14</sup>Entonces envió el rey allá gente de a caballo, y carros, y un gran ejército, los cuales vinieron de noche, y sitiaron la ciudad. <sup>15</sup>Y se levantó de mañana y salió el que servía al varón de Dios, y he aquí el ejército que tenía sitiada la ciudad, con gente de a caballo y carros. Entonces su criado le dijo: ¡Ah, señor mío! ¿qué haremos? <sup>16</sup>Él le dijo: No tengas miedo, porque <span class="hl">más son los que están con nosotros que los que están con ellos</span>. <sup>17</sup>Y oró Eliseo, y dijo: Te ruego, oh Jehová, que abras sus ojos para que vea. Entonces Jehová abrió los ojos del criado, y miró; y he aquí que el monte estaba lleno de gente de a caballo, y de carros de fuego alrededor de Eliseo.</p><details><summary>Leer en NTV</summary><p><sup>14</sup>Así que una noche, el rey de Aram envió un gran ejército con muchos caballos y carros de guerra para rodear la ciudad. <sup>15</sup>Al día siguiente, cuando el sirviente del hombre de Dios se levantó temprano y salió, había tropas, caballos y carros de guerra por todos lados. —¡Oh señor! ¿Qué vamos a hacer ahora? —gritó el joven a Eliseo. <sup>16</sup>—¡No tengas miedo! —le dijo Eliseo—. ¡Hay más de nuestro lado que del lado de ellos! <sup>17</sup>Entonces Eliseo oró: Oh SEÑOR, ¡abre los ojos de este joven para que vea! Así que el SEÑOR abrió los ojos del joven, y cuando levantó la vista vio que la montaña alrededor de Eliseo estaba llena de caballos y carros de fuego.</p></details></div>
+  <div class="verse"><div class="r">2 Reyes 6:21 · RVR1960</div><p><sup>21</sup>Cuando el rey de Israel los hubo visto, dijo a Eliseo: ¿Los mataré, <span class="hl">padre mío</span>?</p><details><summary>Leer en NTV</summary><p><sup>21</sup>Cuando el rey de Israel los vio, gritó a Eliseo: —¿Los mato, padre mío, los mato?</p></details></div>
+  <div class="study"><b class="tag">Estudio (MacArthur, 2 Reyes 6:21 y 6:16):</b> «padre mío» era una expresión de respeto de un hijo hacia su padre; con ella, el rey Joram reconoció la autoridad de Eliseo. Y cuando Eliseo dice que son más los que están con ellos, MacArthur explica que se refiere al ejército celestial de Dios. <b>Wiersbe (2 Reyes 6–8):</b> Dios le seguía revelando a Eliseo cada movimiento del enemigo; Eliseo no honraba al perverso rey Joram, pero se apiadaba del pueblo.</div>
+  <div class="chains"><button class="chain" data-chain="749">749 · Carros de Dios</button> <button class="chain" data-chain="777">777 · Visión espiritual</button></div>
+</section>
+
+<section id="s2"><h2><span class="n">1</span> Perfil bajo, poder alto <button class="say">🔊</button></h2>
+  <p class="q">¿Por qué?</p>
+  <ul>
+    <li>Porque tiene a Dios y, cuando Elías fue llevado, obtuvo el poder de Elías.</li>
+    <li>Era un profeta de gran poder.</li>
+    <li>No tomó el perfil que merecía: no vivía en un palacio.</li>
+    <li>La <span class="g" data-g="sunamita">sunamita</span> le construyó un cuarto simple.</li>
+  </ul>
+  <div class="verse"><div class="r">2 Reyes 4:8-10 · RVR1960</div><p><sup>8</sup>Aconteció también que un día pasaba Eliseo por Sunem; y había allí una mujer importante, que le invitaba insistentemente a que comiese; y cuando él pasaba por allí, venía a la casa de ella a comer. <sup>9</sup>Y ella dijo a su marido: He aquí ahora, yo entiendo que éste que siempre pasa por nuestra casa, es varón santo de Dios. <sup>10</sup>Yo te ruego que hagamos <span class="hl">un pequeño aposento de paredes</span>, y pongamos allí cama, mesa, silla y candelero, para que cuando él viniere a nosotros, se quede en él.</p><details><summary>Leer en NTV</summary><p><sup>8</sup>Cierto día, Eliseo fue a la ciudad de Sunem y una mujer rica que vivía allí le insistió que fuera a comer a su casa. Después, cada vez que él pasaba por allí, se detenía en esa casa para comer algo. <sup>9</sup>Entonces la mujer le dijo a su esposo: Estoy segura de que este hombre que pasa por aquí de vez en cuando es un santo hombre de Dios. <sup>10</sup>Construyamos un pequeño cuarto en el techo para él y pongámosle una cama, una mesa, una silla y una lámpara. Así tendrá un lugar dónde quedarse cada vez que pase por aquí.</p></details></div>
+  <h3>A veces creemos que…</h3>
+  <ul>
+    <li>Hoy vivimos obsesionados con seguidores, <span class="g" data-g="likes">likes</span> y ser vistos.</li>
+    <li>Creemos que Dios usa a los <span class="g" data-g="influencer">influencers</span> espirituales.</li>
+    <li>Pero el Reino opera al revés: Dios busca corazones fieles en secreto. Tu conexión puede hacer un impacto sobresaliente aunque pases <span class="g" data-g="desapercibido">desapercibido</span>.</li>
+  </ul>
+  <p class="q">Reflexión: ¿Te has sentido que «nadie te ve», o que tu esfuerzo pasa desapercibido?</p>
+  <p>Dios puede usarte donde estés hoy y busca al que le busca de corazón.</p>
+  <div class="warn"><b class="tag">Para revisar (un matiz):</b> tu apunte está bien dicho: los hijos de los profetas dijeron «el espíritu de Elías reposó sobre Eliseo» (<button class="vref" data-ref="2 Reyes 2:15">2 R 2:15</button>). Solo ten presente que Eliseo lo <i>pidió</i> y Dios se lo concedió (<button class="vref" data-ref="2 Reyes 2:9">2 R 2:9</button>); MacArthur (2 R 2:10) dice que únicamente Dios puede dar poder espiritual y que Elías no tenía el poder de concederlo. El poder es de Dios.</div>
+  <div class="study"><b class="tag">Lo agregué yo:</b> versículos que encajan con las dos ideas del predicador. Sobre Dios que ve en lo secreto: <button class="vref" data-ref="Mateo 6:6">Mt 6:6</button>. Sobre los ojos de Dios que buscan corazones fieles: <button class="vref" data-ref="2 Crónicas 16:9">2 Cr 16:9</button>. Sobre buscarlo de corazón: <button class="vref" data-ref="Jeremías 29:13">Jer 29:13</button>. El predicador no los citó según mis apuntes.</div>
+  <div class="study"><b class="tag">Estudio (Wiersbe, 2 Reyes 1–4):</b> Wiersbe contrasta a los dos profetas: Elías, fogoso, que aparecía de golpe y solo; Eliseo, un «profeta pastor» que ministraba de manera personal y disfrutaba el compañerismo con la gente. Casa bien con un perfil bajo.</div>
+</section>
+
+<section id="s3"><h2><span class="n">2</span> El costo del poder: no se descarga de una app gratuita <button class="say">🔊</button></h2>
+  <ul>
+    <li>La <span class="g" data-g="doble">doble porción</span> no fue por accidente.</li>
+    <li>Dejó el <span class="g" data-g="arado">arado</span>. ¿Cuál es tu arado? Renunció a su trabajo y a su seguridad económica.</li>
+    <li>Siguió paso a paso a Elías. De <span class="g" data-g="gilgal">Gilgal</span> hacia el Jordán, venció la tentación de quedarse en el camino.</li>
+    <li>Vio partir a Elías. Solo porque perseveró recibió el <span class="g" data-g="manto">manto</span> y la doble porción.</li>
+    <li>Todos quieren las cosas que vienen, pero pocos pagan el precio.</li>
+    <li>TODOS queremos el fuego de Dios.</li>
+  </ul>
+  <div class="verse"><div class="r">1 Reyes 19:19-21 · RVR1960</div><p><sup>19</sup>Partiendo él de allí, halló a Eliseo hijo de Safat, que araba con doce yuntas delante de sí, y él tenía la última. Y pasando Elías por delante de él, echó sobre él su manto. <sup>20</sup>Entonces dejando él los bueyes, vino corriendo en pos de Elías, y dijo: Te ruego que me dejes besar a mi padre y a mi madre, y luego te seguiré. Y él le dijo: Ve, vuelve; ¿qué te he hecho yo? <sup>21</sup>Y se volvió, y tomó un par de bueyes y los mató, y con el arado de los bueyes coció la carne, y la dio al pueblo para que comiesen. Después se levantó y <span class="hl">fue tras Elías, y le servía</span>.</p><details><summary>Leer en NTV</summary><p><sup>19</sup>Entonces Elías fue y encontró a Eliseo, hijo de Safat, arando un campo. Había doce pares de bueyes en el campo, y Eliseo araba con el último par. Elías se acercó a él, le echó su capa sobre los hombros y siguió caminando. <sup>20</sup>Eliseo dejó los bueyes donde estaban, salió corriendo detrás de Elías y le dijo: —Deje que primero me despida de mis padres con un beso y luego iré con usted. Elías respondió: —Regresa, pero piensa en lo que te hice. <sup>21</sup>Entonces Eliseo regresó a donde estaban sus bueyes y los mató. Con la madera del arado hizo una fogata para asar la carne. Repartió la carne asada entre la gente del pueblo, y todos comieron. Después se fue con Elías como su ayudante.</p></details></div>
+  <div class="verse"><div class="r">2 Reyes 2:9-10 · RVR1960</div><p><sup>9</sup>Cuando habían pasado, Elías dijo a Eliseo: Pide lo que quieras que haga por ti, antes que yo sea quitado de ti. Y dijo Eliseo: Te ruego que <span class="hl">una doble porción de tu espíritu sea sobre mí</span>. <sup>10</sup>Él le dijo: Cosa difícil has pedido. Si me vieres cuando fuere quitado de ti, te será hecho así; mas si no, no.</p><details><summary>Leer en NTV</summary><p><sup>9</sup>Cuando llegaron al otro lado, Elías le dijo a Eliseo: —Dime qué puedo hacer por ti antes de ser llevado. Y Eliseo respondió: —Te pido que me permitas heredar una doble porción de tu espíritu y que llegue a ser tu sucesor. <sup>10</sup>—Has pedido algo difícil —respondió Elías—. Si me ves en el momento en que sea llevado de tu lado, recibirás lo que pediste; pero si no me ves, no lo recibirás.</p></details></div>
+  <p class="q">Reflexión: ¿Qué comodidad, hábito o distracción estás dispuesto a soltar para buscar a Dios con la intensidad que él merece?</p>
+  <div class="study"><b class="tag">Estudio (MacArthur):</b> sobre <b>1 Reyes 19:21</b>, la matanza de los bueyes fue la fiesta de despedida para la familia y los amigos, y mostraba que Eliseo hacía una despedida decisiva; luego siguió a Elías y fue su siervo (ayudante). Sobre <b>2 Reyes 2:9</b>, el primogénito heredaba «doble porción» (Dt 21:17): Eliseo pedía ser su sucesor con un poder más allá de sus propias capacidades. <b>Wiersbe (2 Reyes 1–4):</b> a pesar de las oportunidades para dejarlo, Eliseo siguió fielmente; si hubiera tomado el camino fácil, se habría perdido la bendición de los versículos 9–15.</div>
+  <div class="study"><b class="tag">Lo agregué yo:</b> sobre «venció la tentación de quedarse en el camino»: en el texto, Elías le pide tres veces que se quede (<button class="vref" data-ref="2 Reyes 2:2">v. 2</button>, <button class="vref" data-ref="2 Reyes 2:4">v. 4</button> y <button class="vref" data-ref="2 Reyes 2:6">v. 6</button>) y Eliseo responde cada vez «no te dejaré». Así encaja tu apunte con el texto.</div>
+  <div class="chains"><button class="chain" data-chain="1104">1104 · Deseo espiritual</button></div>
+  <div class="warn"><b class="tag">Para revisar:</b> (1) Entiendo «pagar el precio» como lo que Eliseo tuvo que dejar para seguir a Dios (tu apunte: su casa, su trabajo y su seguridad; <button class="vref" data-ref="1 Reyes 19:21">1 R 19:21</button>): eso es fiel al texto. Lo único que cuido es que «solo porque perseveró recibió el manto y la doble porción» no suene como si el poder de Dios se comprara con esfuerzo. En el texto, Eliseo pide, Elías dice «cosa difícil has pedido» y la respuesta depende de que lo vea partir (<button class="vref" data-ref="2 Reyes 2:10">2 R 2:10</button>); Wiersbe dice que, al verlo partir, recibió la doble porción. Su fidelidad es respuesta y camino, pero Dios es quien da: MacArthur (2 R 2:10) dice que únicamente Dios puede dar poder espiritual. (2) «El fuego de Dios»: seguramente se refería a la pasión o a la presencia de Dios. Solo cuida no confundirlo con el fuego de juicio de 2 Reyes 1, que los discípulos quisieron repetir y Jesús reprendió (Wiersbe lo señala como un mal uso de ese suceso: <button class="vref" data-ref="Lucas 9:54">Lc 9:54</button> y <button class="vref" data-ref="Lucas 9:55">Lc 9:55</button>). El poder que Jesús prometió es el del Espíritu para ser testigos (<button class="vref" data-ref="Hechos 1:8">Hch 1:8</button>).</div>
+</section>
+
+<section id="s4"><h2><span class="n">3</span> Un legado que trasciende la tumba <button class="say">🔊</button></h2>
+  <ul>
+    <li><b>2 Reyes 13:20-21.</b> El muerto revivió al tocar los huesos de Eliseo.</li>
+    <li>La cultura dice: disfruta el momento, que se acaba el mundo.</li>
+    <li>Si no crees eso, sería en <span class="g" data-g="vano">vano</span> todo.</li>
+    <li>Como mencionaba Pablo: en vano es todo.</li>
+  </ul>
+  <div class="me"><b class="tag">Nota:</b> Buscamos a Jesús porque pensamos en esta vida y el siguiente XD</div>
+  <div class="me"><b class="tag">Mi aclaración:</b> puse «XD» porque me causó gracia. Se me hizo algo legalista: como comparar que nosotros buscamos a Jesús y el mundo no, que por eso somos diferentes, «superiores». No estoy seguro de que haya sido así; lo entendí de esa manera.</div>
+  <div class="warn"><b class="tag">Para revisar:</b> si el comentario sonó a «nosotros somos mejores que el mundo», conviene recordar que buscamos a Dios porque él nos amó primero (<button class="vref" data-ref="1 Juan 4:19">1 Jn 4:19</button>) y que la salvación no es por obras, para que nadie se gloríe (<button class="vref" data-ref="Efesios 2:8-9">Ef 2:8-9</button>). Jesús también habló de quienes «confiaban en sí mismos como justos, y menospreciaban a los otros» (<button class="vref" data-ref="Lucas 18:9">Lc 18:9</button>). Por otro lado, la frase también puede ser un eco de <button class="vref" data-ref="1 Corintios 15:19">1 Co 15:19</button> («si en esta vida solamente esperamos en Cristo…»), que habla de esperanza más allá de esta vida y no de superioridad. No sé cuál fue la intención del predicador; si puedes, pregúntaselo.</div>
+  <div class="verse"><div class="r">2 Reyes 13:20-21 · RVR1960</div><p><sup>20</sup>Y murió Eliseo, y lo sepultaron. Entrado el año, vinieron bandas armadas de moabitas a la tierra. <sup>21</sup>Y aconteció que al sepultar unos a un hombre, súbitamente vieron una banda armada, y arrojaron el cadáver en el sepulcro de Eliseo; y <span class="hl">cuando llegó a tocar el muerto los huesos de Eliseo, revivió</span>, y se levantó sobre sus pies.</p><details><summary>Leer en NTV</summary><p><sup>20</sup>Después Eliseo murió y fue enterrado. Unos grupos de saqueadores moabitas solían invadir el país cada primavera. <sup>21</sup>Cierta vez, mientras unos israelitas enterraban a un hombre, divisaron a una banda de esos saqueadores. Entonces en el apuro arrojaron el cuerpo en la tumba de Eliseo y huyeron; pero en cuanto el cuerpo tocó los huesos de Eliseo, ¡el muerto resucitó y de un salto se puso de pie!</p></details></div>
+  <p class="q">Reflexión: Si tu vida espiritual se midiera por el impacto que dejas en los demás cuando enfrentan crisis, ¿qué tipo de huella estás dejando hoy?</p>
+  <div class="study"><b class="tag">Estudio (MacArthur, 2 Reyes 13:21):</b> el milagro fue una señal de que el poder de Dios seguía obrando en relación con Eliseo incluso después de su muerte: lo que Dios había prometido por medio de él se cumpliría de cierto (mira los vv. 22–25). <b>Wiersbe (2 Reyes 11–16):</b> dice que este milagro inusual sugiere la poderosa influencia que un hombre piadoso puede tener incluso después de su muerte. Encaja con el «legado» del mensaje.</div>
+  <div class="chains"><button class="chain" data-chain="2632">2632 · Resurrección</button></div>
+  <div class="warn"><b class="tag">Para revisar:</b> (1) «En vano es todo»: según me cuentas, lo dijeron como un comentario y lo relacionaron con Eclesiastés («vanidad de vanidades, todo es vanidad», <button class="vref" data-ref="Eclesiastés 1:2">Ec 1:2</button>). Dejé tu frase «como mencionaba Pablo» porque así la anotaste, pero Eclesiastés no es de Pablo: lo escribe «el Predicador, hijo de David» (<button class="vref" data-ref="Eclesiastés 1:1">Ec 1:1</button>). Si el predicador habló de Pablo, quizá pensó en <button class="vref" data-ref="1 Corintios 15:32">1 Co 15:32</button> («comamos y bebamos, porque mañana moriremos»); no estoy seguro. Otro versículo que va con el «legado»: <button class="vref" data-ref="1 Corintios 15:58">1 Co 15:58</button> («vuestro trabajo en el Señor no es en vano»). (2) El milagro no es de los huesos: MacArthur lo lee como señal del poder de Dios. Si se dice a jóvenes, conviene aclarar que no se trata de reliquias (objetos o restos de santos a los que se atribuye poder) ni de tumbas con poder.</div>
+</section>
+
+<section id="s5"><h2>Conclusión y reto <button class="say">🔊</button></h2>
+  <div class="key">Dios no busca jóvenes perfectos ni con talentos extraordinarios. Busca a jóvenes dispuestos a pagar el precio de una búsqueda apasionada.</div>
+  <h3>Reto</h3>
+  <ol class="steps"><li><b>Apaga el celular.</b></li><li><b>Cierra la puerta.</b></li><li><b>Busca a Dios con desesperación.</b></li><li><b>Pídele que active su poder en ti.</b></li></ol>
+  <div class="study"><b class="tag">Lo agregué yo:</b> el reto se parece a lo que dijo Jesús en <button class="vref" data-ref="Mateo 6:6">Mt 6:6</button> («entra en tu aposento, y cerrada la puerta, ora a tu Padre que está en secreto»). Y el poder que Jesús prometió es el del Espíritu Santo para ser testigos (<button class="vref" data-ref="Hechos 1:8">Hch 1:8</button>).</div>
+</section>
+
+<section id="ap"><h2>Para aplicar <button class="say">🔊</button></h2>
+  <h3>Las reflexiones del mensaje</h3>
+  <p class="q">1. ¿Te has sentido que «nadie te ve» o que tu esfuerzo pasa desapercibido?</p>
+  <p class="q">2. ¿Qué comodidad, hábito o distracción estás dispuesto a soltar para buscar a Dios?</p>
+  <p class="q">3. Si se midiera tu vida espiritual por el impacto en los demás cuando enfrentan crisis, ¿qué huella estás dejando?</p>
+  <h3>Esta semana</h3>
+  <label class="chk"><input type="checkbox" data-save="c1"> Apagar el celular un rato y cerrar la puerta.</label>
+  <label class="chk"><input type="checkbox" data-save="c2"> Buscar a Dios en oración con toda mi atención.</label>
+  <label class="chk"><input type="checkbox" data-save="c3"> Decidir qué voy a soltar (mi «arado»).</label>
+  <label class="chk"><input type="checkbox" data-save="c4"> Escribirle o animar a alguien que esté pasando una crisis.</label>
+  <h3>Preguntas para quien predicó <span class="small">(las sugerí yo)</span></h3>
+  <ul><li>¿Qué quiso decir con «el fuego de Dios»?</li><li>¿Cómo equilibramos «pagar el precio» con que el poder y la salvación son por gracia?</li><li>¿De dónde viene lo de «en vano es todo»: de Eclesiastés o de Pablo?</li></ul>
+  <h3>Mis reflexiones</h3>
+  <textarea data-save="notas" placeholder="Lo que Dios me habló, dudas, compromisos…"></textarea>
+  <p class="noprint"><button class="btn" onclick="saveCopy()">💾 Descargar copia con mis notas</button> <button class="btn" onclick="copySummary()">📋 Copiar resumen para WhatsApp</button></p>
+</section>
+
+<section id="rep" class="noprint"><h2>Repaso <button class="say">🔊</button></h2>
+  <p class="small">Versículo para memorizar (lo elegí yo, porque resume la búsqueda de corazón de la que habló el mensaje).</p>
+  <div class="mem" id="mem"></div>
+  <p><button class="btn" onclick="memStep(1)">Ocultar más</button> <button class="btn" onclick="memStep(-1)">Mostrar más</button> <button class="btn" onclick="memStep(0)">Reiniciar</button></p>
+  <div class="quiz" id="quiz"></div><p class="small" id="score"></p>
+</section>
+
+<section id="plan"><h2>Plan de lectura de 5 días <button class="say">🔊</button></h2>
+  <div class="plan">
+    <div class="d"><b>Día 1</b><span><button class="vref" data-ref="1 Reyes 19:19-21">1 R 19:19-21</button>: Eliseo deja el arado y sigue a Elías.</span></div>
+    <div class="d"><b>Día 2</b><span><button class="vref" data-ref="2 Reyes 2:1-15">2 R 2:1-15</button>: «no te dejaré» y la doble porción.</span></div>
+    <div class="d"><b>Día 3</b><span><button class="vref" data-ref="2 Reyes 4:8-17">2 R 4:8-17</button>: la sunamita y el cuarto sencillo.</span></div>
+    <div class="d"><b>Día 4</b><span><button class="vref" data-ref="2 Reyes 6:8-17">2 R 6:8-17</button>: el ejército de fuego en Dotán.</span></div>
+    <div class="d"><b>Día 5</b><span><button class="vref" data-ref="2 Reyes 13:14-21">2 R 13:14-21</button>: la última señal de Eliseo.</span></div>
+  </div>
+</section>
+
+<section id="glo"><h2>Glosario <button class="say">🔊</button></h2><dl class="glos" id="glos"></dl></section>
+
+<section id="ver"><h2>Notas de verificación <button class="say">🔊</button></h2>
+  <ul>
+    <li>Los textos bíblicos salen de tus JSON (RVR1960 y NTV); el generador comprobó que cada fragmento existe tal cual.</li>
+    <li>Fuentes de estudio (máximo 3): MacArthur (notas de 2 R 2:9, 2:10, 2:13, 6:16, 6:21, 13:21, 1 R 19:19 y 19:21), Wiersbe (2 Reyes 1–4, 6–8 y 11–16) y Thompson (cadenas 749, 777, 1104 y 2632). No usé Vine ni Strong.</li>
+    <li>Lo que dijo el predicador va como lo anotaste, con la redacción pulida. Lo que agregué yo está marcado «Estudio» o «Lo agregué yo»: Mt 6:6, 2 Cr 16:9, Jer 29:13, Lc 9:54-55, Hch 1:8, 1 Jn 4:19, Ef 2:8-9, Lc 18:9, Ec 1:1-2, 1 Co 15 y la nota de «quédate aquí» (2 R 2:2, 4, 6).</li>
+    <li>Dudas de tus apuntes («Para revisar»): el sentido de «Buscamos a Jesús… XD» (lo entendiste como algo legalista), de dónde viene «en vano es todo» (Eclesiastés o Pablo), y los matices sobre «el poder de Elías», «pagar el precio» y «el fuego de Dios». Tus aclaraciones posteriores van marcadas «Mi aclaración».</li>
+    <li>No sé la fecha del mensaje ni quién lo predicó, así que no los puse.</li>
+    <li>El audio usa las voces de tu navegador; en Edge suenan mejor las voces «Natural».</li>
+  </ul>
+</section>
+</div>
+<div class="player" id="player" role="region" aria-label="Lectura en voz alta">
+  <div class="row">
+    <button class="btn" id="pPrev" title="Anterior">⏮</button>
+    <button class="btn pri" id="pPlay" title="Reproducir / pausar">⏸</button>
+    <button class="btn" id="pNext" title="Siguiente">⏭</button>
+    <button class="btn" id="pStop" title="Detener">⏹</button>
+    <select id="pRate" title="Velocidad"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select>
+    <select id="pVoice" title="Voz"></select>
+  </div>
+  <div class="now" id="pNow"></div>
+</div>
+<div class="pop" id="pop" role="dialog"></div>
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="data">{"icono": "cruz", "summary": "📋 Mensaje de Visión · Perfil bajo, poder alto (Eliseo)\n\n🎯 Idea central: Dios no busca jóvenes perfectos ni con talentos extraordinarios, busca jóvenes dispuestos a pagar el precio de una búsqueda apasionada.\n\n1️⃣ Perfil bajo, poder alto: Eliseo no vivía en un palacio y tenía poder (2 R 6:14-17, 2 R 4:10). Dios busca corazones fieles, aunque pasen desapercibidos.\n2️⃣ El costo del poder: Eliseo dejó el arado y siguió a Elías hasta el final (1 R 19:19-21, 2 R 2:9-10). El poder no se descarga de una app gratuita.\n3️⃣ Un legado que trasciende la tumba: 2 R 13:20-21. Lo que dejamos en los demás importa más que el momento.\n\n📖 Versículo: Jeremías 29:13\n\n✅ Reto: apaga el celular, cierra la puerta, busca a Dios con desesperación y pídele que active su poder en ti.", "glos": {"subrayado": {"t": "Palabras subrayadas", "d": "Tócalas para ver qué significan. Cada definición dice de dónde sale.", "s": "Ayuda"}, "dotan": {"t": "Dotán", "d": "Ciudad donde estaba Eliseo cuando el ejército sirio la rodeó de noche (2 Reyes 6:13-14).", "s": "RVR1960, 2 Reyes 6:13-14"}, "sunamita": {"t": "Sunamita", "d": "Mujer importante de Sunem que invitaba a Eliseo a comer; le propuso a su esposo hacerle a Eliseo un pequeño aposento con cama, mesa, silla y candelero (2 Reyes 4:8-10).", "s": "RVR1960, 2 Reyes 4:8-10"}, "likes": {"t": "Likes", "d": "Los «me gusta» que se reciben en las redes sociales.", "s": "Explicación de Claude"}, "influencer": {"t": "Influencer", "d": "Persona con muchos seguidores en redes sociales, que influye en lo que otros hacen o compran.", "s": "Explicación de Claude"}, "desapercibido": {"t": "Desapercibido", "d": "Que nadie lo nota o lo toma en cuenta.", "s": "Explicación de Claude"}, "doble": {"t": "Doble porción", "d": "La parte del hijo mayor: heredaba el doble y el derecho de suceder al padre (Deuteronomio 21:17). Eliseo pidió suceder a Elías con un poder espiritual más allá de sus propias capacidades.", "s": "MacArthur, 2 Reyes 2:9"}, "arado": {"t": "Arado", "d": "Herramienta para abrir la tierra. Cuando Elías lo llamó, Eliseo araba detrás de once yuntas de bueyes y llevaba la última (doce en total). En el mensaje, «tu arado» es lo que te da seguridad y cuesta soltar.", "s": "MacArthur, 1 Reyes 19:19 (las yuntas); la aplicación es del mensaje"}, "gilgal": {"t": "Gilgal", "d": "El lugar de donde venían Elías y Eliseo cuando comenzó el recorrido hacia el Jordán (2 Reyes 2:1).", "s": "RVR1960, 2 Reyes 2:1"}, "manto": {"t": "Manto", "d": "Capote de Elías. Al recogerlo, Eliseo quedó certificado como su sucesor espiritual.", "s": "MacArthur, 2 Reyes 2:13"}, "vano": {"t": "Vano", "d": "Sin valor ni resultado; en balde. En Eclesiastés 1:2 la RVR usa «vanidad» con un sentido parecido; Pablo usa «vana» en 1 Corintios 15:14 para decir que, sin la resurrección, sería vana la fe.", "s": "RVR1960, Eclesiastés 1:2 y 1 Corintios 15:14, y explicación de Claude"}}, "quiz": [{"p": "¿Quién llamó «padre mío» a Eliseo en 2 Reyes 6:21?", "o": ["El rey de Siria, al saber que Eliseo revelaba sus planes", "El criado de Eliseo, al ver el ejército enemigo", "El rey de Israel, cuando vio a los soldados sirios", "La sunamita, cuando le preparó un cuarto al profeta"], "a": 2, "e": "Fue el rey de Israel (6:21); MacArthur: con esa expresión reconoció la autoridad de Eliseo. Ojo: la frase «padre mío» aparece también en 2:12, pero allí es Eliseo quien se la dice a Elías; es otra escena."}, {"p": "¿Qué quiso decir Eliseo con «más son los que están con nosotros que los que están con ellos»?", "o": ["Que Israel tenía más soldados y caballos que el ejército sirio", "Que Dios protege al que pide con más fuerza, aun a último momento", "Que el criado debía confiar en su fuerza para resistir el cerco", "Que el ejército celestial de Dios los acompañaba, aunque no se veía"], "a": 3, "e": "MacArthur (2 R 6:16): se refiere al ejército celestial de Dios. En el v. 17 Dios abre los ojos del criado y ve el monte lleno de carros de fuego. Los otros caminos confían en fuerzas humanas."}, {"p": "Según el texto, ¿por qué Eliseo recibió la doble porción?", "o": ["Porque pagó un precio tan alto que Dios quedó en deuda con él", "Porque la pidió y Dios se la concedió cuando lo vio partir", "Porque heredó el don de su familia, como hijo mayor de profetas", "Porque Elías se la dio por su propia autoridad antes de irse"], "a": 1, "e": "2 R 2:9-10: Eliseo la pidió; Elías dijo «cosa difícil has pedido» y puso la condición de verlo partir; Eliseo lo vio (2:12-15). MacArthur (2:10): únicamente Dios puede dar poder espiritual. No fue una deuda de Dios (el poder es de Dios), ni herencia de familia, ni algo que diera Elías por sí mismo."}, {"p": "¿Qué hizo Eliseo al ser llamado por Elías mientras araba?", "o": ["Mató un par de bueyes, dio de comer al pueblo y fue tras Elías", "Vendió las doce yuntas y dio el dinero a los más pobres", "Siguió a Elías de inmediato sin despedirse de su familia", "Terminó de arar el campo antes de decidirse a seguir a Elías"], "a": 0, "e": "1 R 19:19-21: mató los bueyes, con el arado coció la carne y la dio al pueblo; MacArthur lo llama una despedida decisiva. Pidió despedirse de sus padres (v. 20), así que no se fue sin despedirse."}, {"p": "Un amigo siente que nadie ve su esfuerzo. ¿Qué idea del mensaje le aplica mejor?", "o": ["Que debe hacerse más visible para que Dios lo note y lo use", "Que su esfuerzo solo importa si deja un gran legado al morir", "Que Dios puede usarlo donde está y busca a quien lo busca", "Que debe esperar un milagro como el de Dotán para saberlo"], "a": 2, "e": "El mensaje: el Reino opera al revés y Dios busca corazones fieles en secreto (en el estudio: Mt 6:6; 2 Cr 16:9; Jer 29:13). La visibilidad no es la condición."}, {"p": "Según MacArthur, ¿qué señala el milagro de 2 Reyes 13:21?", "o": ["Que los huesos de Eliseo tenían poder propio para dar vida", "Que el poder de Dios seguía obrando aun después de morir Eliseo", "Que el sepulcro del profeta era un lugar de milagros para todos", "Que la doble porción pasaba a quien tocara su tumba"], "a": 1, "e": "MacArthur (2 R 13:21): una señal de que el poder de Dios seguía obrando en relación con Eliseo después de su muerte, y de que lo prometido se cumpliría (vv. 22-25). El poder es de Dios, no de los huesos."}], "verses": {"1 Corintios 14:1": [[1, "Seguid el amor; y procurad los dones espirituales, pero sobre todo que profeticéis."]], "1 Corintios 15:19": [[19, "Si en esta vida solamente esperamos en Cristo, somos los más dignos de conmiseración de todos los hombres."]], "1 Corintios 15:32": [[32, "Si como hombre batallé en Éfeso contra fieras, ¿qué me aprovecha? Si los muertos no resucitan, comamos y bebamos, porque mañana moriremos."]], "1 Corintios 15:58": [[58, "Así que, hermanos míos amados, estad firmes y constantes, creciendo en la obra del Señor siempre, sabiendo que vuestro trabajo en el Señor no es en vano."]], "1 Corintios 7:34": [[34, "Hay asimismo diferencia entre la casada y la doncella. La doncella tiene cuidado de las cosas del Señor, para ser santa así en cuerpo como en espíritu; pero la casada tiene cuidado de las cosas del mundo, de cómo agradar a su marido."]], "1 Juan 4:19": [[19, "Nosotros le amamos a él, porque él nos amó primero."]], "1 Pedro 2:2": [[2, "desead, como niños recién nacidos, la leche espiritual no adulterada, para que por ella crezcáis para salvación,"]], "1 Reyes 17:22": [[22, "Y Jehová oyó la voz de Elías, y el alma del niño volvió a él, y revivió."]], "1 Reyes 19:19-21": [[19, "Partiendo él de allí, halló a Eliseo hijo de Safat, que araba con doce yuntas delante de sí, y él tenía la última. Y pasando Elías por delante de él, echó sobre él su manto."], [20, "Entonces dejando él los bueyes, vino corriendo en pos de Elías, y dijo: Te ruego que me dejes besar a mi padre y a mi madre, y luego te seguiré. Y él le dijo: Ve, vuelve; ¿qué te he hecho yo?"], [21, "Y se volvió, y tomó un par de bueyes y los mató, y con el arado de los bueyes coció la carne, y la dio al pueblo para que comiesen. Después se levantó y fue tras Elías, y le servía."]], "1 Reyes 19:21": [[21, "Y se volvió, y tomó un par de bueyes y los mató, y con el arado de los bueyes coció la carne, y la dio al pueblo para que comiesen. Después se levantó y fue tras Elías, y le servía."]], "1 Samuel 7:2": [[2, "Desde el día que llegó el arca a Quiriat-jearim pasaron muchos días, veinte años; y toda la casa de Israel lamentaba en pos de Jehová."]], "2 Corintios 3:18": [[18, "Por tanto, nosotros todos, mirando a cara descubierta como en un espejo la gloria del Señor, somos transformados de gloria en gloria en la misma imagen, como por el Espíritu del Señor."]], "2 Corintios 4:18": [[18, "no mirando nosotros las cosas que se ven, sino las que no se ven; pues las cosas que se ven son temporales, pero las que no se ven son eternas."]], "2 Corintios 5:2": [[2, "Y por esto también gemimos, deseando ser revestidos de aquella nuestra habitación celestial;"]], "2 Corintios 7:11": [[11, "Porque he aquí, esto mismo de que hayáis sido contristados según Dios, ¡qué solicitud produjo en vosotros, qué defensa, qué indignación, qué temor, qué ardiente afecto, qué celo, y qué vindicación! En todo os habéis mostrado limpios en el asunto."]], "2 Crónicas 15:15": [[15, "Todos los de Judá se alegraron de este juramento; porque de todo su corazón lo juraban, y de toda su voluntad lo buscaban, y fue hallado de ellos; y Jehová les dio paz por todas partes."]], "2 Crónicas 16:9": [[9, "Porque los ojos de Jehová contemplan toda la tierra, para mostrar su poder a favor de los que tienen corazón perfecto para con él. Locamente has hecho en esto; porque de aquí en adelante habrá más guerra contra ti."]], "2 Crónicas 18:18": [[18, "Entonces él dijo: Oíd, pues, palabra de Jehová: Yo he visto a Jehová sentado en su trono, y todo el ejército de los cielos estaba a su mano derecha y a su izquierda."]], "2 Crónicas 1:11": [[11, "Y dijo Dios a Salomón: Por cuanto hubo esto en tu corazón, y no pediste riquezas, bienes o gloria, ni la vida de los que te quieren mal, ni pediste muchos días, sino que has pedido para ti sabiduría y ciencia para gobernar a mi pueblo, sobre el cual te he puesto por rey,"]], "2 Crónicas 26:5": [[5, "Y persistió en buscar a Dios en los días de Zacarías, entendido en visiones de Dios; y en estos días en que buscó a Jehová, él le prosperó."]], "2 Reyes 13:14-21": [[14, "Estaba Eliseo enfermo de la enfermedad de que murió. Y descendió a él Joás rey de Israel, y llorando delante de él, dijo: ¡Padre mío, padre mío, carro de Israel y su gente de a caballo!"], [15, "Y le dijo Eliseo: Toma un arco y unas saetas. Tomó él entonces un arco y unas saetas."], [16, "Luego dijo Eliseo al rey de Israel: Pon tu mano sobre el arco. Y puso él su mano sobre el arco. Entonces puso Eliseo sus manos sobre las manos del rey,"], [17, "y dijo: Abre la ventana que da al oriente. Y cuando él la abrió, dijo Eliseo: Tira. Y tirando él, dijo Eliseo: Saeta de salvación de Jehová, y saeta de salvación contra Siria; porque herirás a los sirios en Afec hasta consumirlos."], [18, "Y le volvió a decir: Toma las saetas. Y luego que el rey de Israel las hubo tomado, le dijo: Golpea la tierra. Y él la golpeó tres veces, y se detuvo."], [19, "Entonces el varón de Dios, enojado contra él, le dijo: Al dar cinco o seis golpes, hubieras derrotado a Siria hasta no quedar ninguno; pero ahora sólo tres veces derrotarás a Siria."], [20, "Y murió Eliseo, y lo sepultaron. Entrado el año, vinieron bandas armadas de moabitas a la tierra."], [21, "Y aconteció que al sepultar unos a un hombre, súbitamente vieron una banda armada, y arrojaron el cadáver en el sepulcro de Eliseo; y cuando llegó a tocar el muerto los huesos de Eliseo, revivió, y se levantó sobre sus pies."]], "2 Reyes 13:21": [[21, "Y aconteció que al sepultar unos a un hombre, súbitamente vieron una banda armada, y arrojaron el cadáver en el sepulcro de Eliseo; y cuando llegó a tocar el muerto los huesos de Eliseo, revivió, y se levantó sobre sus pies."]], "2 Reyes 2:1-15": [[1, "Aconteció que cuando quiso Jehová alzar a Elías en un torbellino al cielo, Elías venía con Eliseo de Gilgal."], [2, "Y dijo Elías a Eliseo: Quédate ahora aquí, porque Jehová me ha enviado a Bet-el. Y Eliseo dijo: Vive Jehová, y vive tu alma, que no te dejaré. Descendieron, pues, a Bet-el."], [3, "Y saliendo a Eliseo los hijos de los profetas que estaban en Bet-el, le dijeron: ¿Sabes que Jehová te quitará hoy a tu señor de sobre ti? Y él dijo: Sí, yo lo sé; callad."], [4, "Y Elías le volvió a decir: Eliseo, quédate aquí ahora, porque Jehová me ha enviado a Jericó. Y él dijo: Vive Jehová, y vive tu alma, que no te dejaré. Vinieron, pues, a Jericó."], [5, "Y se acercaron a Eliseo los hijos de los profetas que estaban en Jericó, y le dijeron: ¿Sabes que Jehová te quitará hoy a tu señor de sobre ti? Él respondió: Sí, yo lo sé; callad."], [6, "Y Elías le dijo: Te ruego que te quedes aquí, porque Jehová me ha enviado al Jordán. Y él dijo: Vive Jehová, y vive tu alma, que no te dejaré. Fueron, pues, ambos."], [7, "Y vinieron cincuenta varones de los hijos de los profetas, y se pararon delante a lo lejos; y ellos dos se pararon junto al Jordán."], [8, "Tomando entonces Elías su manto, lo dobló, y golpeó las aguas, las cuales se apartaron a uno y a otro lado, y pasaron ambos por lo seco."], [9, "Cuando habían pasado, Elías dijo a Eliseo: Pide lo que quieras que haga por ti, antes que yo sea quitado de ti. Y dijo Eliseo: Te ruego que una doble porción de tu espíritu sea sobre mí."], [10, "Él le dijo: Cosa difícil has pedido. Si me vieres cuando fuere quitado de ti, te será hecho así; mas si no, no."], [11, "Y aconteció que yendo ellos y hablando, he aquí un carro de fuego con caballos de fuego apartó a los dos; y Elías subió al cielo en un torbellino."], [12, "Viéndolo Eliseo, clamaba: ¡Padre mío, padre mío, carro de Israel y su gente de a caballo! Y nunca más le vio; y tomando sus vestidos, los rompió en dos partes."], [13, "Alzó luego el manto de Elías que se le había caído, y volvió, y se paró a la orilla del Jordán."], [14, "Y tomando el manto de Elías que se le había caído, golpeó las aguas, y dijo: ¿Dónde está Jehová, el Dios de Elías? Y así que hubo golpeado del mismo modo las aguas, se apartaron a uno y a otro lado, y pasó Eliseo."], [15, "Viéndole los hijos de los profetas que estaban en Jericó al otro lado, dijeron: El espíritu de Elías reposó sobre Eliseo. Y vinieron a recibirle, y se postraron delante de él."]], "2 Reyes 2:10": [[10, "Él le dijo: Cosa difícil has pedido. Si me vieres cuando fuere quitado de ti, te será hecho así; mas si no, no."]], "2 Reyes 2:11": [[11, "Y aconteció que yendo ellos y hablando, he aquí un carro de fuego con caballos de fuego apartó a los dos; y Elías subió al cielo en un torbellino."]], "2 Reyes 2:15": [[15, "Viéndole los hijos de los profetas que estaban en Jericó al otro lado, dijeron: El espíritu de Elías reposó sobre Eliseo. Y vinieron a recibirle, y se postraron delante de él."]], "2 Reyes 2:2": [[2, "Y dijo Elías a Eliseo: Quédate ahora aquí, porque Jehová me ha enviado a Bet-el. Y Eliseo dijo: Vive Jehová, y vive tu alma, que no te dejaré. Descendieron, pues, a Bet-el."]], "2 Reyes 2:4": [[4, "Y Elías le volvió a decir: Eliseo, quédate aquí ahora, porque Jehová me ha enviado a Jericó. Y él dijo: Vive Jehová, y vive tu alma, que no te dejaré. Vinieron, pues, a Jericó."]], "2 Reyes 2:6": [[6, "Y Elías le dijo: Te ruego que te quedes aquí, porque Jehová me ha enviado al Jordán. Y él dijo: Vive Jehová, y vive tu alma, que no te dejaré. Fueron, pues, ambos."]], "2 Reyes 2:9": [[9, "Cuando habían pasado, Elías dijo a Eliseo: Pide lo que quieras que haga por ti, antes que yo sea quitado de ti. Y dijo Eliseo: Te ruego que una doble porción de tu espíritu sea sobre mí."]], "2 Reyes 4:35": [[35, "Volviéndose luego, se paseó por la casa a una y otra parte, y después subió, y se tendió sobre él nuevamente, y el niño estornudó siete veces, y abrió sus ojos."]], "2 Reyes 4:8-17": [[8, "Aconteció también que un día pasaba Eliseo por Sunem; y había allí una mujer importante, que le invitaba insistentemente a que comiese; y cuando él pasaba por allí, venía a la casa de ella a comer."], [9, "Y ella dijo a su marido: He aquí ahora, yo entiendo que éste que siempre pasa por nuestra casa, es varón santo de Dios."], [10, "Yo te ruego que hagamos un pequeño aposento de paredes, y pongamos allí cama, mesa, silla y candelero, para que cuando él viniere a nosotros, se quede en él."], [11, "Y aconteció que un día vino él por allí, y se quedó en aquel aposento, y allí durmió."], [12, "Entonces dijo a Giezi su criado: Llama a esta sunamita. Y cuando la llamó, vino ella delante de él."], [13, "Dijo él entonces a Giezi: Dile: He aquí tú has estado solícita por nosotros con todo este esmero; ¿qué quieres que haga por ti? ¿Necesitas que hable por ti al rey, o al general del ejército? Y ella respondió: Yo habito en medio de mi pueblo."], [14, "Y él dijo: ¿Qué, pues, haremos por ella? Y Giezi respondió: He aquí que ella no tiene hijo, y su marido es viejo."], [15, "Dijo entonces: Llámala. Y él la llamó, y ella se paró a la puerta."], [16, "Y él le dijo: El año que viene, por este tiempo, abrazarás un hijo. Y ella dijo: No, señor mío, varón de Dios, no hagas burla de tu sierva."], [17, "Mas la mujer concibió, y dio a luz un hijo el año siguiente, en el tiempo que Eliseo le había dicho."]], "2 Reyes 6:17": [[17, "Y oró Eliseo, y dijo: Te ruego, oh Jehová, que abras sus ojos para que vea. Entonces Jehová abrió los ojos del criado, y miró; y he aquí que el monte estaba lleno de gente de a caballo, y de carros de fuego alrededor de Eliseo."]], "2 Reyes 6:8-17": [[8, "Tenía el rey de Siria guerra contra Israel, y consultando con sus siervos, dijo: En tal y tal lugar estará mi campamento."], [9, "Y el varón de Dios envió a decir al rey de Israel: Mira que no pases por tal lugar, porque los sirios van allí."], [10, "Entonces el rey de Israel envió a aquel lugar que el varón de Dios había dicho; y así lo hizo una y otra vez con el fin de cuidarse."], [11, "Y el corazón del rey de Siria se turbó por esto; y llamando a sus siervos, les dijo: ¿No me declararéis vosotros quién de los nuestros es del rey de Israel?"], [12, "Entonces uno de los siervos dijo: No, rey señor mío, sino que el profeta Eliseo está en Israel, el cual declara al rey de Israel las palabras que tú hablas en tu cámara más secreta."], [13, "Y él dijo: Id, y mirad dónde está, para que yo envíe a prenderlo. Y le fue dicho: He aquí que él está en Dotán."], [14, "Entonces envió el rey allá gente de a caballo, y carros, y un gran ejército, los cuales vinieron de noche, y sitiaron la ciudad."], [15, "Y se levantó de mañana y salió el que servía al varón de Dios, y he aquí el ejército que tenía sitiada la ciudad, con gente de a caballo y carros. Entonces su criado le dijo: ¡Ah, señor mío! ¿qué haremos?"], [16, "Él le dijo: No tengas miedo, porque más son los que están con nosotros que los que están con ellos."], [17, "Y oró Eliseo, y dijo: Te ruego, oh Jehová, que abras sus ojos para que vea. Entonces Jehová abrió los ojos del criado, y miró; y he aquí que el monte estaba lleno de gente de a caballo, y de carros de fuego alrededor de Eliseo."]], "2 Reyes 7:6": [[6, "Porque Jehová había hecho que en el campamento de los sirios se oyese estruendo de carros, ruido de caballos, y estrépito de gran ejército; y se dijeron unos a otros: He aquí, el rey de Israel ha tomado a sueldo contra nosotros a los reyes de los heteos y a los reyes de los egipcios, para que vengan contra nosotros."]], "2 Reyes 8:1": [[1, "Habló Eliseo a aquella mujer a cuyo hijo él había hecho vivir, diciendo: Levántate, vete tú y toda tu casa a vivir donde puedas; porque Jehová ha llamado el hambre, la cual vendrá sobre la tierra por siete años."]], "Apocalipsis 11:11": [[11, "Pero después de tres días y medio entró en ellos el espíritu de vida enviado por Dios, y se levantaron sobre sus pies, y cayó gran temor sobre los que los vieron."]], "Cantares 1:7": [[7, "Hazme saber, oh tú a quien ama mi alma, Dónde apacientas, dónde sesteas al mediodía; Pues ¿por qué había de estar yo como errante Junto a los rebaños de tus compañeros?"]], "Cantares 2:5": [[5, "Sustentadme con pasas, confortadme con manzanas; Porque estoy enferma de amor."]], "Cantares 5:8": [[8, "Yo os conjuro, oh doncellas de Jerusalén, si halláis a mi amado, Que le hagáis saber que estoy enferma de amor."]], "Deuteronomio 18:6": [[6, "Y cuando saliere un levita de alguna de tus ciudades de entre todo Israel, donde hubiere vivido, y viniere con todo el deseo de su alma al lugar que Jehová escogiere,"]], "Eclesiastés 1:1": [[1, "Palabras del Predicador, hijo de David, rey en Jerusalén."]], "Eclesiastés 1:2": [[2, "Vanidad de vanidades, dijo el Predicador; vanidad de vanidades, todo es vanidad."]], "Efesios 2:8-9": [[8, "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios;"], [9, "no por obras, para que nadie se gloríe."]], "Filipenses 3:12": [[12, "No que lo haya alcanzado ya, ni que ya sea perfecto; sino que prosigo, por ver si logro asir aquello para lo cual fui también asido por Cristo Jesús."]], "Habacuc 3:7": [[7, "He visto las tiendas de Cusán en aflicción; Las tiendas de la tierra de Madián temblaron."]], "Hebreos 11:10": [[10, "porque esperaba la ciudad que tiene fundamentos, cuyo arquitecto y constructor es Dios."]], "Hebreos 11:13": [[13, "Conforme a la fe murieron todos éstos sin haber recibido lo prometido, sino mirándolo de lejos, y creyéndolo, y saludándolo, y confesando que eran extranjeros y peregrinos sobre la tierra."]], "Hebreos 11:16": [[16, "Pero anhelaban una mejor, esto es, celestial; por lo cual Dios no se avergüenza de llamarse Dios de ellos; porque les ha preparado una ciudad."]], "Hebreos 11:27": [[27, "Por la fe dejó a Egipto, no temiendo la ira del rey; porque se sostuvo como viendo al Invisible."]], "Hebreos 11:35": [[35, "Las mujeres recibieron sus muertos mediante resurrección; mas otros fueron atormentados, no aceptando el rescate, a fin de obtener mejor resurrección."]], "Hechos 1:8": [[8, "pero recibiréis poder, cuando haya venido sobre vosotros el Espíritu Santo, y me seréis testigos en Jerusalén, en toda Judea, en Samaria, y hasta lo último de la tierra."]], "Hechos 2:17": [[17, "Y en los postreros días, dice Dios, Derramaré de mi Espíritu sobre toda carne, Y vuestros hijos y vuestras hijas profetizarán; Vuestros jóvenes verán visiones, Y vuestros ancianos soñarán sueños;"]], "Hechos 7:55": [[55, "Pero Esteban, lleno del Espíritu Santo, puestos los ojos en el cielo, vio la gloria de Dios, y a Jesús que estaba a la diestra de Dios,"]], "Hechos 8:36": [[36, "Y yendo por el camino, llegaron a cierta agua, y dijo el eunuco: Aquí hay agua; ¿qué impide que yo sea bautizado?"]], "Hechos 9:40": [[40, "Entonces, sacando a todos, Pedro se puso de rodillas y oró; y volviéndose al cuerpo, dijo: Tabita, levántate. Y ella abrió los ojos, y al ver a Pedro, se incorporó."]], "Isaías 13:4": [[4, "Estruendo de multitud en los montes, como de mucho pueblo; estruendo de ruido de reinos, de naciones reunidas; Jehová de los ejércitos pasa revista a las tropas para la batalla."]], "Isaías 26:9": [[9, "Con mi alma te he deseado en la noche, y en tanto que me dure el espíritu dentro de mí, madrugaré a buscarte; porque luego que hay juicios tuyos en la tierra, los moradores del mundo aprenden justicia."]], "Isaías 29:18": [[18, "En aquel tiempo los sordos oirán las palabras del libro, y los ojos de los ciegos verán en medio de la oscuridad y de las tinieblas."]], "Isaías 32:3": [[3, "No se ofuscarán entonces los ojos de los que ven, y los oídos de los oyentes oirán atentos."]], "Isaías 35:2": [[2, "Florecerá profusamente, y también se alegrará y cantará con júbilo; la gloria del Líbano le será dada, la hermosura del Carmelo y de Sarón. Ellos verán la gloria de Jehová, la hermosura del Dios nuestro."]], "Isaías 35:5": [[5, "Entonces los ojos de los ciegos serán abiertos, y los oídos de los sordos se abrirán."]], "Isaías 42:6": [[6, "Yo Jehová te he llamado en justicia, y te sostendré por la mano; te guardaré y te pondré por pacto al pueblo, por luz de las naciones,"]], "Isaías 64:1": [[1, "¡Oh, si rompieses los cielos, y descendieras, y a tu presencia se escurriesen los montes,"]], "Isaías 66:15": [[15, "Porque he aquí que Jehová vendrá con fuego, y sus carros como torbellino, para descargar su ira con furor, y su reprensión con llama de fuego."]], "Jeremías 29:13": [[13, "y me buscaréis y me hallaréis, porque me buscaréis de todo vuestro corazón."]], "Job 25:3": [[3, "¿Tienen sus ejércitos número? ¿Sobre quién no está su luz?"]], "Job 42:5": [[5, "De oídas te había oído; Mas ahora mis ojos te ven."]], "Joel 2:28": [[28, "Y después de esto derramaré mi Espíritu sobre toda carne, y profetizarán vuestros hijos y vuestras hijas; vuestros ancianos soñarán sueños, y vuestros jóvenes verán visiones."]], "Juan 11:11": [[11, "Dicho esto, les dijo después: Nuestro amigo Lázaro duerme; mas voy para despertarle."]], "Juan 11:40": [[40, "Jesús le dijo: ¿No te he dicho que si crees, verás la gloria de Dios?"]], "Juan 11:44": [[44, "Y el que había muerto salió, atadas las manos y los pies con vendas, y el rostro envuelto en un sudario. Jesús les dijo: Desatadle, y dejadle ir."]], "Juan 12:1": [[1, "Seis días antes de la pascua, vino Jesús a Betania, donde estaba Lázaro, el que había estado muerto, y a quien había resucitado de los muertos."]], "Juan 12:17": [[17, "Y daba testimonio la gente que estaba con él cuando llamó a Lázaro del sepulcro, y le resucitó de los muertos."]], "Juan 14:19": [[19, "Todavía un poco, y el mundo no me verá más; pero vosotros me veréis; porque yo vivo, vosotros también viviréis."]], "Juan 16:15": [[15, "Todo lo que tiene el Padre es mío; por eso dije que tomará de lo mío, y os lo hará saber."]], "Juan 1:50": [[50, "Respondió Jesús y le dijo: ¿Porque te dije: Te vi debajo de la higuera, crees? Cosas mayores que estas verás."]], "Juan 6:35": [[35, "Jesús les dijo: Yo soy el pan de vida; el que a mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás."]], "Juan 9:37": [[37, "Le dijo Jesús: Pues le has visto, y el que habla contigo, él es."]], "Juan 9:39": [[39, "Dijo Jesús: Para juicio he venido yo a este mundo; para que los que no ven, vean, y los que ven, sean cegados."]], "Lucas 10:24": [[24, "porque os digo que muchos profetas y reyes desearon ver lo que vosotros veis, y no lo vieron; y oír lo que oís, y no lo oyeron."]], "Lucas 10:30": [[30, "Respondiendo Jesús, dijo: Un hombre descendía de Jerusalén a Jericó, y cayó en manos de ladrones, los cuales le despojaron; e hiriéndole, se fueron, dejándole medio muerto."]], "Lucas 15:27": [[27, "Él le dijo: Tu hermano ha venido; y tu padre ha hecho matar el becerro gordo, por haberle recibido bueno y sano."]], "Lucas 18:9": [[9, "A unos que confiaban en sí mismos como justos, y menospreciaban a los otros, dijo también esta parábola:"]], "Lucas 1:53": [[53, "A los hambrientos colmó de bienes, Y a los ricos envió vacíos."]], "Lucas 2:30": [[30, "Porque han visto mis ojos tu salvación,"]], "Lucas 2:46": [[46, "Y aconteció que tres días después le hallaron en el templo, sentado en medio de los doctores de la ley, oyéndoles y preguntándoles."]], "Lucas 4:17": [[17, "Y se le dio el libro del profeta Isaías; y habiendo abierto el libro, halló el lugar donde estaba escrito:"]], "Lucas 5:1": [[1, "Aconteció que estando Jesús junto al lago de Genesaret, el gentío se agolpaba sobre él para oír la palabra de Dios."]], "Lucas 6:29": [[29, "Al que te hiera en una mejilla, preséntale también la otra; y al que te quite la capa, ni aun la túnica le niegues."]], "Lucas 6:42": [[42, "¿O cómo puedes decir a tu hermano: Hermano, déjame sacar la paja que está en tu ojo, no mirando tú la viga que está en el ojo tuyo? Hipócrita, saca primero la viga de tu propio ojo, y entonces verás bien para sacar la paja que está en el ojo de tu hermano."]], "Lucas 7:15": [[15, "Entonces se incorporó el que había muerto, y comenzó a hablar. Y lo dio a su madre."]], "Lucas 7:22": [[22, "Y respondiendo Jesús, les dijo: Id, haced saber a Juan lo que habéis visto y oído: los ciegos ven, los cojos andan, los leprosos son limpiados, los sordos oyen, los muertos son resucitados, y a los pobres es anunciado el evangelio;"]], "Lucas 8:55": [[55, "Entonces su espíritu volvió, e inmediatamente se levantó; y él mandó que se le diese de comer."]], "Lucas 9:54": [[54, "Viendo esto sus discípulos Jacobo y Juan, dijeron: Señor, ¿quieres que mandemos que descienda fuego del cielo, como hizo Elías, y los consuma?"]], "Lucas 9:55": [[55, "Entonces volviéndose él, los reprendió, diciendo: Vosotros no sabéis de qué espíritu sois;"]], "Marcos 11:24": [[24, "Por tanto, os digo que todo lo que pidiereis orando, creed que lo recibiréis, y os vendrá."]], "Marcos 5:18": [[18, "Al entrar él en la barca, el que había estado endemoniado le rogaba que le dejase estar con él."]], "Mateo 10:8": [[8, "Sanad enfermos, limpiad leprosos, resucitad muertos, echad fuera demonios; de gracia recibisteis, dad de gracia."]], "Mateo 11:5": [[5, "Los ciegos ven, los cojos andan, los leprosos son limpiados, los sordos oyen, los muertos son resucitados, y a los pobres es anunciado el evangelio;"]], "Mateo 27:52": [[52, "y se abrieron los sepulcros, y muchos cuerpos de santos que habían dormido, se levantaron;"]], "Mateo 5:6": [[6, "Bienaventurados los que tienen hambre y sed de justicia, porque ellos serán saciados."]], "Mateo 5:8": [[8, "Bienaventurados los de limpio corazón, porque ellos verán a Dios."]], "Mateo 6:22": [[22, "La lámpara del cuerpo es el ojo; así que, si tu ojo es bueno, todo tu cuerpo estará lleno de luz;"]], "Mateo 6:6": [[6, "Mas tú, cuando ores, entra en tu aposento, y cerrada la puerta, ora a tu Padre que está en secreto; y tu Padre que ve en lo secreto te recompensará en público."]], "Mateo 7:5": [[5, "¡Hipócrita! saca primero la viga de tu propio ojo, y entonces verás bien para sacar la paja del ojo de tu hermano."]], "Mateo 9:25": [[25, "Pero cuando la gente había sido echada fuera, entró, y tomó de la mano a la niña, y ella se levantó."]], "Nehemías 1:11": [[11, "Te ruego, oh Jehová, esté ahora atento tu oído a la oración de tu siervo, y a la oración de tus siervos, quienes desean reverenciar tu nombre; concede ahora buen éxito a tu siervo, y dale gracia delante de aquel varón. Porque yo servía de copero al rey."]], "Números 24:15": [[15, "Y tomó su parábola, y dijo: Dijo Balaam hijo de Beor, Dijo el varón de ojos abiertos;"]], "Números 24:4": [[4, "Dijo el que oyó los dichos de Dios, El que vio la visión del Omnipotente; Caído, pero abiertos los ojos:"]], "Proverbios 10:24": [[24, "Lo que el impío teme, eso le vendrá; Pero a los justos les será dado lo que desean."]], "Proverbios 11:23": [[23, "El deseo de los justos es solamente el bien; Mas la esperanza de los impíos es el enojo."]], "Salmos 101:2": [[2, "Entenderé el camino de la perfección Cuando vengas a mí. En la integridad de mi corazón andaré en medio de mi casa."]], "Salmos 104:3": [[3, "Que establece sus aposentos entre las aguas, El que pone las nubes por su carroza, El que anda sobre las alas del viento;"]], "Salmos 118:19": [[19, "Abridme las puertas de la justicia; Entraré por ellas, alabaré a JAH."]], "Salmos 119:131": [[131, "Mi boca abrí y suspiré, Porque deseaba tus mandamientos."]], "Salmos 119:20": [[20, "Quebrantada está mi alma de desear Tus juicios en todo tiempo."]], "Salmos 119:40": [[40, "He aquí yo he anhelado tus mandamientos; Vivifícame en tu justicia."]], "Salmos 119:81": [[81, "Desfallece mi alma por tu salvación, Mas espero en tu palabra."]], "Salmos 130:6": [[6, "Mi alma espera a Jehová Más que los centinelas a la mañana, Más que los vigilantes a la mañana."]], "Salmos 143:6": [[6, "Extendí mis manos a ti, Mi alma a ti como la tierra sedienta. Selah"]], "Salmos 146:7": [[7, "Que hace justicia a los agraviados, Que da pan a los hambrientos. Jehová liberta a los cautivos;"]], "Salmos 27:4": [[4, "Una cosa he demandado a Jehová, ésta buscaré; Que esté yo en la casa de Jehová todos los días de mi vida, Para contemplar la hermosura de Jehová, y para inquirir en su templo."]], "Salmos 37:4": [[4, "Deléitate asimismo en Jehová, Y él te concederá las peticiones de tu corazón."]], "Salmos 42:1": [[1, "Al músico principal. Masquil de los hijos de Coré. Como el ciervo brama por las corrientes de las aguas, Así clama por ti, oh Dios, el alma mía."]], "Salmos 68:17": [[17, "Los carros de Dios se cuentan por veintenas de millares de millares; El Señor viene del Sinaí a su santuario."]], "Éxodo 24:11": [[11, "Mas no extendió su mano sobre los príncipes de los hijos de Israel; y vieron a Dios, y comieron y bebieron."]], "Éxodo 33:18": [[18, "Él entonces dijo: Te ruego que me muestres tu gloria."]]}, "chains": {"749": {"t": "Carros de Dios", "r": ["2 Reyes 2:11", "2 Reyes 6:17", "2 Reyes 7:6", "Job 25:3", "Salmos 68:17", "Salmos 104:3", "Isaías 13:4", "Isaías 66:15", "Habacuc 3:7"]}, "777": {"t": "Visión espiritual", "r": ["Éxodo 24:11", "Números 24:4", "Números 24:15", "2 Reyes 6:17", "2 Crónicas 18:18", "2 Crónicas 26:5", "Job 42:5", "Salmos 27:4", "Salmos 146:7", "Isaías 29:18", "Isaías 32:3", "Isaías 35:2", "Isaías 35:5", "Isaías 42:6", "Joel 2:28", "Mateo 5:8", "Mateo 6:22", "Mateo 7:5", "Lucas 2:30", "Lucas 4:17", "Lucas 6:42", "Lucas 10:30", "Juan 1:50", "Juan 9:39", "Juan 11:40", "Juan 14:19", "Juan 16:15", "Hechos 2:17", "Hechos 7:55", "2 Corintios 3:18", "2 Corintios 4:18", "Hebreos 11:10", "Hebreos 11:13", "Hebreos 11:27"]}, "1104": {"t": "Deseo espiritual", "r": ["Éxodo 33:18", "Deuteronomio 18:6", "1 Samuel 7:2", "2 Reyes 2:9", "2 Crónicas 1:11", "2 Crónicas 15:15", "Nehemías 1:11", "Salmos 27:4", "Salmos 37:4", "Salmos 42:1", "Salmos 101:2", "Salmos 118:19", "Salmos 119:20", "Salmos 119:40", "Salmos 119:81", "Salmos 119:131", "Salmos 130:6", "Salmos 143:6", "Proverbios 10:24", "Proverbios 11:23", "Cantares 1:7", "Cantares 2:5", "Cantares 5:8", "Isaías 26:9", "Isaías 64:1", "Mateo 5:6", "Marcos 5:18", "Marcos 11:24", "Lucas 1:53", "Lucas 2:46", "Lucas 5:1", "Lucas 6:29", "Lucas 10:24", "Lucas 15:27", "Juan 6:35", "Juan 9:37", "Hechos 8:36", "1 Corintios 7:34", "1 Corintios 14:1", "2 Corintios 5:2", "2 Corintios 7:11", "Filipenses 3:12", "Hebreos 11:16", "1 Pedro 2:2"]}, "2632": {"t": "Resurrección", "r": ["1 Reyes 17:22", "2 Reyes 4:35", "2 Reyes 8:1", "2 Reyes 13:21", "Mateo 9:25", "Mateo 10:8", "Mateo 11:5", "Mateo 27:52", "Lucas 7:15", "Lucas 7:22", "Lucas 8:55", "Juan 11:11", "Juan 11:44", "Juan 12:1", "Juan 12:17", "Hechos 9:40", "Hebreos 11:35", "Apocalipsis 11:11"]}}, "file": "Apuntes-Mensaje-Vision-07nov.html", "mem": "y me buscaréis y me hallaréis, porque me buscaréis de todo vuestro corazón. (Jeremías 29:13)"}</script>
+<script>
+var D = JSON.parse(document.getElementById('data').textContent);
+var KEY = 'apuntes:' + document.title;
+function store(k,v){ try{ if(v===undefined){ return localStorage.getItem(KEY+':'+k); } localStorage.setItem(KEY+':'+k,v); }catch(e){ return null; } }
+function toast(t){ var el=document.getElementById('toast'); el.textContent=t; el.style.display='block'; clearTimeout(toast._t); toast._t=setTimeout(function(){el.style.display='none';},2200); }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+/* ---------- tema y letra ---------- */
+function toggleTheme(){
+  var r=document.documentElement;
+  var dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? "light" : "dark"; store('theme', r.dataset.theme);
+}
+function fontStep(d){
+  var cur = parseFloat(store('fs')||'16'); cur = Math.max(13, Math.min(24, cur + d*1.5));
+  document.documentElement.style.setProperty('--fs', cur+'px'); store('fs', String(cur));
+}
+(function(){ var t=store('theme'); if(t) document.documentElement.dataset.theme=t; var f=store('fs'); if(f) document.documentElement.style.setProperty('--fs', f+'px'); })();
+
+/* ---------- ventana emergente (glosario, citas, cadenas) ---------- */
+var pop = document.getElementById('pop');
+function openPop(anchor, html){
+  pop.innerHTML = '<button class="x" aria-label="Cerrar" onclick="closePop()">×</button>' + html;
+  pop.classList.add('on');
+  var r = anchor.getBoundingClientRect(), w = pop.offsetWidth;
+  var left = Math.min(Math.max(12, r.left + window.scrollX), window.scrollX + document.documentElement.clientWidth - w - 12);
+  var top = r.bottom + window.scrollY + 8;
+  if (r.bottom + pop.offsetHeight + 16 > window.innerHeight && r.top > pop.offsetHeight + 16) top = r.top + window.scrollY - pop.offsetHeight - 8;
+  pop.style.left = left+'px'; pop.style.top = top+'px';
+}
+function closePop(){ pop.classList.remove('on'); }
+function verseHtml(ref){
+  var v = D.verses[ref];
+  if(!v) return '<p>No encontré este pasaje en tu RVR1960.</p>';
+  return v.map(function(x){ return '<sup>'+x[0]+'</sup>'+esc(x[1]); }).join(' ');
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest('.g'), vr = e.target.closest('.vref'), ch = e.target.closest('.chain');
+  if (g){ var t = D.glos[g.dataset.g]; if(t) openPop(g, '<h4>'+esc(t.t)+'</h4><div>'+t.d+'</div><div class="src">Fuente: '+esc(t.s)+'</div>'); e.stopPropagation(); return; }
+  if (vr){ openPop(vr, '<h4>'+esc(vr.dataset.ref)+'</h4><div style="font-family:var(--f-body)">'+verseHtml(vr.dataset.ref)+'</div><div class="src">RVR1960</div>'); e.stopPropagation(); return; }
+  if (ch){ var c = D.chains[ch.dataset.chain]; if(!c) return;
+    var items = c.r.map(function(ref){ var v=D.verses[ref]; return '<div><b>'+esc(ref)+'</b> '+(v? esc(v.map(function(x){return x[1];}).join(' ')) : '')+'</div>'; }).join('');
+    openPop(ch, '<h4>Cadena '+esc(ch.dataset.chain)+' · '+esc(c.t)+'</h4><div class="small">'+c.r.length+' eslabones, en orden bíblico</div><div class="list">'+items+'</div><div class="src">Thompson + RVR1960</div>'); e.stopPropagation(); return; }
+  if (!e.target.closest('.pop')) closePop();
+});
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closePop(); });
+
+/* ---------- glosario ---------- */
+(function(){
+  var keys = Object.keys(D.glos).filter(function(k){return k!=='subrayado';}).sort(function(a,b){ return D.glos[a].t.localeCompare(D.glos[b].t,'es'); });
+  document.getElementById('glos').innerHTML = keys.map(function(k){ var t=D.glos[k]; return '<dt>'+esc(t.t)+'</dt><dd>'+t.d+' <span class="src">('+esc(t.s)+')</span></dd>'; }).join('');
+})();
+
+/* ---------- lectura en voz alta ---------- */
+var A = { q:[], i:0, on:false, playing:false, token:0, voice:null, rate:1, errs:0 };
+var SEL = 'h1, .sub, h2, .q, p, li, .key, .me, .study, .warn, .verse .r, .chip, tr, dt, dd';
+function readable(root){
+  var all = Array.prototype.slice.call(root.querySelectorAll(SEL));
+  return all.filter(function(el){
+    if (el.closest('details, .noprint, .player, .pop, nav, .bar, #rep, #plan, #ver')) return false;
+    if (el.matches('tr') && el.querySelector('th')) return false;
+    var p = el.parentElement.closest(SEL); return !p || !root.contains(p);
+  });
+}
+var ABBR = {'Gn':'Génesis','Éx':'Éxodo','Ex':'Éxodo','Lv':'Levítico','Nm':'Números','Dt':'Deuteronomio','Jos':'Josué','Jue':'Jueces','1 S':'1 Samuel','2 S':'2 Samuel','1 R':'1 Reyes','2 R':'2 Reyes','Sal':'Salmos','Pr':'Proverbios','Is':'Isaías','Jer':'Jeremías','Ez':'Ezequiel','Dn':'Daniel','Mal':'Malaquías','Mt':'Mateo','Mr':'Marcos','Lc':'Lucas','Jn':'Juan','Hch':'Hechos','Ro':'Romanos','1 Co':'1 Corintios','2 Co':'2 Corintios','Gá':'Gálatas','Ef':'Efesios','Fil':'Filipenses','Col':'Colosenses','Cl':'Colosenses','1 Ts':'1 Tesalonicenses','2 Ts':'2 Tesalonicenses','1 Ti':'1 Timoteo','2 Ti':'2 Timoteo','Tit':'Tito','He':'Hebreos','Stg':'Santiago','1 P':'1 Pedro','2 P':'2 Pedro','1 Jn':'1 Juan','Ap':'Apocalipsis'};
+var ABBR_RE = new RegExp('(^|[\\s(;,])(' + Object.keys(ABBR).sort(function(a,b){return b.length-a.length;}).map(function(k){return k.replace(/ /g,'\\s');}).join('|') + ')\\.?\\s(?=\\d)', 'g');
+function speakText(el){
+  var c = el.cloneNode(true);
+  c.querySelectorAll('details, .chains, .say, sup, .src').forEach(function(n){ n.remove(); });
+  c.querySelectorAll('.vref').forEach(function(n){ n.textContent = n.dataset.ref; });
+  c.querySelectorAll('button.chain').forEach(function(n){ n.textContent = n.textContent.split('·').pop().trim(); });
+  c.querySelectorAll('td, th, small, li, dt, dd, br').forEach(function(n){ var last=(n.textContent||'').trim().slice(-1); n.append(/[.!?;:…»”)]/.test(last) ? ' ' : '. '); });
+  var t = c.textContent.replace(/\s+/g,' ').replace(/:c\b/g,'').replace(/[🔊💾📋⏮⏭⏸⏹▶✨•]/g,'').replace(/→/g,', ').replace(/\bXD\b/g,'equis de');
+  t = t.replace(ABBR_RE, function(m, pre, ab){ return pre + ABBR[ab.replace(/\s+/g,' ')] + ' '; })
+       .replace(/\bcp\.\s/g,'compárese ').replace(/\bvv\.\s/g,'versículos ').replace(/\bv\.\s/g,'versículo ').replace(/\bLit\.\s/g,'Literalmente ')
+       .replace(/\b([123])\s(Samuel|Reyes|Crónicas)\b/g,function(m,n,b){ return ['Primero','Segundo','Tercero'][n-1]+' de '+b; })
+       .replace(/\b([123])\s(Corintios|Tesalonicenses|Timoteo|Pedro|Juan)\b/g,function(m,n,b){ return ['Primera','Segunda','Tercera'][n-1]+' de '+b; })
+       .replace(/(\d+):(\d+)-(\d+)/g,'$1, versículos $2 al $3').replace(/(\d+):(\d+)/g,'$1, versículo $2');
+  return t.replace(/\s+([.,;])/g,'$1').replace(/\.\s*\./g,'.').trim();
+}
+function chunks(t){
+  var out=[], parts=t.match(/[^.!?;…]+[.!?;…»”)]*\s*/g)||[t], cur='';
+  parts.forEach(function(p){
+    if(p.length>240){ (p.match(/[^,]+,?\s*/g)||[p]).forEach(function(q){ if((cur+q).length>220 && cur){ out.push(cur.trim()); cur=q; } else cur+=q; }); return; }
+    if((cur+p).length>220 && cur){ out.push(cur.trim()); cur=p; } else cur+=p;
+  });
+  if(cur.trim()) out.push(cur.trim()); return out;
+}
+function buildQueue(from){
+  var els = readable(document.querySelector('.wrap')), q=[];
+  els.forEach(function(el){ var t=speakText(el); if(t) chunks(t).forEach(function(c){ q.push({el:el,t:c}); }); });
+  A.q=q; A.i=0;
+  if(from){ for(var k=0;k<q.length;k++){ if(from.contains(q[k].el)){ A.i=k; break; } } }
+}
+function voices(){
+  if(!('speechSynthesis' in window)) return [];
+  return speechSynthesis.getVoices().filter(function(v){ return v.name && v.lang && /^es/i.test(v.lang) && !/undefined/i.test(v.name); })
+    .sort(function(a,b){ function s(v){ return (/natural/i.test(v.name)?0:10) + (/es-PE/i.test(v.lang)?0:/es-(MX|US|419|CO|AR|CL)/i.test(v.lang)?1:2); } return s(a)-s(b); });
+}
+function fillVoices(){
+  var sel=document.getElementById('pVoice'), vs=voices(), saved=store('voice');
+  sel.innerHTML = vs.map(function(v,i){ return '<option value="'+i+'">'+esc(v.name.replace(/^Microsoft\s+/,'').replace(/\s*Online \(Natural\)/,' (Natural)'))+' · '+v.lang+'</option>'; }).join('') || '<option>Sin voces en español</option>';
+  var idx = Math.max(0, vs.findIndex(function(v){ return v.name===saved; }));
+  sel.value = String(idx); A.voice = vs[idx] || null;
+}
+if('speechSynthesis' in window){ fillVoices(); speechSynthesis.onvoiceschanged = fillVoices; }
+function hl(el){ document.querySelectorAll('.reading').forEach(function(n){n.classList.remove('reading');}); if(el){ el.classList.add('reading'); el.scrollIntoView({block:'center',behavior:'smooth'}); } }
+function speakNext(){
+  if(!A.playing) return;
+  if(A.i>=A.q.length){ stopAll(); toast('Fin de la lectura'); return; }
+  var it=A.q[A.i], u=new SpeechSynthesisUtterance(it.t), my=++A.token;
+  u.lang = A.voice ? A.voice.lang : 'es-PE'; if(A.voice) u.voice=A.voice; u.rate=A.rate;
+  u.onend = function(){ if(my!==A.token) return; A.errs=0; A.i++; speakNext(); };
+  u.onerror = function(ev){ if(my!==A.token || ev.error==='interrupted' || ev.error==='canceled') return;
+    if(++A.errs>=3){ stopAll(); toast('No se pudo usar la voz. Prueba otra voz o abre el archivo en Edge o Chrome.'); return; }
+    A.i++; speakNext(); };
+  hl(it.el);
+  var h = it.el.closest('section'); h = h && h.querySelector('h2');
+  document.getElementById('pNow').textContent = (h? h.textContent.replace('🔊','').trim()+' — ' : '') + it.t;
+  speechSynthesis.speak(u);
+}
+function visibleEl(){
+  var els = readable(document.querySelector('.wrap')), mid = innerHeight/2, best = null, bd = 1e9;
+  els.forEach(function(e){ var r = e.getBoundingClientRect(); if(r.bottom < 120 || r.top > innerHeight) return; var d = Math.abs((r.top + r.bottom)/2 - mid); if(d < bd){ bd = d; best = e; } });
+  return best;
+}
+function startFrom(el){
+  if(!('speechSynthesis' in window)){ toast('Tu navegador no tiene lectura en voz alta'); return; }
+  if(!voices().length){ toast('No encontré voces en español; se usará la voz por defecto'); }
+  speechSynthesis.cancel(); A.token++; buildQueue(el); A.playing=true;
+  document.getElementById('player').classList.add('on'); document.getElementById('pPlay').textContent='⏸'; speakNext();
+}
+function pauseResume(){
+  if(!A.q.length){ startFrom(visibleEl()); return; }
+  if(A.playing){ A.playing=false; A.token++; speechSynthesis.cancel(); document.getElementById('pPlay').textContent='▶'; }
+  else { A.playing=true; document.getElementById('pPlay').textContent='⏸'; speakNext(); }
+}
+function jump(d){ A.token++; speechSynthesis.cancel(); var cur=A.q[A.i]&&A.q[A.i].el;
+  if(d>0){ while(A.i<A.q.length && A.q[A.i].el===cur) A.i++; } else { while(A.i>0 && A.q[A.i-1].el===cur) A.i--; if(A.i>0){ var prev=A.q[A.i-1].el; A.i--; while(A.i>0 && A.q[A.i-1].el===prev) A.i--; } }
+  if(A.playing) speakNext(); else hl(A.q[A.i]&&A.q[A.i].el); }
+function stopAll(){ A.playing=false; A.token++; if('speechSynthesis' in window) speechSynthesis.cancel(); hl(null); document.getElementById('pPlay').textContent='▶'; }
+document.getElementById('playAll').onclick=function(){ startFrom(visibleEl()); };
+document.getElementById('pPlay').onclick=pauseResume;
+document.getElementById('pStop').onclick=stopAll;
+document.getElementById('pNext').onclick=function(){ jump(1); };
+document.getElementById('pPrev').onclick=function(){ jump(-1); };
+document.getElementById('pRate').onchange=function(){ A.rate=parseFloat(this.value); store('rate',this.value); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+document.getElementById('pVoice').onchange=function(){ var v=voices()[+this.value]; A.voice=v||null; if(v) store('voice',v.name); if(A.playing){ A.token++; speechSynthesis.cancel(); speakNext(); } };
+(function(){ var r=store('rate'); if(r){ A.rate=parseFloat(r); document.getElementById('pRate').value=r; } })();
+document.querySelectorAll('h2 .say').forEach(function(b){ b.title='Escuchar esta sección'; b.onclick=function(){ startFrom(b.closest('section')); }; });
+
+/* ---------- memorizar ---------- */
+var MEM = D.mem.split(' '), memLevel=0, memOrder=MEM.map(function(_,i){return i;}).sort(function(a,b){ return ((a*7919)%MEM.length)-((b*7919)%MEM.length); });
+function memRender(){
+  var hide = Math.round(MEM.length * memLevel/5), hidden = {};
+  memOrder.slice(0,hide).forEach(function(i){ hidden[i]=1; });
+  document.getElementById('mem').innerHTML = MEM.map(function(w,i){ return '<span class="w'+(hidden[i]?' h':'')+'">'+esc(w)+'</span>'; }).join(' ');
+}
+function memStep(d){ memLevel = d===0 ? 0 : Math.max(0, Math.min(5, memLevel+d)); memRender(); }
+document.getElementById('mem').addEventListener('click', function(e){ var w=e.target.closest('.w.h'); if(w) w.classList.remove('h'); });
+memRender();
+
+/* ---------- autoevaluación ---------- */
+(function(){
+  var box=document.getElementById('quiz'), ok=0, done=0;
+  box.innerHTML = D.quiz.map(function(q,qi){
+    return '<div class="qq">'+(qi+1)+'. '+esc(q.p)+'</div>' + q.o.map(function(o,oi){ return '<button class="opt" data-q="'+qi+'" data-o="'+oi+'">'+esc(o)+'</button>'; }).join('') + '<p class="exp" id="exp'+qi+'" hidden></p>';
+  }).join('');
+  box.addEventListener('click', function(e){
+    var b=e.target.closest('.opt'); if(!b) return; var qi=+b.dataset.q, q=D.quiz[qi];
+    if(box.querySelector('.opt[data-q="'+qi+'"].ok, .opt[data-q="'+qi+'"].bad')) return;
+    var right = +b.dataset.o===q.a; b.classList.add(right?'ok':'bad');
+    if(!right) box.querySelector('.opt[data-q="'+qi+'"][data-o="'+q.a+'"]').classList.add('ok');
+    var ex=document.getElementById('exp'+qi); ex.hidden=false; ex.textContent=(right?'¡Bien! ':'Casi. ')+q.e;
+    done++; if(right) ok++; if(done===D.quiz.length) document.getElementById('score').textContent='Resultado: '+ok+' de '+done+'.';
+  });
+})();
+
+/* ---------- notas personales ---------- */
+document.querySelectorAll('[data-save]').forEach(function(el){
+  var k='f:'+el.dataset.save, v=store(k);
+  if(el.type==='checkbox'){ if(v!==null) el.checked = v==='1'; el.onchange=function(){ store(k, el.checked?'1':'0'); }; }
+  else { if(v!==null && !el.value) el.value=v; el.oninput=function(){ store(k, el.value); }; }
+});
+function saveCopy(){
+  stopAll(); closePop();
+  document.querySelectorAll('textarea').forEach(function(t){ t.textContent=t.value; });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(c){ if(c.checked) c.setAttribute('checked',''); else c.removeAttribute('checked'); });
+  var html='<!doctype html>\n'+document.documentElement.outerHTML;
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));
+  a.download=(D.file||'apuntes').replace(/\.html$/,'')+'-con-mis-notas.html'; document.body.appendChild(a); a.click(); a.remove();
+  toast('Copia descargada');
+}
+function copySummary(){
+  var t=D.summary, n=document.querySelector('textarea[data-save="notas"]').value.trim(); if(n) t+='\n\n📝 Mis reflexiones:\n'+n;
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); toast('Resumen copiado'); }catch(e){ toast('No se pudo copiar'); } ta.remove(); }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(t).then(function(){ toast('Resumen copiado'); }, fallback); } else fallback();
+}
+
+/* ---------- capa visual: progreso, paisaje, ícono que se llena, riel y pausa ---------- */
+(function(){
+  var R = document.documentElement; R.classList.add('js');
+  if(!document.querySelector('link[href*="Bricolage"]')){ var fl = document.createElement('link'); fl.rel = 'stylesheet'; fl.href = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap'; document.head.appendChild(fl); }
+  var NS = 'http://www.w3.org/2000/svg';
+  function $(id){ return document.getElementById(id); }
+  var bar = document.querySelector('.bar'); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px');
+
+  /* barra de progreso */
+  var prog = document.createElement('div'); prog.className = 'prog'; prog.setAttribute('aria-hidden','true'); prog.innerHTML = '<i></i>';
+  document.body.insertBefore(prog, document.body.firstChild); var pf = prog.firstChild;
+
+  /* ---- ícono del reproductor (D.icono: copa, cruz, vela o libro) ---- */
+  var ICO = {
+    copa:{d:'M6 6H34C34 20 28 26 20 27C12 26 6 20 6 6Z', top:6, bot:27, extra:'<path d="M20 27V39M12 42H28" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle class="gota" cx="5" cy="9" r="1.8" fill="var(--hl)"/><circle class="gota" cx="35" cy="9" r="1.8" fill="var(--hl)"/>'},
+    cruz:{d:'M17 3H23V15H35V21H23V45H17V21H5V15H17Z', top:3, bot:45, extra:''},
+    vela:{d:'M13 19H27V43H13Z', top:19, bot:43, extra:'<path d="M20 4C24 10 25 13 20 16C15 13 16 10 20 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 43H30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'},
+    libro:{d:'M4 10C12 8 17 9 20 12C23 9 28 8 36 10V38C28 36 23 37 20 40C17 37 12 36 4 38Z', top:8, bot:40, extra:'<path d="M20 12V40" stroke="currentColor" stroke-width="1.5" fill="none"/>'}
+  };
+  var ic = ICO[(D && D.icono) || 'libro'] || ICO.libro;
+  var pl = $('player'); pl.classList.add('on');
+  var fillBox = document.createElement('div'); fillBox.className = 'pfill'; fillBox.title = 'Tu avance en la lectura';
+  fillBox.innerHTML = '<svg viewBox="0 0 40 48" aria-hidden="true"><defs><clipPath id="pClip"><path d="'+ic.d+'"/></clipPath></defs><rect id="pFillR" x="0" y="'+ic.bot+'" width="40" height="0" fill="var(--hl)" clip-path="url(#pClip)"/><path d="'+ic.d+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'+ic.extra+'</svg><span class="pct" id="pPct">0%</span>';
+  pl.insertBefore(fillBox, pl.firstChild);
+  var tab = document.createElement('button'); tab.type = 'button'; tab.className = 'ptab';
+  function setMin(m){ pl.classList.toggle('min', m); document.body.classList.toggle('pmin', m); tab.textContent = m ? '\u25B4 Mostrar' : '\u25BE Ocultar'; tab.title = m ? 'Mostrar la barra de lectura' : 'Ocultar la barra de lectura para ver más texto'; tab.setAttribute('aria-expanded', m ? 'false' : 'true'); store('pmin', m ? '1' : '0'); }
+  tab.onclick = function(){ setMin(!pl.classList.contains('min')); };
+  pl.insertBefore(tab, pl.firstChild); setMin(store('pmin') === '1');
+  var info = document.createElement('div'); info.className = 'pinfo';
+  var now = $('pNow'); pl.appendChild(info); info.appendChild(now);
+  var rng = document.createElement('input'); rng.type = 'range'; rng.id = 'pRange'; rng.min = 0; rng.value = 0; rng.setAttribute('aria-label','Posición en el mensaje'); info.appendChild(rng);
+  $('pPlay').textContent = '▶'; $('pStop').title = 'Detener';
+
+  /* ---- paisaje ---- */
+  var ESC = {
+    amanecer:{s1:'#F0C29A',s2:'#F8E8CB',sol:205,luna:0,est:0,som:0,ven:.25,m:'#A5B4A8',h1:'#86A585',h2:'#628A67',pie:'Amanecer'},
+    dia:{s1:'#86BEE3',s2:'#DCEFF7',sol:72,luna:0,est:0,som:0,ven:.1,m:'#9FB4B0',h1:'#7FA67A',h2:'#5B8A5E',pie:'Mediodía'},
+    tarde:{s1:'#E6AE72',s2:'#F7DEB4',sol:150,luna:0,est:0,som:0,ven:.35,m:'#A69A8A',h1:'#879A6E',h2:'#62784F',pie:'Atardecer'},
+    noche:{s1:'#0F1430',s2:'#2E3460',sol:330,luna:1,est:1,som:.42,ven:.95,m:'#2B3448',h1:'#22332B',h2:'#192720',pie:'Noche'},
+    casa:{s1:'#F2B076',s2:'#FCE8C4',sol:118,luna:0,est:0,som:0,ven:1,m:'#B3A99C',h1:'#8FAE7F',h2:'#66915F',pie:'En casa'}
+  };
+  var esc = document.createElement('div'); esc.className = 'escena';
+  var stars = ''; for(var k=0;k<46;k++){ stars += '<circle cx="'+((k*73+17)%300)+'" cy="'+((k*151+11)%185)+'" r="'+((k%3)*.45+.5)+'"/>'; }
+  esc.innerHTML = '<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Paisaje que cambia mientras lees: amanece, anochece y llegas a casa">'+
+    '<defs><linearGradient id="eCielo" x1="0" y1="0" x2="0" y2="1"><stop id="eC1" offset="0" stop-color="#F2C9A0"/><stop id="eC2" offset="1" stop-color="#F7E7C8"/></linearGradient>'+
+    '<radialGradient id="eSol"><stop offset="0" stop-color="#FFF4C9"/><stop offset=".4" stop-color="#F8D57E"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient>'+
+    '<radialGradient id="eLuz"><stop offset="0" stop-color="#FFD98A" stop-opacity=".9"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient></defs>'+
+    '<rect width="300" height="400" fill="url(#eCielo)"/>'+
+    '<g id="eEst" class="an" opacity="0" fill="#fff">'+stars+'</g>'+
+    '<g id="eSol" class="an" style="transform:translate(215px,250px)"><circle r="50" fill="url(#eSol)"/><circle r="17" fill="#FBE3A0"/></g>'+
+    '<g id="eLuna" class="an" opacity="0"><path transform="translate(70 92)" d="M0-14A14 14 0 1 0 14 0A11 11 0 1 1 0-14Z" fill="#F4F1D8"/></g>'+
+    '<path id="eMt" class="an" d="M0 215L40 172L78 198L122 140L166 188L208 150L252 192L300 160L300 270L0 270Z" fill="#9DB0A6"/>'+
+    '<path id="eH1" class="an" d="M0 252C60 218 120 232 170 224S262 206 300 216L300 400L0 400Z" fill="#7FA07F"/>'+
+    '<g transform="translate(228 186)"><path d="M0 14L13 3L26 14V30H0Z" fill="#ECE4D6"/><path d="M-3 15L13 1L29 15" fill="none" stroke="#7A4E3A" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="21" width="5" height="9" fill="#7A4E3A"/><rect id="eV1" class="an" x="3" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/><rect id="eV2" class="an" x="18" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/></g>'+
+    '<path id="eH2" class="an" d="M0 322C70 296 150 344 212 326S280 300 300 308L300 400L0 400Z" fill="#5E8463"/>'+
+    '<path id="eSenda" d="M60 400C90 382 180 388 190 352S128 306 172 284S236 254 241 218" fill="none" stroke="#EADFC4" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 7" opacity=".9"/>'+
+    '<g fill="#4E7553" opacity=".9"><path d="M160 392l3-10l3 10zM168 394l2-8l3 8z"/><path d="M250 372l3-10l3 10zM258 374l2-8l3 8z"/><path d="M14 330l3-9l3 9z"/></g>'+
+    '<rect id="eSom" class="an" width="300" height="400" fill="#070B1C" opacity="0"/>'+
+    '<g id="eViajero"><g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="5" r="2" fill="#FFD36B"/></g></g></svg><div class="pie" id="ePie"></div>';
+  var strip = document.createElement('div'); strip.className = 'strip';
+  var rail = document.createElement('nav'); rail.className = 'rail'; rail.setAttribute('aria-label','Secciones');
+  rail.innerHTML = '<ol><span class="line"></span></ol>';
+  document.body.appendChild(strip); document.body.appendChild(rail);
+  var ol = rail.querySelector('ol'), line = rail.querySelector('.line');
+  /* franja horizontal (celular y tablet vertical): la casita queda a la derecha y el viajero camina de izquierda a derecha */
+  var escH = document.createElement('div'); escH.className = 'escena';
+  function buildH(W){
+    var k, st = '', mt = 'M0 78', hs = [46,30,52,26,48,34,54,28], n = Math.max(4, Math.round(W/62)), sx = W/n, f = function(x){ return x.toFixed(1); };
+    for(k=0;k<30;k++){ st += '<circle cx="'+((k*73+17)%W)+'" cy="'+((k*37+9)%58)+'" r="'+((k%3)*.4+.5)+'"/>'; }
+    for(k=0;k<n;k++){ mt += 'L'+f(k*sx+sx/2)+' '+(hs[k%8]+14)+'L'+f((k+1)*sx)+' 78'; }
+    mt += 'L'+W+' 78L0 78Z';
+    var hill1 = 'M0 80C'+f(W*.2)+' 66 '+f(W*.4)+' 82 '+f(W*.62)+' 72S'+f(W*.9)+' 66 '+W+' 74L'+W+' 108L0 108Z';
+    var hill2 = 'M0 96C'+f(W*.25)+' 84 '+f(W*.5)+' 100 '+f(W*.75)+' 90S'+f(W*.95)+' 90 '+W+' 92L'+W+' 108L0 108Z';
+    var senda = 'M28 98C'+f(W*.25)+' 78 '+f(W*.4)+' 104 '+f(W*.55)+' 91S'+f(W*.8)+' 92 '+(W-49)+' 82';
+    escH._w = W;
+    escH.innerHTML = '<svg viewBox="0 0 '+W+' 108" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Paisaje que cambia mientras lees: el viajero camina hacia su casa">'+
+      '<defs><linearGradient id="hCielo" x1="0" y1="0" x2="0" y2="1"><stop id="hC1" offset="0" stop-color="#F2C9A0"/><stop id="hC2" offset="1" stop-color="#F7E7C8"/></linearGradient>'+
+      '<radialGradient id="hSolG"><stop offset="0" stop-color="#FFF4C9"/><stop offset=".4" stop-color="#F8D57E"/><stop offset="1" stop-color="#F8D57E" stop-opacity="0"/></radialGradient></defs>'+
+      '<rect width="'+W+'" height="108" fill="url(#hCielo)"/>'+
+      '<g id="hEst" class="an" opacity="0" fill="#fff">'+st+'</g>'+
+      '<g id="hSol" class="an" style="transform:translate('+Math.round(W*.34)+'px,40px)"><circle r="30" fill="url(#hSolG)"/><circle r="11" fill="#FBE3A0"/></g>'+
+      '<g id="hLuna" class="an" opacity="0"><path transform="translate('+Math.round(W*.2)+' 24)" d="M0-10A10 10 0 1 0 10 0A8 8 0 1 1 0-10Z" fill="#F4F1D8"/></g>'+
+      '<path id="hMt" class="an" d="'+mt+'" fill="#9DB0A6"/>'+
+      '<path id="hH1" class="an" d="'+hill1+'" fill="#7FA07F"/>'+
+      '<g transform="translate('+(W-62)+' 50)"><path d="M0 14L13 3L26 14V30H0Z" fill="#ECE4D6"/><path d="M-3 15L13 1L29 15" fill="none" stroke="#7A4E3A" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="21" width="5" height="9" fill="#7A4E3A"/><rect id="hV1" class="an" x="3" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/><rect id="hV2" class="an" x="18" y="17" width="5" height="5" fill="#FFD36B" opacity=".15"/></g>'+
+      '<path id="hH2" class="an" d="'+hill2+'" fill="#5E8463"/>'+
+      '<path id="hSenda" d="'+senda+'" fill="none" stroke="#EADFC4" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 6" opacity=".9"/>'+
+      '<rect id="hSom" class="an" width="'+W+'" height="108" fill="#070B1C" opacity="0"/>'+
+      '<g id="hViajero"><g transform="translate(-6 -22)" stroke="#fff" stroke-width="1" stroke-linejoin="round"><path d="M6 8L1 22H11Z" fill="#2c2f3a"/><circle cx="6" cy="5" r="3.6" fill="#2c2f3a"/><path d="M13 6V22" stroke="#6b4a2f" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="5" r="2" fill="#FFD36B"/></g></g></svg><div class="pie" id="hPie" style="top:6px;bottom:auto"></div>';
+  }
+  function place(){
+    if(esc.parentNode !== rail){ rail.insertBefore(esc, rail.firstChild); }
+    if(escH.parentNode !== strip){ strip.insertBefore(escH, strip.firstChild); }
+    var W = Math.round(strip.clientWidth);
+    if(W > 0 && W !== escH._w){ buildH(W); applyEsc(escActual); moverViajero(lastP); }
+  }
+  place();
+  var sinEsc = store('sinesc') === '1'; if(sinEsc) document.body.classList.add('sin-escena');
+  if(bar){ var bp = document.createElement('button'); bp.className = 'btn'; bp.id = 'bPais'; bp.type = 'button'; bp.textContent = 'Paisaje'; bp.title = 'Mostrar u ocultar el paisaje';
+    bp.onclick = function(){ document.body.classList.toggle('sin-escena'); store('sinesc', document.body.classList.contains('sin-escena') ? '1' : '0'); R.style.setProperty('--barh', bar.offsetHeight + 'px'); place(); };
+    bar.insertBefore(bp, bar.querySelector('button[onclick^="fontStep(-1)"]') || null); }
+  var escActual = null, lastP = 0, svgSenda = $('eSenda'), viaj = $('eViajero');
+  function setEsc(n){ if(!ESC[n] || n === escActual) return; escActual = n; applyEsc(n); }
+  function applyEsc(n){
+    var e = ESC[n]; if(!e) return;
+    $('eC1').style.stopColor = e.s1; $('eC2').style.stopColor = e.s2;
+    $('eSol').style.transform = 'translate(215px,' + e.sol + 'px)';
+    $('eEst').style.opacity = e.est; $('eLuna').style.opacity = e.luna; $('eSom').style.opacity = e.som;
+    $('eV1').style.opacity = e.ven; $('eV2').style.opacity = e.ven;
+    $('eMt').style.fill = e.m; $('eH1').style.fill = e.h1; $('eH2').style.fill = e.h2;
+    if($('hC1')){
+      $('hC1').style.stopColor = e.s1; $('hC2').style.stopColor = e.s2;
+      $('hSol').style.transform = 'translate(' + Math.round(escH._w*.34) + 'px,' + Math.round(e.sol*.27) + 'px)';
+      $('hEst').style.opacity = e.est; $('hLuna').style.opacity = e.luna; $('hSom').style.opacity = e.som;
+      $('hV1').style.opacity = e.ven; $('hV2').style.opacity = e.ven;
+      $('hMt').style.fill = e.m; $('hH1').style.fill = e.h1; $('hH2').style.fill = e.h2;
+    }
+  }
+  function moverViajero(p){
+    p = Math.max(0, Math.min(1, p || 0)); lastP = p;
+    if(rail.getClientRects().length){ var pt = svgSenda.getPointAtLength(p*svgSenda.getTotalLength()), s = 1.7 - .9*p;
+      viaj.setAttribute('transform', 'translate('+pt.x.toFixed(1)+' '+pt.y.toFixed(1)+') scale('+s.toFixed(3)+')'); }
+    var hs = $('hSenda'); if(hs && strip.getClientRects().length){ var q = hs.getPointAtLength(p*hs.getTotalLength());
+      $('hViajero').setAttribute('transform', 'translate('+q.x.toFixed(1)+' '+q.y.toFixed(1)+') scale(.95)'); }
+  }
+
+  /* ---- riel de secciones ---- */
+  var secs = [], links = [], sig = '';
+  function label(s){ var h = s.querySelector('h2'); if(!h) return ''; var c = h.cloneNode(true);
+    [].forEach.call(c.querySelectorAll('.n,.say,.min,button'), function(n){ n.remove(); }); return c.textContent.trim(); }
+  function build(){
+    var all = [].filter.call(document.querySelectorAll('.wrap section[id]'), function(s){ return s.offsetParent !== null && label(s); });
+    var s2 = all.map(function(s){ return s.id; }).join('|'); if(s2 === sig) return; sig = s2; secs = all;
+    [].slice.call(ol.querySelectorAll('a')).forEach(function(a){ a.remove(); }); links = [];
+    secs.forEach(function(s){ var a = document.createElement('a'); a.href = '#' + s.id; a.textContent = label(s); a.title = a.textContent; ol.appendChild(a); links.push(a); });
+  }
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.12}) : null;
+  function watch(){ [].forEach.call(document.querySelectorAll('.wrap section, .verse, .pp'), function(n){ if(io && !n._w){ n._w = 1; io.observe(n); } else if(!io){ n.classList.add('in'); } }); }
+  function escAuto(c){
+    var cont = secs.filter(function(s){ return /^s\d+$/.test(s.id); }), s = secs[c], k = cont.indexOf(s);
+    if(k < 0) return 'casa'; var f = cont.length > 1 ? k/(cont.length-1) : 0;
+    return f < .12 ? 'amanecer' : f < .4 ? 'dia' : f < .65 ? 'tarde' : f < .88 ? 'noche' : 'casa';
+  }
+
+  /* ---- lista de lo que se puede escuchar (para la barra de posición) ---- */
+  var RD = [];
+  function refreshRD(){ RD = readable(document.querySelector('.wrap')); rng.max = Math.max(0, RD.length - 1); }
+  rng.addEventListener('input', function(){ var el = RD[+rng.value]; if(!el) return; if(A.playing){ startFrom(el); } else { el.scrollIntoView({block:'center'}); } });
+
+  function upd(){
+    build(); watch(); if(!secs.length) return;
+    if(!RD.length) refreshRD();
+    var y = innerHeight*.4, c = 0;
+    secs.forEach(function(s,i){ if(s.getBoundingClientRect().top < y){ c = i; links[i].classList.add('seen'); } });
+    links.forEach(function(a,i){ a.classList.toggle('now', i === c); });
+    var h = R, p = h.scrollTop / ((h.scrollHeight - innerHeight) || 1); p = Math.max(0, Math.min(1, p));
+    pf.style.setProperty('--p', p);
+    var nm = secs[c].dataset.escena || escAuto(c); setEsc(nm);
+    $('ePie').textContent = ESC[nm].pie; if($('hPie')) $('hPie').textContent = ESC[nm].pie;
+    moverViajero(p);
+    if(innerWidth >= 1240){ line.style.height = (links[c].offsetTop + 14) + 'px'; }
+    var alto = (ic.bot - ic.top) * p, fr = $('pFillR'); fr.setAttribute('y', (ic.bot - alto).toFixed(2)); fr.setAttribute('height', alto.toFixed(2));
+    $('pPct').textContent = Math.round(p*100) + '%'; fillBox.classList.toggle('completo', p > .97);
+    var mid = innerHeight/2, bi = 0, bd = 1e9;
+    if(A.playing && A.q[A.i]){ var ix = RD.indexOf(A.q[A.i].el); if(ix >= 0) bi = ix; }
+    else { RD.forEach(function(e,i){ var r = e.getBoundingClientRect(), d = Math.abs((r.top+r.bottom)/2 - mid); if(d < bd){ bd = d; bi = i; } });
+      now.textContent = 'Toca ▶ para escuchar desde aquí · ' + links[c].textContent; }
+    rng.value = bi;
+  }
+  addEventListener('resize', function(){ place(); if(bar) R.style.setProperty('--barh', bar.offsetHeight + 'px'); upd(); });
+  addEventListener('scroll', upd, {passive:true});
+  document.addEventListener('click', function(){ setTimeout(function(){ refreshRD(); upd(); }, 60); });
+  addEventListener('load', function(){ refreshRD(); upd(); }); refreshRD(); upd();
+
+  /* ---- pausa para respirar (opcional: <div class="pausa">…</div>) ---- */
+  [].forEach.call(document.querySelectorAll('.pausa'), function(box){
+    var btn = box.querySelector('button'), est = box.querySelector('.estado'), busy = false, tot = parseInt(box.dataset.seg || '30', 10);
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      if(busy) return; busy = true; if(typeof stopAll === 'function') stopAll(); btn.disabled = true; box.classList.add('activa'); var s = tot, rj, circ = box.querySelector('.circulo'), an = null;
+      if(circ && circ.animate){ an = circ.animate([{transform:'scale(.6)'},{transform:'scale(1.4)',offset:.5},{transform:'scale(.6)'}], {duration:8000, iterations:Infinity, easing:'ease-in-out'}); }
+      function tic(){ var fase = Math.floor((tot - s)/4) % 2 === 0 ? 'Inhala' : 'Exhala'; est.textContent = fase + ' · ' + s + ' s';
+        if(s <= 0){ clearInterval(rj); if(an){ an.cancel(); } box.classList.remove('activa'); est.textContent = box.dataset.fin || 'Listo.'; btn.disabled = false; busy = false; return; } s--; }
+      tic(); rj = setInterval(tic, 1000);
+    });
+  });
+})();
+</script></body></html>
